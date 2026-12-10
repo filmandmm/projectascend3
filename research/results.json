@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T13:26:04.126Z",
+  "checkedAt": "2026-12-10T13:30:55.787Z",
   "jobs": [
     {
       "id": "ashby:handshake:3a07888c-b383-4153-b2b2-9db418c5b20f",
@@ -154,6 +154,262 @@
       "fit": 6,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "ashby:handshake"
+    },
+    {
+      "id": "ashby:instructure:231aa82d-6162-450a-bf2d-4f89798c7554",
+      "company": "Instructure",
+      "title": "VP, North American Higher Education",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/231aa82d-6162-450a-bf2d-4f89798c7554",
+      "posted": "2026-12-03",
+      "fingerprint": "446980cb9755251c49c1bb52cc055420a7a9746110868e44f8d1b9e35148b1c6",
+      "requirements": [
+        "- 12+ years of commercial leadership experience, with meaningful time at companies of $300M ARR or greater. [Confirm ARR bar against the size of the NA Higher Ed business.]"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:34e1232d-04ab-4be2-9b2e-e1cae196b636",
+      "company": "Instructure",
+      "title": "Director of Customer Success, Scaled",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/34e1232d-04ab-4be2-9b2e-e1cae196b636",
+      "posted": "2026-12-08",
+      "fingerprint": "ffef6e0cafe2278bc5aaa6beb8d14a7cd0c0328939f42a9d88f725cee958bf24",
+      "requirements": [
+        "A bachelor's degree or equivalent experience."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:51b85ce4-ae12-49bb-bbde-be9b42b7cc72",
+      "company": "Instructure",
+      "title": "Director, CX Strategy and Operations",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/51b85ce4-ae12-49bb-bbde-be9b42b7cc72",
+      "posted": "2026-11-05",
+      "fingerprint": "33c7bab5656ad8a8cced878f8445c6312cb80506ca6f5aa0a086715a03d2ae18",
+      "requirements": [
+        "Hands-on experience putting AI or automation to work in post-sale operations, with results you can measure.",
+        "Experience with customer success platforms, CRM, and product analytics tools, including implementing and improving them.",
+        "Experience at a private equity-backed company, or in a company going through a major operating model change."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:65d04ca2-786a-4dbb-8008-ef859f4d9e57",
+      "company": "Instructure",
+      "title": "VP, Partner Ecosystem",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57",
+      "posted": "2026-12-02",
+      "fingerprint": "d794dae2e449125dd8d3a583a7cacb06be1572aa56105cfbaea58a53241cf73e",
+      "requirements": [
+        "15+ years of business development, partnerships, or sales experience in B2B SaaS; education sector experience highly preferred.",
+        "Experience with high-level negotiations and stakeholder management at the C-suite level."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:73b5f4de-92ae-459a-8af3-9b7d6ae28f67",
+      "company": "Instructure",
+      "title": "Sales Operations Manager, Foundry",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/73b5f4de-92ae-459a-8af3-9b7d6ae28f67",
+      "posted": "2026-11-23",
+      "fingerprint": "43b2889219d4649bd8129364783ae9f8a96120042db809892f70dd4a85d2e048",
+      "requirements": [
+        "Excellent written and verbal communication, including executive-level presentations. A bachelor’s degree is preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:7947f857-080e-4a65-a93c-7fb4c8f2cfc6",
+      "company": "Instructure",
+      "title": "Sr. Customer Success Manager",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/7947f857-080e-4a65-a93c-7fb4c8f2cfc6",
+      "posted": "2026-11-03",
+      "fingerprint": "68d1f2526efb3846c16324f5b38fb9c244efbbad6db6d924d0558302dfef8d27",
+      "requirements": [
+        "Bachelor’s degree in Business, Education, Technology, or related field.",
+        "Five or more years of progressive experience in Customer Success, Account Management, or Sales within a SaaS environment; EdTech experience strongly preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:7ecd91fe-15b0-4910-bcb4-43966320ac3e",
+      "company": "Instructure",
+      "title": "Customer Success Associate - Spanish & English speaker  (remote)",
+      "location": "Budapest, Hungary",
+      "url": "https://jobs.ashbyhq.com/instructure/7ecd91fe-15b0-4910-bcb4-43966320ac3e",
+      "posted": "2026-10-09",
+      "fingerprint": "a85dcd7bf21c372d2086a0679d1827a262081f6697e2aeb30013b751081f3412",
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:8cf82d8d-7bf9-4d2e-a251-61cac1a87e97",
+      "company": "Instructure",
+      "title": "Regional Vice President - Canvas - K12 - Southeast",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/instructure/8cf82d8d-7bf9-4d2e-a251-61cac1a87e97",
+      "posted": "2026-10-30",
+      "fingerprint": "b2394c84351bda7bcdc80b1944e4025096eee6817e508fde7c3aaec820f04d53",
+      "requirements": [
+        "Minimum of 10 years of progressive experience in sales leadership roles within the B2B software or technology sector, with at least 5 years managing regional sales teams",
+        "Bachelor’s degree in Business Administration, Marketing, or a related field; MBA preferred"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:c0f0d662-e016-4e09-a95a-3942fc303b43",
+      "company": "Instructure",
+      "title": "Regional Director - Canvas - Southeast",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/instructure/c0f0d662-e016-4e09-a95a-3942fc303b43",
+      "posted": "2026-12-08",
+      "fingerprint": "c3e5002176a1a09088888f2f646db4cf24a357ed7fb4380b128cc8d9ed5d896d",
+      "requirements": [
+        "Minimum of 8–10 years of progressive sales experience, preferably in the EdTech or SaaS industry.",
+        "A bachelor’s degree in Business, Education, or a related field; a master’s degree is preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:d431e865-b008-4c1f-9f63-4dcbc9b7970f",
+      "company": "Instructure",
+      "title": "Security Platform and Vulnerability Management Specialist",
+      "location": "Budapest, Hungary",
+      "url": "https://jobs.ashbyhq.com/instructure/d431e865-b008-4c1f-9f63-4dcbc9b7970f",
+      "posted": "2026-11-06",
+      "fingerprint": "67318e1be437a2a58893596ebbdc92eca4ae918b65dd9628b83c7708fd64bdbe",
+      "requirements": [
+        "Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience.",
+        "4+ years of experience in information security, with experience in security platforms and/or vulnerability management.",
+        "Experience with scripting languages (e.g., Python, PowerShell) for automation and data analysis.",
+        "Experience with AI and leveraging AI to accelerate problem solving.",
+        "Experience in a SaaS environment is a plus."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:d46cb536-cc90-4062-b58f-8ec291bbfd98",
+      "company": "Instructure",
+      "title": "Director, Decision Science",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/d46cb536-cc90-4062-b58f-8ec291bbfd98",
+      "posted": "2026-09-21",
+      "fingerprint": "278560ff7f691f82d3bc6f558b98d7eeeefc5adec4e6f62332916467baf60ed5",
+      "requirements": [
+        "10 or more years of experience in data science, analytics, or decision science, including at least three years managing and developing a team.",
+        "Experience with modern data platforms and large-scale data tools, such as Snowflake, Databricks, or Spark.",
+        "Experience in education technology or another B2B SaaS business."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:eb8245ca-98f9-4fc6-a8fc-85820b4548f9",
+      "company": "Instructure",
+      "title": "Principal, Business Operations and Strategy",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/instructure/eb8245ca-98f9-4fc6-a8fc-85820b4548f9",
+      "posted": "2026-09-18",
+      "fingerprint": "b12060f5b7ae1dfa08773d32f254d6d9930ff91f2fdb4591a418371b743b35b7",
+      "requirements": [
+        "5+ years of experience in management consulting, corporate strategy, or business operations at a high-growth SaaS company."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
+      "id": "ashby:instructure:ee3a7057-d1b0-4450-b6a5-d1e65cf03230",
+      "company": "Instructure",
+      "title": "Customer Success Manager - Nordic Speaker (REMOTE)",
+      "location": "Sweden",
+      "url": "https://jobs.ashbyhq.com/instructure/ee3a7057-d1b0-4450-b6a5-d1e65cf03230",
+      "posted": "2026-11-27",
+      "fingerprint": "4d367f978f5711de5f1998fc20acddd78a782aa57571b5bcc270add42c7d596a",
+      "requirements": [
+        "Minimum of 4 years of experience in Customer Success or SaaS account management, ideally within Educational Technology."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
     },
     {
       "id": "greenhouse:allego:4376511009",
@@ -558,6 +814,310 @@
         "Proficiency in PowerShell scripting and automation; experience with the Microsoft Graph API is a plus.",
         "The actual salary offer will carefully consider a wide range of factors, including your skills, qualifications, experience and is based on a 40-hour work week."
       ]
+    },
+    {
+      "id": "greenhouse:cleargov:4430195009",
+      "company": "ClearGov",
+      "title": "Director, Product & Solution Marketing",
+      "location": "Boston, Massachusetts, United States; Kansas City, Missouri, United States; Salt Lake City, Utah, United States; Tampa; Toronto, Ontario, Canada; United States; United States, Remote",
+      "url": "https://job-boards.greenhouse.io/cleargov/jobs/4430195009",
+      "posted": "2026-10-02",
+      "fingerprint": "eb30c5304d2b6b2ca762c78d0f7d99fb85f6dba052d3baa0e05a8a5b94f71386",
+      "pay": "$165,000–$200,000",
+      "salaryQuote": "In the spirit of transparency, we are excited to share the base salary for this position is $165,000 - $200,000 USD or $155,000 - 190,000 CAD, and exclusive of fringe benefits or potential bonuses. If you are hired at ClearGov, your final base salary compensation will be determined by factors such as skills, interview ",
+      "requirements": [
+        "Significant product marketing leadership experience in B2B SaaS, including recent experience at the Director or Senior Director level, or operating at a comparable scope.",
+        "Experience with mid-market or lower-enterprise B2B SaaS products in the $30K–$60K ARR range and sales cycles of approximately three to four months.",
+        "Experience with programmatic growth motions such as account-based marketing, cross-sell, or upsell at scale.",
+        "Experience with enterprise SaaS products of $75k-$250M+",
+        "ClearGov is an equal opportunity employer committed to diversity and inclusion. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, age, or any other protected characteristic. Hiring decisions are based solely on qualifications, merit, and business needs."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:cleargov"
+    },
+    {
+      "id": "greenhouse:cleargov:4511273009",
+      "company": "ClearGov",
+      "title": "Senior Payroll Accountant",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/cleargov/jobs/4511273009",
+      "posted": "2026-11-20",
+      "fingerprint": "145967b0f4d8f796d9f5f8888b1e6a9068c88484f5a5ca1defbaf45634fa75b2",
+      "pay": "$100,000–$130,000",
+      "salaryQuote": "In the spirit of transparency, we are excited to share the base salary for this position is $100,000 - $130,000 USD and exclusive of fringe benefits or potential bonuses. If you are hired at ClearGov, your final base salary compensation will be determined by factors such as skills, interview performance, education and/",
+      "requirements": [
+        "5+ years of hands-on payroll experience with strong payroll accounting knowledge.",
+        "Experience processing payroll in both the U.S. and Canada.",
+        "Experience with HRIS/payroll platforms and ERP/accounting systems.",
+        "Experience with UKG and ERP systems such as Rillet or NetSuite .",
+        "Experience with payroll system implementations and integrations."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:cleargov"
+    },
+    {
+      "id": "greenhouse:cleargov:4526922009",
+      "company": "ClearGov",
+      "title": "Lead, Technical Services",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/cleargov/jobs/4526922009",
+      "posted": "2026-11-30",
+      "fingerprint": "379b03658bc6a5c8f62793abc1a0ec39639aceed769033251665bbd5a60745b4",
+      "pay": "$130,000–$150,000",
+      "salaryQuote": "In the spirit of transparency, we are excited to share the base salary for this position is $130,000-$150,000 USD and exclusive of fringe benefits or potential bonuses. If you are hired at ClearGov, your final base salary compensation will be determined by factors such as skills, interview performance, education and/or",
+      "requirements": [
+        "Experience with government or public-sector financial data, ERPs or chart-of-accounts structures",
+        "Experience with cloud data platforms and orchestration tools",
+        "ClearGov is an equal opportunity employer committed to diversity and inclusion. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, age, or any other protected characteristic. Hiring decisions are based solely on qualifications, merit, and business needs."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:cleargov"
+    },
+    {
+      "id": "greenhouse:cleargov:4528853009",
+      "company": "ClearGov",
+      "title": "Associate Customer Success Manager",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/cleargov/jobs/4528853009",
+      "posted": "2026-12-01",
+      "fingerprint": "ed6b28ae9b68e05be82b432483992f0d23a593a7bcc8a13b571b0134ded9cfd6",
+      "pay": "$75,000–$85,000",
+      "salaryQuote": "In the spirit of transparency, we are excited to share the base salary for this position is $75,000 - $85,000 USD and exclusive of fringe benefits or potential bonuses. There is also a variable plan of $15,000 USD. If you are hired at ClearGov, your final base salary compensation will be determined by factors such as s",
+      "requirements": [
+        "Experience with GovTech or public-sector customers",
+        "Experience with a CS platform, ideally ChurnZero",
+        "ClearGov is an equal opportunity employer committed to diversity and inclusion. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, age, or any other protected characteristic. Hiring decisions are based solely on qualifications, merit, and business needs."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "followup",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm working knowledge of Salesforce, a listed skill. The job is U.S. remote and has a separate variable plan.",
+      "source": "greenhouse:cleargov",
+      "requirement": "Working knowledge of Salesforce",
+      "rationale": "Lead with public-sector operations, stakeholder service, written instructions and practical workflow automation. The employer advertises $75,000–$85,000 in base pay."
+    },
+    {
+      "id": "greenhouse:cleargov:4528891009",
+      "company": "ClearGov",
+      "title": "Implementation Consultant",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/cleargov/jobs/4528891009",
+      "posted": "2026-12-01",
+      "fingerprint": "108d07b869d22636a663882cdd2ef8e991f9a3d6845bdafadc721eb5e04a492e",
+      "pay": "$70,000–$85,000",
+      "salaryQuote": "In the spirit of transparency, we are excited to share the base salary for this position is $70,000 USD - $85,000 USD, exclusive of fringe benefits or potential bonuses. If you are hired at ClearGov, your final base salary compensation will be determined by factors such as skills, interview performance, education and/o",
+      "requirements": [
+        "Strong experience in scope management, risk mitigation, stakeholder management, and timeline accountability.",
+        "ClearGov is an equal opportunity employer committed to diversity and inclusion. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, age, or any other protected characteristic. Hiring decisions are based solely on qualifications, merit, and business needs."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "stretch",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "The employer specifically asks about software services delivery and hands-on data imports, ERP data or integrations. The posted base is $70,000–$85,000 with travel up to 5%.",
+      "source": "greenhouse:cleargov",
+      "requirement": "Experience delivering paid services against an SOW, including managing budgeted hours.",
+      "rationale": "You know how local-government partners work and can translate complex workflows into training. Use that experience when demonstrating public-sector implementation."
+    },
+    {
+      "id": "greenhouse:codeandtheory:8645444002",
+      "company": "Code and Theory",
+      "title": "Solution Architect, Workfront (US)",
+      "location": "New York, New York, United States; Remote",
+      "url": "https://www.codeandtheory.com/careers/8645444002?gh_jid=8645444002",
+      "posted": "2026-07-22",
+      "fingerprint": "0928bc1fbd30a0cf510371cf3aabde355407baa78d4f254838415f236d088874",
+      "pay": "$140,000–$200,000",
+      "salaryQuote": "The base compensation range for this role is $140,000 – $200,000 and spans multiple levels. We're open to hiring at the level that best matches the right candidate's experience. Actual compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, budget, and location",
+      "requirements": [
+        "7+ years Workfront architecture experience",
+        "Experience with Workfront Fusion and workflow automation",
+        "Experience with enterprise implementations and multi system integrations"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning technology",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
+    },
+    {
+      "id": "greenhouse:codeandtheory:8753275002",
+      "company": "Code and Theory",
+      "title": "Director, AI Transformation (US)",
+      "location": "London, England, United Kingdom; New York, New York, United States; Remote",
+      "url": "https://www.codeandtheory.com/careers/8753275002?gh_jid=8753275002",
+      "posted": "2026-08-26",
+      "fingerprint": "e5092a40f279720d32d131941fbdf57cc89522b0eac912a88f0c9ee847a0c6d8",
+      "pay": "$145,000–$200,000",
+      "salaryQuote": "The compensation range for this role is $145,000 - $200,000 and spans multiple levels. We're open to hiring at the level that best matches the right candidate's experience. Actual compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, budget, and location.",
+      "requirements": [
+        "Hands-on experience with creative production workflows or content supply chains, ideally gained at enterprise companies or agencies",
+        "Enough comfort with technology and product to hold credible conversations about feasibility and capability, ideally including hands-on experience in the Adobe ecosystem (Creative Cloud, Firefly, or GenStudio) or working knowledge of AI creative platforms like ComfyUI, Runway, or Claude Design",
+        "Bonus points for familiarity with specific creative workflows such as Assets at Scale, 3D, video, or product-asset production, or broader experience with AI-enabled workflow transformation in a creative or content-operations setting"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
+    },
+    {
+      "id": "greenhouse:codeandtheory:8860949002",
+      "company": "Code and Theory",
+      "title": "Director, Product (US)",
+      "location": "New York, New York, United States; Remote",
+      "url": "https://www.codeandtheory.com/careers/8860949002?gh_jid=8860949002",
+      "posted": "2026-10-01",
+      "fingerprint": "85334b7ae1968e263cb5dfbe846f66ac9f59b0b0770a64c3c9a908a3f2085011",
+      "pay": "$170,000–$200,000",
+      "salaryQuote": "The compensation range for this role is $170,000 – $200,000 and spans multiple levels. We're open to hiring at the level that best matches the right candidate's experience. Actual compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, budget, and location.",
+      "requirements": [
+        "8+ years of experience in product management roles, with a track record of owning complex engagements end-to-end",
+        "Experience with competitive/market analysis and user research, and the ability to translate both into clear requirements"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
+    },
+    {
+      "id": "greenhouse:codeandtheory:8939320002",
+      "company": "Code and Theory",
+      "title": "Adobe Multi-Solution Architect, Content Supply Chain (US)",
+      "location": "Remote",
+      "url": "https://www.codeandtheory.com/careers/8939320002?gh_jid=8939320002",
+      "posted": "2026-11-12",
+      "fingerprint": "fecdacb17196f5a587686e3258faba8a32c4a6d75c2979fb63ceb12d97c88c9b",
+      "pay": "$150,000–$215,000",
+      "salaryQuote": "The compensation range for this role is $150,000 – $215,000 and spans multiple levels. We're open to hiring at the level that best matches the right candidate's experience. Actual compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, budget, and location.",
+      "requirements": [
+        "Strong experience with content management systems, asset management systems, and headless CMS platforms (Contentful, Sanity, etc.)",
+        "Strong hands-on development experience in various technology stacks including TypeScript, NextJS, Python, Java",
+        "Experience with integrations connecting content platforms to downstream publishing channels, e-commerce systems, and marketing automation platforms",
+        "Strong experience in Enterprise architecture, Digital transformation programs, and MarTech implementations",
+        "Strong client-facing experience in content operations solutioning, problem solving, and pitching. Experience with clients in the US, EU is mandatory"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 16,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
+    },
+    {
+      "id": "greenhouse:codeandtheory:8940879002",
+      "company": "Code and Theory",
+      "title": "Associate Director, Operations Strategy & Business Intelligence (India)",
+      "location": "Remote",
+      "url": "https://www.codeandtheory.com/careers/8940879002?gh_jid=8940879002",
+      "posted": "2026-11-13",
+      "fingerprint": "82f0982d87d92b7a9af5a301832f6677afe67a49150782dac3e65318da0b9dae",
+      "requirements": [
+        "5 to 8 years of experience spanning operations, product, or systems work in a professional services, agency, or technology environment",
+        "Experience working with global teams across multiple time zones",
+        "Experience working with commonly used project management platforms such as Adobe Workfront, Smartsheet, Airtable, and Atlassian’s suite of products (including Jira and Confluence)",
+        "Experience with Agile principles and values, and frameworks including Scrum and Kanban to deliver a project"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
+    },
+    {
+      "id": "greenhouse:codeandtheory:8948969002",
+      "company": "Code and Theory",
+      "title": "Solution Architect (US)",
+      "location": "Austin, Texas, United States; Remote",
+      "url": "https://www.codeandtheory.com/careers/8948969002?gh_jid=8948969002",
+      "posted": "2026-11-17",
+      "fingerprint": "71a9a0746dc213f6e35ceb672e2b888d35c0f2a6af8d0ff444a20fa0de639ae2",
+      "pay": "$160,000–$220,000",
+      "salaryQuote": "The compensation range for this role is $160,000 – $220,000 and spans multiple levels. We're open to hiring at the level that best matches the right candidate's experience. Actual compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, budget, and location.",
+      "requirements": [
+        "7+ years of engineering experience, including 2+ years in architecture, solutions, or customer-facing technical delivery for a software or platform product",
+        "Production experience on at least two of GCP, AWS, or Azure, with strong Terraform, Kubernetes, and enterprise API integration skills (OAuth 2.0, gateways, rate limiting)",
+        "Marketing technology experience (DAM, CDP, CRM) and familiarity with tools like Figma, Slack, Adobe, and performance dashboards"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning technology",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
+    },
+    {
+      "id": "greenhouse:codeandtheory:8967993002",
+      "company": "Code and Theory",
+      "title": "Senior Analyst, Operations Strategy & Business Intelligence (US)",
+      "location": "Remote",
+      "url": "https://www.codeandtheory.com/careers/8967993002?gh_jid=8967993002",
+      "posted": "2026-12-02",
+      "fingerprint": "d0032d8b9923795283a3d487392e26b95852408cbb60ed04d5547df2c5af31bf",
+      "requirements": [
+        "5 to 8 years of experience spanning operations, product, or systems work in a professional services, agency, or technology environment",
+        "Experience working with global teams across multiple time zones",
+        "Experience working with commonly used project management platforms such as Adobe Workfront, Smartsheet, Airtable, and Atlassian’s suite of products (including Jira and Confluence)",
+        "Experience with Agile principles and values, and frameworks including Scrum and Kanban to deliver a project"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
+    },
+    {
+      "id": "greenhouse:codeandtheory:8971399002",
+      "company": "Code and Theory",
+      "title": "Director, Value Realization (US)",
+      "location": "New York, New York, United States; Remote",
+      "url": "https://www.codeandtheory.com/careers/8971399002?gh_jid=8971399002",
+      "posted": "2026-12-03",
+      "fingerprint": "7a1e0b86fc0c9cb34d2736f75ee4693e42f84adc8e384f3bc3d5a9da2d9a6dc3",
+      "pay": "$145,000–$200,000",
+      "salaryQuote": "The compensation range for this role is $145,000 - $200,000 and spans multiple levels. We’re open to hiring at the level that best matches the right candidate’s experience. Actual compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, budget, and location.",
+      "requirements": [
+        "Experience running programs with teams from different internal disciplines",
+        "Experience in Adobe customer success, consulting or an Adobe partner"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:codeandtheory"
     },
     {
       "id": "greenhouse:codeforamerica:7407338",
@@ -1543,6 +2103,165 @@
       "requirements": [
         "Have 8+ years of experience in foundation fundraising, institutional giving, philanthropy, business development, strategic partnerships, or consultative relationship management."
       ]
+    },
+    {
+      "id": "greenhouse:eab:4530879009",
+      "company": "EAB",
+      "title": "Partner Development Executive (Campus Procurement Alliance)",
+      "location": "Remote, United States; Richmond, Virginia, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4530879009",
+      "posted": "2026-12-08",
+      "fingerprint": "87a0a053d2fb1bb2b676b0d6684a2c6cafb11af8fdf1e279c09688bc504f95df",
+      "requirements": [
+        "We are seeking a consultative sales professional with experience in higher education or procurement and a record of success managing complex sales processes. You should be comfortable building credibility with senior executives, explaining an evolving offering, and coordinating the right expertise throughout a prospective partner’s evaluation.",
+        "Bachelor’s degree from an accredited college or university",
+        "Experience in at least one of the following:",
+        "8-10+ years of relevant full-time professional experience"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
+    },
+    {
+      "id": "greenhouse:eab:4533522009",
+      "company": "EAB",
+      "title": "Associate Director, Research Advisory Services",
+      "location": "Remote, United States; Richmond, Virginia, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4533522009",
+      "posted": "2026-12-08",
+      "fingerprint": "609159be53951960644617aeb90176f3fe8f4f700233e8f4c915bc3b657e1cab",
+      "pay": "$70,500–$95,000",
+      "salaryQuote": "The anticipated starting salary (base) range for this role is $70,500 - $95,000 per year. Actual salary varies due to factors that may include but not be limited to relevant experience, skills, and location. At EAB, it is not typical for an individual to be hired at or near the top of the starting salary range for thei",
+      "requirements": [
+        "Bachelor’s degree, with an excellent academic record and 5+ years of post-graduate, professional experience; or 4+ years of post-graduate, professional experience and advanced degree",
+        "Experience working with client executives, either at a college, university, district, or school or as a consultant or advisor"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
+    },
+    {
+      "id": "greenhouse:eab:4534000009",
+      "company": "EAB",
+      "title": "Director, Research Advisory Services",
+      "location": "Remote, United States; Richmond, Virginia, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4534000009",
+      "posted": "2026-12-08",
+      "fingerprint": "d7e0c9444e22b5e6acf90f337fe8db1ad25106f8de2447c9f9aeff177d500029",
+      "pay": "$76,500–$115,000",
+      "salaryQuote": "The anticipated starting salary (base) range for this role is $76,500 - $115,000 per year. Actual salary varies due to factors that may include but not be limited to relevant experience, skills, and location. At EAB, it is not typical for an individual to be hired at or near the top of the starting salary range for the",
+      "requirements": [
+        "Bachelor’s degree with an excellent academic record and 6–8+ years of post-graduate professional experience",
+        "Experience working with client executives, either at a college, university, district, or school or as a consultant or advisor"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
+    },
+    {
+      "id": "greenhouse:eab:4534023009",
+      "company": "EAB",
+      "title": "Senior Director, Research Advisory Services Terrain Lead (Higher Ed Advancement & Strategy)",
+      "location": "Remote, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4534023009",
+      "posted": "2026-12-08",
+      "fingerprint": "7316c9cc9a1b6dea1597f4ab831cb4c8b8e9b2175d5c4c9cc12526d036d160e2",
+      "pay": "$95,000–$140,000",
+      "salaryQuote": "The anticipated starting salary (base) range for this role is $95,000 - $140,000 per year. Actual salary varies due to factors that may include but not be limited to relevant experience, skills, and location. At EAB, it is not typical for an individual to be hired at or near the top of the starting salary range for the",
+      "requirements": [
+        "Minimum 8-10 years of post-graduate professional experience in higher education, research, or management consulting.",
+        "Experience working with Chief Advancement Officers, Corporate Foundation Relations leaders, or Strategy leads at a college, university, or similarly positioned enterprise."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
+    },
+    {
+      "id": "greenhouse:eab:4534282009",
+      "company": "EAB",
+      "title": "Partner Development Executive (2-Year Higher Education)",
+      "location": "Remote, United States; Richmond, Virginia, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4534282009",
+      "posted": "2026-12-08",
+      "fingerprint": "a36514be1fe455036c789eaa9dacdd3ce113d33091b57708dd6519296e69a865",
+      "requirements": [
+        "Bachelor’s Degree from an accredited college/university",
+        "Professional experience in at least three of the following:",
+        "4-10+ years of relevant full-time professional experience",
+        "Experience working within or in partnership with 2-year colleges or a deep understanding of the processes, difficulties, and opportunities within such institutions"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 2,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
+    },
+    {
+      "id": "greenhouse:eab:4536741009",
+      "company": "EAB",
+      "title": "Senior Strategic Leader, Adult Learner Recruitment",
+      "location": "Minneapolis, Minnesota, United States; Remote, United States; Richmond, Virginia, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4536741009",
+      "posted": "2026-12-08",
+      "fingerprint": "1b4d21f96263a4533aec13ee05027b4eb7463bc44e56b57aecf18967ea1aa6e8",
+      "pay": "$90,000–$118,000",
+      "salaryQuote": "The anticipated starting salary (base) range for this role is $90,000 - $118,000 per year. Actual salary varies due to factors that may include but not be limited to relevant experience, skills, and location. At EAB, it is not typical for an individual to be hired at or near the top of the starting salary range for the",
+      "requirements": [
+        "5 - 7+ years’ experience in consultative, strategic, leadership positions managing relationships with key decision makers",
+        "Previous experience working in a leadership role in higher education enrollment strategy, or relevant marketing and partner management experience&nbsp;&nbsp;",
+        "Strongly preferred higher education experience in graduate, professional, or online program development, and/or in the adult learner market broadly",
+        "Experience with direct marketing and multi channel marketing principles"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
+    },
+    {
+      "id": "greenhouse:eab:4537303009",
+      "company": "EAB",
+      "title": "Director, Data Engineering",
+      "location": "Remote, United States; Richmond, Virginia, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4537303009",
+      "posted": "2026-12-08",
+      "fingerprint": "092703282620222e41c19fb686e986e0250dd5b33bee6ba9a1b5a916463b6d66",
+      "pay": "$103,500–$130,000",
+      "salaryQuote": "The anticipated starting salary range for this role is $103,500 – $130,000 per year. Actual salary varies due to factors that may include but not be limited to relevant experience, skills, and location. At EAB, it is not typical for an individual to be hired at or near the top of the starting salary range for their rol",
+      "requirements": [
+        "Bachelor’s degree in a related field or equivalent work experience",
+        "8+ years of database programming experience, including advanced SQL",
+        "2+ years of Python programming experience for relational data management, including commonly used data-management libraries",
+        "Master’s degree in a related field or equivalent work experience",
+        "Experience working directly with external partners and executive stakeholders to solve problems, build trust, and drive successful implementations"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
     },
     {
       "id": "greenhouse:edmentum:6109589004",
@@ -3175,6 +3894,25 @@
       ]
     },
     {
+      "id": "greenhouse:gitlab:8977003002",
+      "company": "GitLab",
+      "title": "Regional Sales Director - California",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977003002",
+      "posted": "2026-12-10",
+      "fingerprint": "9929b7e1bca751125aa029188f27dcfd6f2df9117779921de7ec67939ad0f950",
+      "requirements": [
+        "Demonstrated progressive experience in field sales, operations and leadership in open source software or software DevOps environment"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
+      "source": "greenhouse:gitlab"
+    },
+    {
       "id": "greenhouse:gitlab:8977518002",
       "company": "GitLab",
       "title": "Solutions Architect (Singapore)",
@@ -3391,6 +4129,22 @@
       "source": "greenhouse:greatminds"
     },
     {
+      "id": "greenhouse:guidde:5056533101",
+      "company": "Guidde",
+      "title": "Partner Sales Manager",
+      "location": "United States",
+      "url": "https://job-boards.eu.greenhouse.io/guidde/jobs/5056533101",
+      "posted": "2026-12-07",
+      "fingerprint": "a8c5515825e494671306e0acea3746b83ae4caff26d3fc7c7752bd51ba9cf95a",
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:guidde"
+    },
+    {
       "id": "greenhouse:hudl:8119632",
       "company": "Hudl",
       "title": "Product Manager - Ice Hockey",
@@ -3520,7 +4274,7 @@
       "fit": 8,
       "gap": "Submit by December 14. The form requires a cover letter. The posting lists 5–10% occasional travel. Show specific examples of interpreting education data and coordinating other contributors.",
       "source": "greenhouse:ithaka",
-      "rank": 2,
+      "rank": 3,
       "pay": "",
       "closing": "2026-12-14",
       "salaryQuote": "",
@@ -4395,6 +5149,278 @@
       ]
     },
     {
+      "id": "greenhouse:prizepicks:7618741003",
+      "company": "PrizePicks",
+      "title": "Staff Machine Learning Engineer",
+      "location": "Atlanta, GA preferred, Remote",
+      "url": "https://prizepicks.com/position?gh_jid=7618741003",
+      "posted": "2026-02-04",
+      "fingerprint": "85a4100c4afbf33f25c4ab76aa198dff2c31da17ca58517a5c40193e323dc168",
+      "pay": "$220,000–$280,000",
+      "salaryQuote": "The typical salary range for this position is $220,000 to $280,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "7+ years of experience in Machine Learning Engineering or Backend Engineering, with a proven track record of deploying and maintaining complex ML models in high-traffic production environments.",
+        "Experience with Real-Time Data: Proficient in streaming architectures (Kafka/Flink/PubSub) and building low-latency services to serve model inference in &lt;100ms.",
+        "Cloud Native: Deep experience with GCP services (BigQuery, Cloud Functions, GKE, Vertex AI) or AWS equivalents."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 2,
+      "gap": "",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:7768364003",
+      "company": "PrizePicks",
+      "title": "Senior Back End Engineer (Ruby on Rails & GO)",
+      "location": "Remote",
+      "url": "https://prizepicks.com/position?gh_jid=7768364003",
+      "posted": "2026-06-10",
+      "fingerprint": "1f4c6d40d9247170a6afab805197e33c4f970e4384e354ca4e7e178ce5ca4a86",
+      "pay": "$175,000–$185,000",
+      "salaryQuote": "The typical salary range for this position is $175,000 to $185,000. At PrizePicks, we consider your role, level, and where you’ll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "5–8 years of professional software engineering experience, with meaningful production time in both Ruby on Rails and Go",
+        "Experience with asynchronous workflows — background job processing (Sidekiq or similar), message queues, or event streaming",
+        "Experience with containerization (Docker) and orchestration (Kubernetes)",
+        "Experience working in a fully remote engineering organization",
+        "Hands-on experience with event-driven architectures using Pulsar, Kafka, or similar — our platform relies heavily on async messaging between services"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:7824397003",
+      "company": "PrizePicks",
+      "title": "Machine Learning Platform Engineer",
+      "location": "Atlanta, GA preferred, Remote",
+      "url": "https://prizepicks.com/position?gh_jid=7824397003",
+      "posted": "2026-08-04",
+      "fingerprint": "0d802b393c3dc95ffc8e13b03378e1f5862d53f2c618f44aeea3ed1e0bc7e3bc",
+      "requirements": [
+        "3+ years of experience in Platform Engineering, with a proven track record of deploying and maintaining a scalable ML platform in high-traffic production environments.&nbsp;",
+        "1+ years of experience owning ML systems end-to-end in production, including on-call and incident response.",
+        "Experience with Real-Time Data , proficient in streaming architectures (Kafka/Flink/PubSub) and building low-latency services to serve model inference in &lt;100ms."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 4,
+      "gap": "Confirm base pay.",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:7996240003",
+      "company": "PrizePicks",
+      "title": "Director, Government Affairs - Northeast",
+      "location": "Remote",
+      "url": "https://prizepicks.com/position?gh_jid=7996240003",
+      "posted": "2026-09-17",
+      "fingerprint": "d3d849db07eeb1ec868b72bf92b4b7ff7a582c09ff87e129560adffed35f1f4b",
+      "pay": "$150,000–$175,000",
+      "salaryQuote": "The typical salary range for this position is $150,000 to $175,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "Experience &amp; Expertise: 5+ years of experience in policy, government, and/or campaign roles with a strong grasp of politics, media and comms, the legislative process and familiarity with tech, consumer apps, and gaming issues."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 8,
+      "gap": "",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:8033668003",
+      "company": "PrizePicks",
+      "title": "Director, MVP Experience & Loyalty",
+      "location": "Atlanta, GA preferred, Remote; New York, NY, USA",
+      "url": "https://prizepicks.com/position?gh_jid=8033668003",
+      "posted": "2026-10-16",
+      "fingerprint": "b2ea4fd196c5c50404952cac0191b8a095b3af52b3ff8596c8ec6dae9c09c16c",
+      "pay": "$140,000–$180,000",
+      "salaryQuote": "The typical salary range for this position is $140,000 to $180,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "10+ years of experience in high-value player management, customer success, loyalty, CRM, retention, or customer experience, ideally within gaming, sports betting or DFS.",
+        "4+ years of progressive people leadership experience, with a demonstrated ability to build, coach, and retain high-performing teams.",
+        "Experience working cross-functionally with marketing, product, analytics, customer support, compliance, and legal stakeholders.",
+        "Experience with CRM platforms, segmentation, loyalty programs, and performance reporting. Familiarity with responsible gaming practices is strongly preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 10,
+      "gap": "",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:8036123003",
+      "company": "PrizePicks",
+      "title": "Manager, Data Analytics and Engineering",
+      "location": "Atlanta, GA preferred, Remote",
+      "url": "https://prizepicks.com/position?gh_jid=8036123003",
+      "posted": "2026-10-20",
+      "fingerprint": "0ed0e762c24cdd52d8eb2d3e23fc31aed02962c0ece88cb3ae3ca1c699b84ea0",
+      "pay": "$215,000–$235,000",
+      "salaryQuote": "The typical salary range for this position is $215,000 to $235,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "A graduate degree in Computer Science, Mathematics, or a related quantitative field.",
+        "8+ years of experience in Data Engineering or related roles",
+        "Experience with cloud data ecosystems (GCP - Preferred, AWS, or Azure)",
+        "Experience with orchestration tools (Airflow, Argo, etc.)",
+        "Experience with streaming technologies (Kafka, Flink, Spark Streaming)"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:8197632003",
+      "company": "PrizePicks",
+      "title": "Director, Government Affairs - California",
+      "location": "Remote",
+      "url": "https://prizepicks.com/position?gh_jid=8197632003",
+      "posted": "2026-11-10",
+      "fingerprint": "1de9e65008f3158b66dda38e1bf40d324cfad7f5855d0a2c927dca6501cafa17",
+      "pay": "$170,000–$200,000",
+      "salaryQuote": "The typical salary range for this position is $170,000 to $200,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "Experience &amp; Expertise: 5-7 years of experience in policy, government, and/or campaign roles with a strong grasp of politics, media and comms, the legislative process and familiarity with tech, consumer apps, and gaming issues."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:8199626003",
+      "company": "PrizePicks",
+      "title": "CRM Marketing Specialist",
+      "location": "Atlanta, GA preferred, Remote; New York, NY, USA",
+      "url": "https://prizepicks.com/position?gh_jid=8199626003",
+      "posted": "2026-11-16",
+      "fingerprint": "331503a1ba94f9734a4337427de492a850b9236fc9c7ae1ce92760d8c2f2a5b3",
+      "pay": "$65,000–$85,000",
+      "salaryQuote": "The typical salary range for this position is $65,000 to $85,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range",
+      "requirements": [
+        "Bachelor's degree in Marketing, Business, Communications, Analytics, or related field preferred, but not required.",
+        "Minimum of 3 years of experience in customer success, email, lifecycle, or CRM operations roles.",
+        "Experience in campaign QA, data hygiene and CRM Operations.",
+        "Experience in the Daily Fantasy Sports or gaming industry is preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:8208519003",
+      "company": "PrizePicks",
+      "title": "Senior Site Reliability Engineer (SRE)",
+      "location": "Atlanta, GA preferred, Remote",
+      "url": "https://prizepicks.com/position?gh_jid=8208519003",
+      "posted": "2026-11-18",
+      "fingerprint": "8d121c0cdb90eaf85c74ab69a5b5d4a3efe7ec4df0633797cdaf1e12e057ec41",
+      "pay": "$120,000–$175,000",
+      "salaryQuote": "The typical salary range for this position is $120,000 to $175,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "5+ years of experience as a reliability-focused engineer in a fast-paced, rapidly growing, enterprise environment."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:prizepicks:8210814003",
+      "company": "PrizePicks",
+      "title": "Legal Operations Manager",
+      "location": "Remote",
+      "url": "https://prizepicks.com/position?gh_jid=8210814003",
+      "posted": "2026-11-20",
+      "fingerprint": "0f8ff4293cce36b163a05a418d30f1e7443030c878514cf72ffdaf7258c265df",
+      "pay": "$120,000–$140,000",
+      "salaryQuote": "The typical salary range for this position is $120,000 to $140,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that ran",
+      "requirements": [
+        "Bachelor’s degree required, preferably in business, legal studies, operations, or a related field. A J.D., MBA, paralegal certificate, or legal operations certification is a plus.",
+        "6–8 years of experience in legal operations, legal project management, contract administration, or a related function.",
+        "Prior experience supporting in-house legal teams and/or the chief legal officer or general counsel of a large company.",
+        "Hands-on experience with legal spend and e-billing platforms, including invoice review, outside counsel guidelines, accruals, and budget tracking.",
+        "Prior experience in sports, sports entertainment, technology, gaming, or another regulated industry preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 11,
+      "gap": "",
+      "source": "greenhouse:prizepicks"
+    },
+    {
+      "id": "greenhouse:publicinput:4527206009",
+      "company": "PublicInput",
+      "title": "Senior Customer Success Manager",
+      "location": "United States",
+      "url": "https://job-boards.greenhouse.io/publicinput/jobs/4527206009",
+      "posted": "2026-12-01",
+      "fingerprint": "e383054a660fc5b5198f07e897d3f15a58e87311f189b54fdf5a87c956519fbd",
+      "requirements": [
+        "7–10 years of customer success experience, preferably in a fast-moving SaaS environment."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:publicinput"
+    },
+    {
+      "id": "greenhouse:publicinput:4528597009",
+      "company": "PublicInput",
+      "title": "Vice President - Marketing",
+      "location": "United States",
+      "url": "https://job-boards.greenhouse.io/publicinput/jobs/4528597009",
+      "posted": "2026-12-01",
+      "fingerprint": "f47a6e2517b7edbe4aebe0471a8d06d48d5731973e6622538a362d0f0a6a9eae",
+      "requirements": [
+        "You have a proven track record of performance and firsthand experience in growth-stage SaaS",
+        "Support customer experience in their efforts to communicate product enhancements and drive&nbsp;adoption and expansion opportunities.",
+        "6-10 years of SaaS marketing experience in organizations at $5m-$20m ARR.",
+        "Experience with marketing automation software, ideally Hubspot.",
+        "3+ years of Government Technology experience."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:publicinput"
+    },
+    {
       "id": "greenhouse:raptortechnologies:5499437008",
       "company": "Raptor Technologies",
       "title": "Software Implementation Specialist",
@@ -5172,6 +6198,453 @@
       "fit": 5,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "greenhouse:wikimedia"
+    },
+    {
+      "id": "lever:360learning:039a2147-00f8-4ff7-8780-437e2397824a",
+      "company": "360Learning",
+      "title": "Chief Financial Officer",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/039a2147-00f8-4ff7-8780-437e2397824a",
+      "posted": "2026-11-03",
+      "fingerprint": "4e5002d3dd0bd06e59a7f2ac9029429f5385921cfb7f30371ea41f6ba37ca257",
+      "requirements": [
+        "Experience with PE/Growth Equity investors, Board reporting, financial governance and capital allocation."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:0b34aa41-aad2-4f40-a8c4-1346c6ff0be1",
+      "company": "360Learning",
+      "title": "Head of GTM Systems & AI (m/f/d)",
+      "location": "Berlin, Remote",
+      "url": "https://jobs.lever.co/360learning/0b34aa41-aad2-4f40-a8c4-1346c6ff0be1",
+      "posted": "2026-09-16",
+      "fingerprint": "51840ba601abfbca90120b0bf03fcf7c77b404cd966911012f571731bd5d3098",
+      "requirements": [
+        "Hands-on experience building agents or automations with Claude or similar tools: skills, prompts, connectors."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:11721c63-a8b7-43a3-ac05-3c8b352f3b07",
+      "company": "360Learning",
+      "title": "Solutions Engineer DACH",
+      "location": "Spain, Remote",
+      "url": "https://jobs.lever.co/360learning/11721c63-a8b7-43a3-ac05-3c8b352f3b07",
+      "posted": "2025-11-21",
+      "fingerprint": "da3f6ffa13022c825298ca8a21afd6bf432da7428db69e81ad93161a68b61f54",
+      "requirements": [
+        "5+ years’ experience working either as a Pre-Sales, Sales Engineer, Engagement Management, or LMS implementation consultant, ideally in the SaaS industry"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:1339dbe1-2123-4425-83fa-bf1b44bdc93c",
+      "company": "360Learning",
+      "title": "Key Account Manager Mid-Market - Pool",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/1339dbe1-2123-4425-83fa-bf1b44bdc93c",
+      "posted": "2026-06-04",
+      "fingerprint": "2a291133f3ac446404c51824be5420ec2148df4c4c5de2dde9b11cd0986d3d6d",
+      "requirements": [
+        "2+ years of experience in an Account Manager, BDR or sales-related function (revenue generation with a portfolio of clients)",
+        "Experience in a fast-growing environment such as start-up / scale-up, which requires agility and responsiveness"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:1bc6a2b3-ff85-498f-a0c1-b8a463fc992e",
+      "company": "360Learning",
+      "title": "Senior DevSecOps Engineer",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/1bc6a2b3-ff85-498f-a0c1-b8a463fc992e",
+      "posted": "2026-10-06",
+      "fingerprint": "d49dfb419bcab2754dd3acaa0b0484315474b4d82a718b9e6af4c923314d566d",
+      "requirements": [
+        "Production experience with Kubernetes: RBAC, network policies, admission controllers, secrets handling, workload identity, runtime security",
+        "Solid cloud experience, ideally Azure. Strong AWS or Google Cloud experience with a genuine interest in converting works too"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:1ea40e82-5e2c-4b83-8f20-bbcddf62640d",
+      "company": "360Learning",
+      "title": "Analytics Engineer",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/1ea40e82-5e2c-4b83-8f20-bbcddf62640d",
+      "posted": "2026-10-21",
+      "fingerprint": "7a4e9b8622058b78ac595db6beeacd233de7632d70fdfcb79e2c75371b1da0b2",
+      "requirements": [
+        "Hands-on experience with BI and analytics tools, such as Looker, Metabase, or Omni.",
+        "Experience with modern data warehouses, such as BigQuery, Redshift, or Snowflake.",
+        "Experience with dbt is a strong advantage."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:25f805af-01d2-4041-9d99-bb90f374518f",
+      "company": "360Learning",
+      "title": "Technical Lead Engineering",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/25f805af-01d2-4041-9d99-bb90f374518f",
+      "posted": "2024-02-13",
+      "fingerprint": "22932f0a6ac6d77e8d224b52bafdf488b3199446488497748911c8f4b368b8a8",
+      "requirements": [
+        "You have significant full stack programming experience including experience with Agile methodologies, SaaS software architecture, and modern programming languages"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:41da6f46-5a69-4a16-adc3-dfc31e8fabc5",
+      "company": "360Learning",
+      "title": "Trilingual Technical Writer (FR, UK, DE)",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/41da6f46-5a69-4a16-adc3-dfc31e8fabc5",
+      "posted": "2026-11-26",
+      "fingerprint": "38ee3d20a78ee98272ddf198c0ddd220838ee50d22615eb0b0490d0ede4edcda",
+      "requirements": [
+        "1–3 years of experience writing technical documentation from scratch."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:45a216ca-b69f-4623-b3f9-25ceeb444704",
+      "company": "360Learning",
+      "title": "Client Success Partner - Enterprise",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/45a216ca-b69f-4623-b3f9-25ceeb444704",
+      "posted": "2025-10-09",
+      "fingerprint": "f96ff20de45877d320ece48abdce6755efb993977b6f07458ffe99df8a7e7ee7",
+      "requirements": [
+        "3+ years of experience as a Client Success Manager or HR/Learning/Change Management Consulting or Digital Learning Manager"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:5881749e-5fc7-4a42-96d5-9080ba327003",
+      "company": "360Learning",
+      "title": "Client Success Partner - Enterprise",
+      "location": "Spain, Remote",
+      "url": "https://jobs.lever.co/360learning/5881749e-5fc7-4a42-96d5-9080ba327003",
+      "posted": "2025-10-09",
+      "fingerprint": "5b0537812a2571b6937134a0d39042d2ddd02e94c823af0926acd7cedc1cd976",
+      "requirements": [
+        "3+ years of experience as a Client Success Manager or HR/Learning/Change Management Consulting or Digital Learning Manager"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:75d22dcc-d834-4fa7-9d21-a7691d46c774",
+      "company": "360Learning",
+      "title": "Product Manager",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/75d22dcc-d834-4fa7-9d21-a7691d46c774",
+      "posted": "2026-10-22",
+      "fingerprint": "46b7cab528d46b497eb09f03abb45ec9374676ce3d857eebf535c1bfb48f989a",
+      "requirements": [
+        "Experience in managing complex problems involving multiple technical and business stakeholders"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:7c863d9b-600d-4446-a4dd-4bcf6255f854",
+      "company": "360Learning",
+      "title": "Solution Expert",
+      "location": "Berlin, Remote",
+      "url": "https://jobs.lever.co/360learning/7c863d9b-600d-4446-a4dd-4bcf6255f854",
+      "posted": "2026-06-26",
+      "fingerprint": "b0706b0b0191918bb7fbb68d8d275580d3c440c72aea8352f0a436591e2cbb6b",
+      "requirements": [
+        "3 years of professional consulting experience, preferably in a customer facing role (Level 2 or 3 support agents, Technical consultant, Technical Account Manager)",
+        "Good understanding and experience working with APIs, SSO configuration & troubleshooting"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 11,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:9a9a76f5-7c22-46c7-a903-d1b0dc5c6a12",
+      "company": "360Learning",
+      "title": "Head of GTM Systems & AI",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/9a9a76f5-7c22-46c7-a903-d1b0dc5c6a12",
+      "posted": "2026-09-16",
+      "fingerprint": "677d6f2f592317d7fe73f90088ee866e9b3337898b9467bbad7777889504af48",
+      "requirements": [
+        "Hands-on experience building agents or automations with Claude or similar tools: skills, prompts, connectors."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:a70b80ee-cfa8-4193-896c-19938df392e6",
+      "company": "360Learning",
+      "title": "Solution Deployment Manager (m/f/d)",
+      "location": "Berlin, Remote",
+      "url": "https://jobs.lever.co/360learning/a70b80ee-cfa8-4193-896c-19938df392e6",
+      "posted": "2026-02-05",
+      "fingerprint": "488ad7e220271c00255f88f5201c5927e12e8d70fc43d962c054089e36fb159b",
+      "requirements": [
+        "Minimum 4 years professional consulting experience, preferably in a customer facing role (Technical consultant, Technical Account Manager, Technical Project Manager, Implementation Project manager or Pre-sales Consultant)",
+        "Understanding and experience working with APIs, SSO configuration & troubleshooting"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 13,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:ad8fe537-4ade-4bd4-b1b6-9d6644d1e5a0",
+      "company": "360Learning",
+      "title": "Head of GTM Systems & AI",
+      "location": "London, Remote",
+      "url": "https://jobs.lever.co/360learning/ad8fe537-4ade-4bd4-b1b6-9d6644d1e5a0",
+      "posted": "2026-09-16",
+      "fingerprint": "0eeec07052c148f78741185b8156a00c09b7945ce299ea420bec6d3275b1ab3f",
+      "requirements": [
+        "Hands-on experience building agents or automations with Claude or similar tools: skills, prompts, connectors."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:b177d312-bf29-4221-976e-bec443275fda",
+      "company": "360Learning",
+      "title": "Trilingual Technical Writer (FR, UK, DE)",
+      "location": "Berlin, Remote",
+      "url": "https://jobs.lever.co/360learning/b177d312-bf29-4221-976e-bec443275fda",
+      "posted": "2026-11-26",
+      "fingerprint": "3485ed5e2bb0cf19c3bcb4d4b3dfc4335f8c21e1d9dc484243570321381d5662",
+      "requirements": [
+        "1–3 years of experience writing technical documentation from scratch."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:c517940f-ef45-4ff6-bf72-5fe7305e2c6a",
+      "company": "360Learning",
+      "title": "Technical Consultant",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/c517940f-ef45-4ff6-bf72-5fe7305e2c6a",
+      "posted": "2026-05-11",
+      "fingerprint": "aeb659115467146f1da8e3cd0c80f232d534353d56485dbc802481c701031fcd",
+      "requirements": [
+        "8+ years of experience supporting technical partnerships and integrations, developer relations, or similar technical role with external stakeholders; customer facing background preferred (e.g.",
+        "Strong technical skills, including experience with programming languages such as Java, Python, or Ruby",
+        "Experience with project management methodologies such as Agile or Scrum is a plus"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 11,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:c574052f-09e5-4446-a977-e29d1162410d",
+      "company": "360Learning",
+      "title": "Solution Expert",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/c574052f-09e5-4446-a977-e29d1162410d",
+      "posted": "2025-12-23",
+      "fingerprint": "00c22206063c7ddfe2b7f50b957f8bd78a80bff245ae4696f66944bb8c32586f",
+      "requirements": [
+        "3 years of professional consulting experience, preferably in a customer facing role (Level 2 or 3 support agents, Technical consultant, Technical Account Manager)",
+        "Good understanding and experience working with APIs, SSO configuration & troubleshooting"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 11,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:c86995fe-f898-4ee1-b851-f220deab6ce8",
+      "company": "360Learning",
+      "title": "Head of GTM Systems & AI",
+      "location": "Spain, Remote",
+      "url": "https://jobs.lever.co/360learning/c86995fe-f898-4ee1-b851-f220deab6ce8",
+      "posted": "2026-09-16",
+      "fingerprint": "e5a0014ee3f134ac12a26d44b01fc74d5e42b0fa524db325f9b7680e2d6224fa",
+      "requirements": [
+        "Hands-on experience building agents or automations with Claude or similar tools: skills, prompts, connectors."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:cb099ce6-5b57-4d05-88d3-f34b853d3218",
+      "company": "360Learning",
+      "title": "Trilingual Technical Writer (FR, UK, DE)",
+      "location": "Spain, Remote",
+      "url": "https://jobs.lever.co/360learning/cb099ce6-5b57-4d05-88d3-f34b853d3218",
+      "posted": "2026-11-26",
+      "fingerprint": "b7d874a54051e9a9c86d341ff75e274e8da5446c22a853dfc31b12b83b3b33be",
+      "requirements": [
+        "1–3 years of experience writing technical documentation from scratch."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:ce475b7e-540a-4b5e-8035-795c89b20926",
+      "company": "360Learning",
+      "title": "Strategic Customer Success Partner Coach - France",
+      "location": "Paris, Remote",
+      "url": "https://jobs.lever.co/360learning/ce475b7e-540a-4b5e-8035-795c89b20926",
+      "posted": "2026-11-11",
+      "fingerprint": "a32d35d75fc212c5a36e60a3f8c9c69e521ed80e5d62f0ca821c52879713f90a",
+      "requirements": [
+        "At least 10 years of extensive experience in Customer Success and 5 years in a Manager position"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:360learning:d01a8dd5-1316-4df2-8ce3-9d6b7caf94a7",
+      "company": "360Learning",
+      "title": "Solutions Engineer DACH (m/f/d)",
+      "location": "Berlin, Remote",
+      "url": "https://jobs.lever.co/360learning/d01a8dd5-1316-4df2-8ce3-9d6b7caf94a7",
+      "posted": "2023-10-27",
+      "fingerprint": "a241e54b828c1d21220b4b7f8c594099acbe2ddefed354de15d1f7cbb271cb06",
+      "requirements": [
+        "5+ years’ experience working either as a Pre-Sales, Solutions Engineer, Engagement Management, or LMS implementation consultant, ideally in the SaaS industry"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:360learning"
+    },
+    {
+      "id": "lever:articulate:b02c3df3-9bd8-4de6-b8c8-c916335ae8bd",
+      "company": "Articulate",
+      "title": "Senior Tax Accountant",
+      "location": "United States",
+      "url": "https://jobs.lever.co/articulate/b02c3df3-9bd8-4de6-b8c8-c916335ae8bd",
+      "posted": "2026-11-16",
+      "fingerprint": "9ffacd8993dd0654d309eb8ce8496fd4dafeb6baff09152c206034ae91048b52",
+      "requirements": [
+        "Bachelor's degree in Accounting, Finance, or a related field.",
+        "Experience with multi-state partnership and S corporation taxation."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:articulate"
     },
     {
       "id": "lever:bounteous:0649f16a-66a2-47d0-b629-1402eaa0c621",
@@ -6127,6 +7600,213 @@
       "source": "lever:wpromote"
     },
     {
+      "id": "oracle:pearson:26033",
+      "company": "Pearson",
+      "title": "Specialist, Sales (Lexington, Kentucky)",
+      "location": "Remote · Lexington, KY, United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26033",
+      "posted": "2026-12-05",
+      "closing": "2026-12-31",
+      "fingerprint": "bb4771e117689ba55a1b9781cd6a49cbcf999d9a09ea800aa613dab05ee9416e",
+      "pay": "$70,000–$85,000",
+      "salaryQuote": "The full-time salary range for this role is $70,000 - $85,000 .",
+      "requirements": [
+        "A Bachelor's degree or an equivalent combination of education and successful work experience."
+      ],
+      "checked": "2026-12-10",
+      "status": "excluded",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "",
+      "source": "oracle:pearson"
+    },
+    {
+      "id": "oracle:pearson:26044",
+      "company": "Pearson",
+      "title": "Advanced Specialist, Product Management — Student Outcomes Technology",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26044",
+      "posted": "2026-12-01",
+      "fingerprint": "c75d37caefdd3c7b1b8a55a4d0e2d799a1e725f7999c266e276f3535b6f1eb4b",
+      "pay": "$95,000–$115,000",
+      "salaryQuote": "The full-time salary range for this role is between $95,000 - $115,000 annually.",
+      "requirements": [
+        "High degree of personal ownership and accountability to consistently deliver results in a fast-paced and high-profile environment",
+        "Bachelor's degree or equivalent experience in education, business, or a related field."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "ready",
+      "track": "Learning technology",
+      "fit": 9,
+      "gap": "Pearson’s application button is live on the December 1 posting. Its description still references an older October 21 deadline. Cite the tools you actually used, especially when discussing Jira.",
+      "source": "oracle:pearson",
+      "rank": 2,
+      "requirement": "Minimum 3 years of product management, business analysis, or a similar role, preferably in educational technology or SaaS.",
+      "rationale": "Use the district curriculum rollout and your interactive learning tools as examples of defining requirements, prototyping, delivering and iterating. Explain how student data and stakeholder feedback changed priorities."
+    },
+    {
+      "id": "oracle:pearson:26704",
+      "company": "Pearson",
+      "title": "Advanced Specialist, Portfolio Management",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26704",
+      "posted": "2026-11-24",
+      "fingerprint": "aea4f09e855bf29dcaea8a62ff855b2c8111c0fd0dc1c8e510b13bd8ac0516d4",
+      "pay": "$125,000–$160,000",
+      "salaryQuote": "The full-time salary range for this role is $ 125,000 – $ 160,000 annually .",
+      "requirements": [
+        "Bachelor’s degree or equivalent experience.",
+        "Experience in commercial portfolio, product, or business management, including digital and platform-based products."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "oracle:pearson"
+    },
+    {
+      "id": "oracle:pearson:26744",
+      "company": "Pearson",
+      "title": "Advanced Specialist, Product Management — School Experience",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26744",
+      "posted": "2026-12-09",
+      "fingerprint": "302e737cc7d7b84e0b74a16030f242ab8beca5e397a8bdc3f9162bea3f719533",
+      "pay": "$110,000–$130,000",
+      "salaryQuote": "The full-time salary range for this role is between $110,000 - $130,000",
+      "requirements": [
+        "4+ years of Product Management or related experience, with success owning initiatives from concept to launch and iteration.",
+        "Experience supporting customers or internal partners in evaluating and integrating third-party applications or technology.",
+        "Hands-on experience and familiarity with AI tools such as Microsoft Copilot, Claude, and Figma Make for prototyping, automation, and analysis to accelerate delivery.",
+        "Bachelor's degree (Education, Engineering, Product Management, or business background preferred).",
+        "Prior experience in teaching, education, EdTech, or virtual school environments."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "followup",
+      "track": "Learning technology",
+      "fit": 11,
+      "gap": "Confirm that you have a specific example of helping others evaluate and integrate third-party technology. Employer lists $110,000–$130,000 and occasional trips.",
+      "source": "oracle:pearson",
+      "requirement": "4+ years of Product Management or related experience, with success owning initiatives from concept to launch and iteration.",
+      "rationale": "District curriculum adoption and operational process design translate to simplifying school workflows. Show an example of gathering feedback, building a solution and measuring adoption."
+    },
+    {
+      "id": "oracle:pearson:26781",
+      "company": "Pearson",
+      "title": "Lead Specialist, Portfolio Management",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26781",
+      "posted": "2026-12-09",
+      "closing": "2026-12-31",
+      "fingerprint": "4f23b4aea25c54426059795d26433a806b5909b0ea4003acf5dfec3410503d41",
+      "requirements": [
+        "Bachelor’s degree or equivalent experience.",
+        "Experience engaging customers and partners in discovery, pilots, and product feedback to inform strategic and product decisions.",
+        "Experience in K12 education, college and career readiness, assessment, curriculum, credentialing, or education technology strongly preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "followup",
+      "track": "Program operations",
+      "fit": 11,
+      "gap": "Application closes December 31. The employer also expects market research, financial analysis, and business-case examples. Verify what you can demonstrate before prioritizing.",
+      "source": "oracle:pearson",
+      "requirement": "A strong track record in product innovation, product strategy, commercial analysis, or cross-functional initiative leadership, ideally in education or related markets.",
+      "rationale": "Developing and scaling a new curriculum program provides a credible cross-functional delivery example. Pair it with a pilot and evidence that decisions changed how the program worked."
+    },
+    {
+      "id": "oracle:pearson:26813",
+      "company": "Pearson",
+      "title": "Team Manager, Psychometrician",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26813",
+      "posted": "2026-12-08",
+      "closing": "2026-12-14",
+      "fingerprint": "1d769daddb0814a59783c27705e53ad00121df81e9a7219ccde57f16c9c4cd64",
+      "pay": "$160,000–$180,000",
+      "salaryQuote": "The full-time salary range for this role is $160,000 – $180,000.",
+      "requirements": [
+        "The successful candidate possesses extensive applied experience in operational psychometrics and advanced computational expertise, including a thorough understanding of the statistical foundations of psychometric methods and their implementation, validation, scaling, and maintenance in support of State Partners.",
+        "Doctoral degree in Psychometrics, Quantitative Psychology, Educational Measurement, Data Science, or a closely related quantitative field and 10+ years of experience.",
+        "Advanced expertise and extensive operational experience in the application of psychometric methods—including item response theory, scaling, and computer-adaptive testing—to high-stakes assessment.",
+        "Substantial programming experience, preferably in R or Python."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "oracle:pearson"
+    },
+    {
+      "id": "oracle:pearson:26875",
+      "company": "Pearson",
+      "title": "Specialist, Inside Sales",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26875",
+      "posted": "2026-12-05",
+      "closing": "2026-12-31",
+      "fingerprint": "73493af30239672785bd99cc8b469786e77ce3f2c24330a3ba2b8fb2d632fcb4",
+      "pay": "$60,000–$75,000",
+      "salaryQuote": "The full-time salary range for this role is $60,000 - $75,000 .",
+      "requirements": [
+        "A Bachelor's degree or an equivalent combination of education and successful work experience."
+      ],
+      "checked": "2026-12-10",
+      "status": "excluded",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "oracle:pearson"
+    },
+    {
+      "id": "oracle:pearson:26878",
+      "company": "Pearson",
+      "title": "Principal, Product Management",
+      "location": "Remote · Hoboken, NJ, United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26878",
+      "posted": "2026-12-08",
+      "fingerprint": "828d6507bfe0f33b5ae65de91f6a6b176581e09808e14983bc1713395c291c28",
+      "pay": "$120,000–$165,000",
+      "salaryQuote": "The full-time salary range is between $120,000 - $165,000.",
+      "requirements": [
+        "Extensive experience in product analytics, commercial analytics or data product management for software products.",
+        "Experience in education technology a plus.",
+        "Experience with Jira Product Discovery and a data catalog such as Collibra a plus."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 10,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "oracle:pearson"
+    },
+    {
+      "id": "oracle:pearson:26951",
+      "company": "Pearson",
+      "title": "Cloud Engineer III",
+      "location": "Remote · Durham, NC, United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26951",
+      "posted": "2026-12-09",
+      "closing": "2026-12-21",
+      "fingerprint": "c5178a2f444f2e6edbb24c8fdceb7de33933dcf90b08f79b677bae34416447e5",
+      "checked": "2026-12-10",
+      "status": "excluded",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "oracle:pearson"
+    },
+    {
       "id": "uky:659227",
       "source": "manual:uky",
       "company": "University of Kentucky",
@@ -6139,7 +7819,7 @@
       "url": "https://ukjobs.uky.edu/postings/659227",
       "posted": "",
       "checked": "2026-12-10",
-      "rank": 4,
+      "rank": 5,
       "rationale": "Use graduate teacher-leadership training, campus operations, and government program delivery. Give one example of managing a sensitive workstream across multiple groups with clear deadlines, documentation and follow-through.",
       "gap": "Named hiring unit is Student Success Administration. Deadline December 15. Confirm base pay above $75,000 if this role progresses.",
       "requirement": "This position serves as a key operational resource reporting to the Associate VP for Student Success and is responsible for managing a portfolio of high-priority, complex projects and initiatives that fall outside the capacity of existing departments.",
@@ -6153,7 +7833,7 @@
       "track": "Learning & curriculum",
       "status": "open",
       "review": "ready",
-      "rank": 3,
+      "rank": 4,
       "location": "Remote · Lexington, KY",
       "pay": "$53,061–$87,526",
       "salaryQuote": "Salary Range $53,061-87,526/year",
@@ -6416,19 +8096,19 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
-      "company": "Cambium Learning Group",
+      "company": "Time4Learning",
       "title": "Senior Implementation Security Engineer",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
-      "posted": "2026-11-30",
+      "posted": "",
       "checked": "2026-12-10",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
-      "fingerprint": "47584b057da632a41d843fd1886973429573abc90b1a56cd0caf310311000fc9",
+      "fingerprint": "",
       "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "requirements": [
         "7+ years of security engineering experience, with a demonstrated track record of implementing — not only recommending — security projects in complex, production environments.",
         "Experience with enterprise authentication and federation technologies, including SSO, SAML, OAuth/OIDC, ADFS, and Microsoft Entra ID.",
@@ -6462,7 +8142,7 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
-      "company": "Cambium Learning Group",
+      "company": "Time4Learning",
       "title": "Senior Technical Product Manager (Sr TPM), Learning Intelligence",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
@@ -6470,10 +8150,10 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Learning & curriculum",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "70ebbbcc606baefba8d9ba28899581dccdc8d5d07bc0e50054ec4e69fc4f3b14",
-      "fit": 0,
+      "fit": 11,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Bachelor’s Degree in technology, engineering, business, or related discipline.",
@@ -6482,7 +8162,7 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
-      "company": "Cambium Learning Group",
+      "company": "Time4Learning",
       "title": "Senior Technical Project Manager (ITS & Authoring Systems)",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
@@ -6490,10 +8170,10 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "7ff4d6c5ca2823745639236b377cee0516d6ea406deb627a30df9079c76fb720",
-      "fit": 0,
+      "fit": 5,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Education : Bachelor’s degree in computer science, Engineering, Information Systems, or a related technology-focused discipline.",
@@ -6503,7 +8183,7 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Sr-Agile-Project-Manager_REQ-4676",
-      "company": "Cambium Learning Group",
+      "company": "Time4Learning",
       "title": "Sr. Agile Project Manager",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Sr-Agile-Project-Manager_REQ-4676",
@@ -6511,10 +8191,10 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "50150f99f9998ac5597a4b0078f6ffcfa7af3c2808b71cec98966585449874a2",
-      "fit": 0,
+      "fit": 9,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Experience with PI planning tools and program dashboards."
@@ -6699,8 +8379,8 @@
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "3671513b300551baca0f60d0a6e9bf8cc9b3701a590f53e0d1c851b287c567dd",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$60,000–$100,000",
       "salaryQuote": "The hiring range for this role is $60,000–$100,000.",
       "requirements": [
@@ -6747,11 +8427,11 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "d80d2f20f3000247b212a63fd515b4dd390d15f4dea35a87df6fb8df733289a7",
-      "fit": 0,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 9,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$88,000–$135,000",
       "salaryQuote": "The hiring range for this role is $88,000 - $135,000.",
       "requirements": [
@@ -6778,7 +8458,7 @@
       "requirement": "5+ years of relevant product and/or project management experience is required",
       "rationale": "Lead with creating and scaling standards-aligned curriculum and assessments. Use regulated event delivery to show accountable scheduling, quality checks, and coordination across several participants.",
       "gap": "The posting lists 1–2 domestic trips per quarter. The published hiring range is $80,000–$130,000.",
-      "rank": 6,
+      "rank": 7,
       "fingerprint": "4a2d317d03fb1931751f8ed61567bd72517948c66d61c3b26892b921378ccc25",
       "fit": 5,
       "salaryQuote": "The hiring range for this role is $80,000–$130,000.",
@@ -6802,8 +8482,8 @@
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "930fcf0b6237053e6fe414bf4911c0aa8bb4665bad7655e35965f26ec72ddb9f",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000.",
       "requirements": [
@@ -6826,7 +8506,7 @@
       "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "b11935fb4a19974f42dc1b9b861940176d65b29be318fd5ec0b9260943fddc3d",
-      "fit": 2,
+      "fit": 11,
       "gap": "The employer asks for 8+ years leading complex, multi-workstream initiatives and at least 3 years setting direction for senior leaders.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000–$135,000.",
@@ -6848,11 +8528,11 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "5d2c7c649bcf06370ffda1994e0da0b3203b92e6acdf5b8ff49db7479378483a",
-      "fit": 0,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$80,000–$125,000",
       "salaryQuote": "The hiring range for this role is $80,000–$125,000.",
       "requirements": [
@@ -6876,8 +8556,8 @@
       "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "39b2a70e005778b6e2be02ccb2e41313b021f219f34d8c5575b3740c5fd26815",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 4,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$88,000–$140,000",
       "salaryQuote": "The hiring range for this role is $88,000–$140,000",
       "requirements": [
@@ -6901,7 +8581,7 @@
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "383ca670747ffdc6c04bcf339ce2087bae3fba5773874b838b195d6a39fe31e9",
-      "fit": 2,
+      "fit": 13,
       "gap": "The employer requires 8–10 years designing, producing and improving learning for educators or adult professionals. Existing experience does not establish that duration.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000–$135,000.",
@@ -6924,11 +8604,11 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f55cf2d63a398f5f666e3e8bbcb426c187e65471a632fd79e4d4f092566f73c3",
-      "fit": 0,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 2,
+      "gap": "",
       "pay": "$80,000–$130,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $130,000.",
       "requirements": [
@@ -6951,7 +8631,7 @@
       "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "cb6b75720fa672f754dd90b30ec45b999eaa4453783fcfa1357c971e013387b4",
-      "fit": 0,
+      "fit": 1,
       "gap": "College Board expects 5–10 trips a year. Show actual length and scope for each program and describe the commitments and outcomes you managed.",
       "pay": "$80,000–$130,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $130,000.",
@@ -6962,7 +8642,7 @@
         "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
-      "rank": 5,
+      "rank": 6,
       "requirement": "7+ years of experience delivering programs or operations, including delivering against contracts, deadlines, and commitments",
       "rationale": "Use your distinct years in campus operations, K–12 program delivery and commission event operations. Give one example of aligning external partners on deadlines and another of using student participation or assessment data to improve programming."
     },
@@ -6976,11 +8656,11 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "b702009f292b96350fdded8e23ff4cdd362cc8f1afc4e883042b91c06bcf61b2",
-      "fit": 0,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 4,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $135,000",
       "requirements": [
@@ -7004,8 +8684,8 @@
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f73454a313c5d3a7f16c331c2f45ea0b41f88a954284e933b411a0ce1a8dd2c9",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000.",
       "requirements": [
@@ -7028,8 +8708,8 @@
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "e45a156030af0b518fcc05f3320c42b4c23929bdb48b53767784ca391cf6a351",
-      "fit": 4,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 11,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$136,000–$195,000",
       "salaryQuote": "The hiring range for this role is $136,000–$195,000.",
       "requirements": [
@@ -7051,8 +8731,8 @@
       "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "479b25bef0f0d3cd1dab40741327392a69085d341cb6e355d38fd195c78e3c3e",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$104,000–$155,000",
       "salaryQuote": "The hiring range for this role is $104,000 - $155,000 .",
       "requirements": [
@@ -7074,8 +8754,8 @@
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "5d7df8ba1e01d6a44fecd74ebdcdf9cca7b158dc75e7ac5c252442a08e0bd720",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 11,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$108,000–$165,000",
       "salaryQuote": "The hiring range for this role is $108,000 - $165,000.",
       "requirements": [
@@ -7098,8 +8778,8 @@
       "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "1f1a1a27fbc18ef0229b9a8ee408c27895d4f08be7d4b958fd972d513b7128cd",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
+      "fit": 10,
+      "gap": "Confirm whether the location is a travel territory or a residency requirement.",
       "pay": "$349,000–$446,000",
       "salaryQuote": "The hiring range for this role is $349,000 - $446,000.",
       "requirements": [
@@ -7120,11 +8800,11 @@
       "checked": "2026-12-10",
       "status": "open",
       "review": "unreviewed",
-      "track": "Program operations",
+      "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "41caef3f8a11f1eb75fcb5bd5f48dda22f0ee158686467312b8f7accbd4a55fc",
-      "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$209,000–$306,000",
       "salaryQuote": "The hiring range for this role is $209,000–$306,000.",
       "requirements": [
@@ -7265,14 +8945,14 @@
       "title": "High School Academic Administrator",
       "location": "US - FL - Remote",
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---FL---Remote/High-School-Academic-Administrator_JR117109",
-      "posted": "2026-12-03",
-      "fingerprint": "912b9047fe6f387a5ff49932cd8556db00f142f0934d50b6fe60a1b851e869c2",
+      "posted": "",
+      "fingerprint": "",
       "checked": "2026-12-10",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
       "fit": 0,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
       "requirements": [
         "Master's degree in business, education or related field of study AND",
@@ -7317,7 +8997,7 @@
       "rationale": "Connect district curriculum adoption and educator mentoring to product rollout, readiness, and stakeholder feedback. Use interactive web prototypes to show how you turn a design into something people can use.",
       "gap": "Only the top of the posted range clears $72,000. Confirm a base of at least $72,000 early.",
       "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
-      "rank": 7,
+      "rank": 8,
       "fingerprint": "a2bc004b3650973bf1d138f786a71740c465fd9b381536af4366ef0e88a294c8",
       "fit": 12,
       "salaryQuote": "We anticipate the salary range to be $52,439.25 to $75,000. Eligible employees may receive a bonus. This salary is not guaranteed, as an individual’s compensation can vary based on several factors. These factors include, but are not limited to, geographic location, experience, training, education, and local market cond",
@@ -7335,11 +9015,11 @@
       "posted": "2026-12-08",
       "fingerprint": "652265c5061e0ae7e35c650cce15cc25fb2452c994e586529c3a94c4c905b629",
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
-      "fit": 2,
-      "gap": "Confirm base pay.",
+      "fit": 8,
+      "gap": "",
       "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
       "pay": "$45,516–$58,000",
       "salaryQuote": "We anticipate the salary range to be $45,516-$58,000. Eligible employees may receive a bonus. This salary is not guaranteed, as an individual’s compensation can vary based on several factors. These factors include, but are not limited to, geographic location, experience, training, education, and local market conditions",
@@ -7351,6 +9031,11 @@
     }
   ],
   "coverage": [
+    {
+      "company": "360Learning",
+      "status": "ok",
+      "count": 38
+    },
     {
       "company": "Age of Learning",
       "status": "ok",
@@ -7368,7 +9053,8 @@
     },
     {
       "company": "American Red Cross",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 41
     },
     {
       "company": "Amira Learning",
@@ -7376,9 +9062,19 @@
       "count": 4
     },
     {
+      "company": "Articulate",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "company": "Bounteous",
       "status": "ok",
       "count": 46
+    },
+    {
+      "company": "Brainlabs",
+      "status": "ok",
+      "count": 17
     },
     {
       "company": "BrainPOP",
@@ -7397,12 +9093,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "partial",
-      "count": 11
+      "status": "ok",
+      "count": 46
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 49
     },
     {
       "company": "CivicActions",
@@ -7415,9 +9112,19 @@
       "count": 7
     },
     {
+      "company": "ClearGov",
+      "status": "ok",
+      "count": 10
+    },
+    {
       "company": "Clever",
       "status": "ok",
       "count": 8
+    },
+    {
+      "company": "Code and Theory",
+      "status": "ok",
+      "count": 48
     },
     {
       "company": "Code for America",
@@ -7436,7 +9143,8 @@
     },
     {
       "company": "College Board",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 42
     },
     {
       "company": "Correlation One",
@@ -7474,6 +9182,11 @@
       "count": 62
     },
     {
+      "company": "EAB",
+      "status": "ok",
+      "count": 34
+    },
+    {
       "company": "Edmentum",
       "status": "ok",
       "count": 39
@@ -7482,6 +9195,11 @@
       "company": "EdReports",
       "status": "ok",
       "count": 1
+    },
+    {
+      "company": "FanDuel",
+      "status": "ok",
+      "count": 109
     },
     {
       "company": "Figma",
@@ -7494,6 +9212,11 @@
       "count": 22
     },
     {
+      "company": "Genius Sports",
+      "status": "ok",
+      "count": 36
+    },
+    {
       "company": "Girls Who Code",
       "status": "ok",
       "count": 1
@@ -7501,7 +9224,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 233
+      "count": 234
     },
     {
       "company": "GoGuardian",
@@ -7512,6 +9235,11 @@
       "company": "Great Minds",
       "status": "ok",
       "count": 15
+    },
+    {
+      "company": "Guidde",
+      "status": "ok",
+      "count": 8
     },
     {
       "company": "Handshake",
@@ -7525,6 +9253,16 @@
     },
     {
       "company": "Incident IQ",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "company": "Instructure",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "company": "Instrument",
       "status": "ok",
       "count": 2
     },
@@ -7555,7 +9293,8 @@
     },
     {
       "company": "Lexia Learning",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 13
     },
     {
       "company": "Litmos",
@@ -7578,6 +9317,11 @@
       "count": 22
     },
     {
+      "company": "New Engen",
+      "status": "ok",
+      "count": 15
+    },
+    {
       "company": "Newsela",
       "status": "ok",
       "count": 8
@@ -7593,6 +9337,11 @@
       "count": 4
     },
     {
+      "company": "Pearson",
+      "status": "ok",
+      "count": 18
+    },
+    {
       "company": "Pendo",
       "status": "ok",
       "count": 21
@@ -7603,14 +9352,29 @@
       "count": 11
     },
     {
+      "company": "PrizePicks",
+      "status": "ok",
+      "count": 26
+    },
+    {
       "company": "Procare Solutions",
       "status": "ok",
       "count": 12
     },
     {
+      "company": "PublicInput",
+      "status": "ok",
+      "count": 7
+    },
+    {
       "company": "Pursuit",
       "status": "ok",
       "count": 8
+    },
+    {
+      "company": "R/GA",
+      "status": "ok",
+      "count": 14
     },
     {
       "company": "Raptor Technologies",
@@ -7626,6 +9390,16 @@
       "company": "Renaissance Learning North America",
       "status": "ok",
       "count": 9
+    },
+    {
+      "company": "Riot Games",
+      "status": "ok",
+      "count": 193
+    },
+    {
+      "company": "Scholastic",
+      "status": "ok",
+      "count": 34
     },
     {
       "company": "SchooLinks",
@@ -7654,17 +9428,23 @@
     },
     {
       "company": "Strategic Education",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 39
     },
     {
       "company": "Stride",
-      "status": "partial",
-      "count": 19
+      "status": "ok",
+      "count": 72
     },
     {
       "company": "Submittable",
       "status": "ok",
       "count": 9
+    },
+    {
+      "company": "Superside",
+      "status": "ok",
+      "count": 13
     },
     {
       "company": "Teaching Lab",
@@ -7673,7 +9453,8 @@
     },
     {
       "company": "Time4Learning",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 44
     },
     {
       "company": "Udacity",
@@ -7692,7 +9473,8 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 100
     },
     {
       "company": "VaynerMedia",
@@ -7710,13 +9492,19 @@
       "count": 0
     },
     {
+      "company": "WalkMe",
+      "status": "ok",
+      "count": 37
+    },
+    {
       "company": "Wayground",
       "status": "ok",
       "count": 9
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 66
     },
     {
       "company": "Wikimedia Foundation",
@@ -7725,7 +9513,8 @@
     },
     {
       "company": "Wpromote",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 45
     }
   ]
 }
