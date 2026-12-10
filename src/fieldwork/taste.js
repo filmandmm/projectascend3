@@ -19,7 +19,7 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   if (/\bschool of (?:medicine|nursing|pharmacy|dentistry)|clinical sciences\b/i.test(unit)) reasons.push('Excluded hiring unit')
   if (/\b(?:human resources|hr business partner|hr manager|head of hr|talent acquisition|talent operations|ta operations|recruiting operations|people partner|people operations|people business partner|employee relations|payroll administrator)\b/i.test(title)) reasons.push('Human-resources role')
   if (/\b(?:classroom teacher|substitute teacher|paraprofessional|kindergarten teacher|(?:high|middle|elementary) school teacher)\b/i.test(title)) reasons.push('K–12 teaching or supervision')
-  if (/\b(?:account executive|sales development representative|business development representative|cold outbound sales|inside sales|specialist, sales)\b/i.test(title)) reasons.push('Cold or quota-driven sales role')
+  if (/\b(?:account executive|sales development representative|business development representative|cold outbound sales|inside sales|specialist, sales|specialist seller)\b/i.test(title)) reasons.push('Cold or quota-driven sales role')
   if (/\b(?:(?:software|backend|data|security|infrastructure|cloud) engineer|staff accountant|junior administrative assistant|data entry clerk)\b/i.test(title)) reasons.push('Engineering, accounting, or entry clerical role')
   if (/\b(?:legal counsel|employment counsel|attorney|paralegal)\b/i.test(title)) reasons.push('Legal practice role')
   if (/\b(?:part.time|contractor|temporary|internship|freelance)\b/i.test(employment)) reasons.push('Employment terms conflict with a permanent full-time search')
@@ -32,7 +32,8 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   }
   if (/\b(?:kentucky|ky)\b/i.test(body) && /(?:not eligible|not hire|excludes?|unable to employ).{0,60}\b(?:kentucky|ky)\b/i.test(body)) reasons.push('Kentucky explicitly excluded')
   const locationOptions = location.split(';').map(item => item.trim())
-  if (locationOptions.every(item => /^U\.?S\.?A?\.?\s*[-–]\s*(?!KY\b)[A-Z]{2}\s*[-–]\s*Remote\b/i.test(item))) {
+  const remoteMarkets = /^Remote\s*[-–]\s*(?:(?!US\b|KY\b)[A-Z]{2}|Atlanta|Austin|Boston|Chicago|Dallas|Denver|Houston|Los Angeles|Miami|NYC|San Francisco|Seattle|SF Bay Area)$/i
+  if (locationOptions.every(item => /^U\.?S\.?A?\.?\s*[-–]\s*(?!KY\b)[A-Z]{2}\s*[-–]\s*Remote\b/i.test(item) || remoteMarkets.test(item))) {
     reasons.push('Employer location restricts remote work to another state')
   }
   if (!office.test(location) && /remote\s*(?:type)?\s*[:–-]\s*(?:not eligible|no)\b|\b100%\s*(?:on-site|onsite)\b/i.test(body)) reasons.push('Non-remote outside the commute')
