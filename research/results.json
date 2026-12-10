@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T13:18:40.329Z",
+  "checkedAt": "2026-12-10T13:26:04.126Z",
   "jobs": [
     {
       "id": "ashby:handshake:3a07888c-b383-4153-b2b2-9db418c5b20f",
@@ -1899,7 +1899,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 8,
-      "gap": "Confirm base pay.",
+      "gap": "",
       "source": "greenhouse:gitlab"
     },
     {
@@ -3034,7 +3034,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 9,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:gitlab"
     },
     {
@@ -3455,7 +3455,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:ithaka"
     },
     {
@@ -3474,7 +3474,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:ithaka"
     },
     {
@@ -3970,7 +3970,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Confirm base pay.",
+      "gap": "",
       "source": "greenhouse:navapbc"
     },
     {
@@ -4558,7 +4558,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
-      "gap": "Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:skillsoft"
     },
     {
@@ -7288,14 +7288,14 @@
       "title": "Elementary School Assistant Academic Administrator",
       "location": "US - NC - Remote",
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---NC---Remote/Elementary-School-Assistant-Academic-Administrator_JR116585",
-      "posted": "2026-11-19",
-      "fingerprint": "854b5913a0ecd3978e36cc07a0f48c306d199b14c570832f997713c2812172d2",
+      "posted": "",
+      "fingerprint": "",
       "checked": "2026-12-10",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
       "fit": 0,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
       "requirements": [
         "Five (5) years of educational experience OR"
@@ -7335,11 +7335,11 @@
       "posted": "2026-12-08",
       "fingerprint": "652265c5061e0ae7e35c650cce15cc25fb2452c994e586529c3a94c4c905b629",
       "checked": "2026-12-10",
-      "status": "excluded",
+      "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
-      "fit": 8,
-      "gap": "",
+      "fit": 2,
+      "gap": "Confirm base pay.",
       "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
       "pay": "$45,516–$58,000",
       "salaryQuote": "We anticipate the salary range to be $45,516-$58,000. Eligible employees may receive a bonus. This salary is not guaranteed, as an individual’s compensation can vary based on several factors. These factors include, but are not limited to, geographic location, experience, training, education, and local market conditions",
@@ -7368,8 +7368,7 @@
     },
     {
       "company": "American Red Cross",
-      "status": "partial",
-      "count": 19
+      "status": "unavailable"
     },
     {
       "company": "Amira Learning",
@@ -7399,7 +7398,7 @@
     {
       "company": "Cambium Learning Group",
       "status": "partial",
-      "count": 25
+      "count": 11
     },
     {
       "company": "Cengage Group",
@@ -7437,8 +7436,7 @@
     },
     {
       "company": "College Board",
-      "status": "partial",
-      "count": 36
+      "status": "unavailable"
     },
     {
       "company": "Correlation One",
@@ -7656,13 +7654,12 @@
     },
     {
       "company": "Strategic Education",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Stride",
       "status": "partial",
-      "count": 39
+      "count": 19
     },
     {
       "company": "Submittable",
@@ -7676,8 +7673,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Udacity",
@@ -7696,8 +7692,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "partial",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -7730,8 +7725,7 @@
     },
     {
       "company": "Wpromote",
-      "status": "ok",
-      "count": 45
+      "status": "unavailable"
     }
   ]
 }
