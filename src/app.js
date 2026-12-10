@@ -122,7 +122,11 @@ function showLogin(message = '', retry = false) {
   online = false
   remoteState = blankWorkspace()
   state = blankWorkspace()
+  applicationEdits = null
+  activeJob = ''
   if (dialog.open) dialog.close()
+  dialog.replaceChildren()
+  app.classList.remove('mobile-nav-open')
   app.innerHTML = `<main class="login-screen"><div class="login-card">
     <div class="brand"><span class="brand-mark">${icon('fingerprint')}</span><span>workprint<span class="brand-stop">.</span></span></div>
     <h1>Open your workspace</h1><p>Sign in to access your career records from this device.</p>
