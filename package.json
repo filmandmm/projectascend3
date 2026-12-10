@@ -1,0 +1,26 @@
+{
+  "name": "workprint",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000 --strictPort",
+    "test": "node --test",
+    "start": "node server/start.js"
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "docx": "9.16.2",
+    "lucide-static": "1.89.0",
+    "pdfjs-dist": "5.4.624"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}
