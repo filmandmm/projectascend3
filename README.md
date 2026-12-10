@@ -2,18 +2,21 @@
 
 Workprint is a private, single-owner career workspace. Review opportunities, record source-backed career claims, draft applications, and compare your decisions with the ranking.
 
-## Deploy on Render
+## Deploy on the free plans
 
-1. In Render, open **New → Blueprint** and select the GitHub repository `filmandmm/projectascend3`. Select the `workprint-hosted` branch and the root `render.yaml` Blueprint.
-2. Review the paid web service and persistent disk shown by Render. The Blueprint uses one Node service and a 1 GB disk. The disk preserves the workspace across restarts and deployments.
-3. Enter a unique passphrase of 16–256 characters in Render’s **WORKPRINT_PASSWORD** secret field and deploy. The passphrase is used for Workprint sign-in. Use Render's generated HTTPS address on each device.
-4. Once Render reports the service live, confirm `/healthz` returns `{"status":"ok"}`. Open the root address on two devices, sign in, and verify the second device can read a record saved on the first. Each device signs in separately.
+1. Open [Neon Console](https://console.neon.tech/) and create a project named `workprint` on the **Free** plan. Keep the default database (usually `neondb`). Open the project’s **Connect** dialog and copy its PostgreSQL connection string. Keep the entire string private.
+2. In the [Render dashboard](https://dashboard.render.com/), use **New → Blueprint**. Connect the GitHub repository `filmandmm/projectascend3`, set **Blueprint Name** to `Workprint Free`, and choose the `workprint-free` branch. Leave **Blueprint Path** blank so Render loads the root `render.yaml`.
+3. Confirm the preview lists one **Free** web service, with a $0 estimate and no persistent disk. Enter the Neon connection string in **DATABASE_URL**. Enter a new unique passphrase of 16–256 characters in **WORKPRINT_PASSWORD**. Both values go in Render’s secret fields.
+4. Deploy the Blueprint. Once the service is **Live**, open the HTTPS URL Render assigns and sign in with the Workprint passphrase.
+5. Check `/healthz` for `{"status":"ok"}`. Save a test note in **Career evidence**, then sign in on another device and confirm it appears.
+
+Render’s free service can sleep when idle, so the first visit may take time. Neon persists records and sessions across service restarts. Each provider applies its own free tier limits. The service uses verified TLS to connect to PostgreSQL.
 
 The Blueprint discovers the origin from `RENDER_EXTERNAL_URL`. Set `WORKPRINT_ORIGIN` to the canonical HTTPS origin when using a custom domain. Updating `WORKPRINT_PASSWORD` and restarting invalidates old sessions. Use **Preferences → Export workspace JSON** to make a portable backup and **Restore workspace JSON** to restore it. Export files contain private records.
 
 ## Windows PowerShell
 
-Extract the release ZIP or clone the `workprint-hosted` branch, then enter the extracted project directory before running npm. The directory should contain `package.json` and `package-lock.json`. This example assumes you extracted the release into Downloads.
+Extract the release ZIP or clone the `workprint-free` branch, then enter the extracted project directory before running npm. The directory should contain `package.json` and `package-lock.json`. This example assumes you extracted the release into Downloads.
 
 ```powershell
 Set-Location "$env:USERPROFILE\Downloads\workprint-hosted"
@@ -36,7 +39,7 @@ npm test
 npm run build
 ```
 
-The Vite development server is a browser-local sandbox. The hosted server starts with `npm start` after building and requires `WORKPRINT_PASSWORD`. It stores personal workspace changes in SQLite, uses optimistic revisions to protect newer edits, and reloads synchronized records when a signed-in browser regains focus or polls the service. If an edit encounters a conflict, review the refreshed record before resubmitting.
+The Vite development server is a browser-local sandbox. The hosted server starts with `npm start` after building and requires `WORKPRINT_PASSWORD`. It stores personal workspace changes in PostgreSQL when `DATABASE_URL` is set and in SQLite for local Windows use, uses optimistic revisions to protect newer edits, and reloads synchronized records when a signed-in browser regains focus or polls the service. If an edit encounters a conflict, review the refreshed record before resubmitting.
 
 ## Use
 

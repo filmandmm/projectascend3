@@ -2,19 +2,14 @@ services:
   - type: web
     name: workprint
     runtime: node
-    plan: starter
-    numInstances: 1
+    plan: free
     buildCommand: npm ci --include=dev && npm test && npm run build
     startCommand: npm start
     healthCheckPath: /healthz
-    disk:
-      name: workspace
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: NODE_VERSION
         value: 24.14.0
-      - key: WORKPRINT_DATA_DIR
-        value: /var/data
+      - key: DATABASE_URL
+        sync: false
       - key: WORKPRINT_PASSWORD
         sync: false

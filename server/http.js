@@ -1,11 +1,10 @@
 import { createHash, randomBytes, scrypt as scryptCallback, timingSafeEqual } from 'node:crypto'
-import { mkdirSync, existsSync, readFileSync, createReadStream, statSync } from 'node:fs'
+import { existsSync, readFileSync, createReadStream, statSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { extname, join } from 'node:path'
-import { DatabaseSync } from 'node:sqlite'
 import { promisify } from 'node:util'
-import { blankWorkspace } from '../src/model.js'
 import { restoreWorkspace } from './validation.js'
+import { openStorage } from './storage.js'
 
 const scrypt = promisify(scryptCallback)
 const sessionLifetime = 30 * 24 * 60 * 60
@@ -45,7 +44,7 @@ async function body(req, limit) {
   }
 }
 
-export async function createWorkprintServer({ origin, password, directory, webRoot }) {
+export async function createWorkprintServer({ origin, password, directory, databaseUrl, connection, webRoot }) {
   if (!password || password.length < 16 || password.length > 256) throw new Error('Set WORKPRINT_PASSWORD to a private passphrase of 16–256 characters.')
   const publicUrl = new URL(origin)
   const loopback = ['localhost', '127.0.0.1', '[::1]'].includes(publicUrl.hostname)
@@ -56,34 +55,22 @@ export async function createWorkprintServer({ origin, password, directory, webRo
   const cookieName = secure ? '__Host-workprint' : 'workprint'
   const cookie = (value, ttl) => `${cookieName}=${value}; HttpOnly; SameSite=Strict; Path=/; Max-Age=${ttl}${secure ? '; Secure' : ''}`
   const html = readFileSync(join(webRoot, 'index.html'), 'utf8').replace('<head>', '<head><meta name="workprint-storage" content="hosted">')
-  mkdirSync(directory, { recursive: true, mode: 0o700 })
-  const db = new DatabaseSync(join(directory, 'workprint.sqlite'))
-  db.exec(`
-    PRAGMA journal_mode = WAL;
-    PRAGMA synchronous = FULL;
-    PRAGMA busy_timeout = 5000;
-    CREATE TABLE IF NOT EXISTS workspace (id INTEGER PRIMARY KEY CHECK (id = 1), revision INTEGER NOT NULL, data TEXT NOT NULL);
-    CREATE TABLE IF NOT EXISTS sessions (token TEXT PRIMARY KEY, expires INTEGER NOT NULL);
-    CREATE INDEX IF NOT EXISTS sessions_expiry ON sessions(expires);
-    CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
-  `)
-  db.prepare('INSERT OR IGNORE INTO workspace VALUES (1, 0, ?)').run(JSON.stringify(blankWorkspace()))
-  const set = db.prepare('INSERT INTO settings VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value')
-  const setting = db.prepare('SELECT value FROM settings WHERE key = ?')
-  const salt = setting.get('salt')?.value || randomBytes(32).toString('hex')
-  set.run('salt', salt)
-  const passwordKey = await scrypt(password, salt, 64)
-  const fingerprint = tokenHash(passwordKey)
-  if (setting.get('passphrase-version')?.value !== fingerprint) {
-    db.exec('DELETE FROM sessions')
-    set.run('passphrase-version', fingerprint)
+  const storage = await openStorage({ directory, databaseUrl, connection })
+  let salt
+  let passwordKey
+  try {
+    await storage.addSetting('salt', randomBytes(32).toString('hex'))
+    salt = await storage.readSetting('salt')
+    passwordKey = await scrypt(password, salt, 64)
+    const fingerprint = tokenHash(passwordKey)
+    if (await storage.readSetting('passphrase-version') !== fingerprint) {
+      await storage.revokeSessions()
+      await storage.writeSetting('passphrase-version', fingerprint)
+    }
+  } catch (error) {
+    await storage.close()
+    throw error
   }
-  const session = db.prepare('SELECT expires FROM sessions WHERE token = ? AND expires > ?')
-  const read = db.prepare('SELECT revision, data FROM workspace WHERE id = 1')
-  const update = db.prepare('UPDATE workspace SET data = ?, revision = revision + 1 WHERE id = 1 AND revision = ?')
-  const remove = db.prepare('DELETE FROM sessions WHERE token = ?')
-  const prune = db.prepare('DELETE FROM sessions WHERE expires <= ?')
-  const issue = db.prepare('INSERT INTO sessions VALUES (?, ?)')
   const rates = new Map()
   let inFlightLogins = 0
 
@@ -109,7 +96,6 @@ export async function createWorkprintServer({ origin, password, directory, webRo
       const path = new URL(req.url, publicUrl).pathname
       const method = req.method
       if (path === '/healthz' && method === 'GET') {
-        read.get()
         return json(res, 200, { status: 'ok' })
       }
       if (path.startsWith('/api/')) {
@@ -117,7 +103,7 @@ export async function createWorkprintServer({ origin, password, directory, webRo
         const raw = (req.headers.cookie || '').split(';').map(part => part.trim())
           .find(part => part.startsWith(cookieName + '='))?.slice(cookieName.length + 1)
         const token = /^[A-Za-z0-9_-]{43}$/.test(raw || '') ? tokenHash(raw) : null
-        const authenticated = Boolean(token && session.get(token, now))
+        const authenticated = Boolean(token && await storage.hasSession(token, now))
         if (method !== 'GET' && req.headers.origin !== publicUrl.origin) throw new RequestError(403, 'This request is from another origin.')
         if (path === '/api/session' && method === 'GET') return json(res, 200, { authenticated })
         if (path === '/api/session' && method === 'POST') {
@@ -131,10 +117,10 @@ export async function createWorkprintServer({ origin, password, directory, webRo
             const data = await body(req, 4096)
             if (typeof data?.password !== 'string' || data.password.length > 256 ||
                 !timingSafeEqual(await scrypt(data.password, salt, 64), passwordKey)) throw new RequestError(401, 'Incorrect passphrase.')
-            prune.run(now)
-            if (token) remove.run(token)
+            await storage.pruneSessions(now)
+            if (token) await storage.deleteSession(token)
             const fresh = randomBytes(32).toString('base64url')
-            issue.run(tokenHash(fresh), now + sessionLifetime)
+            await storage.issueSession(tokenHash(fresh), now + sessionLifetime)
             rates.delete(key)
             res.setHeader('Set-Cookie', cookie(fresh, sessionLifetime))
             return json(res, 200, { authenticated: true })
@@ -143,14 +129,14 @@ export async function createWorkprintServer({ origin, password, directory, webRo
           }
         }
         if (path === '/api/session' && method === 'DELETE') {
-          if (token) remove.run(token)
+          if (token) await storage.deleteSession(token)
           res.setHeader('Set-Cookie', cookie('', 0))
           return json(res, 200, { authenticated: false })
         }
         if (path !== '/api/workspace' || !['GET', 'PUT'].includes(method)) throw new RequestError(404, 'Unknown endpoint.')
         if (!authenticated) throw new RequestError(401, 'Sign in to open your workspace.')
         if (method === 'GET') {
-          const { revision, data } = read.get()
+          const { revision, data } = await storage.read()
           return json(res, 200, { revision, state: JSON.parse(data) })
         }
         const payload = await body(req, maxWorkspaceBytes)
@@ -161,7 +147,7 @@ export async function createWorkprintServer({ origin, password, directory, webRo
         } catch (error) {
           throw new RequestError(400, error.message)
         }
-        if (!update.run(JSON.stringify(restored), payload.revision).changes) throw new RequestError(409, 'A newer version is available. Refresh the workspace and retry your changes.')
+        if (!await storage.update(JSON.stringify(restored), payload.revision)) throw new RequestError(409, 'A newer version is available. Refresh the workspace and retry your changes.')
         return json(res, 200, { revision: payload.revision + 1 })
       }
       if (method === 'GET' || method === 'HEAD') {
@@ -185,6 +171,6 @@ export async function createWorkprintServer({ origin, password, directory, webRo
       if (!res.headersSent) json(res, error.status || 500, { error: error.status ? error.message : 'The service could not complete the request.' })
     }
   })
-  server.on('close', () => db.close())
+  server.on('close', () => void storage.close().catch(error => console.error('Database close failed:', error.code || error.name)))
   return server
 }

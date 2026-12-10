@@ -6,9 +6,11 @@ const port = Number(process.env.PORT || 3000)
 const origin = process.env.WORKPRINT_ORIGIN || process.env.RENDER_EXTERNAL_URL || `http://localhost:${port}`
 const publicHost = new URL(origin).protocol === 'https:'
 const directory = process.env.WORKPRINT_DATA_DIR
-if (publicHost && !directory) throw new Error('Set WORKPRINT_DATA_DIR to the mounted persistent disk.')
+const databaseUrl = process.env.DATABASE_URL
+if (publicHost && !directory && !databaseUrl) throw new Error('Set DATABASE_URL for hosted PostgreSQL or WORKPRINT_DATA_DIR for a mounted disk.')
 const server = await createWorkprintServer({
   origin,
+  databaseUrl,
   directory: resolve(directory || '.workprint'),
   password: process.env.WORKPRINT_PASSWORD,
   webRoot: fileURLToPath(new URL('../dist/', import.meta.url)),
