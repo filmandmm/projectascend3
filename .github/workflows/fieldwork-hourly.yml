@@ -24,16 +24,28 @@ jobs:
         with:
           ref: workprint-free
           fetch-depth: 1
+          path: app
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: fieldwork-data
+          fetch-depth: 1
+          path: data
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
       - name: Read public employer feeds
-        run: node research/collect.js
-      - name: Publish changed jobs
+        working-directory: app
         run: |
+          cp ../data/research/results.json research/results.json
+          node research/collect.js
+      - name: Publish employer snapshot
+        working-directory: data
+        run: |
+          cp ../app/research/results.json research/results.json
           if git diff --quiet -- research/results.json; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add research/results.json
           git commit -m "Refresh Fieldwork employer postings"
-          git push origin HEAD:workprint-free
+          git push origin HEAD:fieldwork-data
