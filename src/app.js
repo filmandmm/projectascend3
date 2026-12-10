@@ -102,7 +102,7 @@ async function syncWorkspace(force = false) {
   if (!online || !hosted || (!force && (saving || dialog.open || document.activeElement?.closest('form')))) return
   try {
     const result = await request('workspace')
-    if (result.revision === revision) return
+    if (!online || result.revision === revision) return
     if (!force && (saving || dialog.open || document.activeElement?.closest('form'))) return
     revision = result.revision
     remoteState = result.state
