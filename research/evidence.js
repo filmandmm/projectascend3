@@ -1,22 +1,26 @@
 const entity = { amp: '&', quot: '"', apos: "'", nbsp: ' ', lt: '<', gt: '>', ndash: '–', mdash: '—' }
 
 export function postingText(value) {
-  return String(value || '').replace(/&(#x[0-9a-f]+|#\d+|amp|quot|apos|nbsp|lt|gt|ndash|mdash);/giu, (_, code) => {
+  const decode = (_, code) => {
     if (code[0] !== '#') return entity[code.toLowerCase()] || ' '
     const n = code[1].toLowerCase() === 'x' ? Number.parseInt(code.slice(2), 16) : Number(code.slice(1))
     return Number.isInteger(n) && n >= 32 && n <= 0x10ffff ? String.fromCodePoint(n) : ' '
-  }).replace(/<\/?(?:br|p|li|h[1-6]|div)(?:\s[^>]*)?\s*\/?>/giu, '\n')
+  }
+  const encoded = /&(#x[0-9a-f]+|#\d+|amp|quot|apos|nbsp|lt|gt|ndash|mdash);/giu
+  return String(value || '').replace(encoded, decode).replace(encoded, decode)
+    .replace(/<\/?(?:br|p|li|h[1-6]|div)(?:\s[^>]*)?\s*\/?>/giu, '\n')
     .replace(/<[^>]*>/g, ' ').split(/\r?\n/).map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean)
 }
 
 export function payEvidence(lines) {
   const qualified = /\b(?:base (?:pay|salary|compensation)|salary range|starting salary|hiring range|compensation range|annual salary|annual pay|salary grade)\b/i
   const unqualified = /total (?:compensation|cash|pay|target(?:ed)? earnings)|on[- ](?:target|track)|\bote\b|combined with variable pay|including (?:commission|bonus)|hourly|per hour/i
-  const pattern = /(?:US\s*)?\$\s*(\d(?:[\d,.]*\d)?)\s*([kK])?\s*(?:USD\s*)?(?:to|[-–—])\s*\$?\s*(\d(?:[\d,.]*\d)?)\s*([kK])?/i
+  const pattern = /\$\s*(\d(?:[\d,.]*\d)?)\s*([kK])?\s*(?:USD\s*)?(?:to|[-–—])\s*\$?\s*(\d(?:[\d,.]*\d)?)\s*([kK])?/i
+  const bare = /\b(\d{1,3}(?:,\d{3})+|\d{5,7})\s*(k)?\s*(?:to|[-–—])\s*(\d{1,3}(?:,\d{3})+|\d{5,7})(k)?/i
   for (let index = 0; index < lines.length; index++) {
     const line = lines[index]
     if (!qualified.test(line)) continue
-    const matchHere = line.match(pattern)
+    const matchHere = line.match(pattern) || line.match(bare)
     const next = lines[index + 1] || ''
     const match = matchHere || (/^\s*\$/.test(next) ? next.match(pattern) : null)
     if (!match) continue

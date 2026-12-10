@@ -110,6 +110,7 @@ test('salary evidence ignores OTE and preserves an explicit base-pay quote', asy
   assert.match(posting.salary.quote, /Base salary/)
   assert.equal(extractEvidence('<p>The typical annual base salary range, combined with variable pay, results in total targeted earnings of $90,000–$100,000.</p>').salary, null)
   assert.equal(extractEvidence('<p>The starting salary for this position ranges from $80,000 - $88,000 per year. Total compensation includes benefits.</p>').salary.max, 88000)
+  assert.equal(extractEvidence('<p>The salary range for this role is 62,000&amp;ndash;67,000.</p>').salary.max, 67000)
 })
 
 test('a newer validated remote snapshot refreshes the search without a redeploy', async () => {

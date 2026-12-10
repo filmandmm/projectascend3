@@ -39,14 +39,16 @@ export function normalizeBoard(source, payload, today = localDate()) {
       ? [row.description || row.descriptionPlain, ...(row.lists || []).map(list => list.content), row.additional || row.additionalPlain].filter(Boolean).join('\n')
       : row.content || row.descriptionHtml || row.description || ''
     const { lines, salary, requirements } = extractEvidence(rawDescription)
-    const geography = location || lines.find(line => /(?:united states|kentucky|remote)/i.test(line)) || ''
-    const taste = evaluateTaste({ title, body: lines.join(' '), location: geography, domain: source.domain, sector: source.sector,
+    const postingBody = lines.join(' ')
+    const explicitRemote = /\b(?:(?:this (?:position|role|job)|it) is (?:a |fully )?remote|remote position with occasional travel)\b/i.test(postingBody)
+    const geography = location || lines.find(line => /\b(?:united states|kentucky|remote)\b/i.test(line)) || ''
+    const taste = evaluateTaste({ title, body: postingBody, location: geography, domain: source.domain, sector: source.sector,
       maxBase: salary?.max ?? null, unit: row.department || row.departments?.[0]?.name,
       employment: row.employmentType || row.categories?.commitment })
     const kind = row.employmentType || row.categories?.commitment || ''
     const unsuitable = taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
     const relevant = !unsuitable && (titlePattern.test(title) || taste.fit >= 5) &&
-      physicalLocation(geography, row.isRemote === true || row.workplaceType === 'remote' || row.telecommuting === true || row.remote === true)
+      physicalLocation(geography, explicitRemote || row.isRemote === true || row.workplaceType === 'remote' || row.telecommuting === true || row.remote === true)
     const leverDate = source.format === 'lever' && Number.isFinite(row.createdAt) && Math.abs(row.createdAt) <= 8640000000000000
       ? new Date(row.createdAt).toISOString() : ''
     return {
@@ -227,7 +229,9 @@ async function collect(source, old, today) {
     const items = new Map()
     let queriesRead = 0
     let detailReads = 0
+    let rateLimited = false
     for (const searchText of source.queries) {
+      if (rateLimited) break
       for (const offset of [0, 20]) {
         let body
         try {
@@ -237,6 +241,7 @@ async function collect(source, old, today) {
           })
         } catch (error) {
           console.warn(`${source.company} discovery unavailable (${error.status || error.cause?.code || error.name}).`)
+          rateLimited = error.status === 429
           break
         }
         if (!offset) queriesRead++
@@ -245,7 +250,10 @@ async function collect(source, old, today) {
       }
     }
     const verified = []
-    for (const job of new Map([...items.values(), ...old.filter(job => job.source === source.key && job.status === 'open')].map(job => [job.id, job])).values()) {
+    const candidates = new Map([...items.values(), ...old.filter(job => job.source === source.key && job.status === 'open')].map(job => [job.id, job]))
+    const ordered = [...candidates.values()].sort((a, b) => Number(b.review === 'ready') - Number(a.review === 'ready'))
+    for (const job of ordered) {
+      if (rateLimited && job.review === 'unreviewed') continue
       const candidate = items.get(job.id)
       if (job.review === 'unreviewed' && !(candidate?.relevant ?? true) && !job.posted) continue
       const path = job.id.slice(source.key.length + 1)
@@ -278,6 +286,7 @@ async function collect(source, old, today) {
           // An unsuccessful detail check cannot extend application readiness.
           items.delete(job.id)
         }
+        if (error.status === 429) rateLimited = true
       }
     }
     return { source, items: queriesRead || detailReads || verified.length ? [...items.values()] : null,

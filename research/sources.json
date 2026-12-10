@@ -676,5 +676,17 @@
       "implementation",
       "learning design"
     ]
+  },
+  {
+    "key": "greenhouse:hillel",
+    "company": "Hillel International",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/hillel/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:samsara",
+    "company": "Samsara",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs?content=true"
   }
 ]
