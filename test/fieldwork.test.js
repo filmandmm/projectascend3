@@ -60,6 +60,8 @@ test('unseen roles generalize from work and evidence across adjacent sectors', a
     [{ title: 'Operations Program Manager', location: 'Lexington, KY', body: '100% on-site' }, false],
     [{ title: 'Operations Program Manager', location: 'Boston, MA', body: '100% on-site' }, true],
     [{ title: 'Educator Training Lead', maxBase: 71000 }, true],
+    [{ title: 'School Operations Lead', location: 'US - FL - Remote' }, true],
+    [{ title: 'School Operations Lead', location: 'US - FL - Remote; US - KY - Remote' }, false],
   ]
   for (const [job, excluded, unknown] of cases) {
     const result = evaluateTaste(job)

@@ -100,8 +100,25 @@ export function reconcile(previous, results, today = localDate()) {
 
 async function json(url, init = {}) {
   const response = await fetch(url, { ...init, signal: AbortSignal.timeout(12000) })
-  if (!response.ok) throw Object.assign(new Error('Employer source unavailable.'), { status: response.status })
+  if (!response.ok) throw Object.assign(new Error('Employer source unavailable.'), { status: response.status, retryAfter: response.headers.get('retry-after') })
   return response.json()
+}
+
+let nextWorkdayRequest = 0
+async function workday(url, init) {
+  await new Promise(resolve => setTimeout(resolve, Math.max(0, nextWorkdayRequest - Date.now())))
+  nextWorkdayRequest = Date.now() + 1100
+  try {
+    return await json(url, init)
+  } catch (error) {
+    if (error.status === 429) {
+      const seconds = Number(error.retryAfter)
+      const date = Date.parse(error.retryAfter)
+      const wait = error.retryAfter && Number.isFinite(seconds) ? seconds * 1000 : date - Date.now()
+      nextWorkdayRequest = Date.now() + Math.max(2500, Math.min(12000, Number.isFinite(wait) ? wait : 4000))
+    }
+    throw error
+  }
 }
 
 async function collect(source, old, today) {
@@ -172,7 +189,7 @@ async function collect(source, old, today) {
       for (const offset of [0, 20]) {
         let body
         try {
-          body = await json(source.url + '/jobs', {
+          body = await workday(source.url + '/jobs', {
             method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ limit: 20, offset, searchText, appliedFacets: {} }),
           })
@@ -183,7 +200,6 @@ async function collect(source, old, today) {
         if (!offset) queriesRead++
         for (const row of normalizeBoard(source, body, today)) items.set(row.id, row)
         if (body.jobPostings.length < 20 || offset + 20 >= body.total) break
-        await new Promise(resolve => setTimeout(resolve, 250))
       }
     }
     const verified = []
@@ -193,7 +209,7 @@ async function collect(source, old, today) {
       const path = job.id.slice(source.key.length + 1)
       if (!path.startsWith('/job/')) continue
       try {
-        const response = await json(source.url + path)
+        const response = await workday(source.url + path)
         detailReads++
         const record = response.jobPostingInfo
         if (record?.canApply === false || record?.posted === false) {
@@ -221,7 +237,6 @@ async function collect(source, old, today) {
           items.delete(job.id)
         }
       }
-      await new Promise(resolve => setTimeout(resolve, 150))
     }
     return { source, items: queriesRead || detailReads || verified.length ? [...items.values()] : null,
       complete: false, count: items.size, verified, partial: queriesRead < source.queries.length }
@@ -237,7 +252,7 @@ async function main() {
   const jobs = []
   const today = localDate()
   // Separate platforms so an ATS receives at most one concurrent board request.
-  const groups = Map.groupBy(sources, source => new URL(source.url).hostname)
+  const groups = Map.groupBy(sources, source => source.format === 'workday' ? 'workday' : new URL(source.url).hostname)
   await Promise.all([...groups.values()].map(async group => {
     for (const source of group) {
       jobs.push(await collect(source, previous.jobs, today))
