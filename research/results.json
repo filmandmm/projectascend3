@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T13:16:14.890Z",
+  "checkedAt": "2026-12-10T13:18:40.329Z",
   "jobs": [
     {
       "id": "ashby:handshake:3a07888c-b383-4153-b2b2-9db418c5b20f",
@@ -812,11 +812,12 @@
       ],
       "checked": "2026-12-10",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Learning & curriculum",
       "fit": 12,
-      "gap": "",
-      "source": "greenhouse:codepath"
+      "gap": "The role requires 2–5 years of professional work in a technically adjacent role. Portfolio work alone does not establish that tenure.",
+      "source": "greenhouse:codepath",
+      "rationale": "Mentoring educators and building AI prototypes are relevant to coaching early-career fellows."
     },
     {
       "id": "greenhouse:codepath:5303795007",
@@ -853,7 +854,7 @@
         "5+ years of experience in data engineering or similar roles"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
@@ -1894,7 +1895,7 @@
         "A Juris Doctor (JD) degree and active admission to a US state bar."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 8,
@@ -3029,7 +3030,7 @@
         "Experience in regulated environments with knowledge of compliance frameworks (FedRAMP, SOC2, SOX), including change management, evidence collection, and audit support"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 9,
@@ -3450,7 +3451,7 @@
         "Experience using AI-enabled tooling in this area is beneficial but not required."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
@@ -3469,7 +3470,7 @@
         "Four years minimum relevant experience with Ironclad, as well as the following skills or abilities:"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -3965,7 +3966,7 @@
         "Experience with Terraform, Kubernetes, Amazon ECS, GitHub Actions, and Datadog."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
@@ -4553,7 +4554,7 @@
         "8+ years of professional experience as a corporate attorney, preferably in a similar internal role or with a reputable law firm with a Juris Doctor (J.D.) degree from an accredited law school and active membership in the bar association."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
@@ -6421,7 +6422,7 @@
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
       "posted": "2026-11-30",
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
@@ -6776,8 +6777,8 @@
       "pay": "$80,000–$130,000",
       "requirement": "5+ years of relevant product and/or project management experience is required",
       "rationale": "Lead with creating and scaling standards-aligned curriculum and assessments. Use regulated event delivery to show accountable scheduling, quality checks, and coordination across several participants.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "rank": 1,
+      "gap": "The posting lists 1–2 domestic trips per quarter. The published hiring range is $80,000–$130,000.",
+      "rank": 6,
       "fingerprint": "4a2d317d03fb1931751f8ed61567bd72517948c66d61c3b26892b921378ccc25",
       "fit": 5,
       "salaryQuote": "The hiring range for this role is $80,000–$130,000.",
@@ -6821,12 +6822,12 @@
       "posted": "2026-12-07",
       "checked": "2026-12-10",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "b11935fb4a19974f42dc1b9b861940176d65b29be318fd5ec0b9260943fddc3d",
       "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer asks for 8+ years leading complex, multi-workstream initiatives and at least 3 years setting direction for senior leaders.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000–$135,000.",
       "requirements": [
@@ -6834,7 +6835,8 @@
         "Preferred: classroom teaching experience, or experience with AP or Pre-AP professional learning.",
         "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
-      ]
+      ],
+      "rationale": "District adoption and coaching educators are relevant to the teacher community."
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--Higher-Education-Data-Strategy---Analytics_REQ003015",
@@ -6895,12 +6897,12 @@
       "posted": "2026-12-07",
       "checked": "2026-12-10",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "383ca670747ffdc6c04bcf339ce2087bae3fba5773874b838b195d6a39fe31e9",
       "fit": 2,
-      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
+      "gap": "The employer requires 8–10 years designing, producing and improving learning for educators or adult professionals. Existing experience does not establish that duration.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000–$135,000.",
       "requirements": [
@@ -6909,7 +6911,8 @@
         "Experience with accreditation or quality standards for continuing education and professional learning, such as IACET",
         "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
-      ]
+      ],
+      "rationale": "Curriculum development, adoption and standards-based evaluation align with the work."
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--Student-Activation-Partnerships_REQ003052",
@@ -6944,12 +6947,12 @@
       "posted": "2026-11-24",
       "checked": "2026-12-10",
       "status": "open",
-      "review": "unreviewed",
-      "track": "Other",
+      "review": "ready",
+      "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "cb6b75720fa672f754dd90b30ec45b999eaa4453783fcfa1357c971e013387b4",
       "fit": 0,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "College Board expects 5–10 trips a year. Show actual length and scope for each program and describe the commitments and outcomes you managed.",
       "pay": "$80,000–$130,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $130,000.",
       "requirements": [
@@ -6958,7 +6961,10 @@
         "Bachelor’s degree in education, public administration, business administration, social sciences, or a related field, or equivalent experience. Master’s degree in a related field preferred",
         "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
-      ]
+      ],
+      "rank": 5,
+      "requirement": "7+ years of experience delivering programs or operations, including delivering against contracts, deadlines, and commitments",
+      "rationale": "Use your distinct years in campus operations, K–12 program delivery and commission event operations. Give one example of aligning external partners on deadlines and another of using student participation or assessment data to improve programming."
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--Talent-Enablement-Program-Manager_REQ003036",
@@ -7262,7 +7268,7 @@
       "posted": "2026-12-03",
       "fingerprint": "912b9047fe6f387a5ff49932cd8556db00f142f0934d50b6fe60a1b851e869c2",
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
       "fit": 0,
@@ -7285,7 +7291,7 @@
       "posted": "2026-11-19",
       "fingerprint": "854b5913a0ecd3978e36cc07a0f48c306d199b14c570832f997713c2812172d2",
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
       "fit": 0,
@@ -7309,9 +7315,9 @@
       "checked": "2026-12-10",
       "requirement": "Two (2) to five (5) years of related experience in talent development, educational training, enablement or related position",
       "rationale": "Connect district curriculum adoption and educator mentoring to product rollout, readiness, and stakeholder feedback. Use interactive web prototypes to show how you turn a design into something people can use.",
-      "gap": "Confirm base pay.",
+      "gap": "Only the top of the posted range clears $72,000. Confirm a base of at least $72,000 early.",
       "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
-      "rank": 2,
+      "rank": 7,
       "fingerprint": "a2bc004b3650973bf1d138f786a71740c465fd9b381536af4366ef0e88a294c8",
       "fit": 12,
       "salaryQuote": "We anticipate the salary range to be $52,439.25 to $75,000. Eligible employees may receive a bonus. This salary is not guaranteed, as an individual’s compensation can vary based on several factors. These factors include, but are not limited to, geographic location, experience, training, education, and local market cond",
