@@ -1,0 +1,263 @@
+[
+  {
+    "key": "greenhouse:coursera",
+    "company": "Coursera",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:newsela",
+    "company": "Newsela",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/newsela/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:springboard",
+    "company": "Springboard",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/springboard/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:generalassembly",
+    "company": "General Assembly",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/generalassembly/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:ixllearning",
+    "company": "IXL Learning",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/ixllearning/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:goguardian",
+    "company": "GoGuardian",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/goguardian/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:edmentum",
+    "company": "Edmentum",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/edmentum/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:d2l",
+    "company": "D2L",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/d2l/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:amiralearning",
+    "company": "Amira Learning",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/amiralearning/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:navapbc",
+    "company": "Nava PBC",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/navapbc/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:codeforamerica",
+    "company": "Code for America",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/codeforamerica/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:gitlab",
+    "company": "GitLab",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:wikimedia",
+    "company": "Wikimedia Foundation",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/wikimedia/jobs?content=true"
+  },
+  {
+    "key": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
+    "company": "College Board",
+    "format": "workday",
+    "url": "https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
+    "publicRoot": "https://collegeboard.wd1.myworkdayjobs.com/Careers",
+    "queries": [
+      "program",
+      "learning",
+      "project",
+      "operations",
+      "implementation"
+    ]
+  },
+  {
+    "key": "greenhouse:renaissancelearning-nam",
+    "company": "Renaissance Learning North America",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/renaissancelearning-nam/jobs?content=true"
+  },
+  {
+    "key": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
+    "company": "Lexia Learning",
+    "format": "workday",
+    "url": "https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
+    "publicRoot": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities",
+    "queries": [
+      "program",
+      "learning",
+      "project",
+      "operations",
+      "implementation"
+    ]
+  },
+  {
+    "key": "greenhouse:codeorg",
+    "company": "Code.org",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/codeorg/jobs?content=true"
+  },
+  {
+    "key": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
+    "company": "Time4Learning",
+    "format": "workday",
+    "url": "https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
+    "publicRoot": "https://cambiumlearning.wd1.myworkdayjobs.com/camb",
+    "queries": [
+      "program",
+      "learning",
+      "project",
+      "operations",
+      "implementation"
+    ]
+  },
+  {
+    "key": "workday:https://umgc.wd1.myworkdayjobs.com/wday/cxs/umgc/UMGC_Careers",
+    "company": "University of Maryland Global Campus",
+    "format": "workday",
+    "url": "https://umgc.wd1.myworkdayjobs.com/wday/cxs/umgc/UMGC_Careers",
+    "publicRoot": "https://umgc.wd1.myworkdayjobs.com/UMGC_Careers",
+    "queries": [
+      "program",
+      "learning",
+      "project",
+      "operations",
+      "implementation"
+    ]
+  },
+  {
+    "key": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External",
+    "company": "Western Governors University",
+    "format": "workday",
+    "url": "https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External",
+    "publicRoot": "https://wgu.wd5.myworkdayjobs.com/External",
+    "queries": [
+      "program",
+      "learning",
+      "project",
+      "operations",
+      "implementation"
+    ]
+  },
+  {
+    "key": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
+    "company": "Strategic Education",
+    "format": "workday",
+    "url": "https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
+    "publicRoot": "https://strayer.wd1.myworkdayjobs.com/SEI",
+    "queries": [
+      "program",
+      "learning",
+      "project",
+      "operations",
+      "implementation"
+    ]
+  },
+  {
+    "key": "workday:https://cengage.wd5.myworkdayjobs.com/wday/cxs/cengage/CengageNorthAmericaCareers",
+    "company": "Cengage Group",
+    "format": "workday",
+    "url": "https://cengage.wd5.myworkdayjobs.com/wday/cxs/cengage/CengageNorthAmericaCareers",
+    "publicRoot": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers",
+    "queries": [
+      "program",
+      "learning",
+      "project",
+      "operations",
+      "implementation"
+    ]
+  },
+  {
+    "key": "greenhouse:kotterinternational",
+    "company": "Kotter",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/kotterinternational/jobs?content=true"
+  },
+  {
+    "key": "lever:d2l",
+    "company": "D2L",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/d2l?mode=json"
+  },
+  {
+    "key": "greenhouse:codepath",
+    "company": "CodePath",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/codepath/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:donorschoose",
+    "company": "DonorsChoose",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/donorschoose/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:figma",
+    "company": "Figma",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true"
+  },
+  {
+    "key": "lever:wpromote",
+    "company": "Wpromote",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/wpromote?mode=json"
+  },
+  {
+    "key": "greenhouse:leadingeducators",
+    "company": "Leading Educators",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/leadingeducators/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:edreports",
+    "company": "EdReports",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/edreports/jobs?content=true"
+  },
+  {
+    "key": "ashby:handshake",
+    "company": "Handshake",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/handshake?includeCompensation=true"
+  },
+  {
+    "key": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
+    "format": "workday",
+    "company": "Stride",
+    "url": "https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
+    "publicRoot": "https://strideinc.wd1.myworkdayjobs.com/SK",
+    "queries": [
+      "learning development",
+      "program operations",
+      "implementation",
+      "training"
+    ]
+  },
+  {
+    "key": "manual:uky",
+    "format": "direct",
+    "company": "University of Kentucky",
+    "url": "https://ukjobs.uky.edu/postings/659227"
+  }
+]

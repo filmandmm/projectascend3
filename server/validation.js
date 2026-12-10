@@ -1,5 +1,6 @@
 import { blankWorkspace, stages, workModes, employmentTypes } from '../src/model.js'
 import { factFields } from '../src/policy.js'
+import { safeLink, validDate, stages as deskStages } from '../src/fieldwork/model.js'
 
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value)
 const text = (value, limit = 500) => typeof value === 'string' && value.length <= limit
@@ -26,10 +27,19 @@ const validJob = item => object(item) && fields(item, ['id', 'title', 'company',
   maybe(item.postedOn, value => value === '' || when(value)) &&
   ['primary', 'sample', 'exhaustiveRegions'].every(key => maybe(item[key], value => typeof value === 'boolean'))
 
+const validDeskApplication = row => object(row) && fields(row, ['id', 'jobId', 'title', 'company'], 200) &&
+  row.id.length > 0 && row.title.length > 0 && row.company.length > 0 && deskStages.includes(row.stage) &&
+  validDate(row.appliedAt) && (row.responseAt === '' || (validDate(row.responseAt) && row.responseAt >= row.appliedAt)) &&
+  text(row.url, 1500) && (!row.url || safeLink(row.url)) && text(row.rationale, 2000) && row.rationale.length > 0 && text(row.notes, 3000)
+
+const validDesk = value => object(value) && items(value.applications, 5000, validDeskApplication) && unique(value.applications) &&
+  items(value.saved, 10000, item => text(item, 200)) && items(value.dismissed, 10000, item => text(item, 200)) &&
+  Number.isSafeInteger(value.dailyTarget) && value.dailyTarget >= 1 && value.dailyTarget <= 100 && text(value.privateGuidance, 5000)
+
 export function validWorkspace(state) {
   if (!object(state) || !object(state.preferences)) return false
   const prefs = state.preferences
-  return money(prefs.floor) && maybe(prefs.publicFloor, money) && text(prefs.region, 100) &&
+  return maybe(state.fieldwork, validDesk) && money(prefs.floor) && maybe(prefs.publicFloor, money) && text(prefs.region, 100) &&
     ['remoteOnly', 'permanentOnly'].every(key => typeof prefs[key] === 'boolean') &&
     items(state.jobs, 10000, validJob) && unique(state.jobs) &&
     items(state.sources, 500, item => object(item) && fields(item, ['id', 'type', 'title']) && text(item.text, 100000)) && unique(state.sources) &&
