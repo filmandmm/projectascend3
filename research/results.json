@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T13:39:21.424Z",
+  "checkedAt": "2026-12-10T13:40:15.266Z",
   "jobs": [
     {
       "id": "ashby:handshake:3a07888c-b383-4153-b2b2-9db418c5b20f",
@@ -5629,7 +5629,7 @@
         "4+ years direct experience selling AI-based commercial models with a deep understanding of forecasting and expansion mechanics."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -5649,7 +5649,7 @@
         "Experience tinkering with hardware gadgets, sensors, or vehicles is a plus"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5669,7 +5669,7 @@
         "Experience tinkering with hardware gadgets, sensors, or vehicles is a plus"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5717,7 +5717,7 @@
         "Bachelor's degree or higher from a top university; business, finance, economics, business, or engineering focus is a plus; MBA is optional"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -5737,7 +5737,7 @@
         "Experience tinkering with hardware gadgets, sensors, or vehicles is a plus"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -5780,7 +5780,7 @@
         "Bachelor's degree from a 4-year institution."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -5800,7 +5800,7 @@
         "Experience tinkering with hardware gadgets, sensors, or vehicles is a plus"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5823,7 +5823,7 @@
         "Work experience in task automation scripting and transferring data between systems using Bash, Python, JavaScript, or equivalent language"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -5846,7 +5846,7 @@
         "Work experience in task automation scripting and transferring data between systems using Bash, Python, JavaScript, or equivalent language"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -5869,7 +5869,7 @@
         "Bachelor’s of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5892,7 +5892,7 @@
         "Bachelor’s of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5915,7 +5915,7 @@
         "Bachelor’s of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5938,7 +5938,7 @@
         "Bachelor’s of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5961,7 +5961,7 @@
         "Bachelor’s of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5986,7 +5986,7 @@
         "Experience working with HR technology or adjacent platforms such as HRIS, talent management, workforce planning, recruiting, and compensation tools (e.g., Workday, Greenhouse, Pave, Lattice, BritghtHire, GitHub, Cursor)."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6007,7 +6007,7 @@
         "4+ years direct experience selling AI-based commercial models with a deep understanding of forecasting and expansion mechanics."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -6028,7 +6028,7 @@
         "4+ years direct experience selling AI-based commercial models with a deep understanding of forecasting and expansion mechanics."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -6049,7 +6049,7 @@
         "4+ years direct experience selling AI-based commercial models with a deep understanding of forecasting and expansion mechanics."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -6072,7 +6072,7 @@
         "8+ years of enterprise experience working with customers in a pre-sales environment."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
@@ -6115,7 +6115,7 @@
         "Direct experience with Anthropic Claude or similar LLM APIs"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6136,7 +6136,7 @@
         "Bachelor’s degree from a 4-year institution"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6157,7 +6157,7 @@
         "Experience: 8+ years of experience in data disclosure management and litigation project management within a corporate legal department, law firm, or government agency."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 9,
@@ -6181,7 +6181,7 @@
         "Experience in a Sales Operations or other support function supporting a public sector sales team (e.g., state/local government, K–12, higher education, or federal) is a plus."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -6204,7 +6204,7 @@
         "Experience working in a high growth startup where you wore multiple hats and owned outcomes end-to-end."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
@@ -6223,7 +6223,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -6281,7 +6281,7 @@
         "Bachelor’s degree from a 4-year institution."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6302,7 +6302,7 @@
         "Bachelor’s degree from a 4-year institution"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6326,7 +6326,7 @@
         "Experience with Enterprise SaaS (preferred)."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6349,7 +6349,7 @@
         "Work experience in task automation scripting and transferring data between systems using Bash, Python, JavaScript, or equivalent language"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -6372,7 +6372,7 @@
         "Work experience in task automation scripting and transferring data between systems using Bash, Python, JavaScript, or equivalent language"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -6397,7 +6397,7 @@
         "Hands-on experience in building or working with RESTful APIs/Webhooks and modern databases"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6440,7 +6440,7 @@
         "Experience operating in a specialist/overlay model, co-selling alongside Enterprise AEs"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -6461,7 +6461,7 @@
         "Bachelor’s degree from a 4-year institution"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6484,7 +6484,7 @@
         "Experience working in a SaaS, technology, or other complex customer-operations environment."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6506,7 +6506,7 @@
         "3–5+ years of supervisory/people management experience."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
@@ -6527,7 +6527,7 @@
         "Bachelor’s degree from a 4-year institution"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6549,7 +6549,7 @@
         "Experience partnering closely with Sales on expansion and account strategy"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6571,7 +6571,7 @@
         "Experience in a business with some physical-world tangibility, similar to Samsara's own focus on physical operations."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -6594,7 +6594,7 @@
         "8+ years of enterprise experience working with customers in a pre-sales environment."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
@@ -6617,7 +6617,7 @@
         "Experience working in a SaaS, technology, or other complex customer-operations environment."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6640,7 +6640,7 @@
         "Experience working in a SaaS, technology, or other complex customer-operations environment."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6756,7 +6756,7 @@
         "Experience at Samsara, or in a similarly matrixed, fast-moving organization, is a plus."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6846,7 +6846,7 @@
         "Experience in a product-led or high-velocity customer environment"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -6901,7 +6901,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -6920,7 +6920,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -6939,7 +6939,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -6980,7 +6980,7 @@
         "Experience operating in a specialist/overlay model, co-selling alongside Enterprise AEs"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -6999,7 +6999,7 @@
         "Experience operating in a specialist/overlay model, co-selling alongside Enterprise AEs"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -7020,7 +7020,7 @@
         "4+ years direct experience selling AI-based commercial models with a deep understanding of forecasting and expansion mechanics."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -7041,7 +7041,7 @@
         "4+ years direct experience selling AI-based commercial models with a deep understanding of forecasting and expansion mechanics."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -7060,7 +7060,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -7079,7 +7079,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -7098,7 +7098,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -7117,7 +7117,7 @@
         "Strong track record of overachievement with experience in coaching a team on outbounding"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -7165,7 +7165,7 @@
         "Experience running large-scale data or ML platforms with demanding reliability, cost, and governance requirements"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -7186,7 +7186,7 @@
         "5+ years of internal communications experience – building and executing strategic internal communications programs. Start-up experience preferred."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -7210,7 +7210,7 @@
         "Experience with hardware, IoT, AI or industrial technology"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 4,
@@ -7231,7 +7231,7 @@
         "Experience scaling P2P operations in a high-growth, multi-entity, and multi-currency environment"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 11,
@@ -7649,7 +7649,7 @@
         "Experience in Sales Ops, RevOps, Sales Enablement, or a GTM Chief of Staff / strategy and operations role"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -7765,7 +7765,7 @@
         "Experience in revenue accounting, order-to-cash, accounting for tax (such as sales and use tax and how it differs by country), or international accounting"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -7789,7 +7789,7 @@
         "Experience working closely with deal desk, finance, or partner programs teams on cross-functional process design"
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -7836,7 +7836,7 @@
         "Industry Knowledge : Experience with routing, navigation, commercial trucking fleets, and logistics."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
@@ -7932,7 +7932,7 @@
         "Experience with SQL, Salesforce, Hightouch, Databricks, Airtable, Zapier, Workato, or Splash."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 10,
@@ -7957,7 +7957,7 @@
         "Experience working with PRM platforms (for example, Salesforce Experience Cloud)."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -7978,7 +7978,7 @@
         "Technical Proficiency: Experience supporting or working with technical products and comfort with APIs and integrations."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -8027,7 +8027,7 @@
         "Experience in a Sales Operations or other support function supporting a public sector sales team (e.g., state/local government, K–12, higher education, or federal) is a plus."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -8051,7 +8051,7 @@
         "Technical Proficiency: Experience supporting or working with technical products, with comfort with APIs and integrations."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -8098,7 +8098,7 @@
         "Experience working with PRM platforms (for example, Salesforce Experience Cloud)."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -8120,7 +8120,7 @@
         "BA/BS degree or equivalent work experience."
       ],
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
