@@ -635,5 +635,46 @@
     "company": "Riot Games",
     "format": "greenhouse",
     "url": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:eab",
+    "company": "EAB",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/eab/jobs?content=true"
+  },
+  {
+    "key": "ashby:instructure",
+    "company": "Instructure",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/instructure?includeCompensation=true"
+  },
+  {
+    "key": "workday:https://scholastic.wd5.myworkdayjobs.com/wday/cxs/scholastic/External",
+    "company": "Scholastic",
+    "format": "workday",
+    "url": "https://scholastic.wd5.myworkdayjobs.com/wday/cxs/scholastic/External",
+    "publicRoot": "https://scholastic.wd5.myworkdayjobs.com/External",
+    "queries": [
+      "learning",
+      "curriculum",
+      "project",
+      "education"
+    ]
+  },
+  {
+    "key": "oracle:pearson",
+    "company": "Pearson",
+    "format": "oracle",
+    "url": "https://hccz.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/",
+    "publicRoot": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/",
+    "site": "CX_2",
+    "queries": [
+      "curriculum",
+      "assessment",
+      "portfolio management",
+      "product management",
+      "implementation",
+      "learning design"
+    ]
   }
 ]

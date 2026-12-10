@@ -27,6 +27,7 @@ export function normalizeBoard(source, payload, today = localDate()) {
   const records = source.format === 'lever' ? payload : source.format === 'workday' ? payload.jobPostings : payload.jobs
   if (!Array.isArray(records)) throw new Error('Expected an employer job list.')
   return records.map(row => {
+    if (row.isListed === false) return null
     const rawId = row.shortcode || row.id || row.externalPath || row.jobUrl
     const title = String(row.title || row.text || '').trim()
     const location = String(row.location?.name || row.location || row.categories?.location || row.locationsText || [row.city, row.region, row.country].filter(Boolean).join(', ') || '').trim()
@@ -51,6 +52,7 @@ export function normalizeBoard(source, payload, today = localDate()) {
     return {
       id: source.key + ':' + String(rawId), company: source.company, title, location, url,
       posted: cleanDate(row.publishedAt || row.first_published || row.jobPostDate || leverDate),
+      ...(cleanDate(row.closingAt) ? { closing: cleanDate(row.closingAt) } : {}),
       fingerprint: fingerprint(rawDescription),
       ...(salary ? { pay: [salary.min, salary.max].map(value => '$' + value.toLocaleString('en-US')).join('–'), salaryQuote: salary.quote } : {}),
       ...(requirements.length ? { requirements } : {}),
@@ -121,8 +123,48 @@ async function workday(url, init) {
   }
 }
 
+async function oracle(source, old, today) {
+  const records = new Map()
+  const verified = []
+  const init = { headers: { 'REST-Framework-Version': '4' } }
+  const request = (endpoint, finder, extra = {}) => json(source.url + endpoint + '?' + new URLSearchParams({ finder, onlyData: 'true', ...extra }), init)
+  for (const query of source.queries) {
+    const payload = await request('recruitingCEJobRequisitions', `findReqs;siteNumber=${source.site},keyword=${query},limit=25,offset=0`, { expand: 'requisitionList' })
+    const list = payload.items?.[0]?.requisitionList?.items ?? []
+    for (const row of list) {
+      if (/^\d+$/.test(row.Id) && row.PrimaryLocationCountry === 'US' &&
+          (row.WorkplaceType === 'Remote' || localMarket.test(row.PrimaryLocation)) && !excludedType.test(row.JobSchedule || '')) records.set(row.Id, row)
+    }
+  }
+  for (const job of old.filter(job => job.source === source.key && job.status === 'open')) {
+    const id = job.id.slice(source.key.length + 1)
+    if (/^\d+$/.test(id) && !records.has(id)) records.set(id, {})
+  }
+  const rows = []
+  for (const [id, fallback] of records) {
+    const response = await request('recruitingCEJobRequisitionDetails', `ById;Id=${id},siteNumber=${source.site}`)
+    const details = response.items?.find(row => row.Id === id)
+    const previous = old.find(job => job.id === `${source.key}:${id}`)
+    const closing = cleanDate(details?.ExternalPostedEndDate || fallback.PostingEndDate)
+    if (!details || (closing && closing < today)) {
+      if (previous) verified.push({ ...previous, status: 'closed', checked: today })
+      continue
+    }
+    rows.push({
+      id, title: details.Title, jobUrl: source.publicRoot + id,
+      location: [details.WorkplaceType, details.PrimaryLocation].filter(Boolean).join(' · '),
+      isRemote: details.WorkplaceType === 'Remote', employmentType: details.JobSchedule,
+      jobPostDate: details.ExternalPostedStartDate || fallback.PostedDate, closingAt: closing,
+      content: [details.ExternalDescriptionStr, details.ExternalResponsibilitiesStr, details.ExternalQualificationsStr].filter(Boolean).join('\n'),
+    })
+    await new Promise(resolve => setTimeout(resolve, 250))
+  }
+  return { source, items: normalizeBoard(source, { jobs: rows }, today), complete: false, count: rows.length, verified }
+}
+
 async function collect(source, old, today) {
   try {
+    if (source.format === 'oracle') return await oracle(source, old, today)
     if (source.format === 'direct') {
       const verified = []
       for (const job of old.filter(job => job.source === source.key && job.status === 'open')) {

@@ -2,7 +2,7 @@ import { createCatalog, loadCatalog } from './catalog.js'
 
 const branchUrl = 'https://raw.githubusercontent.com/filmandmm/projectascend3/fieldwork-data/research/results.json'
 const maxBytes = 4 * 1024 * 1024
-const refreshInterval = 10 * 60 * 1000
+const refreshInterval = 3 * 60 * 1000
 
 export function catalogFeed({ initial = loadCatalog(), url = branchUrl, fetcher = fetch, now = Date.now } = {}) {
   let current = initial
