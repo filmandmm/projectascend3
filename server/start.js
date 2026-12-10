@@ -1,0 +1,19 @@
+import { fileURLToPath } from 'node:url'
+import { resolve } from 'node:path'
+import { createWorkprintServer } from './http.js'
+
+const port = Number(process.env.PORT || 3000)
+const origin = process.env.WORKPRINT_ORIGIN || process.env.RENDER_EXTERNAL_URL || `http://localhost:${port}`
+const publicHost = new URL(origin).protocol === 'https:'
+const directory = process.env.WORKPRINT_DATA_DIR
+if (publicHost && !directory) throw new Error('Set WORKPRINT_DATA_DIR to the mounted persistent disk.')
+const server = await createWorkprintServer({
+  origin,
+  directory: resolve(directory || '.workprint'),
+  password: process.env.WORKPRINT_PASSWORD,
+  webRoot: fileURLToPath(new URL('../dist/', import.meta.url)),
+})
+server.listen(port, publicHost ? '0.0.0.0' : (new URL(origin).hostname === '[::1]' ? '::1' : '127.0.0.1'), () => {
+  console.log(`Workprint is listening on port ${port}.`)
+})
+for (const signal of ['SIGTERM', 'SIGINT']) process.once(signal, () => server.close())
