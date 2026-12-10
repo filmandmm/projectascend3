@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T12:59:15.222Z",
+  "checkedAt": "2026-12-10T13:01:56.772Z",
   "jobs": [
     {
       "id": "ashby:handshake:3a07888c-b383-4153-b2b2-9db418c5b20f",
@@ -2883,13 +2883,13 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8949468002",
       "posted": "2026-11-23",
       "checked": "2026-12-10",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "greenhouse:gitlab",
       "fingerprint": "58c1eb4f9ff4978a373803aa10a79873c0e29bb02b028298da110acc060547a4",
       "fit": 11,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "requirements": [
         "Experience in recruiting operations, human resources technology, or a related field."
       ]
@@ -2898,18 +2898,18 @@
       "id": "greenhouse:gitlab:8950794002",
       "company": "GitLab",
       "title": "Junior Talent Operations Specialist",
-      "location": "Remote · U.S.",
+      "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
       "posted": "2026-11-23",
       "checked": "2026-12-10",
-      "status": "open",
-      "review": "stretch",
+      "status": "excluded",
+      "review": "unreviewed",
       "track": "Program operations",
       "source": "greenhouse:gitlab",
       "pay": "$71,200–$121,200",
       "requirement": "Hands-on experience with an applicant tracking system. Greenhouse experience is strongly preferred, not required.",
       "rationale": "Public-sector licensing operations give you an example of controlled records, workflow accuracy, and escalations. Recruiter operations is the new domain.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "rank": 13,
       "fingerprint": "58a062d4006771f44b82d11a34e4a164df2bbec3f893ebae24d6e4cf9f0b267b",
       "fit": 7,
@@ -4577,18 +4577,18 @@
       "id": "greenhouse:springboard:6102289004",
       "company": "Springboard",
       "title": "Talent Operations Manager",
-      "location": "Remote · U.S.",
+      "location": "United States (Remote)",
       "url": "https://job-boards.greenhouse.io/springboard/jobs/6102289004",
       "posted": "2026-06-25",
       "checked": "2026-12-10",
-      "status": "open",
-      "review": "stretch",
-      "track": "Program operations",
+      "status": "excluded",
+      "review": "unreviewed",
+      "track": "Partner enablement",
       "source": "greenhouse:springboard",
       "pay": "$80,000–$110,000",
       "requirement": "Experience sourcing and hiring talent (contracted or full-time)",
       "rationale": "Educator mentoring and coordinating officials are relevant to onboarding and maintaining readiness for a pool of instructors.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "rank": 14,
       "fingerprint": "847a324dd5fff1f56cc36a692a44b89b1569e08ca5696d30563ef9265a4f79f9",
       "fit": 9,
@@ -6410,8 +6410,7 @@
     },
     {
       "company": "Cengage Group",
-      "status": "ok",
-      "count": 43
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -6445,8 +6444,7 @@
     },
     {
       "company": "College Board",
-      "status": "ok",
-      "count": 34
+      "status": "unavailable"
     },
     {
       "company": "Correlation One",
@@ -6560,8 +6558,7 @@
     },
     {
       "company": "Lexia Learning",
-      "status": "ok",
-      "count": 13
+      "status": "unavailable"
     },
     {
       "company": "Litmos",
@@ -6655,13 +6652,11 @@
     },
     {
       "company": "Strategic Education",
-      "status": "ok",
-      "count": 30
+      "status": "unavailable"
     },
     {
       "company": "Stride",
-      "status": "ok",
-      "count": 45
+      "status": "unavailable"
     },
     {
       "company": "Submittable",
@@ -6675,8 +6670,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "ok",
-      "count": 41
+      "status": "unavailable"
     },
     {
       "company": "Udacity",
@@ -6695,8 +6689,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "ok",
-      "count": 70
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -6720,8 +6713,7 @@
     },
     {
       "company": "Western Governors University",
-      "status": "ok",
-      "count": 37
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
