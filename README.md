@@ -17,7 +17,7 @@ The [portfolio demo](https://workprint.onrender.com/?demo=1) uses fictional role
 
 `node research/collect.js` reads the employers in `research/sources.json`. It preserves data when a source is unavailable and closes postings only after a successful full-board read, a confirmed closure, or a known deadline. Changed postings return to review. New jobs are unreviewed until evaluated against the candidate record.
 
-The schedule uses the workflow on the default branch and checks the `workprint-free` deployment branch at 17 minutes past each hour. Only changed snapshots are committed back. GitHub may delay scheduled runs. The Jobs and Settings pages show the latest published snapshot. The configured source list is a bounded employer watchlist.
+The workflow on the default branch runs the `workprint-free` collector at 17 minutes past each hour and writes the result to `fieldwork-data`. The hosted app validates and loads the new snapshot from that branch independently of deployment. GitHub may delay scheduled runs. Jobs and Settings show the latest published snapshot and source coverage. The configured source list is a bounded employer watchlist.
 
 Private application histories and résumé material belong in the signed-in workspace, outside repository files. To import an application JSON export, use **Settings → Import application log**.
 

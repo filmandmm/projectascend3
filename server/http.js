@@ -1,4 +1,4 @@
-import { loadCatalog } from './catalog.js'
+import { catalogFeed } from './catalog-feed.js'
 import { createHash, randomBytes, scrypt as scryptCallback, timingSafeEqual } from 'node:crypto'
 import { existsSync, readFileSync, createReadStream, statSync } from 'node:fs'
 import { createServer } from 'node:http'
@@ -45,7 +45,7 @@ async function body(req, limit) {
   }
 }
 
-export async function createWorkprintServer({ origin, password, directory, databaseUrl, connection, webRoot, catalog = loadCatalog() }) {
+export async function createWorkprintServer({ origin, password, directory, databaseUrl, connection, webRoot, catalog = catalogFeed({ url: new URL(origin).protocol === 'https:' && Boolean(databaseUrl) ? undefined : '' }) }) {
   if (!password || password.length < 16 || password.length > 256) throw new Error('Set WORKPRINT_PASSWORD to a private passphrase of 16–256 characters.')
   const publicUrl = new URL(origin)
   const loopback = ['localhost', '127.0.0.1', '[::1]'].includes(publicUrl.hostname)
@@ -101,7 +101,7 @@ export async function createWorkprintServer({ origin, password, directory, datab
         return json(res, 200, { status: 'ok' })
       }
       if (path === '/status' && method === 'GET') {
-        const { checkedAt, coverage, counts } = catalog.snapshot()
+        const { checkedAt, coverage, counts } = await catalog.snapshot()
         return json(res, 200, { service: 'Fieldwork', checkedAt, sourcesRead: coverage.filter(row => row.status === 'ok').length,
           sources: coverage.length, counts })
       }
@@ -142,9 +142,9 @@ export async function createWorkprintServer({ origin, password, directory, datab
         }
         if (method === 'GET' && ['/api/catalog', '/api/catalog/search'].includes(path)) {
           if (!authenticated) throw new RequestError(401, 'Sign in to open your workspace.')
-          if (path === '/api/catalog') return json(res, 200, catalog.snapshot())
+          if (path === '/api/catalog') return json(res, 200, await catalog.snapshot())
           const params = url.searchParams
-          return json(res, 200, catalog.search({
+          return json(res, 200, await catalog.search({
             query: params.get('q') || '', track: params.get('track') || '', review: params.get('review') || '',
             page: Number(params.get('page') || '1'),
           }))

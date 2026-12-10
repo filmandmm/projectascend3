@@ -106,4 +106,33 @@ test('salary evidence ignores OTE and preserves an explicit base-pay quote', asy
   assert.equal(posting.salary.min, 75000)
   assert.equal(posting.salary.max, 112000)
   assert.match(posting.salary.quote, /Base salary/)
+  assert.equal(extractEvidence('<p>The typical annual base salary range, combined with variable pay, results in total targeted earnings of $90,000–$100,000.</p>').salary, null)
+})
+
+test('a newer validated remote snapshot refreshes the search without a redeploy', async () => {
+  const { createCatalog } = await import('../server/catalog.js')
+  const { catalogFeed } = await import('../server/catalog-feed.js')
+  const start = { checkedAt: '2026-12-09T17:00:00Z', coverage: [], jobs: [{ ...opening, checked: '2026-12-09' }] }
+  let replacement = { ...start, checkedAt: '2026-12-09T18:00:00Z', jobs: [{ ...opening, checked: '2026-12-09', title: 'Career Program Coordinator' }] }
+  let tick = 0
+  const feed = catalogFeed({
+    initial: createCatalog(start), url: 'https://fieldwork.example/results.json',
+    fetcher: async () => Response.json(replacement), now: () => tick,
+  })
+  try {
+    assert.equal((await feed.snapshot()).checkedAt, replacement.checkedAt)
+    replacement = { ...start, checkedAt: '2026-12-10T00:00:00Z', jobs: ['bad record'] }
+    tick += 11 * 60 * 1000
+    assert.equal((await feed.snapshot()).checkedAt, '2026-12-09T18:00:00Z')
+  } finally {
+    feed.close()
+  }
+})
+
+test('an explicit remote state list differs from a territory and from a US-open application form', async () => {
+  const { evaluateTaste } = await import('../src/fieldwork/taste.js')
+  const noKentucky = { title: 'Program Manager', body: 'We have fully remote options if you reside in one of the following states: California, Alabama, Georgia, Florida, Texas.' }
+  assert.match(evaluateTaste(noKentucky).reasons.join(' '), /required state list/)
+  assert.equal(evaluateTaste({ ...noKentucky, body: noKentucky.body.replace('Texas.', 'Texas, Kentucky.') }).reasons.length, 0)
+  assert.equal(evaluateTaste({ title: 'Regional Curriculum Lead', body: 'Territory is California, Alabama, Florida, and Texas.' }).reasons.length, 0)
 })

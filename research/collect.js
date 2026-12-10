@@ -34,7 +34,9 @@ export function normalizeBoard(source, payload, today = localDate()) {
       (source.format === 'workday' && row.externalPath ? source.publicRoot + row.externalPath : '')
     const url = safeLink(rawLink)
     if (!url || !rawId || !title) return null
-    const rawDescription = row.content || row.descriptionPlain || row.descriptionHtml || row.description || ''
+    const rawDescription = source.format === 'lever'
+      ? [row.description || row.descriptionPlain, ...(row.lists || []).map(list => list.content), row.additional || row.additionalPlain].filter(Boolean).join('\n')
+      : row.content || row.descriptionHtml || row.description || ''
     const { lines, salary, requirements } = extractEvidence(rawDescription)
     const geography = location || lines.find(line => /(?:united states|kentucky|remote)/i.test(line)) || ''
     const taste = evaluateTaste({ title, body: lines.join(' '), location: geography, domain: source.domain, sector: source.sector,
@@ -49,7 +51,7 @@ export function normalizeBoard(source, payload, today = localDate()) {
     return {
       id: source.key + ':' + String(rawId), company: source.company, title, location, url,
       posted: cleanDate(row.publishedAt || row.first_published || row.jobPostDate || leverDate),
-      fingerprint: fingerprint(row.content || row.descriptionHtml || row.description || row.descriptionPlain),
+      fingerprint: fingerprint(rawDescription),
       ...(salary ? { pay: [salary.min, salary.max].map(value => '$' + value.toLocaleString('en-US')).join('–'), salaryQuote: salary.quote } : {}),
       ...(requirements.length ? { requirements } : {}),
       checked: today, status: unsuitable ? 'excluded' : 'open', review: 'unreviewed',
@@ -85,6 +87,7 @@ export function reconcile(previous, results, today = localDate()) {
       indexed.set(item.id, {
         ...old, ...job, posted: old?.posted || job.posted,
         fingerprint: job.fingerprint || old?.fingerprint || '',
+        ...(job.fingerprint && old?.salaryQuote && !job.salaryQuote ? { pay: '', salaryQuote: '' } : {}),
         ...(preserve ? {
           review: old.review, track: old.track, company: old.company, location: old.location || job.location,
           title: old.title, url: old.url, gap: old.gap || job.gap,
@@ -122,6 +125,27 @@ async function collect(source, old, today) {
       const body = await json(source.url)
       const items = new Map(normalizeBoard(source, body, today).map(item => [item.id, item]))
       const verified = []
+      if (source.format === 'workable' && source.detailsUrl) {
+        for (const row of body.jobs) {
+          const job = items.get(`${source.key}:${row.shortcode}`)
+          if (!job?.relevant || !/^[A-Z\d]+$/.test(row.shortcode)) continue
+          try {
+            const details = await json(source.detailsUrl + row.shortcode)
+            if (details.state && details.state !== 'published') {
+              items.delete(job.id)
+              continue
+            }
+            const [enriched] = normalizeBoard(source, { jobs: [{
+              ...row, publishedAt: details.published, isRemote: details.remote || details.workplace === 'remote',
+              content: [details.description, details.requirements, details.benefits].filter(Boolean).join('\n'),
+              employmentType: { full: 'Full time', part: 'Part time', contract: 'Contract' }[details.type],
+            }] }, today)
+            if (enriched) items.set(job.id, enriched)
+          } catch (error) {
+            if ([404, 410].includes(error.status)) items.delete(job.id)
+          }
+        }
+      }
       // A role can be accepting applications through its own posting while absent on a board listing.
       if (source.format === 'greenhouse') {
         for (const job of old.filter(job => job.status === 'open' && job.review !== 'unreviewed' && job.source === source.key && !items.has(job.id))) {
@@ -142,12 +166,25 @@ async function collect(source, old, today) {
       return { source, items: [...items.values()], complete: true, count: items.size, verified }
     }
     const items = new Map()
+    let queriesRead = 0
+    let detailReads = 0
     for (const searchText of source.queries) {
-      const body = await json(source.url + '/jobs', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ limit: 20, offset: 0, searchText, appliedFacets: {} }),
-      })
-      for (const row of normalizeBoard(source, body, today)) items.set(row.id, row)
+      for (const offset of [0, 20]) {
+        let body
+        try {
+          body = await json(source.url + '/jobs', {
+            method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ limit: 20, offset, searchText, appliedFacets: {} }),
+          })
+        } catch (error) {
+          console.warn(`${source.company} discovery unavailable (${error.status || error.cause?.code || error.name}).`)
+          break
+        }
+        if (!offset) queriesRead++
+        for (const row of normalizeBoard(source, body, today)) items.set(row.id, row)
+        if (body.jobPostings.length < 20 || offset + 20 >= body.total) break
+        await new Promise(resolve => setTimeout(resolve, 250))
+      }
     }
     const verified = []
     for (const job of new Map([...items.values(), ...old.filter(job => job.source === source.key && job.status === 'open')].map(job => [job.id, job])).values()) {
@@ -157,6 +194,7 @@ async function collect(source, old, today) {
       if (!path.startsWith('/job/')) continue
       try {
         const response = await json(source.url + path)
+        detailReads++
         const record = response.jobPostingInfo
         if (record?.canApply === false || record?.posted === false) {
           items.delete(job.id)
@@ -185,8 +223,10 @@ async function collect(source, old, today) {
       }
       await new Promise(resolve => setTimeout(resolve, 150))
     }
-    return { source, items: [...items.values()], complete: false, count: items.size, verified }
-  } catch {
+    return { source, items: queriesRead || detailReads || verified.length ? [...items.values()] : null,
+      complete: false, count: items.size, verified, partial: queriesRead < source.queries.length }
+  } catch (error) {
+    console.warn(`${source.company} feed unavailable (${error.status || error.cause?.code || error.name}).`)
     return { source, items: null }
   }
 }
@@ -207,19 +247,16 @@ async function main() {
   const next = {
     checkedAt: new Date().toISOString(),
     jobs: reconcile(previous.jobs, jobs, today),
-    coverage: jobs.map(({ source, items, count }) => ({
-      company: source.company, status: items ? 'ok' : 'unavailable', ...(items ? { count } : {}),
+    coverage: jobs.map(({ source, items, count, partial }) => ({
+      company: source.company, status: items ? (partial ? 'partial' : 'ok') : 'unavailable', ...(items ? { count } : {}),
     })).sort((a, b) => a.company.localeCompare(b.company)),
   }
   if (!jobs.some(job => job.items)) throw new Error('No employer feeds could be read. Existing jobs were preserved.')
-  const changed = JSON.stringify(next.jobs) !== JSON.stringify(previous.jobs) || JSON.stringify(next.coverage) !== JSON.stringify(previous.coverage)
   console.log(`${jobs.filter(job => job.items).length}/${sources.length} employer boards read; ${next.jobs.filter(job => job.status === 'open').length} open relevant postings.`)
-  if (changed || !previous.checkedAt) {
-    const directory = resolve('research')
-    await mkdir(directory, { recursive: true })
-    await writeFile(resolve(directory, 'results.next.json'), JSON.stringify(next, null, 2) + '\n')
-    await rename(resolve(directory, 'results.next.json'), resolve(directory, 'results.json'))
-  }
+  const directory = resolve('research')
+  await mkdir(directory, { recursive: true })
+  await writeFile(resolve(directory, 'results.next.json'), JSON.stringify(next, null, 2) + '\n')
+  await rename(resolve(directory, 'results.next.json'), resolve(directory, 'results.json'))
 }
 
 if (process.argv[1] && import.meta.url === new URL('file:' + resolve(process.argv[1])).href) await main()

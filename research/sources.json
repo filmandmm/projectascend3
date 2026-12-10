@@ -12,6 +12,27 @@
     "url": "https://boards-api.greenhouse.io/v1/boards/newsela/jobs?content=true"
   },
   {
+    "key": "greenhouse:ithaka",
+    "company": "ITHAKA",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/ithaka/jobs?content=true"
+  },
+  {
+    "key": "workable:schoolinks",
+    "company": "SchooLinks",
+    "format": "workable",
+    "url": "https://apply.workable.com/api/v1/widget/accounts/schoolinks?details=true",
+    "detailsUrl": "https://apply.workable.com/api/v2/accounts/schoolinks/jobs/"
+  },
+  {
+    "key": "workday:https://americanredcross.wd1.myworkdayjobs.com/wday/cxs/americanredcross/American_Red_Cross_Careers",
+    "company": "American Red Cross",
+    "format": "workday",
+    "url": "https://americanredcross.wd1.myworkdayjobs.com/wday/cxs/americanredcross/American_Red_Cross_Careers",
+    "publicRoot": "https://americanredcross.wd1.myworkdayjobs.com/American_Red_Cross_Careers",
+    "queries": ["Community Disaster Program Manager", "Lexington"]
+  },
+  {
     "key": "greenhouse:springboard",
     "company": "Springboard",
     "format": "greenhouse",
@@ -96,6 +117,14 @@
     "company": "Renaissance Learning North America",
     "format": "greenhouse",
     "url": "https://boards-api.greenhouse.io/v1/boards/renaissancelearning-nam/jobs?content=true"
+  },
+  {
+    "key": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
+    "company": "Cambium Learning Group",
+    "format": "workday",
+    "url": "https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
+    "publicRoot": "https://cambiumlearning.wd1.myworkdayjobs.com/camb",
+    "queries": ["assessment", "project", "learning", "curriculum", "implementation", "operations"]
   },
   {
     "key": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
@@ -264,7 +293,8 @@
     "key": "workable:busright",
     "format": "workable",
     "company": "BusRight",
-    "url": "https://apply.workable.com/api/v1/widget/accounts/busright"
+    "url": "https://apply.workable.com/api/v1/widget/accounts/busright?details=true",
+    "detailsUrl": "https://apply.workable.com/api/v2/accounts/busright/jobs/"
   },
   {
     "key": "greenhouse:ageoflearninginc",
