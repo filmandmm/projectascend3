@@ -688,5 +688,29 @@
     "company": "Samsara",
     "format": "greenhouse",
     "url": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs?content=true"
+  },
+  {
+    "key": "lever:peoplegrove",
+    "company": "PeopleGrove",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/peoplegrove?mode=json"
+  },
+  {
+    "key": "ashby:elevenlabs",
+    "company": "ElevenLabs",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/ElevenLabs"
+  },
+  {
+    "key": "workable:m-files",
+    "company": "M-Files",
+    "format": "workable",
+    "url": "https://apply.workable.com/api/v1/widget/accounts/m-files?details=true"
+  },
+  {
+    "key": "smartrecruiters:turnitin-tech-support",
+    "company": "Turnitin",
+    "format": "smartrecruiters-detail",
+    "url": "https://api.smartrecruiters.com/v1/companies/TurnitinLLC/postings/744000164647909"
   }
 ]

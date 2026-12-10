@@ -1,3 +1,7 @@
+import { execFile } from 'node:child_process'
+import { promisify } from 'node:util'
+import { fileURLToPath } from 'node:url'
+import { reviewDiscovery } from './discovery.js'
 import { createHash } from 'node:crypto'
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
@@ -164,8 +168,21 @@ async function oracle(source, old, today) {
   return { source, items: normalizeBoard(source, { jobs: rows }, today), complete: false, count: rows.length, verified }
 }
 
+export function smartRecruitersRow(row) {
+  if (!row.active || !row.applyUrl) return []
+  return [{ id: row.id, title: row.name, jobUrl: row.postingUrl, location: row.location.fullLocation,
+    isRemote: row.location.remote, publishedAt: row.releasedDate, employmentType: row.typeOfEmployment?.label,
+    content: Object.values(row.jobAd.sections).map(section => section.text).join('\n') }]
+}
+
 async function collect(source, old, today) {
   try {
+    if (source.format === 'smartrecruiters-detail') {
+      let rows
+      try { rows = smartRecruitersRow(await json(source.url)) }
+      catch (error) { if (![404, 410].includes(error.status)) throw error; rows = [] }
+      return { source, items: normalizeBoard(source, { jobs: rows }, today), complete: true, count: rows.length }
+    }
     if (source.format === 'oracle') return await oracle(source, old, today)
     if (source.format === 'direct') {
       const verified = []
@@ -310,12 +327,16 @@ async function main() {
       await new Promise(resolve => setTimeout(resolve, 350))
     }
   }))
+  const reconciled = reconcile(previous.jobs, jobs, today)
+  const { stdout } = await promisify(execFile)('python3', [fileURLToPath(new URL('./discovery.py', import.meta.url))], { maxBuffer: 100 * 1024 * 1024 })
+  const discovery = reviewDiscovery(JSON.parse(stdout), reconciled, today)
   const next = {
     checkedAt: new Date().toISOString(),
-    jobs: reconcile(previous.jobs, jobs, today),
+    jobs: reconciled,
+    discoveryLeads: discovery.leads,
     coverage: jobs.map(({ source, items, count, partial }) => ({
       company: source.company, status: items ? (partial ? 'partial' : 'ok') : 'unavailable', ...(items ? { count } : {}),
-    })).sort((a, b) => a.company.localeCompare(b.company)),
+    })).concat(discovery.coverage).sort((a, b) => a.company.localeCompare(b.company)),
   }
   if (!jobs.some(job => job.items)) throw new Error('No employer feeds could be read. Existing jobs were preserved.')
   console.log(`${jobs.filter(job => job.items).length}/${sources.length} employer boards read; ${next.jobs.filter(job => job.status === 'open').length} open relevant postings.`)

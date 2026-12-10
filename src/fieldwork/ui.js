@@ -82,6 +82,7 @@ export function jobDetails(job, saved) {
   ${job.requirement || job.requirements?.length || job.salaryQuote ? `<section><h3>From the employer posting</h3>
     ${[job.requirement || '', ...(job.requirements || []), job.salaryQuote || ''].filter(Boolean).filter((item, i, list) => list.indexOf(item) === i).map(item => `<blockquote>${esc(item)}</blockquote>`).join('')}</section>` : ''}
   <p class="muted">Employer source checked ${day(job.checked)}.</p>
+  ${(job.discovery || []).filter(ref => safeLink(ref.url)).map(ref => `<p>Listed on <a href="${esc(safeLink(ref.url))}" target="_blank" rel="noopener noreferrer">${esc(ref.name)}</a></p>`).join('')}
   <div class="detail-actions">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer" class="control primary">Open employer posting ${icon('arrow-up-right')}</a>` : ''}
   ${action('save-job', saved ? 'Unsave' : 'Save', 'bookmark', job.id)}${action('log', 'Log application', 'clipboard-plus', job.id)}${action('dismiss', 'Pass', 'x', job.id, 'quiet')}</div></div>`
 }
