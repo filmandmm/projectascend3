@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T18:34:13.896Z",
+  "checkedAt": "2026-12-10T18:36:32.341Z",
   "jobs": [
     {
       "id": "ashby:elevenlabs:09936411-899b-466d-aae7-54f6873caea0",
@@ -11005,6 +11005,333 @@
       "source": "oracle:pearson"
     },
     {
+      "id": "pinpoint:intermedia:403711",
+      "company": "Intermedia",
+      "title": "Product Lead, Healthcare Software Solutions",
+      "location": "United States",
+      "url": "https://intermedia.pinpointhq.com/en/postings/3a7ab46a-6d34-42bc-84be-c8d885562d85",
+      "posted": "",
+      "fingerprint": "6d2e98f8732c51ff6a5ba7cb3ba7222b593217c82612dbac0ccc2dd5f09bfa3d",
+      "pay": "$155,000–$186,000",
+      "salaryQuote": "Annual salary: $155000–$186000",
+      "requirements": [
+        "Experience in Unified Communications (UCaaS) or Contact Center (CCaaS) is a strong plus.",
+        "10+ years of experience in healthcare technology product leadership, ideally spanning EHR, practice management, patient engagement, or healthcare communications workflows.",
+        "Experience integrating with leading SMB-focused EHR or practice management platforms."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia"
+    },
+    {
+      "id": "pinpoint:intermedia:523760",
+      "company": "Intermedia",
+      "title": "Sr. DevOps Engineer 2  - Unite Services",
+      "location": "Portugal",
+      "url": "https://intermedia.pinpointhq.com/en/postings/4d0e981d-7855-42c5-99a0-20031c1b394b",
+      "posted": "",
+      "fingerprint": "65186fa77ccd1dce6a9c601d0b068cc7a150402b87dac76ba2993fd87a3b30ce",
+      "requirements": [
+        "o Solid hands-on experience with Kubernetes (operations, upgrades, troubleshooting, security basics).",
+        "o Experience with Docker/containerization in production.",
+        "o Experience with at least one major cloud provider; AWS and Azure experience are particularly relevant.",
+        "o Hands-on experience with Terraform (designing modules, managing state, running across environments).",
+        "o Experience with other tools (Azure DevOps, GitLab CI, ArgoCD, Octopus) is a plus."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/intermedia-sr-devops-engineer-2-unite-services"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:523879",
+      "company": "Intermedia",
+      "title": "Team Lead, DevOps Engineer (Unite Services)",
+      "location": "Portugal",
+      "url": "https://intermedia.pinpointhq.com/en/postings/ba2771be-2502-4df6-8e54-485b084a2786",
+      "posted": "",
+      "fingerprint": "a70dd7103b9079ab229b594075581417ff39294ad6cbdf812a5e0e349c77d592",
+      "requirements": [
+        "Experience with Docker/containerization in production.",
+        "Solid experience with at least one major cloud provider (Azure preferred; AWS or GCP a plus).",
+        "Experience with other CI/CD tools (Azure DevOps, GitLab, ArgoCD) is a plus.",
+        "Experience with tools like Ansible, Chef, or similar for configuration management and automation.",
+        "Experience with Prometheus, Grafana and centralized logging stacks (e.g., ELK, Splunk or similar)."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:529256",
+      "company": "Intermedia",
+      "title": "Forward Deployed Engineer",
+      "location": "United States",
+      "url": "https://intermedia.pinpointhq.com/en/postings/98da5d9b-c648-48d0-89b7-d9494caf79c4",
+      "posted": "",
+      "fingerprint": "8230648b7c259f5339173d1a44c064275ae152cdef9084b5dc294412bd50c716",
+      "pay": "$95,000–$150,000",
+      "salaryQuote": "The expected base salary range for this role is $95,000-$150,000 USD, with eligibility for an annual performance bonus",
+      "requirements": [
+        "2-3+ years of hands-on experience in Professional Services, solutions engineering, technical implementation, or customer-facing",
+        "Hands-on experience with CRM integrations, APIs, webhooks, JSON/XML data mapping, OAuth 2.0, and basic API troubleshooting.",
+        "Preferred experience: 3-5 years in Professional Services, ideally within UCaaS, CCaaS, Contact Center, SaaS, Cloud Communications, or AI Application Deployment.",
+        "Experience with regulated or vertical-specific environments such as healthcare, financial services, retail/eCommerce, legal, or Professional Services."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:576001",
+      "company": "Intermedia",
+      "title": "Forward Deployed Engineer",
+      "location": "United States",
+      "url": "https://intermedia.pinpointhq.com/en/postings/43d51429-a8e8-4bb9-b228-ba8957da882e",
+      "posted": "",
+      "fingerprint": "2e34e58b138fe782be879e1aaf127c1c4324102ad7b02f1de7effb7c3d0ca1ff",
+      "pay": "$95,000–$150,000",
+      "salaryQuote": "The expected base salary range for this role is $95,000-$150,000 USD, with eligibility for an annual performance bonus",
+      "requirements": [
+        "2-3+ years of hands-on experience in Professional Services, solutions engineering, technical implementation, or customer-facing",
+        "Hands-on experience with CRM integrations, APIs, webhooks, JSON/XML data mapping, OAuth 2.0, and basic API troubleshooting.",
+        "Preferred experience: 3-5 years in Professional Services, ideally within UCaaS, CCaaS, Contact Center, SaaS, Cloud Communications, or AI Application Deployment.",
+        "Experience with regulated or vertical-specific environments such as healthcare, financial services, retail/eCommerce, legal, or Professional Services."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:576643",
+      "company": "Intermedia",
+      "title": "Senior UI/UX Designer",
+      "location": "Portugal",
+      "url": "https://intermedia.pinpointhq.com/en/postings/5f05d585-5f26-4af9-90d7-b97509f4327b",
+      "posted": "",
+      "fingerprint": "70233509ba1ac41aabf9e6570bd14e89bb000f0fc147422662db2b062411ff07",
+      "requirements": [
+        "Experience conducting or participating in user research and usability testing.",
+        "Experience working closely with Product Management and Engineering in an Agile software-development environment.",
+        "Experience with voice and multimodal interfaces.",
+        "Experience working with globally distributed Product and Engineering teams."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-ui-ux-designer"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:576657",
+      "company": "Intermedia",
+      "title": "Senior UI/UX Designer (AI Assistants & Digital Agents)",
+      "location": "Portugal",
+      "url": "https://intermedia.pinpointhq.com/en/postings/0b819de3-e36f-44e5-8baf-f785a7f4680a",
+      "posted": "",
+      "fingerprint": "9a604160b40d7cc7bb9cdf13391dc0df29d0fc5bda4e2e2fa27112f0d1161f88",
+      "requirements": [
+        "Experience conducting or participating in user research and usability testing.",
+        "Experience working closely with Product Management and Engineering in an Agile software-development environment.",
+        "Experience with voice and multimodal interfaces.",
+        "Experience working with globally distributed Product and Engineering teams."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia"
+    },
+    {
+      "id": "pinpoint:intermedia:576661",
+      "company": "Intermedia",
+      "title": "Project Manager - AI Launch Manager",
+      "location": "U.S. remote",
+      "url": "https://intermedia.pinpointhq.com/en/postings/f17dae08-88d8-4986-91ca-29e75a086c90",
+      "posted": "",
+      "fingerprint": "ea289112ef50e7d972567ad1f6a388e7405c77405885f1e8e6a4e2635d36bcdd",
+      "requirements": [
+        "1–2 years of experience in a role that rewards strong organization and coordination – for example project or program coordination, product ownership, business operations, launch or event management, an internship, or a similar cross-functional role. We’re open to high-potential candidates early in their careers.",
+        "Bachelor’s degree or equivalent professional experience.",
+        "Experience with planning and collaboration tools (e.g. Smartsheet, Jira, Asana, Monday)."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "followup",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Confirm a Kentucky base salary of at least $72,000 and eligibility for Kentucky payroll.",
+      "source": "pinpoint:intermedia",
+      "rationale": "The employer explicitly accepts event management and program coordination. Regulated-event delivery and hands-on AI projects supply examples for both the launch and product sides of this role.",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/intermedia-project-manager-ai-launch-manager"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:577825",
+      "company": "Intermedia",
+      "title": "Product Designer - Integrations & Flow Studios",
+      "location": "Portugal",
+      "url": "https://intermedia.pinpointhq.com/en/postings/837a40d0-26d4-4b02-b0a1-5dff68db13a8",
+      "posted": "",
+      "fingerprint": "39688113f2b257717ace46ef422d8829f13b4e2a903a8f3822440ef3160f5e50",
+      "requirements": [
+        "Experience conducting or participating in user research and usability testing.",
+        "Experience working closely with Product Management and Engineering in an Agile software-development environment.",
+        "Experience with voice and multimodal interfaces.",
+        "Experience working with globally distributed Product and Engineering teams."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:577829",
+      "company": "Intermedia",
+      "title": "Senior Product Manager",
+      "location": "Portugal",
+      "url": "https://intermedia.pinpointhq.com/en/postings/1d53dcaf-d305-4906-b365-d91e1484d57a",
+      "posted": "",
+      "fingerprint": "293b81f27a1b2be67a7861606b7362e8014bfbf66882665a8e4f3ae045f9cca2",
+      "requirements": [
+        "• 3+ years of product management experience delivering software products, ideally in a SaaS environment.",
+        "• Experience working with Scrum or other Agile frameworks alongside engineering teams.",
+        "• Bachelor’s degree in a relevant field, or equivalent professional experience.",
+        "• Experience with UCaaS/CCaaS or other SaaS products."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:577830",
+      "company": "Intermedia",
+      "title": "Sr. Product Manager - AI Builder",
+      "location": "Portugal",
+      "url": "https://intermedia.pinpointhq.com/en/postings/0f398e5f-ddc5-4251-96fe-c86c74131d51",
+      "posted": "",
+      "fingerprint": "f5d6e72383c7abc7419b10ea585204a41bb6fed7301e36aa88725173af645c4a",
+      "requirements": [
+        "3+ years of product management experience delivering software products, ideally in a SaaS environment.",
+        "Experience working with Scrum or other Agile frameworks alongside engineering teams.",
+        "Bachelor’s degree in a relevant field, or equivalent professional experience.",
+        "Experience with UCaaS/CCaaS or other SaaS products."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703"
+        }
+      ]
+    },
+    {
+      "id": "pinpoint:intermedia:632114",
+      "company": "Intermedia",
+      "title": "Sr. Sales Trainer",
+      "location": "United States",
+      "url": "https://intermedia.pinpointhq.com/en/postings/018be610-8185-41e4-ab91-c27489efbe7a",
+      "posted": "",
+      "fingerprint": "01c8068a0db3088f3696a2d84ec2761d92533cc7f83f8137de273d89ac049cb1",
+      "pay": "$115,000–$140,000",
+      "salaryQuote": "Annual salary: $115000–$140000",
+      "requirements": [
+        "Experience in sales or another customer- or partner-facing role, with the ability to turn that experience into practical guidance for sellers.",
+        "Experience coaching sellers and working with sales leaders to improve sales skills and execution. You can apply a structured sales methodology to real calls and opportunities.",
+        "Experience with both direct and partner-led sales models, or with sales onboarding and ramp programs.",
+        "Experience with the Microsoft Office suite, Salesforce, Smartsheet, learning management systems, content authoring tools, or AI coaching platforms such as Yoodli."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "pinpoint:intermedia"
+    },
+    {
       "id": "smartrecruiters:turnitin-tech-support:744000164647909",
       "company": "Turnitin",
       "title": "Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote)",
@@ -12878,6 +13205,16 @@
       "company": "We Work Remotely",
       "count": 2335,
       "status": "ok"
+    },
+    {
+      "company": "CommonLit",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "company": "Intermedia",
+      "count": 65,
+      "status": "ok"
     }
   ],
   "discoveryLeads": [
@@ -13559,26 +13896,6 @@
       "track": "Events & regulation",
       "fit": 8,
       "location": "Anywhere in the World",
-      "checked": "2026-12-10"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/commonlit-production-coordinator",
-      "company": "CommonLit",
-      "title": "Production Coordinator",
-      "track": "Learning & curriculum",
-      "fit": 8,
-      "location": "USA Only",
-      "checked": "2026-12-10"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/intermedia-project-manager-ai-launch-manager",
-      "company": "Intermedia",
-      "title": "Project Manager - AI Launch Manager",
-      "track": "Program operations",
-      "fit": 8,
-      "location": "USA Only",
       "checked": "2026-12-10"
     },
     {

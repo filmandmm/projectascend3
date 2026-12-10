@@ -168,6 +168,17 @@ async function oracle(source, old, today) {
   return { source, items: normalizeBoard(source, { jobs: rows }, today), complete: false, count: rows.length, verified }
 }
 
+export function pinpointRows(payload) {
+  return payload.data.map(row => {
+    const annual = row.compensation_visible && row.compensation_frequency === 'year' &&
+      row.compensation_currency === 'USD' && Number.isFinite(row.compensation_minimum) && Number.isFinite(row.compensation_maximum)
+    const salary = annual ? 'Annual salary: $' + row.compensation_minimum + '–$' + row.compensation_maximum : ''
+    return { id: row.id, title: row.title, jobUrl: row.url, location: row.location?.name,
+      isRemote: row.workplace_type === 'remote', employmentType: row.employment_type_text, closingAt: row.deadline_at,
+      content: [row.description, row.key_responsibilities, row.skills_knowledge_expertise, salary].filter(Boolean).join('\n') }
+  })
+}
+
 export function smartRecruitersRow(row) {
   if (!row.active || !row.applyUrl) return []
   return [{ id: row.id, title: row.name, jobUrl: row.postingUrl, location: row.location.fullLocation,
@@ -201,7 +212,8 @@ async function collect(source, old, today) {
     }
     if (source.format !== 'workday') {
       const body = await json(source.url)
-      const items = new Map(normalizeBoard(source, body, today).map(item => [item.id, item]))
+      const payload = source.format === 'pinpoint' ? { jobs: pinpointRows(body) } : body
+      const items = new Map(normalizeBoard(source, payload, today).map(item => [item.id, item]))
       const verified = []
       if (source.format === 'workable' && source.detailsUrl) {
         for (const row of body.jobs) {

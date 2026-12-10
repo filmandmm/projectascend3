@@ -712,5 +712,17 @@
     "company": "Turnitin",
     "format": "smartrecruiters-detail",
     "url": "https://api.smartrecruiters.com/v1/companies/TurnitinLLC/postings/744000164647909"
+  },
+  {
+    "key": "pinpoint:commonlit",
+    "company": "CommonLit",
+    "format": "pinpoint",
+    "url": "https://commonlit.pinpointhq.com/postings.json"
+  },
+  {
+    "key": "pinpoint:intermedia",
+    "company": "Intermedia",
+    "format": "pinpoint",
+    "url": "https://intermedia.pinpointhq.com/postings.json"
   }
 ]
