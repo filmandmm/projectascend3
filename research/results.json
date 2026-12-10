@@ -1,6 +1,332 @@
 {
-  "checkedAt": "2026-12-10T13:40:15.266Z",
+  "checkedAt": "2026-12-10T18:34:13.896Z",
   "jobs": [
+    {
+      "id": "ashby:elevenlabs:09936411-899b-466d-aae7-54f6873caea0",
+      "company": "ElevenLabs",
+      "title": "Partner Manager - Public Sector Partnerships",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/09936411-899b-466d-aae7-54f6873caea0",
+      "posted": "2026-12-01",
+      "fingerprint": "8cd0235c51f35f7a04a2f90e4e2c634cdb0f5154606d3527e1db43a543d2f67d",
+      "requirements": [
+        "Bonus: Mix of 3–4 years in direct public sector sales + 3–4 years in partnerships or channel; prior experience at a company scaling into gov-tech from a commercial base"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:191bba6f-c66d-4ac0-8ddd-300b272046e0",
+      "company": "ElevenLabs",
+      "title": "Legal Operations Lead",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/191bba6f-c66d-4ac0-8ddd-300b272046e0",
+      "posted": "2026-12-03",
+      "fingerprint": "11ae3d8da015064412c8af2f12e7950c835246dc0f8a289ba46db465e49b3a82",
+      "requirements": [
+        "7+ years of experience in legal operations with some experience leading the function"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 4,
+      "gap": "Confirm base pay.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2",
+      "company": "ElevenLabs",
+      "title": "GTM Enablement - Onboarding & Operations",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
+      "posted": "2026-12-03",
+      "fingerprint": "98bae7fa65ae4b8b2da966b47c0b67648eb9c870fa312b87f2b1d28cc6603f70",
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:3acbcb5a-605b-4192-baeb-3999004233a6",
+      "company": "ElevenLabs",
+      "title": "Direct Tax Lead",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/3acbcb5a-605b-4192-baeb-3999004233a6",
+      "posted": "2026-12-03",
+      "fingerprint": "cc0b4a7987bcca44dd54b2af8557cdea951faf0ae015ff70ac2bd3c4e810ddf1",
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 6,
+      "gap": "Confirm base pay.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:4aaebda4-53be-424c-8246-cde77ff853bb",
+      "company": "ElevenLabs",
+      "title": "Company Operations Lead",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/4aaebda4-53be-424c-8246-cde77ff853bb",
+      "posted": "2026-11-27",
+      "fingerprint": "c4be40bb0ed56984a26bb1287d08f6fbac61e10a9e7540ba333980bd2ad7c780",
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:6d4c4080-b53b-4b00-8b1d-3ec1e0955135",
+      "company": "ElevenLabs",
+      "title": "Sales Lead - Mid-Market - East",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/6d4c4080-b53b-4b00-8b1d-3ec1e0955135",
+      "posted": "2026-12-09",
+      "fingerprint": "8f5499bbab5bbea9c458297212d50ab0e96879201860a059320cfd4530b479d0",
+      "requirements": [
+        "7+ years of SaaS or technology sales experience, with meaningful experience leading or scaling Mid-Market AE teams."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:71992118-5b37-4a4a-a862-99e82e02916f",
+      "company": "ElevenLabs",
+      "title": "Website Growth Engineer",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/71992118-5b37-4a4a-a862-99e82e02916f",
+      "posted": "2026-11-09",
+      "fingerprint": "d815df409d3a9b31a029e2d68b3166e50c9bc2f65f74b598695ed682f9ac4255",
+      "requirements": [
+        "Experience working with analytics, funnels, experimentation, SQL, and product or business metrics",
+        "Experience with technical SEO, experimentation platforms, feature flags, or A/B testing"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:7758cdc5-b5c9-4a5c-8c80-11678f7cba9d",
+      "company": "ElevenLabs",
+      "title": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/7758cdc5-b5c9-4a5c-8c80-11678f7cba9d",
+      "posted": "2026-11-22",
+      "fingerprint": "482bfeb535d84cbc1809ccbde5f142e36f1de2bfe998e2431c50f66718360946",
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 6,
+      "gap": "Confirm base pay.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:7d01b1ec-511d-40bf-a6ed-88b212932edb",
+      "company": "ElevenLabs",
+      "title": "Deal Operations Strategist",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/7d01b1ec-511d-40bf-a6ed-88b212932edb",
+      "posted": "2026-11-17",
+      "fingerprint": "ffd39067e0ded07a18aaaa66e8647547181b99ef1c3e7a4118b49cb0a6b2fd61",
+      "requirements": [
+        "Experience in finance or deal pricing at a company, or experience within investment banking or management consulting",
+        "Experience scaling deal desk processes in a high-growth environment"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 4,
+      "gap": "Confirm base pay.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:84447286-6ea6-4c13-a7f2-4857baf11b48",
+      "company": "ElevenLabs",
+      "title": "Content Operations - Audiobooks",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48",
+      "posted": "2026-12-08",
+      "fingerprint": "7592183805152d916205a33fe1ddaf52cea5cc9dce44bba3dd6d27b4f6561eb3",
+      "requirements": [
+        "Commercial exposure - you have experience in a customer-facing role (e.g. CSM, account manager, Sales)",
+        "Experience in the localization or audio production industry"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "followup",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm annual base pay and evidence of commercial client work, including scoping or expanding a contract.",
+      "source": "ashby:elevenlabs",
+      "rationale": "Audiobook production combines client communication, media delivery and coordination across creative and technical teams.",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769"
+        }
+      ]
+    },
+    {
+      "id": "ashby:elevenlabs:8cf16203-4039-4bcb-828d-a3d3d6bab4a1",
+      "company": "ElevenLabs",
+      "title": "Commercial Counsel - US",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/8cf16203-4039-4bcb-828d-a3d3d6bab4a1",
+      "posted": "2026-10-02",
+      "fingerprint": "79a35144b9a6b45b5a18b0ca1fb8ae8e24546495a71d78f38aea98cb654221d8",
+      "requirements": [
+        "6+ years of relevant post-qualification legal experience (in-house experience in technology or SaaS strongly preferred).",
+        "Prior experience with heavily regulated industries is a plus"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
+      "company": "ElevenLabs",
+      "title": "IT Engineer",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
+      "posted": "2026-12-09",
+      "fingerprint": "46151887e0b5fe9866c7a400d704febb3179b3a2ebb2fe984ac47bbb8ffa7ff4",
+      "requirements": [
+        "Prior experience in a high-growth or startup environment.",
+        "Strong hands-on experience with VPNs, firewalls, and secure network environments, including modern practices such as Zero Trust networking."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
+      "company": "ElevenLabs",
+      "title": "Billing Operations Manager",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
+      "posted": "2026-12-07",
+      "fingerprint": "07ba61fd29294cae69b475eee21d51c43010029501a7f30dcb8ce18c75ccb0da",
+      "requirements": [
+        "Hands-on experience with a subscription billing platform, ideally Stripe Billing or similar (Chargebee, Zuora, Recurly), including subscriptions, invoices, credits, coupons and billing intervals",
+        "Experience with usage-based or hybrid pricing",
+        "Experience with pricing migrations or billing-system migrations",
+        "Experience with a quote-to-cash stack (CPQ, contract management, ERP such as NetSuite)"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 7,
+      "gap": "Confirm base pay.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:b43e388f-f204-41c5-a2bc-ee3bc1281e39",
+      "company": "ElevenLabs",
+      "title": "Head of Public Sector - US Enterprise",
+      "location": "Washington, D.C.",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/b43e388f-f204-41c5-a2bc-ee3bc1281e39",
+      "posted": "2026-11-02",
+      "fingerprint": "9dee159f8898a573e95eb7b740270e91ca1f3191d285f6852eeb8f50e0219730",
+      "requirements": [
+        "15+ years of progressive experience in technology sales or business leadership, with at least 10 years in public sector markets.",
+        "Experience leading government sales teams, with a record of hiring and developing both individual contributors and managers."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:dc9950e5-88da-4070-8fa2-c1813f24fe94",
+      "company": "ElevenLabs",
+      "title": "Account Manager - Nordics",
+      "location": "Sweden",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/dc9950e5-88da-4070-8fa2-c1813f24fe94",
+      "posted": "2026-11-30",
+      "fingerprint": "7745f391a545098ac42a4f167abda9962c457ef129917f22470e09798077de1a",
+      "requirements": [
+        "Familiarity and experience with building and deploying AI agents",
+        "Familiarity and experience with API Integrations, and comfort and knowledge of navigating SDKs",
+        "Proven experience working cross functionally with Sales, Engineering, Product, and Marketing teams"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:e7b83599-1b70-4830-85da-7132b99a3b57",
+      "company": "ElevenLabs",
+      "title": "Senior Accountant",
+      "location": "Poland",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/e7b83599-1b70-4830-85da-7132b99a3b57",
+      "posted": "2026-11-01",
+      "fingerprint": "6d4faae4b970793210ce7b176f0e3245691c32d4667bc795682c0f5f328238b7",
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
+    {
+      "id": "ashby:elevenlabs:f591a101-0ffe-44ba-8ff3-a913c86442b6",
+      "company": "ElevenLabs",
+      "title": "Privacy Counsel",
+      "location": "New York",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/f591a101-0ffe-44ba-8ff3-a913c86442b6",
+      "posted": "2026-10-08",
+      "fingerprint": "b4d9c9acfa2d5ce7df41eacdad30d58b5d360bbd547cc05c4d7a333ddd2c3660",
+      "requirements": [
+        "6+ years of relevant legal experience, with a focus on privacy compliance and data governance."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:elevenlabs"
+    },
     {
       "id": "ashby:handshake:3a07888c-b383-4153-b2b2-9db418c5b20f",
       "company": "Handshake",
@@ -2459,7 +2785,13 @@
       "track": "Events & regulation",
       "fit": 5,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-sscs-supply-chain"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8556658002",
@@ -2761,6 +3093,12 @@
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Experience partnering with customers to define business outcomes and translate them into actionable success plans, key goals, and measures."
+      ],
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect"
+        }
       ]
     },
     {
@@ -2802,7 +3140,13 @@
       "track": "Partner enablement",
       "fit": 6,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-director-analytics-engineering"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8883597002",
@@ -2818,7 +3162,13 @@
       "track": "Events & regulation",
       "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-dedicated-infrastructure-platforms"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8886626002",
@@ -2857,7 +3207,13 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-product-management-platforms"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8895468002",
@@ -2939,6 +3295,12 @@
         "Relevant experience in partner operations, sales operations, deal desk, order management, finance operations, or a similar revenue operations environment, including direct support for sales or partner sales teams, distributors, and partners, along with an interest in GitLab and open source software.",
         "Experience with enterprise quote-to-cash processes and configure, price, quote tools or other commercial systems in a channel or partner context.",
         "Experience with Salesforce and partner-management systems or portals."
+      ],
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-ecosystem-operations-specialist"
+        }
       ]
     },
     {
@@ -2994,6 +3356,12 @@
         "Experience building relationships with field leaders and their teams.",
         "Software sales or sales enablement experience, preferably with expertise in DevOps and/or Open Source.",
         "Working knowledge of sales training technology and methodologies; demonstrable experience with enablement concepts, practices, and procedures."
+      ],
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-experience-enablement-lead"
+        }
       ]
     },
     {
@@ -3204,6 +3572,12 @@
       "fit": 7,
       "requirements": [
         "Experience leading complex programs with multiple interdependent projects, stakeholders, and timelines"
+      ],
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-professional-services-program-manager"
+        }
       ]
     },
     {
@@ -3275,7 +3649,13 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "5ea34bb3e4aa7e39fc4c19ddae403048b1e2ecc3579a5b16a36d80c9e8eaa0a8",
       "fit": 9,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky."
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8932489002",
@@ -3315,7 +3695,13 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-principal-revenue-strategist"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8936091002",
@@ -3370,7 +3756,13 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-executive-assistant-marketing"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8937803002",
@@ -3431,7 +3823,13 @@
       "track": "Partner enablement",
       "fit": 9,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-director-professional-services-technical-architects"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8940703002",
@@ -3507,7 +3905,13 @@
       "track": "Partner enablement",
       "fit": 11,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-sr-manager-support-engineering-public-sector"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8945942002",
@@ -3573,7 +3977,13 @@
       "track": "Program operations",
       "fit": 9,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-senior-recruiter-public-sector-gtm"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8948619002",
@@ -3675,7 +4085,13 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-principal-executive-recruiter-r-d"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8957653002",
@@ -3715,7 +4131,13 @@
       "track": "Program operations",
       "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-enterprise-applications-engineer-zendesk"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8968436002",
@@ -3871,6 +4293,12 @@
       "requirements": [
         "8+ years of program management experience, with a strong track record delivering large, cross-functional Enterprise Technology &amp; AI programs",
         "Experience working in a remote, globally distributed environment with a bias toward async collaboration and clear documentation"
+      ],
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738"
+        }
       ]
     },
     {
@@ -3893,6 +4321,12 @@
         "Experience with consumption or usage-based commercial models, and with how partner margin, attribution, and rebates work when revenue is committed or metered rather than licensed.",
         "Experience partnering with engineering and revenue technology teams to deliver internal tools, writing clear requirements, and making build-versus-buy decisions based on cost, ROI, and fit.",
         "Interest in GitLab and open source software, and alignment with our values. We welcome transferable skills from related roles, and a BA/BS degree or equivalent experience."
+      ],
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-director-ecosystem-operations"
+        }
       ]
     },
     {
@@ -5193,7 +5627,13 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:pendo"
+      "source": "greenhouse:pendo",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/pendo-creative-producer"
+        }
+      ]
     },
     {
       "id": "greenhouse:playonsports:4477335009",
@@ -5765,7 +6205,13 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-director-field-sales-engineering"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:7702368",
@@ -6669,7 +7115,13 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-director-gtm-ai-engineering"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8281716",
@@ -6714,7 +7166,13 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8289005",
@@ -6785,7 +7243,13 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-director-ai-product-management-gtm"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8303975",
@@ -6966,7 +7430,13 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-creative-director"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8325407",
@@ -7354,7 +7824,13 @@
       "track": "Partner enablement",
       "fit": 12,
       "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-business-sox-compliance-manager"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8353780",
@@ -7376,7 +7852,13 @@
       "track": "Program operations",
       "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-avp-federal-sales"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8355866",
@@ -7395,7 +7877,13 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8358633",
@@ -7437,7 +7925,13 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8359847",
@@ -8078,7 +8572,13 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/samsara-engagement-services-manager"
+        }
+      ]
     },
     {
       "id": "greenhouse:samsara:8456509",
@@ -9272,7 +9772,13 @@
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "lever:bounteous",
       "rationale": "",
-      "requirement": ""
+      "requirement": "",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer"
+        }
+      ]
     },
     {
       "id": "lever:bounteous:1dea847d-026e-4d9b-bd56-cc4a416fa5d1",
@@ -9684,6 +10190,94 @@
       "source": "lever:mindtickle",
       "rationale": "",
       "requirement": ""
+    },
+    {
+      "id": "lever:peoplegrove:23b3f99c-dde1-4805-9c83-aefbb7ec7ad7",
+      "company": "PeopleGrove",
+      "title": "Engagement Manager",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/peoplegrove/23b3f99c-dde1-4805-9c83-aefbb7ec7ad7",
+      "posted": "2026-08-20",
+      "fingerprint": "c4eac26100061d5e272cdf71f4a16525fca4e9e42ee68721ee937e0a2a7fc6d3",
+      "requirements": [
+        "3+ years of experience in higher education, nonprofit, or SaaS customer success.",
+        "Bachelor's degree or equivalent experience."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "followup",
+      "track": "Partner enablement",
+      "fit": 6,
+      "gap": "Confirm base salary, eligibility to work from Kentucky and experience with a comparable CRM. Travel is approximately 15%.",
+      "source": "lever:peoplegrove",
+      "rationale": "Campus operations, mentoring and educator adoption map to office hours, implementation coaching and institutional account support."
+    },
+    {
+      "id": "lever:peoplegrove:e3c26ef4-fa52-46a2-89b4-1277621352a7",
+      "company": "PeopleGrove",
+      "title": "Client Success Manager",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/peoplegrove/e3c26ef4-fa52-46a2-89b4-1277621352a7",
+      "posted": "2025-07-23",
+      "fingerprint": "432e35d05ff2a04e029e26f9e19f7dc0b745d9ef74637c649f1f168cb37635fc",
+      "requirements": [
+        "2+ years of experience in customer success or service within B2B SaaS",
+        "Experience in healthcare, tech, or higher ed (bonus!)"
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay.",
+      "source": "lever:peoplegrove"
+    },
+    {
+      "id": "lever:peoplegrove:e64c9460-64dc-4b1f-8a99-27e394e8cbdd",
+      "company": "PeopleGrove",
+      "title": "Director of Partner Engagement",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/peoplegrove/e64c9460-64dc-4b1f-8a99-27e394e8cbdd",
+      "posted": "2026-12-08",
+      "fingerprint": "ee04ffacf2d17d94b24f758025603b62c1b3e5186a259a0618fa3e7ceedf6931",
+      "requirements": [
+        "Experience in the higher education market strongly preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "stretch",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "The director leads an engagement-management team and owns a strategic institutional portfolio. Verify direct customer-success management experience.",
+      "source": "lever:peoplegrove",
+      "rationale": "Higher-education engagement and coaching overlap with the work.",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789"
+        }
+      ]
+    },
+    {
+      "id": "lever:peoplegrove:f77ae79a-20f6-4dc3-86dc-66177d82717c",
+      "company": "PeopleGrove",
+      "title": "Senior Vice President, Client Success & Implementation",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/peoplegrove/f77ae79a-20f6-4dc3-86dc-66177d82717c",
+      "posted": "2026-12-02",
+      "fingerprint": "ae72732cb9eb1b2abb339789dde866a69933fcdd246041826a0c48714c96d347",
+      "requirements": [
+        "10+ years of progressive experience in B2B SaaS customer success and post-sale operations, including at least five years leading multi-level Client Success organizations at the VP level or above, with direct accountability for customer retention and revenue performance.",
+        "Bachelor's degree or equivalent practical experience.",
+        "Experience in EdTech or serving higher education institutions."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:peoplegrove"
     },
     {
       "id": "lever:softdocs:4cfc56e5-5702-43c6-add6-cb732986c53a",
@@ -10411,6 +11005,36 @@
       "source": "oracle:pearson"
     },
     {
+      "id": "smartrecruiters:turnitin-tech-support:744000164647909",
+      "company": "Turnitin",
+      "title": "Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote)",
+      "location": "U.S. remote · Eastern time zone",
+      "url": "https://jobs.smartrecruiters.com/TurnitinLLC/744000164647909-technical-project-manager-technical-support-eastern-time-zone-usa-remote-",
+      "posted": "2026-12-01",
+      "fingerprint": "416f3796036b7c97756baa55e78bdfa2f0e8785b0a1022eb3e85c85736261ced",
+      "requirements": [
+        "The ideal candidate has experience in project management within a technical environment, strong written and verbal communication skills, and a passion for driving process improvements that enhance the customer experience.",
+        "3+ years of experience in project management within a technical or customer support environment.",
+        "Experience working with ticketing and incident management tools (e.g. Jira, Zendesk, or similar).",
+        "Experience in a SaaS or B2B technology company."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "stretch",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "The employer requires three years of technical-support project management, incident response and ticketing-tool experience.",
+      "source": "smartrecruiters:turnitin-tech-support",
+      "pay": "$75,803–$126,338",
+      "rationale": "Education technology, project delivery and customer communications align with the role.",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote"
+        }
+      ]
+    },
+    {
       "id": "uky:659227",
       "source": "manual:uky",
       "company": "University of Kentucky",
@@ -10494,7 +11118,102 @@
         "Experience with customer onboarding, training, or implementation projects"
       ],
       "requirement": "Have 1–3 years of experience in a customer-facing role such as customer success, onboarding, support, account management, or operations",
-      "rationale": "Show how you coordinated outside participants through regulated processes and led education adoption. The role trains school transportation teams and accepts operations or support experience."
+      "rationale": "Show how you coordinated outside participants through regulated processes and led education adoption. The role trains school transportation teams and accepts operations or support experience.",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-implementation-specialist-busright-1138720"
+        }
+      ]
+    },
+    {
+      "id": "workable:m-files:10A910F1F9",
+      "company": "M-Files",
+      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+      "location": "United States",
+      "url": "https://apply.workable.com/j/10A910F1F9",
+      "posted": "",
+      "fingerprint": "50211ce3b17a91b229d7b7c5174dc4c4ef327e435d8d234fd53bf0eaabe2be8d",
+      "requirements": [
+        "5–8 years of experience specifically in organizational change management, ideally within enterprise software adoption or digital transformation.",
+        "Formal change management certification required — Prosci, ACMP (CCMP), APMG International, Kotter, Lean Six Sigma, or a validated university certification or degree in a relevant discipline — completed, not in progress.",
+        "M-Files or comparable enterprise document/content management platform experience — required."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "stretch",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Direct enterprise change consulting and adoption of large-scale technology are material requirements. Confirm base salary.",
+      "source": "workable:m-files",
+      "rationale": "The role builds training materials, facilitates adoption and coaches client teams.",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766"
+        }
+      ]
+    },
+    {
+      "id": "workable:m-files:30A9CC877A",
+      "company": "M-Files",
+      "title": "Senior Product Marketing and Competitive Intelligence Manager- UKI",
+      "location": "Ireland",
+      "url": "https://apply.workable.com/j/30A9CC877A",
+      "posted": "",
+      "fingerprint": "378991cbb92488832bf1611cdaf6022ba8c02a9714ae2ef25218045b78830a7f",
+      "requirements": [
+        "8+ years of product marketing experience, including at least 3 years in a leadership role.",
+        "Experience in content management, information management, workflow automation, or knowledge management markets."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "workable:m-files"
+    },
+    {
+      "id": "workable:m-files:328D4EECFF",
+      "company": "M-Files",
+      "title": "Senior Product Marketing Manager",
+      "location": "United States",
+      "url": "https://apply.workable.com/j/328D4EECFF",
+      "posted": "",
+      "fingerprint": "8e3dba9372b2162a950471f04169fb158440ad4ae3823a8ec555ad6b33b7194f",
+      "requirements": [
+        "· Experience operating in a matrixed global organization and aligning Product, Sales, Customer Success, Marketing, Partners, Legal, Security, and regional teams.",
+        "· Experience with enterprise content management, document management, workflow automation, Microsoft 365, applied AI, or regulated information environments is preferred."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "workable:m-files"
+    },
+    {
+      "id": "workable:m-files:9185A89733",
+      "company": "M-Files",
+      "title": "Sales Engineer - US Remote",
+      "location": "Austin, United States",
+      "url": "https://apply.workable.com/j/9185A89733",
+      "posted": "",
+      "fingerprint": "aa85bf81fab27418fa66df9b95d560e7cce13bcabc61ba0bb8e194278a5948d5",
+      "requirements": [
+        "Bachelor's degree in Computer Science, MIS, Engineering or a related field preferred; equivalent hands-on experience is valued.",
+        "Experience with automation and integration platforms and patterns (workflow engines, iPaaS or low-code tools, event-driven integrations).",
+        "Experience with document management, enterprise content management (ECM), metadata-driven or intelligent document processing solutions."
+      ],
+      "checked": "2026-12-10",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "workable:m-files"
     },
     {
       "id": "workable:schoolinks:2D5F1005A3",
@@ -12129,6 +12848,2798 @@
       "company": "Wpromote",
       "status": "ok",
       "count": 45
+    },
+    {
+      "company": "PeopleGrove",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "company": "ElevenLabs",
+      "status": "ok",
+      "count": 88
+    },
+    {
+      "company": "M-Files",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "company": "Turnitin",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "company": "Remote OK",
+      "count": 100,
+      "status": "ok"
+    },
+    {
+      "company": "We Work Remotely",
+      "count": 2335,
+      "status": "ok"
+    }
+  ],
+  "discoveryLeads": [
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/8am-enablement-program-manager-learning-strategy-design-effectiveness",
+      "company": "8am",
+      "title": "Enablement Program Manager - Learning Strategy, Design & Effectiveness",
+      "track": "Learning & curriculum",
+      "fit": 18,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-senior-engagement-manager-professional-services-sales-emea",
+      "company": "GitLab",
+      "title": "Senior Engagement Manager - Professional Services Sales,  EMEA",
+      "track": "Partner enablement",
+      "fit": 13,
+      "location": "EMEA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/legion-revenue-enablement-manager",
+      "company": "Legion",
+      "title": "Revenue Enablement Manager",
+      "track": "Learning & curriculum",
+      "fit": 12,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-compliance-program-manager",
+      "company": "Dropbox",
+      "title": "Compliance Program Manager",
+      "track": "Partner enablement",
+      "fit": 12,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/justworks-project-manager-financial-benefits",
+      "company": "Justworks",
+      "title": "Project Manager, Financial Benefits",
+      "track": "Partner enablement",
+      "fit": 12,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-japan",
+      "company": "GitLab",
+      "title": "Customer Success Architect, Japan",
+      "track": "Partner enablement",
+      "fit": 12,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-it-operations-security-manager",
+      "company": "Valsoft Corporation",
+      "title": "IT Operations & Security Manager",
+      "track": "Events & regulation",
+      "fit": 11,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
+      "company": "Justworks",
+      "title": "HR Operations Manager & Austria Trade Law Representative",
+      "track": "Events & regulation",
+      "fit": 11,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-product-learning-development",
+      "company": "Twilio",
+      "title": "Principal, Product Learning & Development",
+      "track": "Partner enablement",
+      "fit": 11,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-machine-learning-data-enablement",
+      "company": "Upstart",
+      "title": "Senior Engineering Manager - Machine Learning Data Enablement",
+      "track": "Learning technology",
+      "fit": 11,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anovia-platform-operations-engineer",
+      "company": "Anovia",
+      "title": "Platform Operations Engineer",
+      "track": "Partner enablement",
+      "fit": 11,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/airtable-customer-success-manager",
+      "company": "Airtable",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 11,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/buildkite-senior-customer-success-manager",
+      "company": "Buildkite",
+      "title": "Senior Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 11,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "company": "ECP",
+      "title": "Customer Success Manager, Strategic Accounts",
+      "track": "Partner enablement",
+      "fit": 10,
+      "location": "US Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-technology-program-manager",
+      "company": "Stripe",
+      "title": "Marketing Technology Program Manager",
+      "track": "Partner enablement",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-revops-strategy-operations",
+      "company": "Keeper Security",
+      "title": "Director, RevOps Strategy & Operations",
+      "track": "Partner enablement",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-clinical-operations-internal-monitoring-manager",
+      "company": "Clover Health",
+      "title": "Senior Clinical/Operations Internal Monitoring Manager",
+      "track": "Events & regulation",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/servicenow-sales-operations-manager",
+      "company": "ServiceNow",
+      "title": "Sales Operations Manager",
+      "track": "Events & regulation",
+      "fit": 10,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/fivetran-manager-technical-enablement",
+      "company": "Fivetran",
+      "title": "Manager, Technical Enablement",
+      "track": "Partner enablement",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam",
+      "company": "GitLab",
+      "title": "Customer Success LATAM",
+      "track": "Partner enablement",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-australia",
+      "company": "GitLab",
+      "title": "Customer Success Architect, Australia",
+      "track": "Partner enablement",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-customer-success-manager-east",
+      "company": "Smartsheet",
+      "title": "Sr. Customer Success Manager - East",
+      "track": "Partner enablement",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil",
+      "company": "Bybit",
+      "title": "[Fiat] Payment Operations Specialist - Brazil",
+      "track": "Events & regulation",
+      "fit": 10,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "company": "Ensono",
+      "title": "Senior Project Manager, Automation & AI Transformation",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Europe",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-associate-risk-operations-analyst",
+      "company": "Tebra",
+      "title": "Associate Risk Operations Analyst",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-compliance-program-manager-grc",
+      "company": "Keeper Security",
+      "title": "Senior Compliance Program Manager, GRC",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-manager-partner-programs",
+      "company": "Ping Identity",
+      "title": "Senior Manager, Partner Programs",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist",
+      "company": "Keeper Security",
+      "title": "Implementation Specialist",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-senior-security-technical-program-manager",
+      "company": "BeyondTrust",
+      "title": "Senior Security Technical Program Manager",
+      "track": "Program operations",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/talkspace-consultant-engagement-manager",
+      "company": "Talkspace",
+      "title": "Consultant Engagement Manager",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-people-services-partner-operations-compliance",
+      "company": "Tailscale",
+      "title": "People Services Partner, Operations & Compliance",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/3y-health-corporate-integration-operations-associate",
+      "company": "3Y Health",
+      "title": "Corporate & Integration Operations Associate",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Europe Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager",
+      "company": "Coinbase",
+      "title": "Operations Manager",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-asset-wallet-operations",
+      "company": "Bybit",
+      "title": "Asset/Wallet Operations",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-fraud-operations",
+      "company": "Affirm",
+      "title": "Manager, Fraud Operations",
+      "track": "Program operations",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-manager-security-operations-center",
+      "company": "Rubrik Job Board",
+      "title": "Senior Manager, Security Operations Center",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/elation-health-senior-manager-commercial-learning-and-development",
+      "company": "Elation Health",
+      "title": "Senior Manager, Commercial Learning and Development",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/celonis-lead-project-manager-public-sector",
+      "company": "Celonis",
+      "title": "Lead Project Manager - Public Sector",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zact-inc-project-manager-software-development-fintech",
+      "company": "Zact Inc.",
+      "title": "Project Manager - Software Development (Fintech)",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate",
+      "company": "Coinbase",
+      "title": "International Expansion Operations Associate",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
+      "company": "Coinbase",
+      "title": "Internal Audit Senior Associate, Operations & Compliance",
+      "track": "Events & regulation",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/first-due-implementation-consultant-fire-prevention",
+      "company": "First Due",
+      "title": "Implementation Consultant, Fire Prevention",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager-german-speaking",
+      "company": "Sonatype",
+      "title": "Customer Success Manager - German Speaking",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist",
+      "company": "Samsara",
+      "title": "Customer Success Adoption Specialist",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager",
+      "company": "Sonatype",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/nielseniq-manager-customer-success-innovation-practice",
+      "company": "NielsenIQ",
+      "title": "Manager, Customer Success - Innovation Practice",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-customer-success-enablement-business-partner",
+      "company": "Stripe",
+      "title": "Customer Success Enablement Business Partner",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/nielseniq-manager-customer-success-sa-i-sensory-product-development",
+      "company": "NielsenIQ",
+      "title": "Manager, Customer Success - SA&I - Sensory Product Development",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-france",
+      "company": "GitLab",
+      "title": "Customer Success Architect, France",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Europe Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
+      "company": "Esendex",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "US Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-manager-customer-experience-operations-1",
+      "company": "Tailscale",
+      "title": "Manager, Customer Experience Operations",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-manager-customer-experience-operations",
+      "company": "Tailscale",
+      "title": "Manager, Customer Experience Operations",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-director-revenue-enablement",
+      "company": "Tailscale",
+      "title": "Director, Revenue Enablement",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-engineering-program-manager",
+      "company": "Ping Identity",
+      "title": "Engineering Program Manager",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
+      "company": "Turner & Townsend",
+      "title": "Project Administrative Office Engineer",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-professional-services-engagement-manager",
+      "company": "Ping Identity",
+      "title": "Professional Services Engagement Manager",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager",
+      "company": "YNAB",
+      "title": "Relentlessly Curious Legal Operations & Contracts Manager",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-people-services-partner-operations-enablement",
+      "company": "Tailscale",
+      "title": "People Services Partner, Operations & Enablement",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/duolingo-lead-strategic-engagement-manager-mexico",
+      "company": "Duolingo",
+      "title": "Lead Strategic Engagement Manager, Mexico",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
+      "company": "Coinbase",
+      "title": "Analyst II, Treasury Operations",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-compliance-operations",
+      "company": "Coinbase",
+      "title": "Manager, WFM Compliance Operations",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-director-technical-program-management-1",
+      "company": "Instacart",
+      "title": "Director, Technical Program Management",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-director-technical-program-management",
+      "company": "Instacart",
+      "title": "Director, Technical Program Management",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/oportun-sr-manager-bank-partner-program-management-r14382",
+      "company": "Oportun",
+      "title": "Sr. Manager, Bank Partner Program Management (R14382)",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/netrix-global-project-manager",
+      "company": "Netrix Global",
+      "title": "Project Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Europe Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/apryse-project-manager-business-transformation",
+      "company": "Apryse",
+      "title": "Project Manager, Business Transformation",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager",
+      "company": "Abnormal",
+      "title": "Data Strategy Operations Manager",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-sr-security-operations-manager",
+      "company": "Carrot",
+      "title": "Sr. Security Operations Manager",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/commonlit-production-coordinator",
+      "company": "CommonLit",
+      "title": "Production Coordinator",
+      "track": "Learning & curriculum",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-project-manager-ai-launch-manager",
+      "company": "Intermedia",
+      "title": "Project Manager - AI Launch Manager",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit-1",
+      "company": "Dropbox",
+      "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit",
+      "company": "Dropbox",
+      "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/algolia-revenue-enablement-manager-post-sales",
+      "company": "Algolia",
+      "title": "Revenue Enablement Manager, Post Sales",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-people-project-manager-change-management-and-enablement",
+      "company": "Stripe",
+      "title": "People Project Manager - Change Management and Enablement",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-senior-civil-engineer-federal-projects",
+      "company": "AECOM",
+      "title": "Senior Civil Engineer-Federal Projects",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-gtm-enablement-lead",
+      "company": "Affirm",
+      "title": "GTM Enablement Lead",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-associate-network-operations",
+      "company": "Maven Clinic",
+      "title": "Senior Associate, Network Operations",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/siemens-global-deal-enablement-architect",
+      "company": "Siemens",
+      "title": "Global Deal Enablement Architect",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager",
+      "company": "Samsara",
+      "title": "Customer Success Account Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-customer-success-manager",
+      "company": "Valsoft Corporation",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/govworx-customer-onboarding-consultant",
+      "company": "GovWorx",
+      "title": "Customer Onboarding Consultant",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-enablement-consultant",
+      "company": "Samsara",
+      "title": "Enablement Consultant",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation",
+      "company": "Samsara",
+      "title": "Digital Customer Success Manager, AI & Automation",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-manager-scale",
+      "company": "Samsara",
+      "title": "Customer Success Manager, Scale",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/salesloft-customer-success-manager",
+      "company": "Salesloft",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager",
+      "company": "Dropbox",
+      "title": "Customer Success Business Operations Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations",
+      "company": "Coinbase",
+      "title": "Manager, WFM CX Operations",
+      "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-customer-success-manager-enterprise-florida",
+      "company": "Abnormal",
+      "title": "Customer Success Manager, Enterprise (Florida)",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success",
+      "company": "Samsara",
+      "title": "AI Engineer, Customer Success",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-customer-success-manager",
+      "company": "Keeper Security",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/elation-health-enterprise-customer-success-manager",
+      "company": "Elation Health",
+      "title": "Enterprise Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-engagement-manager",
+      "company": "Smartsheet",
+      "title": "Engagement Manager",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i",
+      "company": "Affirm",
+      "title": "Implementation Specialist I",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-gtm-program-manager-pricing-product-changes-stripe-1138741",
+      "company": "Stripe",
+      "title": "GTM Program Manager, Pricing & Product Changes",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "US Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-project-geologist",
+      "company": "J.S. Held LLC",
+      "title": "Project Geologist",
+      "track": "Events & regulation",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/chime-financial-inc-senior-manager-learning-programs-training-delivery",
+      "company": "Chime Financial, Inc",
+      "title": "Senior Manager, Learning Programs & Training Delivery",
+      "track": "Events & regulation",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
+      "company": "Maven Clinic",
+      "title": "Senior Provider Operations Manager",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager",
+      "company": "Foodsmart",
+      "title": "Food Operations Manager",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-director-gtm-operations-architecture",
+      "company": "Maven Clinic",
+      "title": "Director, GTM Operations & Architecture",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/chime-financial-inc-senior-training-lead",
+      "company": "Chime Financial, Inc",
+      "title": "Senior Training Lead",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-manager-competitive-programs",
+      "company": "Stripe",
+      "title": "Manager, Competitive Programs",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-order-to-cash",
+      "company": "Dropbox",
+      "title": "Finance Transformation Project Manager, Order to Cash",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes",
+      "company": "Stripe",
+      "title": "GTM Program Manager, Pricing & Product Changes",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-operations-external-artifacts",
+      "company": "Anthropic",
+      "title": "Research Operations, External Artifacts",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/brillio-project-manager-r01573664",
+      "company": "Brillio",
+      "title": "Project Manager - R01573664",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/planetscale-compliance-program-manager",
+      "company": "PlanetScale",
+      "title": "Compliance Program Manager",
+      "track": "Events & regulation",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
+      "company": "Expensify",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
+      "company": "Flag Theory",
+      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ottimate-enablement-consultant",
+      "company": "Ottimate",
+      "title": "Enablement Consultant",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ottimate-implementation-lead",
+      "company": "Ottimate",
+      "title": "Implementation Lead",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ottimate-payment-operations-team-lead",
+      "company": "Ottimate",
+      "title": "Payment Operations Team Lead",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-singapore",
+      "company": "GitLab",
+      "title": "Customer Success Engineer, Singapore",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast",
+      "company": "Cribl",
+      "title": "Customer Success Engineer, Northeast",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-director-customer-success-public-sector",
+      "company": "Abnormal",
+      "title": "Director, Customer Success - Public Sector",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-customer-success-manager-bilingual-spanish",
+      "company": "Keeper Security",
+      "title": "Customer Success Manager, Bilingual (Spanish)",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tines-customer-success-manager-ii-emea",
+      "company": "Tines",
+      "title": "Customer Success Manager II - EMEA",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-supervisor-project-coordination-team-pacific-time-zone-j-s-held-llc-1138751",
+      "company": "J.S. Held LLC",
+      "title": "Supervisor, Project Coordination Team (Pacific Time Zone)",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "US Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/everpure-lifecycle-value-manager-enterprise-customer-success-expansion-uk",
+      "company": "Everpure",
+      "title": "Lifecycle Value Manager (Enterprise Customer Success/ Expansion), UK",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-integrated-marketing-manager-global-programs",
+      "company": "Abnormal",
+      "title": "Integrated Marketing Manager, Global Programs",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/clipboard-customer-success-manager",
+      "company": "Clipboard",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+      "company": "JetBrains",
+      "title": "Technical Program Manager - Business Systems",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bitwarden-it-operations-engineer",
+      "company": "Bitwarden",
+      "title": "IT Operations Engineer",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/voltus-senior-market-operations-analyst-miso-spp",
+      "company": "Voltus",
+      "title": "Senior Market Operations Analyst (MISO/SPP)",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant",
+      "company": "Coinbase",
+      "title": "Prime Operations Assistant",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract",
+      "company": "Reddit",
+      "title": "Community Manager – French Speaking (12-Month Contract)",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dispel-uk-based-operations-analyst",
+      "company": "Dispel",
+      "title": "UK Based Operations Analyst",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager",
+      "company": "Tailscale",
+      "title": "Senior Business Operations & Strategy Manager",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/hitachi-solutions-finance-operations-solution-lead",
+      "company": "Hitachi Solutions",
+      "title": "Finance & Operations Solution Lead",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-ads-lightweight-ranking",
+      "company": "Pinterest",
+      "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-senior-technical-program-manager-infrastructure",
+      "company": "Pinterest",
+      "title": "Senior Technical Program Manager, Infrastructure",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-technical-program-manager-remote-eligible-in-bulgaria",
+      "company": "Smartsheet",
+      "title": "Sr. Technical Program Manager (Remote Eligible in Bulgaria)",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Systems Engineer, ML Platform",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer",
+      "company": "Portnox",
+      "title": "Onboarding Engineer",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-program-manager",
+      "company": "Stripe",
+      "title": "Marketing Operations Program Manager",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286",
+      "company": "Oportun",
+      "title": "Staff Technical Program Manager (R14286)",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-compensation-analyst-ii-programs-partnerships",
+      "company": "Affirm",
+      "title": "Compensation Analyst II (Programs & Partnerships)",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea",
+      "company": "GitLab",
+      "title": "Customer Success Engineer, MEA",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive-1",
+      "company": "Ping Identity",
+      "title": "Customer Success Executive",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive",
+      "company": "Ping Identity",
+      "title": "Customer Success Executive",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/vonage-customer-success-manager-api",
+      "company": "Vonage",
+      "title": "Customer Success Manager (API)",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-director-of-customer-success",
+      "company": "Instacart",
+      "title": "Director of Customer Success",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/alliants-limited-customer-success-executive-apac-middle-east",
+      "company": "Alliants Limited",
+      "title": "Customer Success Executive (APAC & Middle East)",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/elation-health-engagement-advisor",
+      "company": "Elation Health",
+      "title": "Engagement Advisor",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/freestar-senior-customer-success-manager-ad-tech-experience-required",
+      "company": "Freestar",
+      "title": "Senior Customer Success Manager- Ad Tech Experience Required!",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement",
+      "company": "Reddit",
+      "title": "Senior Forward Deployed Engineer (AI Enablement)",
+      "track": "Partner enablement",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-community-engagement-and-advocacy-manager-1",
+      "company": "Tailscale",
+      "title": "Community Engagement and Advocacy Manager",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-community-engagement-and-advocacy-manager",
+      "company": "Tailscale",
+      "title": "Community Engagement and Advocacy Manager",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst",
+      "company": "Ping Identity",
+      "title": "Sales Operations Analyst",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-content-understanding",
+      "company": "Pinterest",
+      "title": "Staff Machine Learning Engineer, Content Understanding",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-technical-program-manager-ads-delivery-infrastructure",
+      "company": "Pinterest",
+      "title": "Sr. Technical Program Manager, Ads Delivery Infrastructure",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-executive-services-program-manager",
+      "company": "Anthropic",
+      "title": "Executive Services Program Manager",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-engineering-lead-clinical-operations",
+      "company": "Clover Health",
+      "title": "Engineering Lead, Clinical Operations",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gemini-senior-associate-fraud-operations",
+      "company": "Gemini",
+      "title": "Senior Associate, Fraud Operations",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-sales-operations-manager-united-states-remote",
+      "company": "Grafana Labs",
+      "title": "Sales Operations Manager | United States | Remote",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-project-manager-transmission-distribution-remote",
+      "company": "AECOM",
+      "title": "Project Manager –Transmission & Distribution (Remote)",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-head-of-creative-operations",
+      "company": "Coinbase",
+      "title": "Head of Creative Operations",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dun-bradstreet-pursuit-channel-operations-manager-r-20201",
+      "company": "Dun & Bradstreet",
+      "title": "Pursuit & Channel Operations Manager (R-20201)",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-network-operations-manager-contracting",
+      "company": "Maven Clinic",
+      "title": "Network Operations Manager, Contracting",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-uk-remote",
+      "company": "Grafana Labs",
+      "title": "Product Marketing Operations Manager | UK | Remote",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-sweden-remote",
+      "company": "Grafana Labs",
+      "title": "Product Marketing Operations Manager | Sweden | Remote",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-spain-remote",
+      "company": "Grafana Labs",
+      "title": "Product Marketing Operations Manager | Spain | Remote",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-ireland-remote",
+      "company": "Grafana Labs",
+      "title": "Product Marketing Operations Manager | Ireland | Remote",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-germany-remote",
+      "company": "Grafana Labs",
+      "title": "Product Marketing Operations Manager | Germany | Remote",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-product-operations-intern-rewards",
+      "company": "Sezzle",
+      "title": "Product Operations Intern, Rewards",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-manager-emea-community-contract",
+      "company": "Reddit",
+      "title": "Manager, EMEA Community (Contract)",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-director-apj-field-operations",
+      "company": "ClickHouse",
+      "title": "Director, APJ Field Operations",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Engineer, Ads ML Efficiency",
+      "track": "Partner enablement",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-regional-partner-programs",
+      "company": "Zscaler",
+      "title": "Principal, Regional Partner Programs",
+      "track": "Partner enablement",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-senior-technical-program-manager-physical-security",
+      "company": "Vultr",
+      "title": "Senior Technical Program Manager, Physical Security",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-group-technical-program-manager-cx-product-experience",
+      "company": "Coinbase",
+      "title": "Group Technical Program Manager, CX Product Experience",
+      "track": "Partner enablement",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-customer-support-service-delivery-program-manager",
+      "company": "Mercury",
+      "title": "Senior Customer Support Service Delivery Program Manager",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-executive-advisory-programs-manager",
+      "company": "Stripe",
+      "title": "Executive Advisory Programs Manager",
+      "track": "Partner enablement",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist",
+      "company": "Global Dimensions, LLC",
+      "title": "Part-Time HUBZone Business Operations & Support Specialist",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/cardata-customer-success-manager",
+      "company": "Cardata",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 5,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/everpure-program-acquisition-executive-sled",
+      "company": "Everpure",
+      "title": "Program Acquisition Executive, SLED",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-analyst-sales-strategy-operations-rubrikx",
+      "company": "Rubrik Job Board",
+      "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-lead-forward-deployed-engineer-ai-enablement",
+      "company": "Reddit",
+      "title": "Lead Forward Deployed Engineer (AI Enablement)",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-demand-generation-program-manager-emea",
+      "company": "Coder Technologies Inc.",
+      "title": "Demand Generation Program Manager (EMEA)",
+      "track": "Events & regulation",
+      "fit": 4,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/blueprint-technologies-marketing-project-manager",
+      "company": "Blueprint Technologies",
+      "title": "Marketing Project Manager",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/capslock-creative-marketing-project-coordinator-1",
+      "company": "CapsLock",
+      "title": "Creative Marketing Project Coordinator",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Remote",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/jumio-product-and-project-marketing-specialist-temp-to-hire",
+      "company": "Jumio",
+      "title": "Product and Project Marketing Specialist (Temp to Hire)",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ao-globe-life-benefits-advisor-remote-life-insurance-training-provided",
+      "company": "AO Globe Life",
+      "title": "Benefits Advisor -- Remote (Life Insurance, Training Provided)",
+      "track": "Events & regulation",
+      "fit": 4,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/connection-inc-remote-customer-success-support-specialist-highlevel-required",
+      "company": "Connection Inc.",
+      "title": "Remote Customer Success & Support Specialist (HighLevel Required)",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/mind-computing-tier-2-3-operations-support-analyst-remote-opportunity",
+      "company": "Mind Computing",
+      "title": "Tier 2/3 Operations Support Analyst (Remote Opportunity)",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed",
+      "company": "Pinterest",
+      "title": "Staff Machine Learning Engineer, Homefeed",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-strategy-operations-business-partner-ocmo",
+      "company": "Stripe",
+      "title": "Marketing Strategy & Operations Business Partner, OCMO",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-sr-engagement-manager-forward-deployed-engineering-public-sector",
+      "company": "Databricks",
+      "title": "Sr. Engagement Manager, Forward Deployed Engineering - Public Sector",
+      "track": "Events & regulation",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centers-ohio",
+      "company": "Anthropic",
+      "title": "Community Engagement Manager, Data Centers (Ohio)",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-member-engagement-manager",
+      "company": "Clover Health",
+      "title": "Member Engagement Manager",
+      "track": "Events & regulation",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centres-canada",
+      "company": "Anthropic",
+      "title": "Community Engagement Manager, Data Centres (Canada)",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-amer-data-analyst-sales-strategy-and-operations",
+      "company": "Stripe",
+      "title": "AMER Data Analyst - Sales Strategy and Operations",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centers-montana-utah",
+      "company": "Anthropic",
+      "title": "Community Engagement Manager, Data Centers (Montana & Utah)",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra",
+      "company": "Turner & Townsend",
+      "title": "Technical Project Manager - Network and Infra",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
+      "company": "Stripe",
+      "title": "Fraud Operations Manager",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/m3usa-project-manager-quantitative-remote",
+      "company": "M3USA",
+      "title": "Project Manager, Quantitative (Remote)",
+      "track": "Events & regulation",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/airvu-media-senior-digital-project-manager",
+      "company": "AirVu Media",
+      "title": "Senior Digital Project Manager",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Africa Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-marketing-operations-manager",
+      "company": "Dropbox",
+      "title": "Marketing Operations Manager",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/furry-fellas-pet-service-llc-part-time-remote-administrative-operations-bookkeeping-specialist-furry-fellas",
+      "company": "Furry Fellas Pet Service LLC",
+      "title": "Part-Time Remote Administrative Operations & Bookkeeping Specialist - Furry Fellas Pet Service",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/sehyog-senior-english-tutor-uk-curriculum",
+      "company": "Sehyog",
+      "title": "Senior English Tutor (UK Curriculum)",
+      "track": "Learning & curriculum",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator",
+      "company": "Stayd Collective",
+      "title": "Cleaning Operations Coordinator",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Latin America Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
+      "company": "Smart Suites",
+      "title": "Vehicle Sourcing & Import Operations Manager",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-research-operations-lead",
+      "company": "Mercury",
+      "title": "Research Operations Lead",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Manager, Video Ranking",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-director-technical-program-management",
+      "company": "Pinterest",
+      "title": "Director, Technical Program Management",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-research-operations-lead-1",
+      "company": "Dropbox",
+      "title": "Research Operations Lead",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-research-operations-lead",
+      "company": "Dropbox",
+      "title": "Research Operations Lead",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations",
+      "company": "Warner Music Group",
+      "title": "Product Manager, Financial Operations",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-staff-strategic-operations-program-manager-gtm",
+      "company": "Mercury",
+      "title": "Staff Strategic Operations Program Manager - GTM",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/datavant-strategy-operations-analyst",
+      "company": "Datavant",
+      "title": "Strategy & Operations Analyst",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-strategy-operations-lead-global-demand-campaigns-field-marketing",
+      "company": "Stripe",
+      "title": "Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-program-manager-escalation-management",
+      "company": "Instacart",
+      "title": "Program Manager, Escalation Management",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-machine-learning-engineer-1",
+      "company": "Abnormal",
+      "title": "Machine Learning Engineer 1",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ruvixx-sea-engagement-specialist-compliance-software-anti-piracy-initiatives",
+      "company": "Ruvixx",
+      "title": "SEA - Engagement Specialist – Compliance & Software Anti-Piracy Initiatives",
+      "track": "Events & regulation",
+      "fit": 4,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4",
+      "company": "Twilio",
+      "title": "Machine Learning Engineer 4",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party",
+      "company": "EVERSANA",
+      "title": "Email Marketing Operations Assistant - Salesforce Marketing Cloud experience REQUIRED - No 3rd party candidates",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer",
+      "company": "Ritual",
+      "title": "Machine Learning Engineer",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india",
+      "company": "Volga Partners",
+      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote",
+      "company": "Meowtel",
+      "title": "Community Specialist (Support & Social Media) - Remote",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-customer-success-manager",
+      "company": "Ping Identity",
+      "title": "Senior Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bitwarden-principal-implementation-engineer-customer-support",
+      "company": "Bitwarden",
+      "title": "Principal Implementation Engineer, Customer Support",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-implementation-architect",
+      "company": "Dropbox",
+      "title": "Implementation Architect",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bitwarden-implementation-engineer-customer-support-apac",
+      "company": "Bitwarden",
+      "title": "Implementation Engineer, Customer Support (APAC)",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/budderfly-customer-success-manager",
+      "company": "Budderfly",
+      "title": "Customer Success Manager",
+      "track": "Partner enablement",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
+      "company": "Salesloft",
+      "title": "Principal Revenue Enablement Manager",
+      "track": "Partner enablement",
+      "fit": 3,
+      "location": "US Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/salesloft-principal-revenue-enablement-manager",
+      "company": "Salesloft",
+      "title": "Principal Revenue Enablement Manager",
+      "track": "Partner enablement",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-machine-learning-engineer-ii-roa-ltv-ml",
+      "company": "Affirm",
+      "title": "Machine Learning Engineer II (ROA + LTV ML)",
+      "track": "Partner enablement",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-industry-executive-intel-community-ai-transformation",
+      "company": "Databricks",
+      "title": "Industry Executive, Intel Community (AI Transformation)",
+      "track": "Events & regulation",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-project-controls-senior-manager",
+      "company": "AECOM",
+      "title": "Project Controls Senior Manager",
+      "track": "Partner enablement",
+      "fit": 3,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/n4-studio-senior-webflow-project-manager-contract",
+      "company": "N4 Studio",
+      "title": "Senior Webflow Project Manager (Contract)",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer",
+      "company": "Pinterest",
+      "title": "Staff Machine Learning Engineer",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-manager-feed-ecosystems",
+      "company": "Reddit",
+      "title": "Machine Learning Manager, Feed Ecosystems",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-data-scientist-community-engagement-inference",
+      "company": "Airbnb",
+      "title": "Senior Staff Data Scientist - Community Engagement (Inference)",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-trust",
+      "company": "Airbnb",
+      "title": "Senior Staff Machine Learning Engineer, Trust",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ensono-senior-mainframe-systems-programmer-cics",
+      "company": "Ensono",
+      "title": "Senior Mainframe Systems Programmer - CICS",
+      "track": "Partner enablement",
+      "fit": 3,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
+      "company": "Anovia",
+      "title": "Project Coordinator",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
+      "company": "ElevenLabs",
+      "title": "Production Manager (English Speaking)",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "US Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+      "company": "HILLSIDE ASSETS LIMITED",
+      "title": "Entry Level Market Specialist ( Full Training Provide",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/matillion-director-partner-marketing-programs",
+      "company": "Matillion",
+      "title": "Director, Partner Marketing Programs",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-revenue-enablement-manager-product",
+      "company": "Mercury",
+      "title": "Revenue Enablement Manager - Product",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/uprospect-founding-creative-marketing-lead-2-5k-3k-usd-base-monthly-exciting-multicultural",
+      "company": "UPROSPECT",
+      "title": "Founding Creative Marketing Lead | $2.5K - $3K USD Base monthly | Exciting Multicultural E-learning Company",
+      "track": "Learning technology",
+      "fit": 2,
+      "location": "Latin America Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Systems Engineer",
+      "track": "Learning technology",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout",
+      "company": "Affirm",
+      "title": "Manager, Machine Learning Engineering, Checkout",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-content-enablement-intern-2027-usa",
+      "company": "Pinterest",
+      "title": "Content Enablement Intern 2027 (USA)",
+      "track": "Learning & curriculum",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-machine-learning-engineer-ii-responsible-ai",
+      "company": "Pinterest",
+      "title": "Machine Learning Engineer II, Responsible AI",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-manager-machine-learning-engineering-applied-research",
+      "company": "Pinterest",
+      "title": "Sr. Manager, Machine Learning Engineering-Applied Research",
+      "track": "Workforce development",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-customer-engagement-experience",
+      "company": "Coinbase",
+      "title": "Group Product Manager, Customer Engagement & Experience",
+      "track": "Events & regulation",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-pricing-enablement-manager",
+      "company": "Fivetran",
+      "title": "Senior Pricing Enablement Manager",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-director-of-product-machine-learning-decisioning-platforms",
+      "company": "Upstart",
+      "title": "Director of Product, Machine Learning & Decisioning Platforms",
+      "track": "Partner enablement",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
+      "track": "Events & regulation",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Engineer",
+      "track": "Program operations",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/playlab-head-of-machine-learning",
+      "company": "Playlab",
+      "title": "Head of Machine Learning",
+      "track": "Learning & curriculum",
+      "fit": 2,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/okx-community-manager",
+      "company": "OKX",
+      "title": "Community Manager",
+      "track": "Events & regulation",
+      "fit": 2,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ao-globe-life-remote-entry-level-client-sales-representative-training-provided",
+      "company": "AO Globe Life",
+      "title": "Remote - Entry Level Client Sales Representative (Training Provided)",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-channel-enablement-manager",
+      "company": "Abnormal",
+      "title": "Channel Enablement Manager",
+      "track": "Partner enablement",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training",
+      "company": "Anthropic",
+      "title": "Research Engineer / Scientist, Pre-training",
+      "track": "Partner enablement",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-5",
+      "company": "Proxify AB",
+      "title": "Senior Machine Learning Engineer",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant",
+      "company": "M3USA",
+      "title": "Expert Network Project Assistant",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "UK Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/apex-companies-project-accounting-manager",
+      "company": "Apex Companies",
+      "title": "Project Accounting Manager",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "USA Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
+      "company": "Tailscale",
+      "title": "Product Designer, Docs & Learning",
+      "track": "Partner enablement",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning",
+      "company": "Tailscale",
+      "title": "Product Designer, Docs & Learning",
+      "track": "Partner enablement",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-machine-learning-engineer-growth-science",
+      "company": "Pinterest",
+      "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-machine-learning-engineer-l5",
+      "company": "Twilio",
+      "title": "Principal, Machine Learning Engineer (L5)",
+      "track": "Partner enablement",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
+      "company": "Twilio",
+      "title": "Machine Learning Engineer (L3)",
+      "track": "Partner enablement",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-machine-learning-engineer-assistance-engineering",
+      "company": "Airbnb",
+      "title": "Machine Learning Engineer, Assistance Engineering",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814",
+      "company": "EVERSANA",
+      "title": "Program Specialist II",
+      "track": "Other",
+      "fit": 0,
+      "location": "US Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/bright-tax-client-engagement-specialist-expat-tax",
+      "company": "Bright!Tax",
+      "title": "Client Engagement Specialist, Expat Tax",
+      "track": "Other",
+      "fit": 0,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/sellfire-remote-sales-rep-earn-up-to-450-meeting-free-ai-training-certification",
+      "company": "Sellfire",
+      "title": "Remote Sales Rep - Earn up to $450/Meeting, Free AI Training & Certification",
+      "track": "Other",
+      "fit": 0,
+      "location": "Canada Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-machine-learning-engineer-core-engineering",
+      "company": "Pinterest",
+      "title": "Machine Learning Engineer, Core Engineering",
+      "track": "Other",
+      "fit": 0,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/no-sweat-work-media-remote-high-end-automotive-ai-retoucher-south-africa-r700-per",
+      "company": "No Sweat Work Media",
+      "title": "Remote High-End Automotive AI Retoucher | South Africa | R700 per hour or project fee | Ad hoc work in 2027",
+      "track": "Other",
+      "fit": 0,
+      "location": "Africa Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-join-our-product-talent-community",
+      "company": "Upstart",
+      "title": "Join our Product Talent Community!",
+      "track": "Other",
+      "fit": 0,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed-search-quality",
+      "company": "Pinterest",
+      "title": "Staff Machine Learning Engineer, Homefeed & Search Quality",
+      "track": "Other",
+      "fit": 0,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-machine-learning-rl-velocity",
+      "company": "Anthropic",
+      "title": "Research Engineer, Machine Learning (RL Velocity)",
+      "track": "Other",
+      "fit": 0,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
+      "company": "Twilio",
+      "title": "Machine Learning Engineer 2",
+      "track": "Other",
+      "fit": 0,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/chemin-audio-recording-malay-speaker-short-term-project",
+      "company": "Chemin",
+      "title": "Audio Recording - Malay Speaker (Short-Term Project)",
+      "track": "Other",
+      "fit": 0,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-post-training",
+      "company": "Airbnb",
+      "title": "Senior Staff Machine Learning Engineer, Post Training",
+      "track": "Other",
+      "fit": 0,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india",
+      "company": "TransPerfect",
+      "title": "Plumeria - Voice Message Collection Project - India",
+      "track": "Other",
+      "fit": 0,
+      "location": "Asia Only",
+      "checked": "2026-12-10"
     }
   ]
 }
