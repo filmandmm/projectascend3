@@ -1,24 +1,19 @@
 import { createHash } from 'node:crypto'
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
+import { extractEvidence } from './evidence.js'
+import { evaluateTaste } from '../src/fieldwork/taste.js'
 import { localDate, safeLink, validDate } from '../src/fieldwork/model.js'
 
 const titlePattern = /learn|educat|curricul|instruction|train|adoption|assess|implement|onboard|program|project|partnership|enablement|compliance|customer success|event|operat|professional develop|faculty|academic/i
-const excludedTitle = /adjunct|\bintern\b|paraprofessional|classroom teacher|substitute teacher|nurse|physician|clinical|account executive|business development representative|sales development representative|software engineer/i
-const excludedType = /part.time|temporary|contractor|internship|freelance/i
+const excludedTitle = /adjunct|\bintern(?:ship)?\b|paraprofessional|classroom teacher|substitute teacher|nursing|\bnurse\b|physician|clinical|medical assistant|virtual teacher|account executive|sales representative|business development representative|sales development representative|software engineer|resume drop.off/i
+const excludedType = /part.time|temporary|\bcontract(?:or)?\b|internship|freelance/i
 const localMarket = /frankfort|lexington,?\s+(?:ky|kentucky)|georgetown,?\s+(?:ky|kentucky)|versailles,?\s+(?:ky|kentucky)/i
-
-export function track(title) {
-  if (/curricul|instruction|learn|train|assessment|academic/i.test(title)) return 'Learning & curriculum'
-  if (/partner|customer success|adoption|onboard|implementation/i.test(title)) return 'Partner enablement'
-  if (/compliance|regulatory|licensing|event/i.test(title)) return 'Events & regulation'
-  return 'Program operations'
-}
 
 function physicalLocation(value, remote = false) {
   if (localMarket.test(value)) return true
   if (!remote && !/\bremote\b|^united states$|^u\.?s\.?a?\.?$/i.test(value)) return false
-  return !/\b(?:canada|uk|united kingdom|india|europe|emea|latam|australia)\b/i.test(value) || /\b(?:united states|usa|us)\b/i.test(value)
+  return !/\b(?:canada|u\.?k\.?|united kingdom|india|europe|emea|latam|australia|philippines|germany|france|japan|singapore|mexico|brazil|argentina|mena|ksa|sub.saharan africa|belgrade)\b/i.test(value) || /\b(?:united states|usa|us)\b/i.test(value)
 }
 
 const fingerprint = value => typeof value === 'string' && value
@@ -32,23 +27,34 @@ export function normalizeBoard(source, payload, today = localDate()) {
   const records = source.format === 'lever' ? payload : source.format === 'workday' ? payload.jobPostings : payload.jobs
   if (!Array.isArray(records)) throw new Error('Expected an employer job list.')
   return records.map(row => {
-    const rawId = row.id || row.externalPath || row.jobUrl
+    const rawId = row.shortcode || row.id || row.externalPath || row.jobUrl
     const title = String(row.title || row.text || '').trim()
-    const location = String(row.location?.name || row.location || row.categories?.location || row.locationsText || '').trim()
-    const rawLink = row.absolute_url || row.jobUrl || row.hostedUrl ||
+    const location = String(row.location?.name || row.location || row.categories?.location || row.locationsText || [row.city, row.region, row.country].filter(Boolean).join(', ') || '').trim()
+    const rawLink = row.absolute_url || row.jobUrl || row.hostedUrl || row.url ||
       (source.format === 'workday' && row.externalPath ? source.publicRoot + row.externalPath : '')
     const url = safeLink(rawLink)
     if (!url || !rawId || !title) return null
+    const rawDescription = row.content || row.descriptionPlain || row.descriptionHtml || row.description || ''
+    const { lines, salary, requirements } = extractEvidence(rawDescription)
+    const geography = location || lines.find(line => /(?:united states|kentucky|remote)/i.test(line)) || ''
+    const taste = evaluateTaste({ title, body: lines.join(' '), location: geography, domain: source.domain, sector: source.sector,
+      maxBase: salary?.max ?? null, unit: row.department || row.departments?.[0]?.name,
+      employment: row.employmentType || row.categories?.commitment })
+    const kind = row.employmentType || row.categories?.commitment || ''
+    const unsuitable = taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
+    const relevant = !unsuitable && (titlePattern.test(title) || taste.fit >= 5) &&
+      physicalLocation(geography, row.isRemote === true || row.workplaceType === 'remote' || row.telecommuting === true || row.remote === true)
     const leverDate = source.format === 'lever' && Number.isFinite(row.createdAt) && Math.abs(row.createdAt) <= 8640000000000000
       ? new Date(row.createdAt).toISOString() : ''
     return {
       id: source.key + ':' + String(rawId), company: source.company, title, location, url,
       posted: cleanDate(row.publishedAt || row.first_published || row.jobPostDate || leverDate),
-      fingerprint: fingerprint(row.content || row.descriptionHtml || row.description),
-      checked: today, status: 'open', review: 'unreviewed', track: track(title), source: source.key,
-      relevant: titlePattern.test(title) && !excludedTitle.test(title) &&
-        !excludedType.test(row.employmentType || row.categories?.commitment || '') &&
-        physicalLocation(location, row.isRemote === true || row.workplaceType === 'remote'),
+      fingerprint: fingerprint(row.content || row.descriptionHtml || row.description || row.descriptionPlain),
+      ...(salary ? { pay: [salary.min, salary.max].map(value => '$' + value.toLocaleString('en-US')).join('–'), salaryQuote: salary.quote } : {}),
+      ...(requirements.length ? { requirements } : {}),
+      checked: today, status: unsuitable ? 'excluded' : 'open', review: 'unreviewed',
+      track: taste.track, fit: taste.fit, gap: taste.questions.join(' '), source: source.key,
+      relevant,
     }
   }).filter(Boolean)
 }
@@ -61,7 +67,7 @@ export function reconcile(previous, results, today = localDate()) {
     for (const job of verified) indexed.set(job.id, job)
     if (complete) {
       for (const job of indexed.values()) {
-        if (job.source === source.key && job.status !== 'closed' && !current.has(job.id)) {
+        if (job.source === source.key && job.status === 'open' && !current.has(job.id) && !verified.some(record => record.id === job.id)) {
           indexed.set(job.id, { ...job, status: 'closed', checked: today })
         }
       }
@@ -70,6 +76,10 @@ export function reconcile(previous, results, today = localDate()) {
       const old = indexed.get(item.id)
       if (!old && !item.relevant) continue
       const { relevant, ...job } = item
+      if (job.status === 'excluded' || (old?.review === 'unreviewed' && !relevant)) {
+        if (old) indexed.set(job.id, { ...old, ...job, status: 'excluded', review: 'unreviewed' })
+        continue
+      }
       const isChanged = old?.fingerprint && job.fingerprint && old.fingerprint !== job.fingerprint
       const preserve = old?.review && old.review !== 'unreviewed' && !isChanged
       indexed.set(item.id, {
@@ -77,7 +87,7 @@ export function reconcile(previous, results, today = localDate()) {
         fingerprint: job.fingerprint || old?.fingerprint || '',
         ...(preserve ? {
           review: old.review, track: old.track, company: old.company, location: old.location || job.location,
-          title: old.title, url: old.url,
+          title: old.title, url: old.url, gap: old.gap || job.gap,
         } : isChanged ? { rationale: '', gap: 'The employer changed the posting. Review the updated requirements.', requirement: '' } : {}),
       })
     }
@@ -110,8 +120,26 @@ async function collect(source, old, today) {
     }
     if (source.format !== 'workday') {
       const body = await json(source.url)
-      const items = normalizeBoard(source, body, today)
-      return { source, items, complete: true, count: items.length }
+      const items = new Map(normalizeBoard(source, body, today).map(item => [item.id, item]))
+      const verified = []
+      // A role can be accepting applications through its own posting while absent on a board listing.
+      if (source.format === 'greenhouse') {
+        for (const job of old.filter(job => job.status === 'open' && job.review !== 'unreviewed' && job.source === source.key && !items.has(job.id))) {
+          const id = job.id.slice(source.key.length + 1)
+          if (!/^\d+$/.test(id)) continue
+          try {
+            const record = await json(new URL(id + '?questions=true', source.url.split('?')[0] + '/'))
+            if (Array.isArray(record.questions) && record.questions.length) {
+              const [normalized] = normalizeBoard(source, { jobs: [record] }, today)
+              if (normalized) items.set(job.id, normalized)
+              else verified.push({ ...job })
+            } else verified.push({ ...job })
+          } catch (error) {
+            if (![404, 410].includes(error.status)) verified.push({ ...job })
+          }
+        }
+      }
+      return { source, items: [...items.values()], complete: true, count: items.size, verified }
     }
     const items = new Map()
     for (const searchText of source.queries) {
@@ -123,7 +151,8 @@ async function collect(source, old, today) {
     }
     const verified = []
     for (const job of new Map([...items.values(), ...old.filter(job => job.source === source.key && job.status === 'open')].map(job => [job.id, job])).values()) {
-      if (job.review === 'unreviewed' && (job.posted || !job.relevant)) continue
+      const candidate = items.get(job.id)
+      if (job.review === 'unreviewed' && !(candidate?.relevant ?? true) && !job.posted) continue
       const path = job.id.slice(source.key.length + 1)
       if (!path.startsWith('/job/')) continue
       try {
@@ -133,8 +162,14 @@ async function collect(source, old, today) {
           items.delete(job.id)
           verified.push({ ...job, status: 'closed', checked: today })
         } else if (record?.title) {
+          const sourceJob = items.get(job.id) || job
+          const [details] = normalizeBoard(source, { jobPostings: [{
+            title: record.title, externalPath: path, locationsText: [record.location, ...(record.additionalLocations || [])].filter(Boolean).join('; ') || sourceJob.location,
+            jobPostDate: record.startDate, description: record.jobDescription, employmentType: record.timeType,
+          }] }, today)
           items.set(job.id, {
-            ...job, ...items.get(job.id), id: job.id, relevant: job.relevant ?? true, checked: today,
+            ...job, ...sourceJob, ...details, id: job.id, url: sourceJob.url,
+            relevant: details?.relevant || sourceJob.relevant || job.review !== 'unreviewed',
             posted: cleanDate(record.startDate) || job.posted,
             fingerprint: fingerprint(record.jobDescription) || job.fingerprint || '',
           })

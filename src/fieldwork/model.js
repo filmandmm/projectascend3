@@ -20,7 +20,7 @@ export function safeLink(value) {
 }
 
 export function emptyDesk() {
-  return { applications: [], saved: [], dismissed: [], dailyTarget: 25, privateGuidance: '' }
+  return { applications: [], saved: [], dismissed: [], dailyTarget: 25, privateGuidance: '', feedback: [], signals: [] }
 }
 
 export function sortJobs(jobs) {
@@ -31,9 +31,14 @@ export function daysBetween(start, finish) {
   return validDate(start) && validDate(finish) ? Math.round((Date.parse(finish) - Date.parse(start)) / 86400000) : null
 }
 
+export function openFor(job, today = localDate()) {
+  const age = daysBetween(job.checked, today)
+  return job.status === 'open' && Boolean(safeLink(job.url)) &&
+    age !== null && age >= 0 && age <= 1 && (!job.closing || job.closing >= today)
+}
+
 export function readyFor(job, today = localDate()) {
-  return job.review === 'ready' && job.status === 'open' && safeLink(job.url) &&
-    validDate(job.checked) && daysBetween(job.checked, today) >= 0 && daysBetween(job.checked, today) <= 1
+  return job.review === 'ready' && openFor(job, today)
 }
 
 export function applicationStats(records, today = localDate()) {
@@ -56,10 +61,10 @@ export function applicationRecord(values, today = localDate()) {
   const responseAt = trimmed('responseAt')
   const rationale = trimmed('rationale')
   const link = trimmed('url')
-  if (!title || !company || !rationale || !validDate(appliedAt) || appliedAt > today) {
-    throw new Error('Enter the employer, role, an application date on or before today, and your reason for applying.')
+  if (!title || !company || !rationale || (appliedAt && (!validDate(appliedAt) || appliedAt > today))) {
+    throw new Error('Enter the employer, role, an application date on or before today if known, and your reason for applying.')
   }
-  if (responseAt && (!validDate(responseAt) || responseAt < appliedAt || responseAt > today)) {
+  if (responseAt && (!validDate(responseAt) || (appliedAt && responseAt < appliedAt) || responseAt > today)) {
     throw new Error('The first response must be between the application date and today.')
   }
   if (link && !safeLink(link)) throw new Error('Use an HTTPS employer link.')

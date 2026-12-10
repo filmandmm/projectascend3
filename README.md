@@ -7,6 +7,12 @@ Fieldwork is the application desk at [workprint.onrender.com](https://workprint.
 - **Applications** records date applied, rationale, first reply, current stage, and follow-up notes. Response rate and median time use recorded replies.
 - **Settings** shows research coverage and supports private notes, a target count, application import, and workspace export.
 
+## Architecture
+
+The employer collector keeps a versioned public-source snapshot. At startup the app indexes it in SQLite with full-text search and status, source, date, and track indexes. The private application log uses PostgreSQL and optimistic version checks. Open results need a current source check. An unsuccessful fetch preserves the previous record in the catalog without confirming that it is still open.
+
+The [portfolio demo](https://workprint.onrender.com/?demo=1) uses fictional roles and runs the same published eligibility rules. It can be opened without access to the private workspace. [Deployment status](https://workprint.onrender.com/status) shows source and catalog counts without disclosing application history.
+
 ## Research
 
 `node research/collect.js` reads the employers in `research/sources.json`. It preserves data when a source is unavailable and closes postings only after a successful full-board read, a confirmed closure, or a known deadline. Changed postings return to review. New jobs are unreviewed until evaluated against the candidate record.

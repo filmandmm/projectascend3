@@ -1,0 +1,38 @@
+const entity = { amp: '&', quot: '"', apos: "'", nbsp: ' ', lt: '<', gt: '>', ndash: '–', mdash: '—' }
+
+export function postingText(value) {
+  return String(value || '').replace(/&(#x[0-9a-f]+|#\d+|amp|quot|apos|nbsp|lt|gt|ndash|mdash);/giu, (_, code) => {
+    if (code[0] !== '#') return entity[code.toLowerCase()] || ' '
+    const n = code[1].toLowerCase() === 'x' ? Number.parseInt(code.slice(2), 16) : Number(code.slice(1))
+    return Number.isInteger(n) && n >= 32 && n <= 0x10ffff ? String.fromCodePoint(n) : ' '
+  }).replace(/<\/?(?:br|p|li|h[1-6]|div)(?:\s[^>]*)?\s*\/?>/giu, '\n')
+    .replace(/<[^>]*>/g, ' ').split(/\r?\n/).map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean)
+}
+
+export function payEvidence(lines) {
+  const qualified = /\b(?:base (?:pay|salary|compensation)|salary range|hiring range|compensation range|annual salary|annual pay|salary grade)\b/i
+  const unqualified = /total (?:compensation|cash|pay)|on-target|\bote\b|including (?:commission|bonus)|hourly|per hour/i
+  const pattern = /(?:US\s*)?\$\s*([\d,.]+)\s*([kK])?\s*(?:to|[-–—])\s*\$?\s*([\d,.]+)\s*([kK])?/i
+  for (let index = 0; index < lines.length; index++) {
+    const line = lines[index]
+    if (!qualified.test(line) || unqualified.test(line)) continue
+    const matchHere = line.match(pattern)
+    const next = lines[index + 1] || ''
+    const match = matchHere || (/^\s*\$/.test(next) && !unqualified.test(next) ? next.match(pattern) : null)
+    if (!match) continue
+    const amount = (value, k) => Number(value.replace(/,/g, '')) * (k ? 1000 : 1)
+    const min = amount(match[1], match[2])
+    const max = amount(match[3], match[4])
+    if (min < 15000 || max < min || max > 2000000) continue
+    return { min, max, quote: (matchHere ? line : line + ' ' + next).slice(0, 320) }
+  }
+  return null
+}
+
+export function extractEvidence(body) {
+  const lines = postingText(body)
+  const requirements = lines.filter(line => /\b(?:years?\b.{0,38}\bexperience|experience\b.{0,45}\b(?:required|with|in)|degree|qualifications)\b/i.test(line))
+    .filter(line => line.length >= 40 && line.length <= 350)
+    .slice(0, 5)
+  return { lines, requirements, salary: payEvidence(lines) }
+}

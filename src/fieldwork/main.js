@@ -1,24 +1,35 @@
 import '@fontsource-variable/manrope'
 import '@fontsource-variable/dm-sans'
 import './style.css'
-import result from '../../research/results.json'
+import bundledCatalog from '../../research/results.json'
+import { caseOutput, demo } from './demo.js'
+import { learnedAffinities } from './taste.js'
 import { hosted, request } from '../hosted.js'
-import { applicationRecord, emptyDesk, localDate, readyFor, safeLink, sortJobs } from './model.js'
+import { applicationRecord, emptyDesk, localDate, openFor, readyFor, safeLink, sortJobs } from './model.js'
 import { action, applicationForm, applicationsPage, dashboard, esc, frame, icon, jobDetails, jobsList, jobsPage, settingsPage, signIn } from './ui.js'
 
 const app = document.querySelector('#app')
 const dialog = document.querySelector('#dialog')
 const toast = document.querySelector('#toast')
 const key = 'fieldwork.workspace.v1'
+const portfolio = new URLSearchParams(location.search).get('demo') === '1'
 const filters = { search: '', track: '', review: '' }
-const jobById = new Map(result.jobs.map(job => [job.id, job]))
+let result = hosted ? { checkedAt: null, coverage: [], jobs: [] } : bundledCatalog
+let jobById = new Map(result.jobs.map(job => [job.id, job]))
+function setCatalog(next) {
+  result = next
+  jobById = new Map(result.jobs.map(job => [job.id, job]))
+}
 let state = { fieldwork: emptyDesk() }
 let revision = 0
 let authorized = !hosted
 let loaded = !hosted
 let saving = false
-let queue = 'ready'
+let queue = ''
 let toastTimer
+let searchTimer
+let searchVersion = 0
+let jobsPageNumber = 1
 
 function view() {
   const page = location.hash.slice(1)
@@ -43,26 +54,58 @@ function updateJobs(all) {
 }
 
 function render() {
+  if (portfolio) {
+    app.innerHTML = demo()
+    document.title = 'Fieldwork · Interactive portfolio demo'
+    return
+  }
   if (hosted && !authorized) {
     app.innerHTML = loaded ? signIn() : '<main class="auth"><p role="status">Opening Fieldwork…</p></main>'
     return
   }
   const desk = state.fieldwork
-  const all = sortJobs(result.jobs.filter(job => job.status === 'open'))
+  const all = sortJobs(result.jobs.filter(job => openFor(job)))
   const hidden = new Set([...desk.dismissed, ...desk.applications.flatMap(row => row.jobId ? [row.jobId] : [])])
   const queueJobs = all.filter(job => !hidden.has(job.id))
+  const affinity = learnedAffinities([
+    ...desk.signals.filter(item => item.track).map(item => ({
+      jobId: item.jobId || `${item.company} · ${item.note}`, track: item.track, action: 'applied',
+    })), ...desk.feedback,
+  ])
+  const weight = job => (job.fit || 0) + (affinity.get(job.track)?.score || 0)
   const ready = queueJobs.filter(job => readyFor(job)).sort((a, b) => (a.rank ?? 1000) - (b.rank ?? 1000))
+  const explore = queueJobs.filter(job => job.review === 'unreviewed').sort((a, b) => weight(b) - weight(a))
   const briefs = queueJobs.filter(job => job.review === 'followup')
   const saved = queueJobs.filter(job => desk.saved.includes(job.id))
   const active = view()
   const content = ({
-    dashboard: () => dashboard({ ready, saved, desk, result, selection: queue, briefs }),
+    dashboard: () => dashboard({ ready, saved, desk, result, selection: queue || (ready.length ? 'ready' : briefs.length ? 'confirm' : 'explore'), briefs, explore }),
     jobs: () => jobsPage(updateJobs(all), all, filters, result),
     applications: () => applicationsPage(desk.applications),
-    settings: () => settingsPage(desk, result),
+    settings: () => settingsPage(desk, result, affinity),
   })[active]()
   app.innerHTML = frame(active, content, hosted)
   document.title = `${active[0].toUpperCase() + active.slice(1)} · Fieldwork`
+  if (active === 'jobs' && hosted) void indexedSearch()
+}
+
+async function indexedSearch() {
+  const version = ++searchVersion
+  const params = new URLSearchParams({ q: filters.search, review: filters.review, track: filters.track, page: String(jobsPageNumber) })
+  try {
+    const response = await request('catalog/search?' + params)
+    if (view() !== 'jobs' || version !== searchVersion || !authorized) return
+    document.querySelector('#job-results').innerHTML = jobsList(response.jobs)
+    document.querySelector('#job-count').textContent = response.total + (response.total === 1 ? ' open job' : ' open jobs')
+    const end = Math.min(response.total, jobsPageNumber * 50)
+    const begin = end ? (jobsPageNumber - 1) * 50 + 1 : 0
+    document.querySelector('#job-pages').innerHTML = response.total > 50
+      ? `<span>${begin}–${end} of ${response.total}</span>
+        ${jobsPageNumber > 1 ? action('jobs-page', 'Previous', 'chevron-left', String(jobsPageNumber - 1)) : ''}
+        ${end < response.total ? action('jobs-page', 'Next', 'chevron-right', String(jobsPageNumber + 1)) : ''}` : ''
+  } catch (error) {
+    if (version === searchVersion && view() === 'jobs' && error.status === 401) resetSignIn('Your session ended. Sign in again.')
+  }
 }
 
 function setRecord(record) {
@@ -78,7 +121,8 @@ async function load() {
   const session = await request('session')
   authorized = session.authenticated
   if (authorized) {
-    const remote = await request('workspace')
+    const [remote, catalog] = await Promise.all([request('workspace'), request('catalog')])
+    setCatalog(catalog)
     setRecord(remote.state)
     revision = remote.revision
   }
@@ -125,6 +169,12 @@ function open(title, subtitle, body) {
   dialog.querySelector('form input, .close')?.focus({ preventScroll: true })
 }
 
+function trackAction(desk, jobId, action, reason = '') {
+  const job = jobById.get(jobId)
+  if (!job) return
+  desk.feedback = [...desk.feedback, { jobId, track: job.track, action, reason, at: new Date().toISOString() }].slice(-15000)
+}
+
 function openJob(id) {
   const job = jobById.get(id)
   if (job) open(job.title, job.company, jobDetails(job, state.fieldwork.saved.includes(id)))
@@ -154,6 +204,11 @@ function exportWorkspace() {
 }
 
 const actions = {
+  'jobs-page': id => {
+    jobsPageNumber = Number(id)
+    void indexedSearch()
+    document.querySelector('#job-count')?.scrollIntoView({ block: 'nearest' })
+  },
   queue(id) {
     queue = id
     render()
@@ -165,14 +220,21 @@ const actions = {
   close: () => dialog.close(),
   'save-job': async id => {
     const previous = state.fieldwork.saved.includes(id)
-    await save(desk => { desk.saved = previous ? desk.saved.filter(item => item !== id) : [...desk.saved, id] })
+    await save(desk => {
+      desk.saved = previous ? desk.saved.filter(item => item !== id) : [...desk.saved, id]
+      if (!previous) trackAction(desk, id, 'saved')
+      else desk.feedback = desk.feedback.filter(item => item.jobId !== id || item.action !== 'saved')
+    })
     openJob(id)
     notify(previous ? 'Removed from saved jobs.' : 'Saved to your dashboard.')
   },
-  dismiss: async id => {
-    await save(desk => { desk.dismissed = [...new Set([...desk.dismissed, id])] })
-    dialog.close()
-    notify('Passed. You can restore it in Settings.')
+  dismiss: id => {
+    const job = jobById.get(id)
+    if (!job) return
+    open('Pass on this job', job.title, `<form data-form="pass" data-id="${esc(id)}">
+      <label class="field"><span>Reason (optional)</span><input name="reason" maxlength="600"></label>
+      <label class="field"><span>How strongly?</span><select name="kind"><option value="passed">Pass for now</option><option value="rejected">Poor fit</option></select></label>
+      <p class="error" role="alert" hidden></p><button class="control primary" type="submit">Hide from dashboard</button></form>`)
   },
   'restore-dismissed': async () => {
     await save(desk => { desk.dismissed = [] })
@@ -197,11 +259,22 @@ const forms = {
     const row = applicationRecord({ ...Object.fromEntries(data), id: form.dataset.id || crypto.randomUUID(), jobId: form.dataset.job })
     await save(desk => {
       const previous = desk.applications.findIndex(entry => entry.id === row.id)
-      if (previous === -1) desk.applications = [...desk.applications, row]
-      else desk.applications[previous] = row
+      if (previous === -1) {
+        desk.applications = [...desk.applications, row]
+        trackAction(desk, row.jobId, 'applied')
+      } else desk.applications[previous] = row
     })
     dialog.close()
     notify('Application saved.')
+  },
+  async pass(data, form) {
+    const id = form.dataset.id
+    await save(desk => {
+      desk.dismissed = [...new Set([...desk.dismissed, id])]
+      trackAction(desk, id, data.get('kind') === 'rejected' ? 'rejected' : 'passed', String(data.get('reason') || ''))
+    })
+    dialog.close()
+    notify('Passed. You can restore it in Settings.')
   },
   async settings(data) {
     const target = Number(data.get('target'))
@@ -220,15 +293,21 @@ const forms = {
     if (!Array.isArray(values) || values.length > 1000) throw new Error('Choose an exported Fieldwork application log.')
     const unique = row => [row.company.toLowerCase(), row.title.toLowerCase(), row.appliedAt].join(' | ')
     const entries = values.map(value => applicationRecord({ ...value, id: crypto.randomUUID() }))
+    const signals = Array.isArray(stored?.fieldwork?.signals) ? stored.fieldwork.signals.filter(row =>
+      typeof row?.company === 'string' && row.company.length <= 200 && typeof row.note === 'string' && row.note.length <= 800 &&
+      (row.track === undefined || (typeof row.track === 'string' && row.track.length <= 100)) &&
+      (row.jobId === undefined || (typeof row.jobId === 'string' && row.jobId.length <= 300))) : []
     let added = 0
     await save(desk => {
       const combined = new Map(desk.applications.map(row => [unique(row), row]))
       for (const row of entries) {
         if (combined.has(unique(row))) continue
         combined.set(unique(row), row)
+        trackAction(desk, row.jobId, 'applied')
         added++
       }
       desk.applications = [...combined.values()]
+      desk.signals = [...new Map([...desk.signals, ...signals].map(item => [item.company + ' | ' + item.note, item])).values()]
     })
     dialog.close()
     notify(`${added} application records imported.`)
@@ -236,6 +315,12 @@ const forms = {
 }
 
 document.addEventListener('click', async event => {
+  const scenario = event.target.closest('[data-case]')
+  if (scenario && portfolio) {
+    for (const option of app.querySelectorAll('[data-case]')) option.setAttribute('aria-pressed', String(option === scenario))
+    document.querySelector('#demo-output').innerHTML = caseOutput(scenario.dataset.case)
+    return
+  }
   const button = event.target.closest('[data-action]')
   const callback = actions[button?.dataset.action]
   if (!callback) return
@@ -256,13 +341,23 @@ document.addEventListener('submit', async event => {
 document.addEventListener('input', event => {
   if (event.target.name !== 'search' || view() !== 'jobs') return
   filters.search = event.target.value
-  document.querySelector('#job-results').innerHTML = jobsList(updateJobs(sortJobs(result.jobs.filter(job => job.status === 'open'))))
+  jobsPageNumber = 1
+  clearTimeout(searchTimer)
+  if (hosted) {
+    searchVersion++
+    searchTimer = setTimeout(indexedSearch, 150)
+  } else {
+    const matches = updateJobs(sortJobs(result.jobs.filter(job => openFor(job))))
+    document.querySelector('#job-results').innerHTML = jobsList(matches)
+    document.querySelector('#job-count').textContent = matches.length + (matches.length === 1 ? ' open job' : ' open jobs')
+  }
 })
 document.addEventListener('change', event => {
   const { name, value } = event.target
   if (name === 'filter-track') filters.track = value
   else if (name === 'filter-review') filters.review = value
   else return
+  jobsPageNumber = 1
   render()
   app.querySelector(`[name="${name}"]`)?.focus()
 })
@@ -285,7 +380,7 @@ window.addEventListener('focus', async () => {
 })
 
 render()
-load().catch(() => {
+if (!portfolio) load().catch(() => {
   loaded = true
   resetSignIn('Could not reach the workspace. Try signing in again.')
 })

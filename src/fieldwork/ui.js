@@ -26,7 +26,7 @@ export function frame(page, content, live) {
 export function signIn(message = '') {
   return `<main class="auth"><article class="auth-card">${brand()}<h1>Open your search.</h1><p>Sign in to your private career workspace.</p>
     <form data-form="signin">${field('password', 'Workspace passphrase', '', 'type="password" autocomplete="current-password" maxlength="256" required')}
-    <p class="error" role="alert" ${message ? '' : 'hidden'}>${esc(message)}</p><button class="control primary" type="submit">Sign in ${icon('arrow-right')}</button></form></article></main>`
+    <p class="error" role="alert" ${message ? '' : 'hidden'}>${esc(message)}</p><button class="control primary" type="submit">Sign in ${icon('arrow-right')}</button></form><a href="/?demo=1" class="text-link portfolio-link">Try the portfolio demo ${icon('arrow-up-right')}</a></article></main>`
 }
 
 function status(job) {
@@ -42,16 +42,16 @@ export function jobCard(job, viewpoint = 'jobs') {
     ${icon('chevron-right')}</button>`
 }
 
-export function dashboard({ ready, saved, desk, result, selection, briefs }) {
+export function dashboard({ ready, saved, desk, result, selection, briefs, explore }) {
   const stats = applicationStats(desk.applications)
   const target = desk.dailyTarget
-  const modes = [['ready', 'Ready to apply', ready.length], ['confirm', 'Confirm first', briefs.length], ['saved', 'Saved', saved.length]]
-  const items = ({ ready, confirm: briefs, saved })[selection] || ready
+  const modes = [['ready', 'Ready to apply', ready.length], ['confirm', 'Confirm first', briefs.length], ['explore', 'Explore', explore.length], ['saved', 'Saved', saved.length]]
+  const items = ({ ready, confirm: briefs, explore, saved })[selection] || ready
   const primary = ready[0]
   return `<div class="dash-top"><div><div class="eyebrow"><span></span> THE APPLICATION DESK</div><h1>Make your<br><em>next move.</em></h1><p>Open the posting, see where your experience fits, and decide what to do next.</p>
     <div class="hero-actions">${primary ? action('job', 'Review top match', 'arrow-up-right', primary.id, 'primary') : '<a class="control primary" href="#jobs">Browse open jobs</a>'}<a href="#applications" class="text-link">View application log ${icon('arrow-right')}</a></div></div>
     <div class="hero-stat"><span>READY TO APPLY</span><strong>${ready.length}<small> / ${target}</small></strong><meter min="0" max="${target}" value="${Math.min(ready.length, target)}" aria-label="Ready to apply progress"></meter><p>${ready.length >= target ? 'Search target reached' : `${target - ready.length} more to reach your target`}</p></div></div>
-  <div class="desk-stats"><a href="#jobs"><span>${icon('radio')} Employer-source search</span><strong>${result.checkedAt ? day(result.checkedAt) : 'No run yet'}</strong></a><a href="#applications"><span>${icon('send')} Applied today</span><strong>${stats.today}</strong></a><a href="#applications"><span>${icon('clock-3')} Median first response</span><strong>${stats.median === null ? '—' : stats.median + ' days'}</strong></a></div>
+  <div class="desk-stats"><a href="#jobs"><span>${icon('radio')} Recently checked roles</span><strong>${result.counts?.active ?? result.jobs.length}</strong></a><a href="#applications"><span>${icon('send')} Applied today</span><strong>${stats.today}</strong></a><a href="#applications"><span>${icon('clock-3')} Median first response</span><strong>${stats.median === null ? '—' : stats.median + ' days'}</strong></a></div>
   <section class="desk-section"><header><h2>Decision list</h2><a class="text-link" href="#jobs">View all jobs ${icon('arrow-up-right')}</a></header>
   <div class="tabs" role="group" aria-label="Decision list">${modes.map(([key, label, count]) => `<button type="button" data-action="queue" data-id="${key}" aria-pressed="${selection === key}">${label}<span>${count}</span></button>`).join('')}</div>
   ${items.length ? items.slice(0, 25).map(job => jobCard(job, 'dashboard')).join('') : empty('Nothing in this view', 'When a role meets the checks or you save it, it will appear here.')}</section>`
@@ -63,8 +63,8 @@ export function jobsPage(items, all, filters, result) {
   <div class="browse-controls">${field('search', 'Find a job', filters.search, 'type="search" placeholder="Employer, title, or track" autocomplete="off"')}
   <label class="field"><span>Track</span><select name="filter-track"><option value="">All tracks</option>${categories.map(item => `<option ${filters.track === item ? 'selected' : ''}>${esc(item)}</option>`).join('')}</select></label>
   <label class="field"><span>Review status</span><select name="filter-review">${[['','All open jobs'],['ready','Ready to apply'],['followup','Confirm first'],['stretch','Qualification gap'],['unreviewed','Needs review']].map(([key,label]) => `<option value="${key}" ${filters.review === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label></div>
-  <section class="desk-section"><header><h2>${items.length} open ${items.length === 1 ? 'job' : 'jobs'}</h2><span class="muted">Read ${result.checkedAt ? day(result.checkedAt) : 'pending'}</span></header>
-  <div id="job-results">${jobsList(items)}</div></section>`
+  <section class="desk-section"><header><h2 id="job-count" aria-live="polite">${items.length} open ${items.length === 1 ? 'job' : 'jobs'}</h2><span class="muted">Read ${result.checkedAt ? day(result.checkedAt) : 'pending'}</span></header>
+  <div id="job-results">${jobsList(items.slice(0, 80))}</div><div id="job-pages" class="job-pages"></div></section>`
 }
 
 export function jobsList(items) {
@@ -77,7 +77,9 @@ export function jobDetails(job, saved) {
   <div class="fact-strip"><div><span>Location</span><strong>${esc(job.location || 'Unlisted')}</strong></div><div><span>Base pay</span><strong>${esc(job.pay || 'Unlisted')}</strong></div><div><span>Posted</span><strong>${day(job.posted)}</strong></div></div>
   ${job.rationale ? `<section><h3>Why this role</h3><p>${esc(job.rationale)}</p></section>` : '<section><h3>What to review</h3><p>Check the employer’s minimum qualifications, location, and pay before deciding whether to apply.</p></section>'}
   ${job.gap ? `<div class="gap"><strong>Check before applying</strong><p>${esc(job.gap)}</p></div>` : ''}
-  ${job.requirement ? `<section><h3>From the posting</h3><blockquote>${esc(job.requirement)}</blockquote></section>` : ''}
+  ${job.requirement || job.requirements?.length || job.salaryQuote ? `<section><h3>From the employer posting</h3>
+    ${[job.requirement || '', ...(job.requirements || []), job.salaryQuote || ''].filter(Boolean).filter((item, i, list) => list.indexOf(item) === i).map(item => `<blockquote>${esc(item)}</blockquote>`).join('')}</section>` : ''}
+  <p class="muted">Employer source checked ${day(job.checked)}.</p>
   <div class="detail-actions">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer" class="control primary">Open employer posting ${icon('arrow-up-right')}</a>` : ''}
   ${action('save-job', saved ? 'Unsave' : 'Save', 'bookmark', job.id)}${action('log', 'Log application', 'clipboard-plus', job.id)}${action('dismiss', 'Pass', 'x', job.id, 'quiet')}</div></div>`
 }
@@ -88,27 +90,30 @@ export function applicationsPage(records) {
   <div class="desk-stats application-stats"><div><span>Awaiting first response</span><strong>${stats.waiting}</strong></div><div><span>Response rate</span><strong>${records.length ? stats.responseRate + '%' : '—'}</strong></div><div><span>Median first response</span><strong>${stats.median === null ? '—' : stats.median + ' days'}</strong></div></div>
   <section class="desk-section"><header><h2>Application log</h2>${action('log', 'Log application', 'plus', '', 'primary')}</header>
   ${records.length ? [...records].sort((a, b) => b.appliedAt.localeCompare(a.appliedAt)).map(entry => `<button type="button" class="application-row" data-action="edit" data-id="${esc(entry.id)}">
-    <span><strong>${esc(entry.title)}</strong><small>${esc(entry.company)} · ${day(entry.appliedAt)}</small></span>
-    <span class="badge">${esc(entry.stage)}</span><span>${entry.responseAt ? daysBetween(entry.appliedAt, entry.responseAt) + ' days to reply' : 'No response logged'}</span>${icon('chevron-right')}</button>`).join('') : empty('Start your application log', 'Add a role after submitting through the employer’s site.')}</section>`
+    <span><strong>${esc(entry.title)}</strong><small>${esc(entry.company)} · ${entry.appliedAt ? day(entry.appliedAt) : 'Application date unrecorded'}</small></span>
+    <span class="badge">${esc(entry.stage)}</span><span>${entry.responseAt ? (entry.appliedAt ? daysBetween(entry.appliedAt, entry.responseAt) + ' days to reply' : 'Response recorded') : 'No response logged'}</span>${icon('chevron-right')}</button>`).join('') : empty('Start your application log', 'Add a role after submitting through the employer’s site.')}</section>`
 }
 
 export function applicationForm(entry, date) {
   return `<form data-form="application" data-id="${esc(entry.id || '')}" data-job="${esc(entry.jobId || '')}">
     <div class="form-grid">${field('company', 'Employer', entry.company, 'required maxlength="150"')}${field('title', 'Role', entry.title, 'required maxlength="200"')}</div>
     ${field('url', 'Employer link', entry.url, 'type="url" maxlength="1500"')}
-    <div class="form-grid">${field('appliedAt', 'Date applied', entry.appliedAt || date, `type="date" required max="${date}"`)}
+    <div class="form-grid">${field('appliedAt', 'Date applied (if known)', entry.id ? entry.appliedAt : date, `type="date" max="${date}"`)}
     ${field('responseAt', 'First response date', entry.responseAt, `type="date" max="${date}"`)}</div>
     <label class="field"><span>Current stage</span><select name="stage">${stages.map(stage => `<option ${entry.stage === stage ? 'selected' : ''}>${stage}</option>`).join('')}</select></label>
     ${area('rationale', 'Why you applied', entry.rationale, 'required rows="3" maxlength="2000"')}${area('notes', 'Notes and follow-ups', entry.notes, 'rows="3" maxlength="3000"')}
     <p class="error" role="alert" hidden></p><button type="submit" class="control primary">Save application</button></form>`
 }
 
-export function settingsPage(desk, { checkedAt, coverage = [] }) {
+export function settingsPage(desk, { checkedAt, coverage = [] }, affinity) {
   return `${section('Settings', 'Manage your search target, private records, and source history.')}
   <section class="desk-section settings-card"><header><h2>Search target</h2></header><form data-form="settings">${field('target', 'Number of ready-to-apply jobs', desk.dailyTarget, 'type="number" min="1" max="100" required')}
   ${area('guidance', 'Private search notes', desk.privateGuidance || '', 'rows="4" maxlength="5000"')}<button class="control primary">Save settings</button><p class="error" role="alert" hidden></p></form></section>
   <section class="desk-section settings-card"><header><h2>Search coverage</h2></header><div class="settings-body"><p>Last published search ${checkedAt ? day(checkedAt) : 'pending'}. The hourly search checks selected public employer feeds. A failed read never confirms a closing.</p>${coverage.length ? `<details><summary>Employer feed status</summary><ul>${coverage.map(source => `<li>${esc(source.company)} · ${source.status === 'ok' ? 'Read' : 'Unavailable'}${Number.isInteger(source.count) ? ' · ' + source.count + ' open' : ''}</li>`).join('')}</ul></details>` : ''}
   ${action('restore-dismissed', 'Restore passed jobs', 'undo-2')}</div></section>
+  <section class="desk-section settings-card"><header><h2>Search feedback</h2></header><div class="settings-body">
+    ${affinity.size ? `<ul>${[...affinity].map(([track, { count, score }]) => `<li>${esc(track)} · ${count} decisions · ${score > 0 ? '+' : ''}${score.toFixed(1)} preference weight</li>`).join('')}</ul>` : '<p>Saving, passing, and logging applications adjusts the Explore order.</p>'}
+    ${desk.signals.length ? `<ul>${desk.signals.map(item => `<li>${esc(item.company)} · ${esc(item.note)}</li>`).join('')}</ul>` : ''}</div></section>
   <section class="desk-section settings-card"><header><h2>Private records</h2></header><div class="settings-body actions">
    ${action('export', 'Download workspace backup', 'download')}${action('import-apps', 'Import application log', 'upload')}</div></section>`
 }

@@ -1,3 +1,4 @@
+import { loadCatalog } from './catalog.js'
 import { createHash, randomBytes, scrypt as scryptCallback, timingSafeEqual } from 'node:crypto'
 import { existsSync, readFileSync, createReadStream, statSync } from 'node:fs'
 import { createServer } from 'node:http'
@@ -44,7 +45,7 @@ async function body(req, limit) {
   }
 }
 
-export async function createWorkprintServer({ origin, password, directory, databaseUrl, connection, webRoot }) {
+export async function createWorkprintServer({ origin, password, directory, databaseUrl, connection, webRoot, catalog = loadCatalog() }) {
   if (!password || password.length < 16 || password.length > 256) throw new Error('Set WORKPRINT_PASSWORD to a private passphrase of 16–256 characters.')
   const publicUrl = new URL(origin)
   const loopback = ['localhost', '127.0.0.1', '[::1]'].includes(publicUrl.hostname)
@@ -93,10 +94,16 @@ export async function createWorkprintServer({ origin, password, directory, datab
     res.setHeader('Content-Security-Policy', "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; worker-src 'self' blob:; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'")
     if (secure) res.setHeader('Strict-Transport-Security', 'max-age=31536000')
     try {
-      const path = new URL(req.url, publicUrl).pathname
+      const url = new URL(req.url, publicUrl)
+      const path = url.pathname
       const method = req.method
       if (path === '/healthz' && method === 'GET') {
         return json(res, 200, { status: 'ok' })
+      }
+      if (path === '/status' && method === 'GET') {
+        const { checkedAt, coverage, counts } = catalog.snapshot()
+        return json(res, 200, { service: 'Fieldwork', checkedAt, sourcesRead: coverage.filter(row => row.status === 'ok').length,
+          sources: coverage.length, counts })
       }
       if (path.startsWith('/api/')) {
         const now = Math.floor(Date.now() / 1000)
@@ -132,6 +139,15 @@ export async function createWorkprintServer({ origin, password, directory, datab
           if (token) await storage.deleteSession(token)
           res.setHeader('Set-Cookie', cookie('', 0))
           return json(res, 200, { authenticated: false })
+        }
+        if (method === 'GET' && ['/api/catalog', '/api/catalog/search'].includes(path)) {
+          if (!authenticated) throw new RequestError(401, 'Sign in to open your workspace.')
+          if (path === '/api/catalog') return json(res, 200, catalog.snapshot())
+          const params = url.searchParams
+          return json(res, 200, catalog.search({
+            query: params.get('q') || '', track: params.get('track') || '', review: params.get('review') || '',
+            page: Number(params.get('page') || '1'),
+          }))
         }
         if (path !== '/api/workspace' || !['GET', 'PUT'].includes(method)) throw new RequestError(404, 'Unknown endpoint.')
         if (!authenticated) throw new RequestError(401, 'Sign in to open your workspace.')
@@ -171,6 +187,9 @@ export async function createWorkprintServer({ origin, password, directory, datab
       if (!res.headersSent) json(res, error.status || 500, { error: error.status ? error.message : 'The service could not complete the request.' })
     }
   })
-  server.on('close', () => void storage.close().catch(error => console.error('Database close failed:', error.code || error.name)))
+  server.on('close', () => {
+    catalog.close()
+    void storage.close().catch(error => console.error('Database close failed:', error.code || error.name))
+  })
   return server
 }

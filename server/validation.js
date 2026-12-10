@@ -27,13 +27,19 @@ const validJob = item => object(item) && fields(item, ['id', 'title', 'company',
   maybe(item.postedOn, value => value === '' || when(value)) &&
   ['primary', 'sample', 'exhaustiveRegions'].every(key => maybe(item[key], value => typeof value === 'boolean'))
 
-const validDeskApplication = row => object(row) && fields(row, ['id', 'jobId', 'title', 'company'], 200) &&
+const validDeskApplication = row => object(row) && fields(row, ['id', 'title', 'company'], 200) && text(row.jobId, 300) &&
   row.id.length > 0 && row.title.length > 0 && row.company.length > 0 && deskStages.includes(row.stage) &&
-  validDate(row.appliedAt) && (row.responseAt === '' || (validDate(row.responseAt) && row.responseAt >= row.appliedAt)) &&
+  (row.appliedAt === '' || validDate(row.appliedAt)) && (row.responseAt === '' || (validDate(row.responseAt) && (!row.appliedAt || row.responseAt >= row.appliedAt))) &&
   text(row.url, 1500) && (!row.url || safeLink(row.url)) && text(row.rationale, 2000) && row.rationale.length > 0 && text(row.notes, 3000)
 
+const validSignal = item => object(item) && text(item.company, 200) && text(item.note, 800) &&
+  maybe(item.track, track => text(track, 100)) && maybe(item.jobId, id => text(id, 300))
+const validFeedback = item => object(item) && text(item.jobId, 300) && text(item.track, 100) &&
+  ['applied', 'saved', 'passed', 'rejected'].includes(item.action) && text(item.reason, 600) && when(item.at)
+
 const validDesk = value => object(value) && items(value.applications, 5000, validDeskApplication) && unique(value.applications) &&
-  items(value.saved, 10000, item => text(item, 200)) && items(value.dismissed, 10000, item => text(item, 200)) &&
+  items(value.saved, 10000, item => text(item, 300)) && items(value.dismissed, 10000, item => text(item, 300)) &&
+  maybe(value.signals, value => items(value, 1000, validSignal)) && maybe(value.feedback, value => items(value, 15000, validFeedback)) &&
   Number.isSafeInteger(value.dailyTarget) && value.dailyTarget >= 1 && value.dailyTarget <= 100 && text(value.privateGuidance, 5000)
 
 export function validWorkspace(state) {

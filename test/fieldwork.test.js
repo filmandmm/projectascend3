@@ -45,3 +45,65 @@ test('application tracking keeps rationale and computes median only from actual 
   const workspace = { ...blankWorkspace(), fieldwork: { ...emptyDesk(), applications: [waiting, replied] } }
   assert.ok(validWorkspace(workspace))
 })
+
+test('unseen roles generalize from work and evidence across adjacent sectors', async () => {
+  const { evaluateTaste } = await import('../src/fieldwork/taste.js')
+  const cases = [
+    [{ title: 'Regional Professional Learning Consultant, Michigan', body: 'Support district adoption in your territory.' }, false, /territory/],
+    [{ title: 'Academy Instructional Designer', body: 'Create curriculum and training for regulatory teams.' }, false, /Confirm base pay/],
+    [{ title: 'Licensing Operations Lead', domain: 'Banking & lending' }, true],
+    [{ title: 'Learning Designer', unit: 'School of Nursing' }, true],
+    [{ title: 'Project Delivery Manager', domain: 'Creative agency' }, false],
+    [{ title: 'Project Delivery Manager', domain: 'Clinical healthcare' }, true],
+    [{ title: 'Workforce Development Partner', body: 'Develop training and support workforce programs.' }, false],
+    [{ title: 'HR Business Partner', body: 'Develop training and support workforce programs.' }, true],
+    [{ title: 'Operations Program Manager', location: 'Lexington, KY', body: '100% on-site' }, false],
+    [{ title: 'Operations Program Manager', location: 'Boston, MA', body: '100% on-site' }, true],
+    [{ title: 'Educator Training Lead', maxBase: 71000 }, true],
+  ]
+  for (const [job, excluded, unknown] of cases) {
+    const result = evaluateTaste(job)
+    assert.equal(Boolean(result.reasons.length), excluded, job.title)
+    if (unknown) assert.match(result.questions.join(' '), unknown)
+  }
+})
+
+test('repeated actions adjust exploration weight without multiplying repeated clicks', async () => {
+  const { learnedAffinities } = await import('../src/fieldwork/taste.js')
+  const learning = learnedAffinities([
+    { jobId: '1', track: 'Learning', action: 'saved' },
+    { jobId: '1', track: 'Learning', action: 'applied' },
+    { jobId: '2', track: 'Learning', action: 'applied' },
+    { jobId: '3', track: 'Operations', action: 'rejected' },
+  ])
+  assert.deepEqual(learning.get('Learning'), { count: 2, score: 4 / 3 })
+  assert.equal(learning.get('Operations').score, -.75)
+})
+
+test('catalog search independently filters by evidence age and review status', async () => {
+  const { createCatalog } = await import('../server/catalog.js')
+  const db = createCatalog({
+    checkedAt: '2026-12-09T18:02:00Z', coverage: [],
+    jobs: [
+      { ...opening, id: 'ready', title: 'Curriculum Learning Lead', review: 'ready', posted: date },
+      { ...opening, id: 'draft', title: 'Learning Program Manager' },
+      { ...opening, id: 'stale', title: 'Learning Lead', review: 'ready', checked: '2026-12-01' },
+    ],
+  })
+  try {
+    assert.equal(db.search({ query: 'learn', today: date, pageSize: 1 }).total, 2)
+    assert.equal(db.search({ query: 'learn', review: 'ready', today: date }).jobs[0].id, 'ready')
+    assert.equal(db.search({ query: '" OR *', today: date }).total, 0)
+    assert.deepEqual(db.snapshot(date).counts, { total: 3, active: 2, ready: 1, closed: 0, excluded: 0, stale: 1 })
+  } finally {
+    db.close()
+  }
+})
+
+test('salary evidence ignores OTE and preserves an explicit base-pay quote', async () => {
+  const { extractEvidence } = await import('../research/evidence.js')
+  const posting = extractEvidence('<p>On-target total salary range $60,000–$160,000.</p><p>Base salary range is $75k–$112k.</p>')
+  assert.equal(posting.salary.min, 75000)
+  assert.equal(posting.salary.max, 112000)
+  assert.match(posting.salary.quote, /Base salary/)
+})
