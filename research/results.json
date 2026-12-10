@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T13:30:55.787Z",
+  "checkedAt": "2026-12-10T13:33:21.642Z",
   "jobs": [
     {
       "id": "ashby:handshake:3a07888c-b383-4153-b2b2-9db418c5b20f",
@@ -2142,11 +2142,13 @@
       ],
       "checked": "2026-12-10",
       "status": "open",
-      "review": "unreviewed",
+      "review": "followup",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:eab"
+      "gap": "The employer requires 40–50% travel. Its Associate Director and Director postings are two levels for the same opening. Apply once at the level that matches your experience.",
+      "source": "greenhouse:eab",
+      "requirement": "Bachelor’s degree, with an excellent academic record and 5+ years of post-graduate, professional experience; or 4+ years of post-graduate, professional experience and advanced degree",
+      "rationale": "Use graduate education, district curriculum adoption, and consulting-like work with school leaders as examples of advising institutions. Describe how you simplified a decision through evidence and clear communication."
     },
     {
       "id": "greenhouse:eab:4534000009",
@@ -2164,10 +2166,10 @@
       ],
       "checked": "2026-12-10",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Confirm remote eligibility from Kentucky.",
+      "gap": "The employer says this is the same opening as Associate Director, Research Advisory Services (4533522009), with a higher experience bar. Apply through one posting. The role requires 40–50% travel.",
       "source": "greenhouse:eab"
     },
     {
@@ -4275,9 +4277,9 @@
       "gap": "Submit by December 14. The form requires a cover letter. The posting lists 5–10% occasional travel. Show specific examples of interpreting education data and coordinating other contributors.",
       "source": "greenhouse:ithaka",
       "rank": 3,
-      "pay": "",
+      "pay": "$80,000–$88,000",
       "closing": "2026-12-14",
-      "salaryQuote": "",
+      "salaryQuote": "The starting salary for this position ranges from $80,000 - $88,000 per year",
       "requirement": "Any combination of professional experience, volunteer work, coursework, and other transferable skills may be applied toward these qualifications.",
       "rationale": "Lead with coordinating complex public programs, using assessment data to support curriculum decisions, and writing for different education audiences. Connect those examples to moving adult learners and their credits between institutions."
     },
