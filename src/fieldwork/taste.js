@@ -24,7 +24,7 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   if (/\b(?:legal counsel|employment counsel|attorney|paralegal)\b/i.test(title)) reasons.push('Legal practice role')
   if (/\b(?:part.time|contractor|temporary|internship|freelance)\b/i.test(employment)) reasons.push('Employment terms conflict with a permanent full-time search')
   if (Number.isFinite(maxBase) && maxBase < (sector === 'Kentucky public' ? 75000 : 72000)) reasons.push('Published base-pay ceiling below the floor')
-  const restrictedStates = body.match(/(?:approved remote work states|fully remote options if you reside in one of the following states|must reside in one of the following states|only able to employ in the following states)[\s:–-]+([^.?!]{18,550})/i)
+  const restrictedStates = body.match(/(?:approved remote work states|fully remote options if you reside in one of the following states|must reside in one of the following states|only able to employ in the following states|currently hire full.time employees in the following states)[\s:–-]+([^.?!]{18,550})/i)
   if (restrictedStates) {
     const listing = restrictedStates[1]
     const hasStates = /\b(?:Alabama|California|New York|Texas|Florida)\b/i.test(listing) && listing.split(',').length >= 3

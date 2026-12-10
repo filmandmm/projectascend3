@@ -30,6 +30,7 @@ let toastTimer
 let searchTimer
 let searchVersion = 0
 let jobsPageNumber = 1
+let refreshing = false
 
 function view() {
   const page = location.hash.slice(1)
@@ -53,6 +54,12 @@ function updateJobs(all) {
   })
 }
 
+function samePosting(record, job) {
+  if (record.jobId) return record.jobId === job.id
+  if (record.url && record.url.split('#', 1)[0] === job.url.split('#', 1)[0]) return true
+  return record.company.toLowerCase() === job.company.toLowerCase() && record.title.toLowerCase() === job.title.toLowerCase()
+}
+
 function render() {
   if (portfolio) {
     app.innerHTML = demo()
@@ -65,8 +72,8 @@ function render() {
   }
   const desk = state.fieldwork
   const all = sortJobs(result.jobs.filter(job => openFor(job)))
-  const hidden = new Set([...desk.dismissed, ...desk.applications.flatMap(row => row.jobId ? [row.jobId] : [])])
-  const queueJobs = all.filter(job => !hidden.has(job.id))
+  const hidden = new Set(desk.dismissed)
+  const queueJobs = all.filter(job => !hidden.has(job.id) && !desk.applications.some(record => samePosting(record, job)))
   const affinity = learnedAffinities([
     ...desk.signals.filter(item => item.track).map(item => ({
       jobId: item.jobId || `${item.company} · ${item.note}`, track: item.track, action: 'applied',
@@ -182,7 +189,7 @@ function openJob(id) {
 
 function openApplication(id, edit = false) {
   const job = jobById.get(id)
-  const row = state.fieldwork.applications.find(entry => edit ? entry.id === id : job && entry.jobId === job.id)
+  const row = state.fieldwork.applications.find(entry => edit ? entry.id === id : job && samePosting(entry, job))
   const values = row || (job ? {
     jobId: job.id, title: job.title, company: job.company, url: safeLink(job.url), rationale: job.rationale || '',
   } : {})
@@ -368,16 +375,36 @@ window.addEventListener('hashchange', () => {
   if (authorized) app.querySelector('main')?.focus({ preventScroll: true })
   window.scrollTo(0, 0)
 })
-window.addEventListener('focus', async () => {
-  if (!hosted || !authorized || saving || dialog.open || document.activeElement?.closest('form')) return
+function mayRefresh() {
+  const editing = document.activeElement?.closest('form, input, select, textarea, [contenteditable]')
+  return hosted && authorized && !saving && !dialog.open && !document.hidden && !editing
+}
+
+async function syncFromHost(includeWorkspace = false) {
+  if (!mayRefresh() || refreshing) return
+  refreshing = true
   try {
-    const current = await request('workspace')
-    if (!authorized || saving || dialog.open || current.revision === revision) return
-    revision = current.revision
-    setRecord(current.state)
-    render()
-  } catch (error) { if (error.status === 401) resetSignIn('Your session ended. Sign in again.') }
-})
+    const [catalog, current] = await Promise.all([request('catalog'), includeWorkspace ? request('workspace') : null])
+    if (!mayRefresh()) return
+    const newCatalog = catalog.checkedAt !== result.checkedAt
+    const newWorkspace = current && current.revision > revision
+    if (newCatalog) setCatalog(catalog)
+    if (newWorkspace) {
+      revision = current.revision
+      setRecord(current.state)
+    }
+    if (newCatalog || newWorkspace) render()
+  } catch (error) {
+    if (error.status === 401 && mayRefresh()) resetSignIn('Your session ended. Sign in again.')
+  } finally {
+    refreshing = false
+  }
+}
+
+if (hosted && !portfolio) {
+  window.addEventListener('focus', () => void syncFromHost(true))
+  setInterval(() => void syncFromHost(), 5 * 60 * 1000)
+}
 
 render()
 if (!portfolio) load().catch(() => {

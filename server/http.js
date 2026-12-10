@@ -103,6 +103,7 @@ export async function createWorkprintServer({ origin, password, directory, datab
       if (path === '/status' && method === 'GET') {
         const { checkedAt, coverage, counts } = await catalog.snapshot()
         return json(res, 200, { service: 'Fieldwork', checkedAt, sourcesRead: coverage.filter(row => row.status === 'ok').length,
+          sourcesPartial: coverage.filter(row => row.status === 'partial').length,
           sources: coverage.length, counts })
       }
       if (path.startsWith('/api/')) {

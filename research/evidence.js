@@ -12,7 +12,7 @@ export function postingText(value) {
 export function payEvidence(lines) {
   const qualified = /\b(?:base (?:pay|salary|compensation)|salary range|starting salary|hiring range|compensation range|annual salary|annual pay|salary grade)\b/i
   const unqualified = /total (?:compensation|cash|pay|target(?:ed)? earnings)|on[- ](?:target|track)|\bote\b|combined with variable pay|including (?:commission|bonus)|hourly|per hour/i
-  const pattern = /(?:US\s*)?\$\s*([\d,.]+)\s*([kK])?\s*(?:to|[-–—])\s*\$?\s*([\d,.]+)\s*([kK])?/i
+  const pattern = /(?:US\s*)?\$\s*([\d,.]+)\s*([kK])?\s*(?:USD\s*)?(?:to|[-–—])\s*\$?\s*([\d,.]+)\s*([kK])?/i
   for (let index = 0; index < lines.length; index++) {
     const line = lines[index]
     if (!qualified.test(line) || unqualified.test(line)) continue

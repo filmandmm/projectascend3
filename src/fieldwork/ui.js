@@ -7,7 +7,9 @@ export const action = (name, text, glyph, id = '', options = 'secondary') => `<b
 export const field = (name, title, value = '', options = '') => `<label class="field"><span>${esc(title)}</span><input name="${name}" value="${esc(value)}" ${options}></label>`
 export const area = (name, title, value = '', options = '') => `<label class="field"><span>${esc(title)}</span><textarea name="${name}" ${options}>${esc(value)}</textarea></label>`
 const formatDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+const formatSearchTime = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York', timeZoneName: 'short' })
 export const day = value => value ? formatDate.format(new Date(value.length === 10 ? value + 'T00:00:00Z' : value)) : 'Date unlisted'
+const searchTime = value => Number.isFinite(Date.parse(value)) ? formatSearchTime.format(new Date(value)) : 'pending'
 const section = (title, subtitle) => `<header class="section-heading"><h1>${title}</h1><p>${subtitle}</p></header>`
 const empty = (title, copy) => `<div class="empty"><h3>${title}</h3><p>${copy}</p></div>`
 const nav = [['dashboard', 'Dashboard', 'panels-top-left'], ['jobs', 'Jobs', 'search'], ['applications', 'Applications', 'clipboard-list'], ['settings', 'Settings', 'settings-2']]
@@ -63,7 +65,7 @@ export function jobsPage(items, all, filters, result) {
   <div class="browse-controls">${field('search', 'Find a job', filters.search, 'type="search" placeholder="Employer, title, or track" autocomplete="off"')}
   <label class="field"><span>Track</span><select name="filter-track"><option value="">All tracks</option>${categories.map(item => `<option ${filters.track === item ? 'selected' : ''}>${esc(item)}</option>`).join('')}</select></label>
   <label class="field"><span>Review status</span><select name="filter-review">${[['','All open jobs'],['ready','Ready to apply'],['followup','Confirm first'],['stretch','Qualification gap'],['unreviewed','Needs review']].map(([key,label]) => `<option value="${key}" ${filters.review === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label></div>
-  <section class="desk-section"><header><h2 id="job-count" aria-live="polite">${items.length} open ${items.length === 1 ? 'job' : 'jobs'}</h2><span class="muted">Read ${result.checkedAt ? day(result.checkedAt) : 'pending'}</span></header>
+  <section class="desk-section"><header><h2 id="job-count" aria-live="polite">${items.length} open ${items.length === 1 ? 'job' : 'jobs'}</h2><span class="muted">Last search ${searchTime(result.checkedAt)}</span></header>
   <div id="job-results">${jobsList(items.slice(0, 80))}</div><div id="job-pages" class="job-pages"></div></section>`
 }
 
@@ -109,7 +111,7 @@ export function settingsPage(desk, { checkedAt, coverage = [] }, affinity) {
   return `${section('Settings', 'Manage your search target, private records, and source history.')}
   <section class="desk-section settings-card"><header><h2>Search target</h2></header><form data-form="settings">${field('target', 'Number of ready-to-apply jobs', desk.dailyTarget, 'type="number" min="1" max="100" required')}
   ${area('guidance', 'Private search notes', desk.privateGuidance || '', 'rows="4" maxlength="5000"')}<button class="control primary">Save settings</button><p class="error" role="alert" hidden></p></form></section>
-  <section class="desk-section settings-card"><header><h2>Search coverage</h2></header><div class="settings-body"><p>Last published search ${checkedAt ? day(checkedAt) : 'pending'}. The hourly search checks selected public employer feeds. A failed read never confirms a closing.</p>${coverage.length ? `<details><summary>Employer feed status</summary><ul>${coverage.map(source => `<li>${esc(source.company)} · ${source.status === 'ok' ? 'Read' : 'Unavailable'}${Number.isInteger(source.count) ? ' · ' + source.count + ' open' : ''}</li>`).join('')}</ul></details>` : ''}
+  <section class="desk-section settings-card"><header><h2>Search coverage</h2></header><div class="settings-body"><p>Last published search ${searchTime(checkedAt)}. Fieldwork checks employer feeds on an hourly schedule.</p>${coverage.length ? `<details><summary>Employer feed status</summary><ul>${coverage.map(source => `<li>${esc(source.company)} · ${source.status === 'ok' ? 'Read' : source.status === 'partial' ? 'Partially read' : 'Unavailable'}${Number.isInteger(source.count) ? ' · ' + source.count + ' listings read' : ''}</li>`).join('')}</ul></details>` : ''}
   ${action('restore-dismissed', 'Restore passed jobs', 'undo-2')}</div></section>
   <section class="desk-section settings-card"><header><h2>Search feedback</h2></header><div class="settings-body">
     ${affinity.size ? `<ul>${[...affinity].map(([track, { count, score }]) => `<li>${esc(track)} · ${count} decisions · ${score > 0 ? '+' : ''}${score.toFixed(1)} preference weight</li>`).join('')}</ul>` : '<p>Saving, passing, and logging applications adjusts the Explore order.</p>'}

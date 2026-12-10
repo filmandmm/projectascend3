@@ -30,7 +30,10 @@
     "format": "workday",
     "url": "https://americanredcross.wd1.myworkdayjobs.com/wday/cxs/americanredcross/American_Red_Cross_Careers",
     "publicRoot": "https://americanredcross.wd1.myworkdayjobs.com/American_Red_Cross_Careers",
-    "queries": ["Community Disaster Program Manager", "Lexington"]
+    "queries": [
+      "Community Disaster Program Manager",
+      "Lexington"
+    ]
   },
   {
     "key": "greenhouse:springboard",
@@ -124,7 +127,14 @@
     "format": "workday",
     "url": "https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
     "publicRoot": "https://cambiumlearning.wd1.myworkdayjobs.com/camb",
-    "queries": ["assessment", "project", "learning", "curriculum", "implementation", "operations"]
+    "queries": [
+      "assessment",
+      "project",
+      "learning",
+      "curriculum",
+      "implementation",
+      "operations"
+    ]
   },
   {
     "key": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
@@ -529,5 +539,101 @@
     "format": "lever",
     "company": "Wayground",
     "url": "https://api.lever.co/v0/postings/Wayground?mode=json"
+  },
+  {
+    "key": "greenhouse:cleargov",
+    "company": "ClearGov",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/cleargov/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:publicinput",
+    "company": "PublicInput",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/publicinput/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:guidde",
+    "company": "Guidde",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/guidde/jobs?content=true"
+  },
+  {
+    "key": "lever:articulate",
+    "company": "Articulate",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/articulate?mode=json"
+  },
+  {
+    "key": "lever:walkme",
+    "company": "WalkMe",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/walkme?mode=json"
+  },
+  {
+    "key": "lever:360learning",
+    "company": "360Learning",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/360learning?mode=json"
+  },
+  {
+    "key": "greenhouse:codeandtheory",
+    "company": "Code and Theory",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/codeandtheory/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:rga",
+    "company": "R/GA",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/rga/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:brainlabs",
+    "company": "Brainlabs",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/brainlabs/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:newengeninc",
+    "company": "New Engen",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/newengeninc/jobs?content=true"
+  },
+  {
+    "key": "lever:instrument",
+    "company": "Instrument",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/instrument?mode=json"
+  },
+  {
+    "key": "lever:superside",
+    "company": "Superside",
+    "format": "lever",
+    "url": "https://api.lever.co/v0/postings/superside?mode=json"
+  },
+  {
+    "key": "greenhouse:geniussports",
+    "company": "Genius Sports",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/geniussports/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:prizepicks",
+    "company": "PrizePicks",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/prizepicks/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:fanduel",
+    "company": "FanDuel",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/fanduel/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:riotgames",
+    "company": "Riot Games",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs?content=true"
   }
 ]
