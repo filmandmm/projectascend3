@@ -46,6 +46,7 @@ const view = () => {
 
 function render() {
   if (!online) return
+  app.classList.remove('mobile-nav-open')
   const page = view()
   const content = {
     overview: () => overview(state, workspace === 'demo'),
@@ -709,6 +710,7 @@ document.addEventListener('click', event => {
   const control = event.target.closest('[data-action]')
   if (control) actions[control.dataset.action]?.(control.dataset.id)
   if (event.target.closest('a[href^="#"]') && dialog.open) dialog.close()
+  if (event.target.closest('.sidebar a') && app.classList.contains('mobile-nav-open')) actions.menu()
   if (event.target === dialog) dialog.close()
 })
 document.addEventListener('input', event => {
