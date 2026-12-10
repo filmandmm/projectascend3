@@ -30,7 +30,7 @@ function sourcePosting(job, index) {
   const date = postedOn ? `Posted on ${postedOn}` : ''
   return {
     ...job, primary: true, sample: true, postedOn, payPeriod: 'Annual',
-    track: ['Training & business operations', 'Civic & workforce development', 'Training & business operations', 'Training & business operations', 'EdTech & curriculum'][index],
+    track: ['Training & business operations', 'Civic & workforce development', 'Training & business operations', 'Training & business operations', 'EdTech & curriculum'][index] || 'Training & business operations',
     description: [employer, arrangement, geography, employment, pay, date, job.description, ...job.requirements.map(item => item.text)].filter(Boolean).join('\n'),
     quotes: { employer, arrangement, geography, employment, pay, date },
   }
@@ -52,6 +52,12 @@ export function demoWorkspace() {
         requirements: [requirement('req-6', 'Lead an operational rollout', 'claim-demo-1')], createdAt: dt(5) },
       { ...base, id: 'job-demo-5', title: 'Partner Operations Manager', company: 'Blueline', regions: '', min: 90000, max: 110000,
         requirements: [requirement('req-7', 'Support partner onboarding', 'claim-demo-3')], createdAt: dt(6) },
+      { ...base, id: 'job-demo-6', title: 'Operations Project Lead', company: 'Daymark', min: 102000, max: 124000, stage: 'Drafting',
+        requirements: [requirement('req-8', 'Lead a shared rollout across teams', 'claim-demo-1')], createdAt: dt(7) },
+      { ...base, id: 'job-demo-7', title: 'Partner Enablement Lead', company: 'Fieldwell', min: 95000, max: 120000, stage: 'Interview',
+        followup: dt(-2).slice(0, 10), requirements: [requirement('req-9', 'Coordinate partner onboarding', 'claim-demo-3')], createdAt: dt(8) },
+      { ...base, id: 'job-demo-8', title: 'Delivery Program Manager', company: 'Orchard Works', min: 108000, max: 132000, stage: 'Closed',
+        requirements: [requirement('req-10', 'Establish recurring reporting', 'claim-demo-2')], createdAt: dt(9) },
     ].map(sourcePosting),
     activity: [
       { title: 'Opportunity added', detail: 'Senior Operations Manager · Everfield', icon: 'briefcase-business', at: dt(1) },

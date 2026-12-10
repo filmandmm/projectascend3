@@ -5,12 +5,12 @@ import { blankWorkspace, boardOpportunities, draftApplication, evaluate, employm
 import { demoWorkspace } from './demo.js'
 import {
   applications, badge, button, calibration, escape, evidence, icon, input, jobDetails, opportunities,
-  overview, pages, preferences, select, shell, textarea,
+  orderedOpportunities, overview, pages, preferences, select, shell, textarea,
 } from './views.js'
 
 import { hosted, request } from './hosted.js'
 import { restoreWorkspace } from '../server/validation.js'
-import { excludedDomains, factFields, tracks } from './policy.js'
+import { excludedDomains, factFields, priority, tracks } from './policy.js'
 
 const storagePrefix = 'workprint.v1.'
 const app = document.querySelector('#app')
@@ -35,6 +35,10 @@ let filter = 'Apply now'
 let age = ''
 let trackFilter = ''
 let activeJob = ''
+let applicationLayout = read('application-layout', 'board') === 'list' ? 'list' : 'board'
+let draggedJob = ''
+let reviewing = []
+let lastActivity = Date.now()
 let applicationEdits = null
 let toastTimer
 const jobById = id => state.jobs.find(job => job.id === id)
@@ -52,7 +56,7 @@ function render() {
     overview: () => overview(state, workspace === 'demo'),
     opportunities: () => opportunities(state, filter, age, trackFilter),
     evidence: () => evidence(state),
-    applications: () => applications(state),
+    applications: () => applications(state, applicationLayout),
     calibration: () => calibration(state),
     preferences: () => preferences(state, hosted && workspace === 'personal'),
   }
@@ -201,7 +205,13 @@ function jobForm(job) {
 function showJob(job) {
   if (!job) return
   activeJob = job.id
-  open(job.title, job.company, jobDetails(job, state))
+  const position = reviewing.indexOf(job.id)
+  const controls = position < 0 ? '' : `<div class="review-nav" aria-label="Sequential opportunity review">
+    <span><strong>Role ${position + 1}</strong> of ${reviewing.length}</span>
+    <div>${position > 0 ? button('Previous', 'review-role', 'arrow-left', 'secondary', reviewing[position - 1]) : ''}
+    ${position < reviewing.length - 1 ? button('Next role', 'review-role', 'arrow-right', 'primary', reviewing[position + 1]) : button('Finish review', 'close', 'check')}</div>
+  </div>`
+  open(job.title, job.company, controls + jobDetails(job, state))
 }
 
 function sourceForm() {
@@ -373,8 +383,80 @@ function comparePolicy() {
     <div class="dialog-actions">${button('Return to preferences', 'close', 'arrow-left')}</div>`)
 }
 
+async function moveApplication(id, stage, restoreFocus = false) {
+  const job = jobById(id)
+  if (!job || !stages.slice(1).includes(stage) || job.stage === stage) return
+  const changed = await save(next => {
+    next.jobs.find(item => item.id === id).stage = stage
+    logActivity(next, `Application moved to ${stage.toLowerCase()}`, job.title, 'send')
+  })
+  if (!changed) {
+    if (view() === 'applications') render()
+    return
+  }
+  const control = app.querySelector(`[name="pipeline-stage"][data-id="${CSS.escape(id)}"]`)
+  if (restoreFocus && control) {
+    control.focus({ preventScroll: true })
+    control.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }
+  notify(`${job.title} moved to ${stage}.`)
+}
+
+function scenario(id) {
+  const job = jobById(id)
+  if (!job) return
+  const read = evaluate(job, state)
+  open('What-if priority', `${job.title} · ${job.company}`, `
+    <div class="scenario-intro"><span class="tile lavender">${icon('sliders-horizontal')}</span><p>Explore how a confirmed answer or a change in application effort would affect this role. Your saved record stays as it is.</p></div>
+    <div class="scenario-controls" id="scenario-controls" data-id="${escape(id)}">
+      ${select('Application effort', 'scenario-effort', job.effort || 'Low', ['Low', 'Moderate', 'High'])}
+      ${read.missing.map((check, index) => select(check.label, 'scenario-' + index, 'Unknown', [
+        ['Unknown', 'Keep unknown'], ['Pass', 'Assume it meets criteria'], ['Fail', 'Assume it fails criteria'],
+      ])).join('')}
+    </div>
+    <div id="scenario-result" aria-live="polite"></div>
+    <div class="dialog-actions">${button('Back to opportunity', 'view-job', 'arrow-left', 'secondary', job.id)}</div>`)
+  updateScenario()
+}
+
+function updateScenario() {
+  const controls = dialog.querySelector('#scenario-controls')
+  if (!controls) return
+  const job = jobById(controls.dataset.id)
+  if (!job) return
+  const read = evaluate(job, state)
+  const assumed = new Map(read.missing.map((check, index) => [
+    check.label, controls.querySelector(`[name="scenario-${index}"]`).value,
+  ]))
+  const checks = read.checks.map(check => ({ ...check, status: assumed.get(check.label) || check.status }))
+  const effort = controls.querySelector('[name="scenario-effort"]').value
+  const estimated = priority({ ...job, effort }, checks, read.coverage)
+  const delta = estimated.score - read.score
+  const signed = delta > 0 ? '+' + delta : String(delta)
+  const copy = delta ? `${signed} points compared with the saved priority` : 'Same score as the saved priority'
+  const measure = (label, value) => `<div class="scenario-measure"><span>${label}</span><meter value="${value}" max="100" aria-label="${label}"></meter><strong>${value}</strong></div>`
+  dialog.querySelector('#scenario-result').innerHTML = `<section class="scenario-output">
+    <header><div><span>ESTIMATED PRIORITY</span><strong>${estimated.score}<small> / 100</small></strong></div>${badge(estimated.queue)}</header>
+    ${measure('Saved priority', read.score)}${measure('What-if priority', estimated.score)}<p>${copy}</p>
+  </section>`
+}
+
 const actions = {
   close: () => dialog.close(),
+  scenario,
+  'start-review': () => {
+    reviewing = orderedOpportunities(state, filter, age, trackFilter).map(({ job }) => job.id)
+    showJob(jobById(reviewing[0]))
+  },
+  'review-role': id => showJob(jobById(id)),
+  'application-layout': layout => {
+    applicationLayout = layout === 'list' ? 'list' : 'board'
+    try { localStorage.setItem(storagePrefix + 'application-layout', JSON.stringify(applicationLayout)) } catch {
+      // View selection remains usable without browser storage.
+    }
+    render()
+    app.querySelector('[data-action="application-layout"][aria-pressed="true"]')?.focus()
+  },
   menu: () => {
     const shown = app.classList.toggle('mobile-nav-open')
     app.querySelector('.mobile-menu').setAttribute('aria-expanded', shown)
@@ -717,6 +799,7 @@ document.addEventListener('click', event => {
   if (event.target.closest('.sidebar a') && app.classList.contains('mobile-nav-open')) actions.menu()
   if (event.target === dialog) dialog.close()
 })
+dialog.addEventListener('close', () => { reviewing = [] })
 document.addEventListener('input', event => {
   if (event.target.id === 'workspace-search') {
     dialog.querySelector('#search-results').innerHTML = searchResults(event.target.value)
@@ -724,6 +807,14 @@ document.addEventListener('input', event => {
 })
 document.addEventListener('change', event => {
   const { name, value } = event.target
+  if (name === 'pipeline-stage') {
+    void moveApplication(event.target.dataset.id, value, true)
+    return
+  }
+  if (name?.startsWith('scenario-')) {
+    updateScenario()
+    return
+  }
   if (name === 'posting-age' || name === 'track-filter') {
     if (name === 'posting-age') age = value
     else trackFilter = value
@@ -734,7 +825,47 @@ document.addEventListener('change', event => {
     dialog.querySelector('#claim-source-preview').textContent = sourceById(event.target.value)?.text || ''
   }
 })
+function highlightLane(lane) {
+  for (const item of app.querySelectorAll('.pipeline-lane.drop-active')) item.classList.remove('drop-active')
+  lane?.classList.add('drop-active')
+}
+
+document.addEventListener('dragstart', event => {
+  const card = event.target.closest('[data-pipeline-job]')
+  if (!card) return
+  draggedJob = card.dataset.pipelineJob
+  card.classList.add('is-dragging')
+  event.dataTransfer.setData('text/plain', draggedJob)
+  event.dataTransfer.effectAllowed = 'move'
+})
+document.addEventListener('dragover', event => {
+  if (!draggedJob) return
+  const lane = event.target.closest('[data-drop-stage]')
+  if (lane) {
+    event.preventDefault()
+    event.dataTransfer.dropEffect = 'move'
+  }
+  if (lane?.classList.contains('drop-active')) return
+  highlightLane(lane)
+})
+document.addEventListener('drop', event => {
+  const lane = event.target.closest('[data-drop-stage]')
+  if (!lane || !draggedJob) return
+  event.preventDefault()
+  const id = draggedJob
+  draggedJob = ''
+  app.querySelector('.is-dragging')?.classList.remove('is-dragging')
+  highlightLane()
+  void moveApplication(id, lane.dataset.dropStage)
+})
+document.addEventListener('dragend', () => {
+  draggedJob = ''
+  app.querySelector('.is-dragging')?.classList.remove('is-dragging')
+  highlightLane()
+})
+document.addEventListener('pointerdown', () => { lastActivity = Date.now() })
 document.addEventListener('keydown', event => {
+  lastActivity = Date.now()
   if (!online) return
   if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
     event.preventDefault()
@@ -756,5 +887,7 @@ window.addEventListener('storage', event => {
 if (hosted) {
   void connect()
   window.addEventListener('focus', () => void syncWorkspace())
-  setInterval(() => { if (!document.hidden) void syncWorkspace() }, 15000)
+  setInterval(() => {
+    if (!document.hidden && Date.now() - lastActivity < 120000) void syncWorkspace()
+  }, 15000)
 } else render()

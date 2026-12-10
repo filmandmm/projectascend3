@@ -87,13 +87,12 @@ function hero() {
 function metric(label, value, detail, glyph, theme, href) {
   return `<a class="metric panel" href="${href}"><div><span class="metric-label">${label}</span><strong>${value}</strong><small>${detail}</small></div><span class="tile ${theme}">${icon(glyph)}</span></a>`
 }
-function opportunityRow(job, state, i, expanded = false) {
-  const read = evaluate(job, state)
+function opportunityRow(job, read, i, expanded = false) {
   return `<button type="button" class="op-row ${expanded ? 'expanded' : ''}" data-action="view-job" data-id="${escape(job.id)}">
     ${monogram(job.company, i)}
     <span class="op-info"><strong>${escape(job.title)}</strong><small>${escape(job.company)}<span class="dot-separator"></span>${escape(expanded ? read.age.label : (job.mode || read.age.label))}</small></span>
     ${expanded ? `<span class="row-salary">${escape(salary(job))}</span><span class="row-coverage">${read.score || '—'} <small>priority</small></span>` : ''}
-    ${badge(read.queue)}
+    ${badge(job.stage === 'Saved' ? read.queue : job.stage)}
     ${icon('chevron-right')}
   </button>`
 }
@@ -117,27 +116,36 @@ export function overview(state, demo) {
     </section>
     <div class="overview-grid">
       <section class="panel" aria-labelledby="recent-title"><header class="panel-heading"><div><h2 id="recent-title">Recent opportunities</h2><p>Roles you’ve added to your workspace</p></div><a href="#opportunities" class="text-link">View all ${icon('arrow-right')}</a></header>
-        ${state.jobs.length ? `<div class="op-list">${state.jobs.slice(0, 3).map((job, i) => opportunityRow(job, state, i)).join('')}</div>` :
+        ${state.jobs.length ? `<div class="op-list">${state.jobs.slice(0, 3).map((job, i) => opportunityRow(job, evaluate(job, state), i)).join('')}</div>` :
           empty('Start with a role', 'Add a job posting to compare it with your preferences.', 'briefcase-business', button('Add opportunity', 'new-job', 'plus'))}
       </section>
       <section class="panel" aria-labelledby="activity-title"><header class="panel-heading"><div><h2 id="activity-title">Recent activity</h2><p>Updates in this workspace</p></div><span class="muted activity-heading-icon">${icon('clock-3')}</span></header>${activity(state.activity)}</section>
     </div>`
 }
 
-export function opportunities(state, filter, age, track) {
-  const groups = ['Apply now', 'Stretch', 'Verify source', 'Outside criteria', 'All']
-  const rows = state.jobs.map(job => ({ job, read: evaluate(job, state) }))
-  const jobs = rows.filter(({ job, read }) => (
-    (filter === 'All' || read.queue === filter) &&
+function orderOpportunities(rows, filter, age, track) {
+  return rows.filter(({ job, read }) => (
+    (filter === 'All' || (job.stage === 'Saved' && read.queue === filter)) &&
     (!age || (read.age.days !== null && read.age.days <= Number(age))) &&
     (!track || job.track === track)
   )).sort((a, b) => b.read.score - a.read.score || (a.read.age.days ?? Infinity) - (b.read.age.days ?? Infinity))
-  return `${heading('Opportunities', 'Prioritize promising roles and see what still needs verification.', button('Import board', 'import-board', 'upload'))}
+}
+
+export function orderedOpportunities(state, filter, age, track) {
+  return orderOpportunities(state.jobs.map(job => ({ job, read: evaluate(job, state) })), filter, age, track)
+}
+
+export function opportunities(state, filter, age, track) {
+  const groups = ['Apply now', 'Stretch', 'Verify source', 'Outside criteria', 'All']
+  const rows = state.jobs.map(job => ({ job, read: evaluate(job, state) }))
+  const jobs = orderOpportunities(rows, filter, age, track)
+  const review = jobs.length ? button('Start review', 'start-review', 'play', 'primary') : ''
+  return `${heading('Opportunities', 'Prioritize promising roles and see what still needs verification.', button('Import board', 'import-board', 'upload') + review)}
     <section class="panel">
-      <div class="filter-bar" role="group" aria-label="Filter opportunities">${groups.map(group => `<button type="button" class="filter ${group === filter ? 'selected' : ''}" data-action="filter" data-id="${group}" aria-pressed="${group === filter}">${group}<span>${rows.filter(({ read }) => group === 'All' || read.queue === group).length}</span></button>`).join('')}</div>
+      <div class="filter-bar" role="group" aria-label="Filter opportunities">${groups.map(group => `<button type="button" class="filter ${group === filter ? 'selected' : ''}" data-action="filter" data-id="${group}" aria-pressed="${group === filter}">${group}<span>${rows.filter(({ job, read }) => group === 'All' || (job.stage === 'Saved' && read.queue === group)).length}</span></button>`).join('')}</div>
       <div class="refiners">${select('Posting age', 'posting-age', age, [['', 'Any date'], ['1', '1 day'], ['3', '3 days'], ['7', '7 days'], ['14', '14 days'], ['30', '30 days']])}
       ${select('Career track', 'track-filter', track, [['', 'All tracks'], ...tracks])}</div>
-      ${jobs.length ? `<div class="list-head"><span>Opportunity</span><span>Listed base salary</span><span>Priority</span><span>Queue</span></div><div class="op-list">${jobs.map(({ job }, i) => opportunityRow(job, state, i, true)).join('')}</div>` :
+      ${jobs.length ? `<div class="list-head"><span>Opportunity</span><span>Listed base salary</span><span>Priority</span><span>Queue</span></div><div class="op-list">${jobs.map(({ job, read }, i) => opportunityRow(job, read, i, true)).join('')}</div>` :
       empty('No opportunities here', 'Try another queue, adjust your filters, or add a posting.', 'briefcase-business', button('Add opportunity', 'new-job', 'plus'))}
     </section>`
 }
@@ -155,12 +163,44 @@ export function evidence(state) {
     </div>`
 }
 
-export function applications(state) {
+const pipelineIcons = { Drafting: 'pen-line', Applied: 'send', Interview: 'messages-square', Offer: 'sparkles', Closed: 'archive' }
+
+function pipelineCard(job, index) {
+  const late = job.followup && (new Date(job.followup + 'T23:59:59') < new Date())
+  return `<article class="pipeline-card" draggable="true" data-pipeline-job="${escape(job.id)}">
+    <div class="pipeline-card-top">${monogram(job.company, index)}<span class="drag-grip" title="Drag to move application">${icon('grip-vertical')}</span></div>
+    <button type="button" class="pipeline-job-title" data-action="manage-job" data-id="${escape(job.id)}">${escape(job.title)}</button>
+    <p class="pipeline-company">${escape(job.company)}</p>
+    ${job.followup ? `<p class="pipeline-date ${late ? 'late' : ''}">${icon('calendar-clock')}${late ? 'Overdue · ' : ''}${escape(date(job.followup))}</p>` : ''}
+    <label class="pipeline-move"><span class="sr-only">Stage for ${escape(job.title)}</span><select name="pipeline-stage" aria-label="Stage for ${escape(job.title)}" data-id="${escape(job.id)}">${stages.slice(1).map(stage => `<option value="${stage}" ${stage === job.stage ? 'selected' : ''}>${stage}</option>`).join('')}</select></label>
+  </article>`
+}
+
+export function applications(state, layout) {
+  const pipelineStages = stages.slice(1)
   const jobs = state.jobs.filter(job => job.stage !== 'Saved')
-  return `${heading('Applications', 'Manage your drafts, application stages, and follow-ups.')}
-    <section class="panel"><header class="panel-heading"><div><h2>Application tracker</h2><p>Update a stage as your application progresses.</p></div></header>
-    ${jobs.length ? jobs.map((job, i) => `<div class="tracker-row">${monogram(job.company, i)}<div class="tracker-title"><strong>${escape(job.title)}</strong><small>${escape(job.company)}</small></div>${badge(job.stage)}<small class="due">${job.followup ? `Follow up ${date(job.followup)}` : 'No follow-up set'}</small>${button('Manage', 'manage-job', 'arrow-right', 'secondary', job.id)}</div>`).join('') :
-      empty('No applications yet', 'Open an opportunity to draft an application or record an existing one.', 'folder-open', '<a class="button secondary" href="#opportunities">View opportunities</a>')}</section>`
+  const active = jobs.filter(job => job.stage !== 'Closed')
+  const followups = active.filter(job => job.followup)
+  const counts = [
+    { label: 'Active applications', value: active.length, glyph: 'briefcase-business', theme: 'lavender' },
+    { label: 'Interviews', value: active.filter(job => job.stage === 'Interview').length, glyph: 'messages-square', theme: 'mint' },
+    { label: 'Follow-ups scheduled', value: followups.length, glyph: 'calendar-clock', theme: 'sand' },
+  ]
+  const layoutControl = `<div class="segmented" role="group" aria-label="Application view">${[['board', 'Board', 'columns-3'], ['list', 'List', 'list']].map(([value, label, glyph]) => `<button type="button" data-action="application-layout" data-id="${value}" aria-pressed="${value === layout}">${icon(glyph)}${label}</button>`).join('')}</div>`
+  return `${heading('Applications', 'Move an application as it progresses, and keep your follow-ups in view.', layoutControl)}
+    <div class="pipeline-overview" aria-label="Application summary">${counts.map(({ label, value, glyph, theme }) => `<div class="pipeline-summary panel"><span class="tile ${theme}">${icon(glyph)}</span><span><strong>${value}</strong><small>${label}</small></span></div>`).join('')}</div>
+    ${layout === 'board' ? `<section aria-label="Application board"><div class="board-heading"><h2>Application board</h2><p class="board-desktop-hint">Drag a card or change its stage using the menu.</p><p class="board-mobile-hint">Swipe for more stages. Use the menu to move a card.</p></div>
+      <div class="pipeline-board">${pipelineStages.map(stage => {
+        const entries = jobs.filter(job => job.stage === stage)
+        return `<section class="pipeline-lane" data-drop-stage="${stage}" aria-label="${stage} applications">
+          <header class="lane-heading"><span class="lane-dot ${stage.toLowerCase()}">${icon(pipelineIcons[stage])}</span><h3>${stage}</h3><span class="lane-count" aria-label="${entries.length} applications">${entries.length}</span></header>
+          ${entries.map((job, i) => pipelineCard(job, i)).join('') || '<div class="lane-empty">No applications</div>'}
+        </section>`
+      }).join('')}</div>
+      ${jobs.length ? '' : '<div class="next-action"><a class="button secondary" href="#opportunities">Find an opportunity</a></div>'}
+    </section>` : `<section class="panel"><header class="panel-heading"><div><h2>Application tracker</h2><p>Manage drafts, notes, and follow-up dates.</p></div></header>
+      ${jobs.length ? jobs.map((job, i) => `<div class="tracker-row">${monogram(job.company, i)}<div class="tracker-title"><strong>${escape(job.title)}</strong><small>${escape(job.company)}</small></div>${badge(job.stage)}<small class="due">${job.followup ? `Follow up ${date(job.followup)}` : 'No follow-up set'}</small>${button('Manage', 'manage-job', 'arrow-right', 'secondary', job.id)}</div>`).join('') :
+        empty('No applications yet', 'Open an opportunity to draft an application or record an existing one.', 'folder-open', '<a class="button secondary" href="#opportunities">View opportunities</a>')}</section>`}`
 }
 
 export const input = (label, name, value = '', options = '') => `<label class="field"><span>${label}</span><input aria-label="${escape(label)}" name="${name}" value="${escape(value)}" ${options}></label>`
@@ -198,7 +238,7 @@ export function jobDetails(job, state) {
   return `<div class="detail-summary">${badge(read.queue)}<span>${escape(salary(job))}</span><span>${escape(read.age.label)}</span>${url ? `<a class="text-link" href="${escape(url)}" target="_blank" rel="noopener noreferrer">Open posting ${icon('external-link')}</a>` : ''}</div>
     ${job.track || job.hiringUnit ? `<p class="muted">${escape([job.track, job.hiringUnit].filter(Boolean).join(' · '))}</p>` : ''}
     ${unknown.length && read.trusted && read.eligible !== 'Outside criteria' ? `<div class="callout"><strong>Ask at first contact</strong><p>${unknown.map(check => escape(check.label)).join(' · ')}</p></div>` : ''}
-    ${read.trusted && read.eligible !== 'Outside criteria' ? `<div class="callout"><strong>Priority ${read.score}/100</strong><p>Evidence fit ${Math.round(read.fit * 100)}% × freshness ${Math.round(read.age.factor * 100)}% × uncertainty ${Math.round(read.uncertainty * 100)}% ÷ effort ${read.effort.toFixed(2)}. Priority is a heuristic.</p></div>` : ''}
+    ${read.trusted ? `<div class="priority-summary"><div><strong>Priority ${read.score}/100</strong><p>Evidence fit ${Math.round(read.fit * 100)}% · Freshness ${Math.round(read.age.factor * 100)}% · Confidence ${Math.round(read.uncertainty * 100)}%</p></div>${button('Try a what-if', 'scenario', 'sliders-horizontal', 'secondary', job.id)}</div>` : ''}
     ${!read.trusted ? '<div class="callout">Primary posting, employer attribution, and substantive source text need verification before this role can be ranked.</div>' : ''}
     <section class="detail-section"><h3>Eligibility</h3>
       ${read.checks.length ? read.checks.map(check => `<div class="check-row"><div><strong>${check.label}</strong><small>${escape(check.detail)}</small>${check.quote ? `<details><summary>Source quote</summary><blockquote>${escape(check.quote)}</blockquote></details>` : ''}</div>${badge(check.status)}</div>`).join('') : '<p>No eligibility criteria are enabled.</p>'}

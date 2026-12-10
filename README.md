@@ -45,8 +45,9 @@ The Vite development server is a browser-local sandbox. The hosted server starts
 
 - The demo uses fictional records and stores its edits in the current browser. Switch to the personal workspace to use the hosted database. To migrate an earlier browser-local workspace, export its JSON and restore it while signed into the hosted personal workspace.
 - Add a posting manually or import a public Greenhouse Job Board API JSON response. A board import is a snapshot. Review the posting on its official site and link decision-driving fields to exact source quotes. Imported update dates and first-seen times never count as posting dates.
-- Confirmed dealbreakers take priority over the score. Apply now can include promising roles with unresolved facts. Role details show first-contact questions and the priority calculation.
+- Confirmed dealbreakers take priority over the score. Apply now can include promising roles with unresolved facts. Role details show first-contact questions and the priority calculation. Use **Start review** to work through the filtered queue and **Try a what-if** to see how different answers change priority before you edit a posting.
 - Import a text-based PDF, text file, or pasted notes. Verify excerpts before confirming claims. Link confirmed claims to role requirements to draft application messages and export single-column résumés as Word, text, or PDF via browser print.
+- Drag an application to another stage on the application board or change its stage using the card menu. Switch to List for a condensed tracker.
 - Use Decision review to label a weekly sample, inspect agreement, and see imported board coverage. Compare proposed criteria changes from Preferences.
 
 This release uses manual posting review and board snapshot imports. Automated discovery and application submission are outside this release.
