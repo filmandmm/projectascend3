@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T09:47:29.777Z",
+  "checkedAt": "2026-12-12T03:27:35.643Z",
   "jobs": [
     {
       "id": "ashby:elevenlabs:09936411-899b-466d-aae7-54f6873caea0",
@@ -13,7 +13,7 @@
         "Bonus: Mix of 3–4 years in direct public sector sales + 3–4 years in partnerships or channel; prior experience at a company scaling into gov-tech from a commercial base"
       ],
       "checked": "2026-12-11",
-      "status": "closed",
+      "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
@@ -80,7 +80,7 @@
       "posted": "2026-11-27",
       "fingerprint": "c4be40bb0ed56984a26bb1287d08f6fbac61e10a9e7540ba333980bd2ad7c780",
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -692,7 +692,7 @@
         "Experience in education technology or another B2B SaaS business."
       ],
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
@@ -738,13 +738,35 @@
       "source": "ashby:instructure"
     },
     {
+      "id": "ashby:instructure:ffdea2d4-7512-4d55-9e9c-57dafee79116",
+      "company": "Instructure",
+      "title": "Legal Operations Manager",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/ffdea2d4-7512-4d55-9e9c-57dafee79116",
+      "posted": "2026-12-11",
+      "fingerprint": "d64ca461f4e0dd13a968e3d50f7f378a88633c52ccefc6dedb0d181c2c154765",
+      "requirements": [
+        "Hands-on experience with a CLM or matter management system, such as Ironclad, Icertis, DocuSign CLM, or similar. You’ve configured one, not just used it.",
+        "A bachelor’s degree. A JD, MBA, or legal ops certification (such as CLOC or ACC Legal Ops) is a plus but not required.",
+        "Experience writing AI use policies or working with Security and Privacy on AI risk reviews.",
+        "Experience with public-sector contracting, including RFPs and state or district procurement terms."
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:instructure"
+    },
+    {
       "id": "greenhouse:allego:4376511009",
       "company": "Allego",
       "title": "Account Manager, Enterprise",
       "location": "Waltham, MA - Remote",
       "url": "https://job-boards.greenhouse.io/allego/jobs/4376511009",
       "posted": "2026-08-20",
-      "fingerprint": "cc00839bb659bccb89865ff259c65d32b22cdc6b4b380e21799a7bdd89dc8823",
+      "fingerprint": "606d50890d653546515a23c54f4bc914be12b36cdff6dda8a93af101c2f6f531",
       "requirements": [
         "2+ years account management experience for a SaaS technology company",
         "Experience working with and expanding large Fortune 500 enterprise customers",
@@ -755,8 +777,10 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:allego"
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "source": "greenhouse:allego",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:allego:4472718009",
@@ -765,7 +789,7 @@
       "location": "US - Remote",
       "url": "https://job-boards.greenhouse.io/allego/jobs/4472718009",
       "posted": "2026-10-29",
-      "fingerprint": "fcfcd8cc0f0708f5c81ebb116f339ae69781670f31ca4ee7e97b9caf1e93a6f4",
+      "fingerprint": "48597ceaf3689bbd71b62bf53e46aa671346bfd881d5e5b041d7b1730bb5c930",
       "requirements": [
         "2–5 years of experience coordinating or managing customer security questionnaires, vendor due diligence, or proposal and RFP responses, ideally at a B2B SaaS or technology company. Relevant experience may include security assessments, coordination with GRC or security teams, RFIs, and other formal customer procurement responses.",
         "Familiarity with security questionnaires such as SIG / SIG Lite and CAIQ, and frameworks such as SOC 2, ISO 27001, or NIST, is beneficial. Experience with AI vendor assessments and responding to customer questions about security, privacy, data protection, and AI governance is also valuable."
@@ -775,8 +799,10 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:allego"
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "source": "greenhouse:allego",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:americaninstitutesforresearch:5476702008",
@@ -912,6 +938,30 @@
       "salaryQuote": "Anticipated Annual Salary Range $240,000 — $300,000 USD"
     },
     {
+      "id": "greenhouse:americaninstitutesforresearch:5505928008",
+      "company": "American Institutes for Research",
+      "title": "Senior Mixed-Methods Researcher, Employment and Economic Opportunity Program",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5505928008",
+      "posted": "2026-12-11",
+      "fingerprint": "9f1168890c7550e85c998d3e5210ec6c253aa8a479eef7f56fd238514b614c51",
+      "pay": "$120,000–$150,000",
+      "salaryQuote": "Anticipated Annual Salary Range $120,000 — $150,000 USD",
+      "requirements": [
+        "PhD in economics, sociology, psychology, anthropology, public policy, or a related field with 3+ years of relevant experience, or a master’s degree in a related field with 7+ years of relevant experience.",
+        "Experience working in contract research, evaluation, or consulting environments OR e xperience working in social service program or education organizations that consume or use evaluation and research results.",
+        "Experience with qualitative and quantitative data collection methods, including interviews, observations, focus groups, and surveys.",
+        "Experience working with large, complex administrative data, including assessing data quality and fitness for use; documenting data structures and limitations; linking, cleaning, and harmonizing data from multiple sources; and applying appropriate analytic methods to answer policy- and practice-relevant questions."
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Workforce development",
+      "fit": 10,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:americaninstitutesforresearch"
+    },
+    {
       "id": "greenhouse:americaninstitutesforresearch:5505932008",
       "company": "American Institutes for Research",
       "title": "Senior Researcher, Transportation, Public Health, and Safety",
@@ -931,6 +981,28 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:americaninstitutesforresearch"
+    },
+    {
+      "id": "greenhouse:americaninstitutesforresearch:5506926008",
+      "company": "American Institutes for Research",
+      "title": "Technical Assistance Consultant, Apprenticeship and Work-Based Learning",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5506926008",
+      "posted": "2026-12-11",
+      "fingerprint": "e8c9882fc11e88fe3e6e9fac92495642d2cd21735e51ce9c69d8a05b273413e4",
+      "pay": "$87,000–$103,000",
+      "salaryQuote": "Anticipated Annual Salary Range $87,000 — $103,000 USD",
+      "requirements": [
+        "Bachelor’s degree with at least 6 years of relevant experience, or a master’s degree with at least 4 years of relevant experience.",
+        "Experience or interest in grant or contract proposal writing."
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Workforce development",
+      "fit": 9,
       "gap": "Confirm remote eligibility from Kentucky.",
       "source": "greenhouse:americaninstitutesforresearch"
     },
@@ -1797,7 +1869,7 @@
       "review": "unreviewed",
       "track": "Other",
       "fit": 0,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Confirm base pay.",
       "source": "greenhouse:codepath",
       "rationale": "",
       "requirement": ""
@@ -2171,7 +2243,7 @@
       "url": "https://job-boards.greenhouse.io/coursera/jobs/6265143004",
       "posted": "2026-11-30",
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "greenhouse:coursera",
@@ -2717,6 +2789,31 @@
       "source": "greenhouse:eab"
     },
     {
+      "id": "greenhouse:eab:4534256009",
+      "company": "EAB",
+      "title": "Business Development Executive, Pentagon & Military Service Partnerships",
+      "location": "Remote, United States; Richmond, Virginia, United States; Washington, District of Columbia, United States",
+      "url": "https://job-boards.greenhouse.io/eab/jobs/4534256009",
+      "posted": "2026-12-08",
+      "fingerprint": "80300f476a143484eaeb240aa74eef3b13a17d5daaf021d6330187db3e88aa1b",
+      "pay": "$74,500–$136,500",
+      "salaryQuote": "The compensation package for this role includes a starting salary (base) range of $74,500 - $136,500 per year plus eligibility for uncapped variable compensation",
+      "requirements": [
+        "Bachelor’s Degree from an accredited college/university",
+        "Experience working with or within U.S. military or defense organizations through recruiting, sales, or civilian HR, with a track record of building relationships with military or senior civilian leaders and an understanding of how personnel decisions are made",
+        "Professional experience in the following:",
+        "4-10+ years of relevant full-time professional experience",
+        "Professional experience within or partnering closely with the U.S. military"
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 3,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:eab"
+    },
+    {
       "id": "greenhouse:eab:4534282009",
       "company": "EAB",
       "title": "Partner Development Executive (2-Year Higher Education)",
@@ -2801,7 +2898,7 @@
         "You have 8 or more years of experience in automation engineering, software engineering, business systems, internal tools, data engineering, or related technology leadership roles."
       ],
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
@@ -2922,6 +3019,25 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 12,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:edmentum"
+    },
+    {
+      "id": "greenhouse:edmentum:6267682004",
+      "company": "Edmentum",
+      "title": "State Implementation Manager (Remote)",
+      "location": "United States",
+      "url": "https://job-boards.greenhouse.io/edmentum/jobs/6267682004",
+      "posted": "2026-12-11",
+      "fingerprint": "daea02ac5ff381c33646a112f28632f09061b4908b53837df5eb6b51e7f65338",
+      "requirements": [
+        "You have experience in K to 12 education, and ideally with state education agencies or statewide programs."
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "greenhouse:edmentum"
     },
@@ -3055,6 +3171,25 @@
       "source": "greenhouse:gitlab",
       "pay": "$139,200–$218,400",
       "salaryQuote": "United States Salary Range $139,200 — $218,400 USD"
+    },
+    {
+      "id": "greenhouse:gitlab:8691859002",
+      "company": "GitLab",
+      "title": "Manager, Customer Success",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8691859002",
+      "posted": "2026-08-14",
+      "fingerprint": "4aeaca6306938203db526cb4618c14d90dc786bf59ffc2204789e5f4140740f7",
+      "requirements": [
+        "Experience leading customer-facing teams in software, technology, consulting, sales, or customer success environments."
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:gitlab"
     },
     {
       "id": "greenhouse:gitlab:8692880002",
@@ -3306,7 +3441,7 @@
         "Practical experience with Git and continuous integration/continuous delivery (CI/CD) workflows"
       ],
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 6,
@@ -3493,7 +3628,7 @@
         "Direct ownership of a product P&L is particularly valuable. Experience in an organization actively adopting artificial intelligence (AI) would also be helpful."
       ],
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
@@ -3936,7 +4071,7 @@
         "Demonstrated experience planning and delivering both virtual and in-person events, including community events. Ability to connect audience selection, programming, speaker engagement, and follow-up to member value and measurable outcomes."
       ],
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -4769,7 +4904,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 4,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Confirm remote eligibility from Kentucky.",
       "source": "greenhouse:gitlab",
       "rationale": "",
       "requirement": ""
@@ -5406,6 +5541,28 @@
         "3–5+ years of experience in people management or leading customer-facing teams",
         "As a learning company we believe in the potential of everyone; if you don't have experience in all the details mentioned in this job post, then we still encourage you to apply and we'll get back to you as soon as we can."
       ]
+    },
+    {
+      "id": "greenhouse:litmos:5076134101",
+      "company": "Litmos",
+      "title": "Revenue Enablement Specialist",
+      "location": "United States",
+      "url": "https://job-boards.eu.greenhouse.io/litmos/jobs/5076134101",
+      "posted": "2026-12-11",
+      "fingerprint": "b3ae6a4c29891616fa271684848f0b76f280bb54d86d4429f967f502543b214d",
+      "pay": "$90,000–$110,000",
+      "salaryQuote": "Base salary: $90,000 – $110,000",
+      "requirements": [
+        "3–5 years' experience in sales enablement, learning and development, project coordination, or revenue operations support.",
+        "As a learning company we believe in the potential of everyone; if you don't have experience in all the details mentioned in this job post, then we still encourage you to apply and we'll get back to you as soon as we can."
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:litmos"
     },
     {
       "id": "greenhouse:mark43:6435054",
@@ -6506,7 +6663,7 @@
       "posted": "2026-08-05",
       "fingerprint": "fa22169e8664ded9797bf5ed30de18fcc4395b93893f7bbd8c6252ef57ba87eb",
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
@@ -8493,7 +8650,7 @@
       "location": "Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8359855?gh_jid=8359855",
       "posted": "2026-11-06",
-      "fingerprint": "13913baa837d3b9f4cf54aa57a384c08dc7fb72d9d5e893fb6e56bd087fab353",
+      "fingerprint": "5b99096d9a79efb8f77f18ed9dff10801094bb19cc2e5a42e8737255b1e4cc54",
       "pay": "$109,480–$184,000",
       "salaryQuote": "Annual Base Salary $109,480 — $184,000 USD",
       "requirements": [
@@ -8519,7 +8676,7 @@
       "location": "Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8359860?gh_jid=8359860",
       "posted": "2026-11-06",
-      "fingerprint": "13913baa837d3b9f4cf54aa57a384c08dc7fb72d9d5e893fb6e56bd087fab353",
+      "fingerprint": "5b99096d9a79efb8f77f18ed9dff10801094bb19cc2e5a42e8737255b1e4cc54",
       "pay": "$109,480–$184,000",
       "salaryQuote": "Annual Base Salary $109,480 — $184,000 USD",
       "requirements": [
@@ -9160,6 +9317,29 @@
       "source": "greenhouse:samsara"
     },
     {
+      "id": "greenhouse:samsara:8476334",
+      "company": "Samsara",
+      "title": "Enterprise Sales Engineer",
+      "location": "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA Metro",
+      "url": "https://www.samsara.com/company/careers/roles/8476334?gh_jid=8476334",
+      "posted": "2026-12-11",
+      "fingerprint": "be5b1018b6b1221e53fc3781bd58882c7a952b0b643130f6c88d3625a434783c",
+      "requirements": [
+        "Bachelor's of Science degree from a 4-year accredited university",
+        "7+ years of experience working with customers in a pre-sales technical role (Sales Engineer, Systems Engineer, Solutions Engineer, etc.), including 3+ years supporting enterprise customers",
+        "Experience with the following concepts: technical consulting, cloud software, cloud-connected hardware, computer networking, business systems integration, automation and control systems",
+        "Experience integrating with RESTful APIs between SaaS applications",
+        "Bachelor's of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:samsara"
+    },
+    {
       "id": "greenhouse:skillsoft:4736302005",
       "company": "Skillsoft",
       "title": "Senior Director, Commercial Operations",
@@ -9168,7 +9348,7 @@
       "posted": "2026-09-21",
       "fingerprint": "ffde2917bb33d73371735d5cdd6312ef4b766dbef4301af64e17cc94b67bd92c",
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -9311,6 +9491,30 @@
         "Experience executing process change in live operations",
         "Experience with AI-assisted deal review or automation"
       ]
+    },
+    {
+      "id": "greenhouse:skillsoft:4762721005",
+      "company": "Skillsoft",
+      "title": "PMO Leader",
+      "location": "US - Remote",
+      "url": "https://www.skillsoft.com/about/job/apply?id=4762721005&gh_jid=4762721005",
+      "posted": "2026-12-11",
+      "fingerprint": "a47fe4249b0ad812076bc09e4a708535ae7b52d5968079d86e4699026c5dca0d",
+      "pay": "$225,000–$245,000",
+      "salaryQuote": "Target base salary range for this job requisition is anticipated to be approximately $225,000 - $245,000 annualized",
+      "requirements": [
+        "15+ years of professional experience leading enterprise-level programs, strategic portfolios, or business transformation initiatives with a Bachelor’s degree or commensurate experience",
+        "SaaS industry experience with deep expertise in end-to-end business processes (e.g., lead-to-cash, quote-to- cash) and how they intersect with digital tools and platforms",
+        "MBA or similar advanced business or technical degree",
+        "Experience working in SaaS, high-growth technology, or business transformation environments"
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:skillsoft"
     },
     {
       "id": "greenhouse:springboard:5534810004",
@@ -9832,6 +10036,29 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:wikimedia"
+    },
+    {
+      "id": "greenhouse:wikimedia:8473395",
+      "company": "Wikimedia Foundation",
+      "title": "Trust & Safety Lead, Product and Community Practice",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8473395",
+      "posted": "2026-12-11",
+      "fingerprint": "45a2091fa65c80e4b2828b9a87b374279edc2aacc10f5dfb4c760eb3ded29ae5",
+      "requirements": [
+        "Lead T&S engagement with professional organizations and industry partners to share Wikimedia's experience with the field, remain current on evolving industry best practices, and proposing adaptations of those to T&S leadership that work for Wikimedia's community-led environment, and.",
+        "Significant professional experience in trust and safety, including knowledge of standard industry practices and protocols, and the judgment to recognize where Wikimedia's community-led model appropriately requires different approaches and where established practices should be followed.",
+        "Experience working effectively in international, multilingual, and multicultural environments, with sensitivity to differences in communication styles, practices, and expectations.",
+        "Direct experience with Wikimedia projects, volunteer functionaries, and community governance structures.",
+        "Experience with trust and safety tooling, open-source technologies, open-weight models, or technical partnerships."
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 9,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "greenhouse:wikimedia"
     },
@@ -11808,7 +12035,7 @@
         "Experience working with globally distributed Product and Engineering teams."
       ],
       "checked": "2026-12-11",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
@@ -12158,6 +12385,27 @@
       "status": "open",
       "review": "unreviewed",
       "track": "Events & regulation",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "workable:m-files"
+    },
+    {
+      "id": "workable:m-files:EC6D8367E4",
+      "company": "M-Files",
+      "title": "Account Manager",
+      "location": "San Francisco, United States",
+      "url": "https://apply.workable.com/j/EC6D8367E4",
+      "posted": "",
+      "fingerprint": "0b5f11d110371afbc0ed7f356902ca841bec284c0d30b498f24ba187b2c27f6a",
+      "requirements": [
+        "Bachelor's degree and/or equivalent work experience as outlined",
+        "3–5+ years of experience in Account Management, Customer Success, or expansion-focused SaaS sales",
+        "Experience in information management, document/content management, or enterprise SaaS"
+      ],
+      "checked": "2026-12-11",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
       "fit": 7,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "workable:m-files"
@@ -13422,16 +13670,6 @@
       "checked": "2026-12-11"
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
-      "company": "ECP",
-      "title": "Customer Success Manager, Strategic Accounts",
-      "track": "Partner enablement",
-      "fit": 10,
-      "location": "US Only",
-      "checked": "2026-12-11"
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-clinical-operations-internal-monitoring-manager",
       "company": "Clover Health",
@@ -13533,9 +13771,9 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist-air-gapped-solutions",
-      "company": "Keeper Security",
-      "title": "Technical Implementation Specialist, Air-Gapped Solutions",
+      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-global-partner-program-director",
+      "company": "LaunchDarkly",
+      "title": "Global Partner Program Director",
       "track": "Partner enablement",
       "fit": 9,
       "location": "Anywhere in the World",
@@ -13643,6 +13881,16 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist-air-gapped-solutions",
+      "company": "Keeper Security",
+      "title": "Technical Implementation Specialist, Air-Gapped Solutions",
+      "track": "Partner enablement",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-compliance-program-manager-grc",
       "company": "Keeper Security",
       "title": "Senior Compliance Program Manager, GRC",
@@ -13676,6 +13924,16 @@
       "url": "https://weworkremotely.com/remote-jobs/beyondtrust-senior-security-technical-program-manager",
       "company": "BeyondTrust",
       "title": "Senior Security Technical Program Manager",
+      "track": "Program operations",
+      "fit": 9,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-technical-program-manager-auto-lending-operations",
+      "company": "Upstart",
+      "title": "Senior Technical Program Manager, Auto Lending Operations",
       "track": "Program operations",
       "fit": 9,
       "location": "Anywhere in the World",
@@ -13813,20 +14071,50 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager",
-      "company": "YNAB",
-      "title": "Relentlessly Curious Legal Operations & Contracts Manager",
-      "track": "Events & regulation",
+      "url": "https://weworkremotely.com/remote-jobs/heritage-bank-na-encompass-project-administrator",
+      "company": "Heritage Bank NA",
+      "title": "Encompass Project Administrator",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/model-n-associate-customer-engagement-director",
+      "company": "Model N",
+      "title": "Associate Customer Engagement Director",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager",
+      "company": "Coinbase",
+      "title": "Sales Enablement Manager",
+      "track": "Partner enablement",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-11"
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-manager-customer-success",
-      "company": "Twilio",
-      "title": "Senior Manager, Customer Success",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-mid-market",
+      "company": "Samsara",
+      "title": "Customer Success Account Manager, Mid-Market",
       "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager",
+      "company": "YNAB",
+      "title": "Relentlessly Curious Legal Operations & Contracts Manager",
+      "track": "Events & regulation",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-11"
@@ -13897,6 +14185,16 @@
       "company": "Oportun",
       "title": "Sr. Manager, Bank Partner Program Management (R14382)",
       "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-manager-customer-success",
+      "company": "Twilio",
+      "title": "Senior Manager, Customer Success",
+      "track": "Partner enablement",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-11"
@@ -14243,6 +14541,16 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
+      "company": "Flag Theory",
+      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
       "company": "Expensify",
       "title": "Customer Success Manager",
@@ -14253,9 +14561,29 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
-      "company": "Flag Theory",
-      "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
+      "url": "https://weworkremotely.com/remote-jobs/okta-senior-manager-customer-success",
+      "company": "Okta",
+      "title": "Senior Manager, Customer Success",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-technical-program-manager",
+      "company": "Upstart",
+      "title": "Senior Technical Program Manager",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-training-specialist",
+      "company": "Keeper Security",
+      "title": "Training Specialist",
       "track": "Partner enablement",
       "fit": 7,
       "location": "Anywhere in the World",
@@ -14473,6 +14801,26 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-technical-program-manager-infrastructure",
+      "company": "Pinterest",
+      "title": "Sr. Staff Technical Program Manager, Infrastructure",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-critical-accounts-program-manager",
+      "company": "Zscaler",
+      "title": "Critical Accounts Program Manager",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
       "company": "JetBrains",
       "title": "Technical Program Manager - Business Systems",
@@ -14519,6 +14867,16 @@
       "track": "Program operations",
       "fit": 6,
       "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-customer-success-systems-revenue-ops",
+      "company": "TRM Labs",
+      "title": "Customer Success Systems, Revenue Ops",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "USA Only",
       "checked": "2026-12-11"
     },
     {
@@ -15363,16 +15721,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
-      "company": "Smart Suites",
-      "title": "Vehicle Sourcing & Import Operations Manager",
-      "track": "Program operations",
-      "fit": 4,
-      "location": "Asia Only",
-      "checked": "2026-12-11"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking",
       "company": "Reddit",
       "title": "Senior Machine Learning Manager, Video Ranking",
@@ -15782,6 +16130,16 @@
       "checked": "2026-12-11"
     },
     {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
+      "company": "Tailscale",
+      "title": "Director, Production Engineering",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Canada Only",
+      "checked": "2026-12-11"
+    },
+    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-5",
       "company": "Proxify AB",
@@ -15827,6 +16185,26 @@
       "company": "Anthropic",
       "title": "Research Engineer / Scientist, Pre-training",
       "track": "Partner enablement",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-director-production-engineering-1",
+      "company": "Tailscale",
+      "title": "Director, Production Engineering",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-director-production-engineering",
+      "company": "Tailscale",
+      "title": "Director, Production Engineering",
+      "track": "Program operations",
       "fit": 1,
       "location": "Anywhere in the World",
       "checked": "2026-12-11"
@@ -16026,7 +16404,7 @@
     {
       "company": "360Learning",
       "status": "ok",
-      "count": 38
+      "count": 39
     },
     {
       "company": "Age of Learning",
@@ -16036,12 +16414,12 @@
     {
       "company": "Allego",
       "status": "ok",
-      "count": 15
+      "count": 17
     },
     {
       "company": "American Institutes for Research",
       "status": "ok",
-      "count": 20
+      "count": 22
     },
     {
       "company": "American Red Cross",
@@ -16060,7 +16438,7 @@
     {
       "company": "Bounteous",
       "status": "ok",
-      "count": 42
+      "count": 41
     },
     {
       "company": "Brainlabs",
@@ -16098,12 +16476,12 @@
     {
       "company": "CivicPlus",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "company": "ClearGov",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "company": "Clever",
@@ -16147,7 +16525,7 @@
     {
       "company": "Coursera",
       "status": "ok",
-      "count": 45
+      "count": 44
     },
     {
       "company": "D2L",
@@ -16162,7 +16540,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 201
+      "count": 206
     },
     {
       "company": "DonorsChoose",
@@ -16172,12 +16550,12 @@
     {
       "company": "Duolingo",
       "status": "ok",
-      "count": 64
+      "count": 62
     },
     {
       "company": "EAB",
       "status": "ok",
-      "count": 34
+      "count": 35
     },
     {
       "company": "Edmentum",
@@ -16192,7 +16570,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 83
+      "count": 84
     },
     {
       "company": "FanDuel",
@@ -16202,7 +16580,7 @@
     {
       "company": "Figma",
       "status": "ok",
-      "count": 150
+      "count": 147
     },
     {
       "company": "General Assembly",
@@ -16212,7 +16590,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 31
+      "count": 32
     },
     {
       "company": "Girls Who Code",
@@ -16222,7 +16600,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 232
+      "count": 229
     },
     {
       "company": "GoGuardian",
@@ -16242,7 +16620,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 58
+      "count": 63
     },
     {
       "company": "Hillel International",
@@ -16252,7 +16630,7 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 37
+      "count": 38
     },
     {
       "company": "Incident IQ",
@@ -16272,7 +16650,7 @@
     {
       "company": "Intermedia",
       "status": "ok",
-      "count": 64
+      "count": 63
     },
     {
       "company": "ITHAKA",
@@ -16306,12 +16684,12 @@
     {
       "company": "Litmos",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "company": "M-Files",
       "status": "ok",
-      "count": 16
+      "count": 17
     },
     {
       "company": "Mark43",
@@ -16326,7 +16704,7 @@
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 22
+      "count": 20
     },
     {
       "company": "New Engen",
@@ -16336,7 +16714,7 @@
     {
       "company": "Newsela",
       "status": "ok",
-      "count": 8
+      "count": 9
     },
     {
       "company": "OpenSesame",
@@ -16351,12 +16729,12 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 16
+      "count": 20
     },
     {
       "company": "Pendo",
       "status": "ok",
-      "count": 21
+      "count": 19
     },
     {
       "company": "PeopleGrove",
@@ -16366,17 +16744,17 @@
     {
       "company": "PlayOn! Sports",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "PrizePicks",
       "status": "ok",
-      "count": 24
+      "count": 22
     },
     {
       "company": "Procare Solutions",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "company": "PublicInput",
@@ -16391,12 +16769,12 @@
     {
       "company": "R/GA",
       "status": "ok",
-      "count": 14
+      "count": 16
     },
     {
       "company": "Raptor Technologies",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "company": "Relay Graduate School of Education",
@@ -16411,17 +16789,17 @@
     {
       "company": "Renaissance Learning North America",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "company": "Riot Games",
       "status": "ok",
-      "count": 194
+      "count": 196
     },
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 309
+      "count": 314
     },
     {
       "company": "Scholastic",
@@ -16468,7 +16846,7 @@
     {
       "company": "Superside",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "company": "Teaching Lab",
@@ -16477,8 +16855,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Turnitin",
@@ -16493,7 +16870,7 @@
     {
       "company": "Understood",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "company": "University of Kentucky",
@@ -16507,7 +16884,7 @@
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 85
+      "count": 88
     },
     {
       "company": "Versaterm",
@@ -16531,7 +16908,7 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2336,
+      "count": 2382,
       "status": "ok"
     },
     {
@@ -16541,12 +16918,11 @@
     {
       "company": "Wikimedia Foundation",
       "status": "ok",
-      "count": 14
+      "count": 16
     },
     {
       "company": "Wpromote",
-      "status": "ok",
-      "count": 44
+      "status": "unavailable"
     }
   ]
 }
