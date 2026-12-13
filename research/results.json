@@ -1,6 +1,47 @@
 {
-  "checkedAt": "2026-12-13T08:39:15.647Z",
+  "checkedAt": "2026-12-13T19:45:54.605Z",
   "jobs": [
+    {
+      "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
+      "company": "brightwheel",
+      "title": "Principal Product Manager, Education",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/brightwheel/611f1e11-d266-49cc-a4a5-b3f36799786c",
+      "posted": "2026-10-28",
+      "fingerprint": "8cee92620b1d72f3e5a91b5ec38df837e649afa0683fd5fffc1ee2e9ed803161",
+      "pay": "$174,000–$258,000",
+      "salaryQuote": "$174K - $258K",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning & curriculum",
+      "fit": 2,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:brightwheel"
+    },
+    {
+      "id": "ashby:classdojo:60f8d84c-8cdf-4754-94a5-237337a0ae58",
+      "company": "ClassDojo",
+      "title": "Principal Enterprise Onboarding Manager",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ClassDojo/60f8d84c-8cdf-4754-94a5-237337a0ae58",
+      "posted": "2026-11-11",
+      "fingerprint": "2dd8959906fbcf1538c2ae560a50374f786783f0524230781dc308d66de9e1c7",
+      "requirements": [
+        "Senior-level project management experience (5+ years) in a K-12 SaaS environment, with a record of running enterprise-scale projects to deadline",
+        "Experience working on cross functional projects with multiple internal stakeholders",
+        "Experience in edtech, working with K-12 schools and districts, and/or working on products for kids or educators",
+        "Experience building relationships with senior, multi-department stakeholders and executive leaders, with the executive presence to lead conversations with district and company leadership",
+        "Experience working in a customer-facing capacity with K-12 district leaders and/or working directly in a district setting"
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "ashby:classdojo"
+    },
     {
       "id": "ashby:elevenlabs:09936411-899b-466d-aae7-54f6873caea0",
       "company": "ElevenLabs",
@@ -760,6 +801,296 @@
       "source": "ashby:instructure"
     },
     {
+      "id": "ashby:openai:04050b95-dde6-48c4-a5a2-1a9691560e82",
+      "company": "OpenAI",
+      "title": "Advanced User Education Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/04050b95-dde6-48c4-a5a2-1a9691560e82",
+      "posted": "2026-11-17",
+      "fingerprint": "6c5adf050e5f56f56714a408535563f689cedd0f4cee3e451321d0b5d7cd56f4",
+      "pay": "$207,000–$230,000",
+      "salaryQuote": "$207K - $230K",
+      "requirements": [
+        "Experience with enterprise workforce learning or customer education in a fast-moving technology environment."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 1,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:4885f56d-9f59-4c40-81d8-c33a167cb26c",
+      "company": "OpenAI",
+      "title": "Product Designer, Education",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/4885f56d-9f59-4c40-81d8-c33a167cb26c",
+      "posted": "2026-10-16",
+      "fingerprint": "42c385d355f53842953c4df4a6232e1b1def0d123a531e080f4bacb934ce9438",
+      "pay": "$287,000–$334,000",
+      "salaryQuote": "$287K - $334K",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 1,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:654f8dde-2ccb-4349-aeb7-40f454f28cce",
+      "company": "OpenAI",
+      "title": "User Education Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/654f8dde-2ccb-4349-aeb7-40f454f28cce",
+      "posted": "2026-11-05",
+      "fingerprint": "1cc40532d8cff7a0db5c1cadec5827e3213d962ba06370b953c6d430c8cacf43",
+      "pay": "$207,000–$230,000",
+      "salaryQuote": "$207K - $230K",
+      "requirements": [
+        "Help people build lasting skills and confidence. Design learning that helps people move from a first useful experience to independent, repeat use, with clear paths into more advanced education."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 1,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:6a54037b-0a71-497c-b665-a9c35a806a19",
+      "company": "OpenAI",
+      "title": "Technical Curriculum Developer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
+      "posted": "2026-12-03",
+      "fingerprint": "2e924d0f1f6c87e53605bf4b8441017bc40208412bf4efc3ed08929ad519f12d",
+      "pay": "$207,000–$230,000",
+      "salaryQuote": "$207K - $230K",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning & curriculum",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39",
+      "company": "OpenAI",
+      "title": "Global Head of Education GTM",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39",
+      "posted": "2026-10-13",
+      "fingerprint": "e1a2a8f1edfa0fa24b4f7bd49560015db604103d4f8c1124d4b86d4d6553dd49",
+      "pay": "$385,000–$405,000",
+      "salaryQuote": "$385K - $405K",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:8f8e9acf-37e7-4085-9ab4-f794c186331a",
+      "company": "OpenAI",
+      "title": "Workforce Development & Education Manager, Infrastructure Sites",
+      "location": "US - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/8f8e9acf-37e7-4085-9ab4-f794c186331a",
+      "posted": "2026-10-15",
+      "fingerprint": "cc21966df814f75fde1158c5491868607c069a1c02d3d195a92179b4764c9cbd",
+      "pay": "$176,000–$326,000",
+      "salaryQuote": "$176K - $326K",
+      "requirements": [
+        "Seven or more years of experience in workforce development, technical education, apprenticeship programs, or education–industry partnerships.",
+        "Bachelor’s degree in education, instructional design, workforce development, engineering technology, or a related field, or equivalent professional experience.",
+        "Experience working with trade unions, apprenticeship programs, and labor leaders.",
+        "Experience managing programs with multiple partners, competing priorities, and defined deadlines.",
+        "Strong written and verbal communication skills, including experience working with educators, public officials, labor representatives, and technical leaders."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Workforce development",
+      "fit": 12,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:a7c93962-2e9c-44ec-98b0-600a9ecff0da",
+      "company": "OpenAI",
+      "title": "Community Engagement Program Manager, Data Centers",
+      "location": "US - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/a7c93962-2e9c-44ec-98b0-600a9ecff0da",
+      "posted": "2026-12-10",
+      "fingerprint": "502453a71cc1beeea4c9933ca64cce0bad174c673fc7cd9e84585013520e6638",
+      "pay": "$177,000–$226,000",
+      "salaryQuote": "$177K - $226K",
+      "requirements": [
+        "Have 5+ years of experience in community engagement, community programs, workforce development, public programs, or related work.",
+        "Experience working with communities near large infrastructure, energy, construction, or industrial projects."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "The work involves communities near data centers. Infrastructure experience is preferred. Show how feedback changed a program you delivered.",
+      "source": "ashby:openai",
+      "rationale": "The role accepts five years in public programs or related work. Lead with building a district course from scratch, measuring adoption across four educators, and coordinating statewide events with public officials and promoters."
+    },
+    {
+      "id": "ashby:openai:b5a6e300-5f33-4ac8-9fb3-11578e5cdd14",
+      "company": "OpenAI",
+      "title": "Community Engagement Lead, Texas",
+      "location": "US - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/b5a6e300-5f33-4ac8-9fb3-11578e5cdd14",
+      "posted": "2026-11-19",
+      "fingerprint": "82a3d8a94d0f3128d6d046846060bf124b9467e26bf7207da3946beb79f21dfb",
+      "pay": "$177,000–$251,000",
+      "salaryQuote": "$177K - $251K",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:d5ee28a8-079f-4113-9430-79fb747877b6",
+      "company": "OpenAI",
+      "title": "Enterprise Education GTM Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/d5ee28a8-079f-4113-9430-79fb747877b6",
+      "posted": "2026-11-17",
+      "fingerprint": "995cb12881efd398587f59797c3dee227be4846693b32d6052b1e370358faf70",
+      "pay": "$266,000–$295,000",
+      "salaryQuote": "$266K - $295K",
+      "requirements": [
+        "Experience with enterprise AI adoption or workforce transformation programs."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 2,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:d6fac6f4-0b96-4c09-9349-9b7fc99a6547",
+      "company": "OpenAI",
+      "title": "Builder Education Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/d6fac6f4-0b96-4c09-9349-9b7fc99a6547",
+      "posted": "2026-11-17",
+      "fingerprint": "4dc1ddeb2a516325c0555032e31d0144d13bfbaed978fdbe7d2bfcba6d1546ca",
+      "pay": "$207,000–$230,000",
+      "salaryQuote": "$207K - $230K",
+      "requirements": [
+        "Have hands-on technical experience in software development, cloud infrastructure or AI workflows, and have built applications, integrated APIs, used Git or other version control and worked with coding agents. You can share examples of applications, API integrations or AI workflows you personally delivered.",
+        "Have experience beyond education-only settings, working with product, engineering or customer teams. Experience in a fast-paced tech environment is preferred.",
+        "Experience with infrastructure automation tools such as Terraform and integrations that support technical labs.",
+        "Experience with learning platforms, LMS/SCORM, certification or assessment design, or learning analytics."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning technology",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:d78c0cd2-d0dd-4d81-8c18-3480df089b62",
+      "company": "OpenAI",
+      "title": "Customer Education Adoption Lead",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/d78c0cd2-d0dd-4d81-8c18-3480df089b62",
+      "posted": "2026-11-17",
+      "fingerprint": "f147242706c537875c0a39b83e6f6d6a665e262af0d4d58093c644be729786d2",
+      "pay": "$266,000–$295,000",
+      "salaryQuote": "$266K - $295K",
+      "requirements": [
+        "Experience partnering with account teams to promote customer education or workforce learning programs.",
+        "Experience working in a fast-paced technology company or similarly complex environment."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:dceee17e-1e37-448b-acd3-2f97e41a6af7",
+      "company": "OpenAI",
+      "title": "Account Director, Higher Education",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/dceee17e-1e37-448b-acd3-2f97e41a6af7",
+      "posted": "2026-11-09",
+      "fingerprint": "4997542af0066f67756969d1d58bc34946cfb4c30928d3c14ffc8ddf9688f30c",
+      "pay": "$305,000–$352,000",
+      "salaryQuote": "$305K - $352K",
+      "requirements": [
+        "10+ years of experience selling platform-as-a-service and/or software-as-a-service solutions, with a sustained record of meeting or exceeding meaningful revenue targets through complex, multi-year enterprise sales motions."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:openai:ecb1119c-0439-4b8d-938b-851b3ed84a02",
+      "company": "OpenAI",
+      "title": "Community Engagement Lead, Southeast",
+      "location": "US - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/ecb1119c-0439-4b8d-938b-851b3ed84a02",
+      "posted": "2026-11-19",
+      "fingerprint": "dbd6fc429b073f0913b19603de7e137f1b6cdf4c3f7151cbdefbd66ba4f428c7",
+      "pay": "$177,000–$251,000",
+      "salaryQuote": "$177K - $251K",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:openai"
+    },
+    {
+      "id": "ashby:playlab:66f6f980-c660-4a69-8adb-adc8ec426aba",
+      "company": "Playlab",
+      "title": "Trust & Safety Lead, Education",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/Playlab/66f6f980-c660-4a69-8adb-adc8ec426aba",
+      "posted": "2026-11-12",
+      "fingerprint": "5c2c8bee07ff972529a60d56cbfe345ccd7d1d2b0546b013121bc1248d90ec30",
+      "pay": "$150,000–$180,000",
+      "salaryQuote": "$150K - $180K",
+      "requirements": [
+        "Experience with AI red teaming, evaluations or adversarial testing",
+        "Experience on platforms with user-generated content or creator tools (app review, UGC moderation, marketplace integrity)"
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 1,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "ashby:playlab"
+    },
+    {
       "id": "greenhouse:allego:4376511009",
       "company": "Allego",
       "title": "Account Manager, Enterprise",
@@ -1000,11 +1331,12 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Workforce development",
       "fit": 9,
-      "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:americaninstitutesforresearch"
+      "gap": "Requires direct work in the apprenticeship field.",
+      "source": "greenhouse:americaninstitutesforresearch",
+      "rationale": "The position combines workforce technical assistance and adult learning."
     },
     {
       "id": "greenhouse:amiralearning:4474982009",
@@ -1866,12 +2198,12 @@
       "fingerprint": "930ac79dbce3affadd2223c243162a29098be5ce287bef76d52642939f20c2e8",
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Other",
       "fit": 0,
-      "gap": "Confirm base pay.",
+      "gap": "Requires an engineering team to have taken a validated prototype to production.",
       "source": "greenhouse:codepath",
-      "rationale": "",
+      "rationale": "Interactive learning prototypes and assessment design match the subject matter.",
       "requirement": ""
     },
     {
@@ -2031,7 +2363,7 @@
         "Experience in data, technology, or AI-related recruiting or careers."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -2053,7 +2385,7 @@
         "Experience working in, or hiring for, remote or freelance analytics roles."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -2075,7 +2407,7 @@
         "Prior teaching, tutoring, or mentoring experience with adult learners."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
@@ -2139,7 +2471,7 @@
         "Experience with monitoring and evaluation, data collection, or impact evaluations."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 11,
@@ -2162,7 +2494,7 @@
         "Experience coordinating with employers or human resources teams."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -2184,7 +2516,7 @@
         "Experience working in, or hiring for, remote or online roles such as virtual assistance, customer support, or data entry."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 7,
@@ -2207,7 +2539,7 @@
         "Prior teaching, tutoring, or mentoring experience with young people or adult learners, especially beginners."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
@@ -3016,11 +3348,14 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "followup",
       "track": "Learning & curriculum",
       "fit": 12,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:edmentum"
+      "gap": "Provide a customer-facing onboarding example and show how you taught adults both live and asynchronously.",
+      "source": "greenhouse:edmentum",
+      "rationale": "Six years of curriculum design, mentoring, and original digital learning tools match the K–12 and instructional design requirements.",
+      "pay": "$100,000–$110,000",
+      "closing": "2027-01-04"
     },
     {
       "id": "greenhouse:edmentum:6267682004",
@@ -3035,11 +3370,14 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Partner enablement",
       "fit": 10,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:edmentum"
+      "gap": "Requires ownership of multi-site launches including technical configuration and integrations.",
+      "source": "greenhouse:edmentum",
+      "rationale": "District curriculum adoption and public operations provide relevant context.",
+      "pay": "$115,000–$125,000",
+      "closing": "2027-01-04"
     },
     {
       "id": "greenhouse:edmentum:6270029004",
@@ -3054,11 +3392,14 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "followup",
       "track": "Partner enablement",
       "fit": 11,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:edmentum"
+      "gap": "Show five years of customer-facing experience and executive stakeholder work. Expect 25–30% travel. Variable compensation is separate.",
+      "source": "greenhouse:edmentum",
+      "rationale": "The employer accepts K–12 implementation and related customer-facing work. Curriculum adoption and using performance data are relevant.",
+      "pay": "$85,000–$90,000",
+      "closing": "2027-01-08"
     },
     {
       "id": "greenhouse:edmentum:6270032004",
@@ -3420,7 +3761,7 @@
         "Experience selling or leading teams in regulated or compliance-driven environments, such as FedRAMP or similar government software-as-a-service frameworks, or the ability to learn quickly in highly regulated markets."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 11,
@@ -3679,7 +4020,7 @@
         "Experience in, or a strong appetite for, working in a remote, asynchronous company"
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 11,
@@ -4857,7 +5198,7 @@
         "Demonstrated progressive experience in field sales, operations and leadership in open source software or software DevOps environment"
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 5,
@@ -4921,7 +5262,7 @@
         "Experience engaging with enterprise customers in technical presales, consulting, or similar roles and guiding them through solution design and evaluation."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Learning technology",
       "fit": 9,
@@ -5005,12 +5346,13 @@
         "K-12 EdTech experience a plus, not required"
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 4,
       "gap": "Confirm base pay.",
-      "source": "greenhouse:goguardian"
+      "source": "greenhouse:goguardian",
+      "excludedAfterReview": true
     },
     {
       "id": "greenhouse:goguardian:4733071006",
@@ -5558,11 +5900,12 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "followup",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:litmos"
+      "gap": "Provide evidence of LMS or CRM use and familiarity with business-to-business sales methods.",
+      "source": "greenhouse:litmos",
+      "rationale": "Training design, learning resources and project coordination match the accepted experience paths."
     },
     {
       "id": "greenhouse:mark43:6435054",
@@ -5628,6 +5971,26 @@
       "fit": 6,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "greenhouse:mark43"
+    },
+    {
+      "id": "greenhouse:meritamerica:6270028004",
+      "company": "Merit America",
+      "title": "Development Manager, Prospect Research & Intelligence",
+      "location": "Remote",
+      "url": "https://meritamerica.org/join-our-team/open-roles/?gh_jid=6270028004",
+      "posted": "2026-12-10",
+      "fingerprint": "d67d3de0e8e9f1b39a7a61dd85454df9e5770273af8fda0aab73c09e71525211",
+      "requirements": [
+        "Three to five years of proven experience in prospect research or development research supporting six- and seven-figure fundraising, contributing to building or significantly improving a research function.",
+        "Proven experience in a startup environment, working directly with senior leadership and executives."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:meritamerica"
     },
     {
       "id": "greenhouse:navapbc:4140898009",
@@ -8457,7 +8820,7 @@
         "Bachelor’s of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -9332,7 +9695,7 @@
         "Bachelor's of Science degree or advanced education in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline"
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -9665,6 +10028,31 @@
         "Five to eight years of combined experience leading or coaching the implementation of Math HQIM",
         "Prior experience serving in a senior leadership capacity, with responsibility for setting direction, making strategic tradeoffs, and leading through organizational or programmatic complexity with a track record of effective people management"
       ]
+    },
+    {
+      "id": "greenhouse:therithmproject:4540268009",
+      "company": "The Rithm Project",
+      "title": "Operations Specialist",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/therithmproject/jobs/4540268009",
+      "posted": "2026-12-09",
+      "fingerprint": "4a04c4761a0f1bf830ae725b94c917aca3388ed9d7ba1362bcc5f7da5cbd954b",
+      "pay": "$75,000–$120,000",
+      "salaryQuote": "Salary range of $75,000 - $120,000 per year depending on experience",
+      "requirements": [
+        "At least 3+ years of relevant experience in project management or operations roles, ideally at nonprofits or values-driven startups.",
+        "Direct experience working with a fiscal sponsor",
+        "Previous experience at operating in, and creating systems for, a remote workplace",
+        "Salary range of $75,000 - $120,000 per year depending on experience",
+        "We’re looking for applicants who are comfortable working remotely and who have experience successfully collaborating with team members across different time zones. Your core working days and hours will be M-F from 8am-6pm, with the ability to flex according to workload, scheduled calls and in-person/virtual meetings."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 4,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:therithmproject"
     },
     {
       "id": "greenhouse:udacity:8426292002",
@@ -11785,11 +12173,12 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "followup",
       "track": "Program operations",
       "fit": 4,
-      "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "oracle:pearson"
+      "gap": "Identify CRM and project-management tools you used. Confirm at least $72,000.",
+      "source": "oracle:pearson",
+      "rationale": "Program coordination is explicitly accepted. Use multi-team event scheduling, communication and workflow automation to show readiness."
     },
     {
       "id": "oracle:pearson:26878",
@@ -12509,7 +12898,7 @@
       "url": "https://americanredcross.wd1.myworkdayjobs.com/American_Red_Cross_Careers/job/Lexington-KY/Community-Disaster-Program-Manager_RC92720",
       "posted": "2026-11-25",
       "fingerprint": "9568a413bfb3249d66585e4f7c4983192690ebf7ce613b1754efc8ab9c902121",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -12537,7 +12926,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-I_REQ-4702",
       "posted": "2026-10-29",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "requirement": "Bachelor’s degree in Education or a related field + 0-3 years’ experience",
       "rationale": "An education degree and original curriculum assessments meet the broad entry requirement. Use a short sample showing how a passage, question, and scoring guide fit together.",
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
@@ -12560,7 +12949,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-II-ELA-Test-Development_REQ-4719",
       "posted": "2026-11-19",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "requirement": "2-3 years of relevant professional experience in education, curriculum development, assessment development, content creation, or a related field.",
       "rationale": "Highlight original source readings, assessment items, and criteria-based review. Connect Social Studies education and literacy-oriented curriculum work to the related-degree provision.",
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
@@ -12580,7 +12969,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4695-1",
       "posted": "2026-10-29",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -12603,7 +12992,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4703-1",
       "posted": "2026-11-03",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -12627,7 +13016,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
       "posted": "",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -12648,7 +13037,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Project-Coordinator_REQ-4673",
       "posted": "2026-11-14",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -12673,13 +13062,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
       "posted": "2026-09-23",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Learning & curriculum",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "70ebbbcc606baefba8d9ba28899581dccdc8d5d07bc0e50054ec4e69fc4f3b14",
-      "fit": 0,
+      "fit": 11,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Bachelor’s Degree in technology, engineering, business, or related discipline.",
@@ -12693,13 +13082,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
       "posted": "2026-10-05",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "7ff4d6c5ca2823745639236b377cee0516d6ea406deb627a30df9079c76fb720",
-      "fit": 0,
+      "fit": 5,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Education : Bachelor’s degree in computer science, Engineering, Information Systems, or a related technology-focused discipline.",
@@ -12714,13 +13103,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Sr-Agile-Project-Manager_REQ-4676",
       "posted": "2026-10-28",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "50150f99f9998ac5597a4b0078f6ffcfa7af3c2808b71cec98966585449874a2",
-      "fit": 0,
+      "fit": 9,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Experience with PI planning tools and program dashboards."
@@ -12733,13 +13122,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Technical-Project-Manager-II_REQ-4735",
       "posted": "2026-12-01",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "f7f23d98b63e9a9b71f4364c1ea2dfaa47cafbf8dd21921b63f0fdaf85ef4dfe",
-      "fit": 0,
+      "fit": 8,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Bachelor's degree in Computer Science, Information Technology, Software Engineering, Business Information Systems, or a related field with 3+ years of relevant experience; or a Master's degree in a related field with 2+ years of relevant experience."
@@ -12752,13 +13141,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Customer-Success-Manager_REQ-1918",
       "posted": "2022-06-02",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Learning & curriculum",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "86df03285c3eb33fb1978cb017a86be30503f0f9f2f5fdc005495e64a0308843",
-      "fit": 2,
+      "fit": 9,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Direct client experience in support of large district accounts including professional learning, customer services and implementation partnerships",
@@ -12774,7 +13163,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/K-12-Education-Sales-Representative_REQ-1924",
       "posted": "",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -12790,13 +13179,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Professional-Learning-Facilitator_REQ-1925",
       "posted": "2022-06-02",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "71b3301fe0c6464ebec370fc6a34c61f3238f7d12294b375ab0f02afd8fc8e32",
-      "fit": 2,
+      "fit": 6,
       "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement."
     },
     {
@@ -12806,13 +13195,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Program-Manager_REQ-1926",
       "posted": "2022-06-02",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "f0022a6f218b927406729261d3af23e7beb6021abb789af3e9a548b350679b44",
-      "fit": 0,
+      "fit": 4,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Bachelor’s degree required, M.B.A., M.A. in relevant field, or the equivalent preferred",
@@ -12828,13 +13217,13 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Technical-Project-Manager--SQL_REQ-1928",
       "posted": "2022-06-02",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "98b8e42b8d2886cc3dbb8e3f19f9594cecb223fdac202c66f52d0e4f8bf3ed15",
-      "fit": 0,
+      "fit": 2,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "requirements": [
         "Bachelor’s degree in a related field to the position and 2+ years of experience or Master’s degree in a related field to the position or 1+ years of experience",
@@ -12852,7 +13241,7 @@
       "location": "Ohio / United States",
       "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/Ohio-USA/Learning-Designer_R2026-1373",
       "posted": "2026-11-20",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "requirement": "3+ years of experience in building instructional materials, learning development, digital learning, or a related field.",
       "rationale": "Use curriculum design, multimedia and web prototypes, assessment, and iterative revisions. Adult educator mentoring is the closest link to their workforce-learning audience.",
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
@@ -12876,7 +13265,7 @@
       "location": "United States",
       "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/United-States/Business-Development-Director--Strategic-Workforce-Funding-Partnerships_R2026-1105",
       "posted": "2026-11-04",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Workforce development",
@@ -12899,7 +13288,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-Science-Assessment-Development_REQ003048",
       "posted": "2026-11-23",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -12908,7 +13297,7 @@
       "fit": 5,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$60,000–$100,000",
-      "salaryQuote": "The hiring range for this role is $60,000–$100,000.",
+      "salaryQuote": "The hiring range for this role is $60,000–$100,000",
       "requirements": [
         "A Master’s degree in Biology, Environmental Science, or a directly related discipline, and knowledge of current trends in the discipline (required), although a doctorate in the discipline is strongly preferred",
         "Expertise in Biology or Environmental Science with at least 3 years of experience in standardized assessment development or related work; experience with digital assessment and teaching preferred",
@@ -12920,22 +13309,22 @@
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Associate-Director--Test-Security-and-Score-Validity_REQ003060",
       "title": "Associate Director, Test Security and Score Validity",
       "company": "College Board",
-      "track": "Events & regulation",
+      "track": "Program operations",
       "status": "open",
-      "review": "stretch",
+      "review": "unreviewed",
       "pay": "$56,000–$90,000",
-      "location": "Remote · U.S.",
+      "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--Test-Security-and-Score-Validity_REQ003060",
       "posted": "2026-12-03",
-      "checked": "2026-12-10",
-      "requirement": "5+ years of experience in investigations or operational roles, with a strong track record of managing complex cases",
-      "rationale": "Administrative licensing, case documentation, and rules enforcement transfer to assessment integrity. Show an example of making a defensible decision with incomplete records.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "checked": "2026-12-13",
+      "requirement": "",
+      "rationale": "",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "rank": 11,
-      "fingerprint": "0565dec1d172c69c096e04ee695e53f26ed0e5668728959ef6fc8eb83bce9591",
+      "fingerprint": "da63074975c5210572b0c88618249460ad44935f2d796a69a5930df057f667ad",
       "fit": 6,
-      "salaryQuote": "The hiring range for this role is $56,000 - $90,000.",
+      "salaryQuote": "The hiring range for this role is $56,000 - $90,000",
       "requirements": [
         "5+ years of experience in investigations or operational roles, with a strong track record of managing complex cases",
         "Strong analytical and critical thinking skills, including experience in data forensics, reporting, and case management tools",
@@ -12950,7 +13339,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AI-Assisted-Solutions-1_REQ002932",
       "posted": "2026-10-01",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -12959,7 +13348,7 @@
       "fit": 9,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$88,000–$135,000",
-      "salaryQuote": "The hiring range for this role is $88,000 - $135,000.",
+      "salaryQuote": "The hiring range for this role is $88,000 - $135,000",
       "requirements": [
         "7+ years of experience in standardized assessment item development across a range of item types (multiple-choice, free response, and discrete and set-based items), with advanced, expert-level command of item-writing craft and construct alignment—including the ability to quickly identify flaws, gaps in reasoning, and errors in AI-generated content.",
         "3+ years of hands-on experience applying AI-assisted or agentic techniques—including automated item generation (AIG), retrieval-augmented generation (RAG), prompt engineering, and context engineering—within professional or assessment-development workflows.",
@@ -12975,7 +13364,7 @@
       "location": "Remote · U.S.",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Assessment-Production_REQ003038",
       "posted": "2026-11-17",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -12987,7 +13376,7 @@
       "rank": 7,
       "fingerprint": "4a2d317d03fb1931751f8ed61567bd72517948c66d61c3b26892b921378ccc25",
       "fit": 5,
-      "salaryQuote": "The hiring range for this role is $80,000–$130,000.",
+      "salaryQuote": "The hiring range for this role is $80,000–$130,000",
       "requirements": [
         "5+ years of relevant product and/or project management experience is required, preferably in the education industry",
         "High degree of personal ownership and accountability to consistently deliver results in a fast-paced environment",
@@ -13002,7 +13391,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Italian-Language-and-Culture--Curriculum-and-Assessment_REQ003027",
       "posted": "2026-11-13",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -13011,7 +13400,7 @@
       "fit": 8,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$96,000–$135,000",
-      "salaryQuote": "The hiring range for this role is $96,000 - $135,000.",
+      "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
         "A Master’s degree in Italian Language or a directly related discipline, and knowledge of current trends in the discipline (required), although a doctorate in the discipline is strongly preferred",
         "Expertise in Italian Language with at least 5 years of experience in standardized assessment development or related work; experience with digital assessment and teaching preferred",
@@ -13026,7 +13415,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Educator-Community-Implementation_REQ003068",
       "posted": "2026-12-07",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "stretch",
       "track": "Partner enablement",
@@ -13035,7 +13424,7 @@
       "fit": 11,
       "gap": "The employer asks for 8+ years leading complex, multi-workstream initiatives and at least 3 years setting direction for senior leaders.",
       "pay": "$80,000–$135,000",
-      "salaryQuote": "The hiring range for this role is $80,000–$135,000.",
+      "salaryQuote": "The hiring range for this role is $80,000–$135,000",
       "requirements": [
         "Bachelor's degree required; advanced degree preferred",
         "Preferred: classroom teaching experience, or experience with AP or Pre-AP professional learning.",
@@ -13051,7 +13440,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Higher-Education-Data-Strategy---Analytics_REQ003015",
       "posted": "2026-12-08",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -13060,7 +13449,7 @@
       "fit": 6,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$80,000–$125,000",
-      "salaryQuote": "The hiring range for this role is $80,000–$125,000.",
+      "salaryQuote": "The hiring range for this role is $80,000–$125,000",
       "requirements": [
         "5+ years of experience in data intensive areas, such as data policy, analysis, survey collection, and interpretation",
         "Experience presenting complex information in compelling visual ways, including via Tableau/ PowerBI",
@@ -13076,7 +13465,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950",
       "posted": "2026-11-23",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -13101,7 +13490,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Professional-Learning-Design---Improvement_REQ003067",
       "posted": "2026-12-07",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "stretch",
       "track": "Learning & curriculum",
@@ -13110,7 +13499,7 @@
       "fit": 13,
       "gap": "The employer requires 8–10 years designing, producing and improving learning for educators or adult professionals. Existing experience does not establish that duration.",
       "pay": "$80,000–$135,000",
-      "salaryQuote": "The hiring range for this role is $80,000–$135,000.",
+      "salaryQuote": "The hiring range for this role is $80,000–$135,000",
       "requirements": [
         "Experience partnering with subject matter experts or consultants to develop content and align on standards",
         "Teaching or K-12 educator experience, or familiarity with AP and Pre-AP programs",
@@ -13127,7 +13516,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Student-Activation-Partnerships_REQ003052",
       "posted": "2026-11-24",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -13136,7 +13525,7 @@
       "fit": 2,
       "gap": "",
       "pay": "$80,000–$130,000",
-      "salaryQuote": "The hiring range for this role is $80,000 - $130,000.",
+      "salaryQuote": "The hiring range for this role is $80,000 - $130,000",
       "requirements": [
         "7+ years of experience in business development, partnerships, or external relations, with a track record of closing agreements",
         "Bachelor’s degree in business administration, communications, marketing, public administration, education, or a related field, or equivalent experience, maters in a related field preferred",
@@ -13151,7 +13540,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Student-Activation-Programs_REQ003047",
       "posted": "2026-11-24",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -13160,7 +13549,7 @@
       "fit": 1,
       "gap": "College Board expects 5–10 trips a year. Show actual length and scope for each program and describe the commitments and outcomes you managed.",
       "pay": "$80,000–$130,000",
-      "salaryQuote": "The hiring range for this role is $80,000 - $130,000.",
+      "salaryQuote": "The hiring range for this role is $80,000 - $130,000",
       "requirements": [
         "7+ years of experience delivering programs or operations, including delivering against contracts, deadlines, and commitments",
         "Experience with program evaluation or continuous improvement methods",
@@ -13179,7 +13568,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Talent-Enablement-Program-Manager_REQ003036",
       "posted": "2026-11-17",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -13204,7 +13593,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director-I--AP-Calculus-Curriculum-and-Assessment_REQ003041",
       "posted": "2026-11-19",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -13213,7 +13602,7 @@
       "fit": 8,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$96,000–$135,000",
-      "salaryQuote": "The hiring range for this role is $96,000 - $135,000.",
+      "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
         "A master's degree in mathematics or a directly related discipline, and knowledge of current trends in the discipline (required), although a doctorate in the discipline is strongly preferred",
         "Expertise in Calculus with at least 5 years of experience in standardized assessment development or related work; experience with digital assessment and teaching preferred",
@@ -13228,7 +13617,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Executive-Director--AP-Curriculum---Assessment-Operations-and-Change-Management_REQ003065",
       "posted": "2026-12-04",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -13237,11 +13626,35 @@
       "fit": 11,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$136,000–$195,000",
-      "salaryQuote": "The hiring range for this role is $136,000–$195,000.",
+      "salaryQuote": "The hiring range for this role is $136,000–$195,000",
       "requirements": [
         "Education: a master’s degree in a relevant field is required.",
         "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We are a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at College Board."
+      ]
+    },
+    {
+      "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Senior-Director--Curriculum-and-Assessment---AP-Spanish-and-World-Languages_REQ003076",
+      "company": "College Board",
+      "title": "Senior Director, Curriculum and Assessment - AP Spanish and World Languages",
+      "location": "Remote - USA",
+      "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Curriculum-and-Assessment---AP-Spanish-and-World-Languages_REQ003076",
+      "posted": "2026-12-10",
+      "fingerprint": "7f136f67d1ee40cc94d94c22eb69f480c2cda7aaecafa52b5626122dd4d92685",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning & curriculum",
+      "fit": 11,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
+      "pay": "$108,000–$165,000",
+      "salaryQuote": "The hiring range for this role is $108,000-$165,000",
+      "requirements": [
+        "A Master’s degree in World Languages and Cultures or a directly related discipline, and knowledge of current trends in the discipline (required), although a doctorate in the discipline is strongly preferred",
+        "Expertise in Spanish with at least 10 years of experience in standardized assessment development or related work; experience with digital assessment and teaching preferred",
+        "At College Board, we offer more than a paycheck- we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
+        "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ]
     },
     {
@@ -13251,7 +13664,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Editorial-Strategy-and-Operations_REQ003006",
       "posted": "2026-11-04",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -13260,7 +13673,7 @@
       "fit": 6,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$104,000–$155,000",
-      "salaryQuote": "The hiring range for this role is $104,000 - $155,000 .",
+      "salaryQuote": "The hiring range for this role is $104,000 - $155,000 ",
       "requirements": [
         "10+ years of experience in copy editing, editorial standards, or content governance, applying rigorous quality standards to high-volume, high-visibility content in complex organizations",
         "At College Board, we offer more than just a paycheck—we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation, grounded in your qualifications, experience, impact, and the market.",
@@ -13274,7 +13687,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Manager--AP-Social-Science--Curriculum-and-Assessment_REQ003053-1",
       "posted": "2026-11-30",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -13283,7 +13696,7 @@
       "fit": 11,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$108,000–$165,000",
-      "salaryQuote": "The hiring range for this role is $108,000 - $165,000.",
+      "salaryQuote": "The hiring range for this role is $108,000 - $165,000",
       "requirements": [
         "A Master’s degree in Social Science or a directly related discipline, and knowledge of current trends in the discipline (required), although a doctorate in the discipline is strongly preferred",
         "Expertise in Human Geography and/or Psychology with at least 10 years of experience in standardized assessment development or related work; experience with digital assessment and teaching preferred",
@@ -13298,7 +13711,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Vice-President--State-and-District-Partnerships_REQ003072",
       "posted": "2026-12-08",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -13307,7 +13720,7 @@
       "fit": 10,
       "gap": "Confirm whether the location is a travel territory or a residency requirement.",
       "pay": "$349,000–$446,000",
-      "salaryQuote": "The hiring range for this role is $349,000 - $446,000.",
+      "salaryQuote": "The hiring range for this role is $349,000 - $446,000",
       "requirements": [
         "15+ years in sales leadership, including senior leadership experience in multi-level sales organizations",
         "Experience in a mission-driven or nonprofit organization",
@@ -13323,7 +13736,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Vice-President--Sales-Strategy-and-Operations_REQ003074-1",
       "posted": "2026-12-08",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -13332,7 +13745,7 @@
       "fit": 8,
       "gap": "Confirm remote eligibility from Kentucky.",
       "pay": "$209,000–$306,000",
-      "salaryQuote": "The hiring range for this role is $209,000–$306,000.",
+      "salaryQuote": "The hiring range for this role is $209,000–$306,000",
       "requirements": [
         "Bachelor’s degree or equivalent experience required",
         "15+ years of progressive experience in Sales Operations, Sales Strategy, or Business Operations, including leading and developing teams and managing a large, complex team",
@@ -13348,7 +13761,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Assistant-Professor--Full-Time---Nursing-Prelicensure-BSN-Program--GuidedPath_R31469",
       "posted": "",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
@@ -13364,7 +13777,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Enrollment-and-Financial-Operations-Manager-1_R31646",
       "posted": "2026-12-04",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -13383,13 +13796,35 @@
       ]
     },
     {
+      "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Manager--Implementation-Project-Management_R31709",
+      "company": "Strategic Education",
+      "title": "Manager, Implementation Project Management",
+      "location": "Remote",
+      "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Manager--Implementation-Project-Management_R31709",
+      "posted": "2026-12-10",
+      "fingerprint": "4fa062a9fe73ace41c1d184d7e89faabf1569733eac2399d97d38cfb7284fe3c",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
+      "pay": "$95,100–$142,600",
+      "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
+      "requirements": [
+        "Bachelor's degree in Business, Administration, Management, Project/Process Management, or a related field.",
+        "Experience working with technical teams and familiarity with developing new products or enhancing existing ones in an agile environment."
+      ]
+    },
+    {
       "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Part-Time-Faculty--Doctoral-Mentor---Applied-Behavior-Analysis--GuidedPath_R31244",
       "company": "Strategic Education",
       "title": "Part-Time Faculty (Doctoral Mentor), Applied Behavior Analysis, GuidedPath",
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Part-Time-Faculty--Doctoral-Mentor---Applied-Behavior-Analysis--GuidedPath_R31244",
       "posted": "",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -13405,7 +13840,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Practice-Education-Specialist_R31689",
       "posted": "2026-12-07",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Events & regulation",
@@ -13427,7 +13862,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Sr-Product-Manager--Product-Design---User-Research--Sophia-Learning_R31355-1",
       "posted": "2026-11-13",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -13451,7 +13886,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Sr-Sales-Operations-Analyst_R31584",
       "posted": "2026-11-23",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -13473,7 +13908,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---FL---Remote/High-School-Academic-Administrator_JR117109",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -13496,7 +13931,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---NC---Remote/Elementary-School-Assistant-Academic-Administrator_JR116585",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -13506,6 +13941,31 @@
       "requirements": [
         "Five (5) years of educational experience OR"
       ]
+    },
+    {
+      "id": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK:/job/US-Nationwide---Remote/Extra-Curricular-Manager_JR117207",
+      "company": "Stride",
+      "title": "Extra-Curricular Manager",
+      "location": "US Nationwide - Remote",
+      "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/Extra-Curricular-Manager_JR117207",
+      "posted": "2026-12-11",
+      "fingerprint": "fb789732b3cd503f9f9c678020151347494a92742f71d47b4ac82b5b7df19a32",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "followup",
+      "track": "Learning & curriculum",
+      "fit": 13,
+      "gap": "The posting asks for budget management. Describe expense tracking accurately and ask whether that meets the requirement. Document three years of people leadership and target $72,000 or higher.",
+      "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
+      "pay": "$69,462.75–$90,000",
+      "salaryQuote": "We anticipate the salary range to be $69,462.75 to $90,000",
+      "requirements": [
+        "Bachelor's degree in Business, Education, Sports Management, Recreation Management, Communications, Esports, Gaming Management, or related field; AND",
+        "Three (3) years of people leadership or management experience; AND",
+        "Five (5) years of experience leading programs, student engagement initiatives, extracurricular activities, esports programs, competitions, events, or related operations; OR",
+        "Experience in K-12 education, EdTech, youth development, collegiate esports, or organized competitive gaming;"
+      ],
+      "rationale": "Two state esports championships, campus recreation operations and regulated competition scheduling map directly to managing extracurricular programs nationally."
     },
     {
       "id": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK:/job/US-Nationwide---Remote/Product-Support-Specialist_JR117102",
@@ -13518,7 +13978,7 @@
       "location": "Remote · U.S. nationwide",
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/Product-Support-Specialist_JR117102",
       "posted": "2026-12-04",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "requirement": "Two (2) to five (5) years of related experience in talent development, educational training, enablement or related position",
       "rationale": "Connect district curriculum adoption and educator mentoring to product rollout, readiness, and stakeholder feedback. Use interactive web prototypes to show how you turn a design into something people can use.",
       "gap": "Only the top of the posted range clears $72,000. Confirm a base of at least $72,000 early.",
@@ -13526,7 +13986,7 @@
       "rank": 8,
       "fingerprint": "a2bc004b3650973bf1d138f786a71740c465fd9b381536af4366ef0e88a294c8",
       "fit": 12,
-      "salaryQuote": "We anticipate the salary range to be $52,439.25 to $75,000. Eligible employees may receive a bonus. This salary is not guaranteed, as an individual’s compensation can vary based on several factors. These factors include, but are not limited to, geographic location, experience, training, education, and local market cond",
+      "salaryQuote": "We anticipate the salary range to be $52,439.25 to $75,000",
       "requirements": [
         "Two (2) to five (5) years of related experience in talent development, educational training, enablement or related position",
         "Bachelor’s degree in Education, Business, Learning & Development or similar field of study"
@@ -13540,7 +14000,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/School-Operations-Analyst_JR117096-1",
       "posted": "2026-12-08",
       "fingerprint": "652265c5061e0ae7e35c650cce15cc25fb2452c994e586529c3a94c4c905b629",
-      "checked": "2026-12-10",
+      "checked": "2026-12-13",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
@@ -13548,12 +14008,61 @@
       "gap": "",
       "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
       "pay": "$45,516–$58,000",
-      "salaryQuote": "We anticipate the salary range to be $45,516-$58,000. Eligible employees may receive a bonus. This salary is not guaranteed, as an individual’s compensation can vary based on several factors. These factors include, but are not limited to, geographic location, experience, training, education, and local market conditions",
+      "salaryQuote": "We anticipate the salary range to be $45,516-$58,000",
       "requirements": [
         "• 3+ years of progressively responsible experience within K12 supporting school operations, enrollment",
         "• Bachelor's degree in Business, Education, Operations, Communications, or related field.",
         "• Experience with Salesforce CRM, PowerSchool, Canvas Order Management Systems, Five9, or similar platforms."
       ]
+    },
+    {
+      "id": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK:/job/US-Nationwide---Remote/School-Operations-Senior-Specialist_JR117085",
+      "company": "Stride",
+      "title": "School Operations Senior Specialist",
+      "location": "US Nationwide - Remote",
+      "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/School-Operations-Senior-Specialist_JR117085",
+      "posted": "2026-12-10",
+      "fingerprint": "ec133bde4e5dc44ec4c737e799bfad2db53495a3c45f57ef82687a24b1feca70",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "stretch",
+      "track": "Partner enablement",
+      "fit": 13,
+      "gap": "Requires at least eight years of school operations or related experience.",
+      "source": "workday:https://strideinc.wd1.myworkdayjobs.com/wday/cxs/strideinc/SK",
+      "pay": "$86,077–$95,000",
+      "salaryQuote": "We anticipate the salary range to be $86,077-$95,000",
+      "requirements": [
+        "Bachelor's degree, or equivalent experience.",
+        "Experience in virtual, hybrid or alternative school models.",
+        "Experience with a CRM such as Salesforce."
+      ],
+      "rationale": "School operations and education partnerships overlap with the role."
+    },
+    {
+      "id": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External:/job/United-States/Career-and-Professional-Development-Operations-Manager_JR-026879",
+      "company": "Western Governors University",
+      "title": "Career and Professional Development Operations Manager",
+      "location": "United States",
+      "url": "https://wgu.wd5.myworkdayjobs.com/External/job/United-States/Career-and-Professional-Development-Operations-Manager_JR-026879",
+      "posted": "2026-12-11",
+      "fingerprint": "33340f482213c11b09e7da93ec29e901e6160df33dffb6e9a6948a1cd1c8718b",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Name the project you owned. The full-time remote role may require 10% travel. Request at least $72,000.",
+      "source": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External",
+      "requirements": [
+        "Bachelor’s degree in a related field of study",
+        "Two (2) years of related work experience, which includes experience with Project Management and Change Management and being named as project owner on at least one major project.",
+        "Department Specific Minimum Qualifications:",
+        "Experience in Career Services or Work-Based Learning preferred",
+        "Master’s degree in a related field of study"
+      ],
+      "rationale": "The employer asks for two years of project and change management and ownership of a major project. Use the Film Studies launch, adoption by four educators, and changes based on learner feedback. Career services experience is preferred.",
+      "pay": "$68,300–$102,500"
     }
   ],
   "discoveryLeads": [
@@ -13565,6 +14074,16 @@
       "track": "Learning & curriculum",
       "fit": 18,
       "location": "USA Only",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-operations-enablement-lead",
+      "company": "Affirm",
+      "title": "Operations Enablement Lead",
+      "track": "Partner enablement",
+      "fit": 13,
+      "location": "Anywhere in the World",
       "checked": "2026-12-13"
     },
     {
@@ -14069,29 +14588,29 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-public-sector",
+      "company": "Samsara",
+      "title": "Enterprise Customer Success Manager - Public Sector",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii",
+      "company": "Samsara",
+      "title": "Enterprise Customer Success Manager II",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1",
       "company": "Samsara",
       "title": "Enterprise Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-13"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager",
-      "company": "Samsara",
-      "title": "Enterprise Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-13"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager",
-      "company": "Coinbase",
-      "title": "Sales Enablement Manager",
       "track": "Partner enablement",
       "fit": 8,
       "location": "Anywhere in the World",
@@ -14173,6 +14692,16 @@
       "company": "Oportun",
       "title": "Sr. Manager, Bank Partner Program Management (R14382)",
       "track": "Events & regulation",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager",
+      "company": "Samsara",
+      "title": "Enterprise Customer Success Manager",
+      "track": "Partner enablement",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-13"
@@ -14489,6 +15018,16 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager",
+      "company": "Coinbase",
+      "title": "Sales Enablement Manager",
+      "track": "Partner enablement",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit-1",
       "company": "Dropbox",
       "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
@@ -14562,26 +15101,6 @@
       "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
       "company": "Expensify",
       "title": "Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-13"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-technical-program-manager",
-      "company": "Upstart",
-      "title": "Senior Technical Program Manager",
-      "track": "Program operations",
-      "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-13"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-training-specialist",
-      "company": "Keeper Security",
-      "title": "Training Specialist",
       "track": "Partner enablement",
       "fit": 7,
       "location": "Anywhere in the World",
@@ -14689,6 +15208,16 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-training-specialist",
+      "company": "Keeper Security",
+      "title": "Training Specialist",
+      "track": "Partner enablement",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes",
       "company": "Stripe",
       "title": "GTM Program Manager, Pricing & Product Changes",
@@ -14779,6 +15308,16 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-technical-program-manager",
+      "company": "Upstart",
+      "title": "Senior Technical Program Manager",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-manager-competitive-programs",
       "company": "Stripe",
       "title": "Manager, Competitive Programs",
@@ -14794,16 +15333,6 @@
       "title": "Finance Transformation Project Manager, Order to Cash",
       "track": "Program operations",
       "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-13"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
-      "company": "JetBrains",
-      "title": "Technical Program Manager - Business Systems",
-      "track": "Program operations",
-      "fit": 6,
       "location": "Anywhere in the World",
       "checked": "2026-12-13"
     },
@@ -14852,6 +15381,16 @@
       "url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract",
       "company": "Reddit",
       "title": "Community Manager – French Speaking (12-Month Contract)",
+      "track": "Program operations",
+      "fit": 6,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+      "company": "JetBrains",
+      "title": "Technical Program Manager - Business Systems",
       "track": "Program operations",
       "fit": 6,
       "location": "Anywhere in the World",
@@ -16259,16 +16798,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ao-globe-life-remote-entry-level-client-sales-representative-training-provided",
-      "company": "AO Globe Life",
-      "title": "Remote - Entry Level Client Sales Representative (Training Provided)",
-      "track": "Events & regulation",
-      "fit": 1,
-      "location": "Canada Only",
-      "checked": "2026-12-13"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/abnormal-channel-enablement-manager",
       "company": "Abnormal",
       "title": "Channel Enablement Manager",
@@ -16411,7 +16940,8 @@
     },
     {
       "company": "American Red Cross",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 41
     },
     {
       "company": "Amira Learning",
@@ -16450,11 +16980,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 45
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 47
     },
     {
       "company": "CivicActions",
@@ -16498,7 +17030,8 @@
     },
     {
       "company": "College Board",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 40
     },
     {
       "company": "CommonLit",
@@ -16667,7 +17200,8 @@
     },
     {
       "company": "Lexia Learning",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 13
     },
     {
       "company": "Litmos",
@@ -16791,7 +17325,8 @@
     },
     {
       "company": "Scholastic",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 39
     },
     {
       "company": "SchooLinks",
@@ -16820,11 +17355,13 @@
     },
     {
       "company": "Strategic Education",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 40
     },
     {
       "company": "Stride",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 71
     },
     {
       "company": "Submittable",
@@ -16843,7 +17380,8 @@
     },
     {
       "company": "Time4Learning",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 42
     },
     {
       "company": "Turnitin",
@@ -16867,7 +17405,8 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 103
     },
     {
       "company": "VaynerMedia",
@@ -16896,12 +17435,13 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2402,
+      "count": 2438,
       "status": "ok"
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 65
     },
     {
       "company": "Wikimedia Foundation",
@@ -16912,6 +17452,56 @@
       "company": "Wpromote",
       "status": "ok",
       "count": 43
+    },
+    {
+      "company": "OpenAI",
+      "status": "ok",
+      "count": 904
+    },
+    {
+      "company": "ClassDojo",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "company": "MagicSchool",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "company": "Kiddom",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "company": "brightwheel",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "company": "Playlab",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "company": "Outschool",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "company": "The Rithm Project",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "company": "Merit America",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "company": "Khan Academy",
+      "status": "ok",
+      "count": 6
     }
   ]
 }
