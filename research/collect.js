@@ -58,7 +58,8 @@ export function normalizeBoard(source, payload, today = localDate()) {
     const kind = row.employmentType || row.categories?.commitment || ''
     const hourly = postingBody.match(/(?:hourly (?:rate|pay)|pay range)[^$]{0,35}\$[\d.]+\s*[-–]\s*\$?([\d.]+)\s*(?:per hour|\/hr)/i)
     const belowHourlyFloor = hourly && Number(hourly[1]) * 2080 < 72000
-    const unsuitable = belowHourlyFloor || taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
+    const futureInterest = /as soon as we have a similar opening|adding .{1,50} to our expert network, in anticipation of projects|future (?:coach|employment) opportunities only/i.test(postingBody)
+    const unsuitable = futureInterest || belowHourlyFloor || taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
     const relevant = !unsuitable && (titlePattern.test(title) || taste.fit >= 5) &&
       physicalLocation(geography, explicitRemote || row.isRemote === true || row.workplaceType === 'remote' || row.telecommuting === true || row.remote === true)
     const leverDate = source.format === 'lever' && Number.isFinite(row.createdAt) && Math.abs(row.createdAt) <= 8640000000000000
@@ -199,8 +200,29 @@ export function smartRecruitersRow(row) {
     content: Object.values(row.jobAd.sections).map(section => section.text).join('\n') }]
 }
 
+export function icimsRows(source, html) {
+  const script = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i)
+  if (!script) throw new Error('Missing job metadata')
+  const posting = JSON.parse(script[1])
+  if (posting['@type'] !== 'JobPosting' || !posting.title || !posting.description) throw new Error('Invalid job metadata')
+  if (!html.includes('iCIMS_ApplyOnlineButton')) {
+    if (/job is no longer available|position has been filled/i.test(html)) return []
+    throw new Error('Application could not be verified')
+  }
+  return [{ id: new URL(source.url).pathname.split('/')[2], title: posting.title, content: posting.description,
+    location: posting.jobLocation[0].address.addressCountry, jobUrl: source.publicRoot,
+    publishedAt: posting.datePosted }]
+}
+
 async function collect(source, old, today) {
   try {
+    if (source.format === 'icims') {
+      const response = await fetch(source.url, { signal: AbortSignal.timeout(12000) })
+      if ([404, 410].includes(response.status)) return { source, items: [], complete: true, count: 0 }
+      if (!response.ok) throw new Error('Job unavailable')
+      const rows = icimsRows(source, await response.text())
+      return { source, items: normalizeBoard(source, { jobs: rows }, today), complete: true, count: rows.length }
+    }
     if (source.format === 'smartrecruiters-detail') {
       let rows
       try { rows = smartRecruitersRow(await json(source.url)) }

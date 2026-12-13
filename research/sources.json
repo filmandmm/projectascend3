@@ -133,7 +133,8 @@
       "learning",
       "curriculum",
       "implementation",
-      "operations"
+      "operations",
+      "psychometric support"
     ]
   },
   {
@@ -674,7 +675,8 @@
       "portfolio management",
       "product management",
       "implementation",
-      "learning design"
+      "learning design",
+      "production planner"
     ]
   },
   {
@@ -791,5 +793,22 @@
     "company": "Khan Academy",
     "format": "greenhouse",
     "url": "https://boards-api.greenhouse.io/v1/boards/khanacademy/jobs?content=true"
+  },
+  {
+    "key": "workday:https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers",
+    "company": "The Ohio State University",
+    "url": "https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers",
+    "format": "workday",
+    "publicRoot": "https://osu.wd1.myworkdayjobs.com/OSUCareers",
+    "queries": [
+      "Educational Program Coordinator"
+    ]
+  },
+  {
+    "key": "icims:isc2",
+    "company": "ISC2",
+    "format": "icims",
+    "url": "https://careers-isc2.icims.com/jobs/2754/member-program-specialist/job?in_iframe=1",
+    "publicRoot": "https://careers-isc2.icims.com/jobs/2754/member-program-specialist/job"
   }
 ]

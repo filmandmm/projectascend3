@@ -142,3 +142,11 @@ test('an explicit remote state list differs from a territory and from a US-open 
   assert.equal(evaluateTaste({ ...noKentucky, body: noKentucky.body.replace('Texas.', 'Texas, Kentucky.') }).reasons.length, 0)
   assert.equal(evaluateTaste({ title: 'Regional Curriculum Lead', body: 'Territory is California, Alabama, Florida, and Texas.' }).reasons.length, 0)
 })
+
+test('interest pools cannot appear as active jobs even with a working application form', () => {
+  const [pool] = normalizeBoard(source, { jobs: [{ ...posting,
+    content: 'As soon as we have a similar opening that fits your skill set, we will reach out.',
+  }] }, date)
+  assert.equal(pool.status, 'excluded')
+  assert.equal(pool.relevant, false)
+})

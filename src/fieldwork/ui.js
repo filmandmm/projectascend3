@@ -39,7 +39,7 @@ function status(job) {
 export function jobCard(job, viewpoint = 'jobs') {
   return `<button class="job-row" type="button" data-action="job" data-id="${esc(job.id)}">
     <span class="employer-mark" aria-hidden="true">${esc(job.company[0])}</span>
-    <span class="job-line"><span>${esc(job.company)} · ${esc(job.track)}</span><strong>${esc(job.title)}</strong><small>${esc(job.location || 'Location unlisted')}${job.pay ? ' · ' + esc(job.pay) : ''}${viewpoint === 'dashboard' ? ' · ' + (job.closing ? 'Apply by ' + day(job.closing) : job.posted ? 'Posted ' + day(job.posted) : 'Date unlisted') : ''}</small></span>
+    <span class="job-line"><span>${esc(job.company)} · ${esc(job.track)}</span><strong>${esc(job.title)}</strong><small>${esc(job.location || 'Location unlisted')}${job.pay ? ' · ' + esc(job.pay) : readyFor(job) ? ' · Ask about base pay' : ''}${viewpoint === 'dashboard' ? ' · ' + (job.closing ? 'Apply by ' + day(job.closing) : job.posted ? 'Posted ' + day(job.posted) : 'Date unlisted') : ''}</small></span>
     ${viewpoint === 'jobs' ? `<time datetime="${esc(job.posted)}">${day(job.posted)}</time>` : status(job)}
     ${icon('chevron-right')}</button>`
 }
@@ -50,6 +50,7 @@ export function dashboard({ ready, recent, visibleRows, saved, desk, result, sel
   const modes = [['ready', 'Ready to apply', ready.length], ['recent', 'Last 7 days', recent.length], ['confirm', 'Confirm first', briefs.length], ['explore', 'Explore', explore.length], ['saved', 'Saved', saved.length]]
   const items = ({ ready, recent, confirm: briefs, explore, saved })[selection] || ready
   const primary = ready[0] || briefs[0]
+  const payListed = ready.filter(job => job.pay).length
   const complete = result.coverage.filter(source => source.status === 'ok').length
   const removed = result.jobs.filter(job => readyFor(job)).length - ready.length
   return `<div class="dash-top"><div><div class="eyebrow"><span></span> ${primary?.closing ? 'APPLY BY ' + day(primary.closing).toUpperCase() : 'NEXT TO REVIEW'}</div>
@@ -58,6 +59,7 @@ export function dashboard({ ready, recent, visibleRows, saved, desk, result, sel
     ${primary?.rationale ? `<p>${esc(primary.rationale)}</p>` : ''}
     <div class="hero-actions">${primary ? action('job', ready.length ? 'Review top match' : 'Check requirements', 'arrow-up-right', primary.id, 'primary') : '<a class="control primary" href="#jobs">Browse open jobs</a>'}<a href="#applications" class="text-link">Applied today · ${stats.today}</a></div></div>
     <div class="hero-stat"><span>READY TO APPLY</span><strong>${ready.length}<small> / ${target}</small></strong><meter min="0" max="${target}" value="${Math.min(ready.length, target)}" aria-label="Ready to apply progress"></meter><p>${ready.length >= target ? 'Search target reached' : `${target - ready.length} more to reach your target`}</p>
+    <p>${payListed} with published pay · ${ready.length - payListed} to ask at first contact</p>
     ${removed > 0 ? `<p>${removed} already applied to or passed</p>` : ''}</div></div>
   <div class="desk-stats">
     <button type="button" data-action="queue" data-id="recent"><span>${icon('calendar')} Posted in the last 7 days</span><strong>${recent.length}</strong></button>
@@ -89,7 +91,7 @@ export function jobDetails(job, saved) {
   return `<div class="job-detail">${status(job)}
   <div class="fact-strip"><div><span>Location</span><strong>${esc(job.location || 'Unlisted')}</strong></div><div><span>Base pay</span><strong>${esc(job.pay || 'Unlisted')}</strong></div><div><span>Posted</span><strong>${day(job.posted)}</strong></div></div>
   ${job.rationale ? `<section><h3>Why this role</h3><p>${esc(job.rationale)}</p></section>` : '<section><h3>What to review</h3><p>Check the employer’s minimum qualifications, location, and pay before deciding whether to apply.</p></section>'}
-  ${job.gap ? `<div class="gap"><strong>Check before applying</strong><p>${esc(job.gap)}</p></div>` : ''}
+  ${job.gap ? `<div class="gap"><strong>${readyFor(job) ? 'Application notes' : 'Check before applying'}</strong><p>${esc(job.gap)}</p></div>` : ''}
   ${job.requirement || job.requirements?.length || job.salaryQuote ? `<section><h3>From the employer posting</h3>
     ${[job.requirement || '', ...(job.requirements || []), job.salaryQuote || ''].filter(Boolean).filter((item, i, list) => list.indexOf(item) === i).map(item => `<blockquote>${esc(item)}</blockquote>`).join('')}</section>` : ''}
   <p class="muted">Employer source checked ${day(job.checked)}.</p>

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:45:54.605Z",
+  "checkedAt": "2026-12-13T19:59:07.202Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -2219,12 +2219,13 @@
         "2+ years of experience in coaching, training, or consulting roles related to AI tools and digital workplace solutions."
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "excludedAfterReview": true
     },
     {
       "id": "greenhouse:correlationone:5843889004",
@@ -3068,10 +3069,10 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "The employer requires 40–50% travel. Its Associate Director and Director postings are two levels for the same opening. Apply once at the level that matches your experience.",
+      "gap": "Requires a valid driver’s license and 40–50% travel. Apply once at the associate level. Show your work with school leadership and request at least $72,000.",
       "source": "greenhouse:eab",
       "requirement": "Bachelor’s degree, with an excellent academic record and 5+ years of post-graduate, professional experience; or 4+ years of post-graduate, professional experience and advanced degree",
       "rationale": "Use graduate education, district curriculum adoption, and consulting-like work with school leaders as examples of advising institutions. Describe how you simplified a decision through evidence and clear communication."
@@ -5762,7 +5763,7 @@
       "url": "https://www.ixl.com/company/jobs?gh_jid=8610804002",
       "posted": "2026-06-26",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "greenhouse:ixllearning",
@@ -5771,24 +5772,25 @@
       "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
       "requirements": [
         "Must have 5+ years teaching experience in a K-12 setting; department- or school-level leadership background a plus"
-      ]
+      ],
+      "excludedAfterReview": true
     },
     {
       "id": "greenhouse:ixllearning:8693618002",
       "company": "IXL Learning",
       "title": "Professional Learning Lead, Operations",
-      "location": "United States",
+      "location": "Remote · United States",
       "url": "https://www.ixl.com/company/jobs?gh_jid=8693618002",
       "posted": "2026-08-11",
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
-      "track": "Learning & curriculum",
+      "review": "ready",
+      "track": "Program operations",
       "source": "greenhouse:ixllearning",
       "pay": "",
       "requirement": "5+ years working in operational roles",
       "rationale": "This role brings together professional learning, scheduling, process documentation, and coaching. Show concrete examples from both program coordination and educator mentoring.",
-      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
+      "gap": "The employer page identifies this as remote. Confirm Kentucky eligibility. Emphasize scheduling, team coordination and Google tools. Salesforce is preferred. Ask at first contact whether annual base pay reaches $72,000.",
       "rank": 9,
       "fingerprint": "e74fe5cbead0e4a21b4d55ebb54c747acbdf9405318c779229e68b7381cb966c",
       "fit": 8
@@ -10344,7 +10346,7 @@
       "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8287113",
       "posted": "2026-10-20",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
       "source": "greenhouse:wikimedia",
@@ -10356,7 +10358,8 @@
         "Experience of working with a diverse set of volunteers across different regions",
         "3-5 years of experience with event coordination and attendee enquiry response",
         "Experience with coordinating a high volume communications"
-      ]
+      ],
+      "excludedAfterReview": true
     },
     {
       "id": "greenhouse:wikimedia:8367429",
@@ -10449,6 +10452,31 @@
       "fit": 9,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "greenhouse:wikimedia"
+    },
+    {
+      "id": "icims:isc2:2754",
+      "company": "ISC2",
+      "title": "Member Program Specialist",
+      "location": "U.S. remote · California excluded",
+      "url": "https://careers-isc2.icims.com/jobs/2754/member-program-specialist/job",
+      "posted": "2026-12-01",
+      "fingerprint": "bccfc21db2e7e3cb1f52903eb698dfacdb3e5a41e88b4b93ea08e060cd3794ad",
+      "requirements": [
+        "Bachelor’s degree in communications, marketing, business, nonprofit management, or a related field. Will consider candidates with a high school diploma and at least 7 years of relevant experience.",
+        "At least 3-5 years of experience in membership, volunteer management, nonprofit programs, association management, community engagement, customer/member service or a related area.",
+        "Experience working with AI tools or a demonstrated willingness to learn."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm an offer of $72,000 or more. Up to 10% travel and occasional extended hours. The posting excludes California.",
+      "source": "icims:isc2",
+      "rationale": "The member program role accepts community engagement or related service. Event coordination, supporting regulated participants, tracking records and using AI tools all transfer.",
+      "pay": "$62,805–$74,730",
+      "salaryQuote": "The pay range for this position is $62,805 - $74,730/Yr.",
+      "requirement": "Experience coordinating programs, meetings, events, or engagement activities."
     },
     {
       "id": "lever:360learning:039a2147-00f8-4ff7-8780-437e2397824a",
@@ -12134,6 +12162,24 @@
       "source": "oracle:pearson"
     },
     {
+      "id": "oracle:pearson:26854",
+      "company": "Pearson",
+      "title": "Advanced Specialist, Production Planner",
+      "location": "Remote, U.S. · Cedar Rapids team",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26854",
+      "posted": "2026-12-08",
+      "fingerprint": "5549f9c480cfaf1169e2da103346eadb2a52995ae6a2db6846c62791d1218a75",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Program operations",
+      "fit": 4,
+      "gap": "The description explicitly allows U.S. remote work. Ask which production planning systems the team uses. Ask at first contact whether annual base pay reaches $72,000.",
+      "source": "oracle:pearson",
+      "rationale": "Assessment delivery depends on accurate specifications, schedules and changes. Use the event readiness process, licensing checks and curriculum materials to show how you manage dependencies and deadlines.",
+      "requirement": "Coordinate production planning activities and operational schedules across assigned assessment programs."
+    },
+    {
       "id": "oracle:pearson:26875",
       "company": "Pearson",
       "title": "Specialist, Inside Sales",
@@ -12448,10 +12494,10 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "track": "Program operations",
       "fit": 8,
-      "gap": "Confirm a Kentucky base salary of at least $72,000 and eligibility for Kentucky payroll.",
+      "gap": "The employer lists full-time remote work in the U.S. Confirm Kentucky payroll eligibility. Ask at first contact whether annual base pay reaches $72,000.",
       "source": "pinpoint:intermedia",
       "rationale": "The employer explicitly accepts event management and program coordination. Regulated-event delivery and hands-on AI projects supply examples for both the launch and product sides of this role.",
       "discovery": [
@@ -12459,7 +12505,8 @@
           "name": "We Work Remotely",
           "url": "https://weworkremotely.com/remote-jobs/intermedia-project-manager-ai-launch-manager"
         }
-      ]
+      ],
+      "requirement": "1–2 years of experience in a role that rewards strong organization and coordination – for example project or program coordination, product ownership, business operations, launch or event management, an internship, or a similar cross-functional role."
     },
     {
       "id": "pinpoint:intermedia:577825",
@@ -12672,10 +12719,10 @@
       "fingerprint": "2122f6831aec60279381e6a30153abe6d3b89c2e06c4f722c8592ef86043990a",
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "track": "Partner enablement",
       "fit": 5,
-      "gap": "The employer lists full-time U.S. remote work and up to 10% travel. Confirm base pay and Kentucky eligibility.",
+      "gap": "U.S. remote. Expect up to 10% travel. Show how you guided promoters through a multistep process and resolved missing information. Ask at first contact whether annual base pay reaches $72,000.",
       "source": "workable:busright",
       "requirements": [
         "Have 1–3 years of experience in a customer-facing role such as customer success, onboarding, support, account management, or operations",
@@ -12862,10 +12909,10 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "track": "Partner enablement",
       "fit": 10,
-      "gap": "The $80,000–$110,000 range includes bonus. Confirm base pay and Kentucky eligibility. Employer lists 20–25% travel, heaviest during back-to-school season.",
+      "gap": "U.S. remote. The $80,000–$110,000 range includes variable compensation. Travel is 20–25%, concentrated around back-to-school season. Ask at first contact whether annual base pay reaches $72,000.",
       "source": "workable:schoolinks",
       "requirement": "3+ years of experience in implementation, customer success, project management, or a client-facing role, preferably in K-12 EdTech or education services",
       "rationale": "Use district curriculum adoption and end-to-end program delivery to show how you would plan a school rollout, train champions, and communicate progress across different stakeholders."
@@ -12874,7 +12921,7 @@
       "id": "workable:schoolinks:E656D6F29F",
       "company": "SchooLinks",
       "title": "Event Coordinator",
-      "location": "Austin, United States",
+      "location": "Remote · Austin hybrid preferred",
       "url": "https://apply.workable.com/j/E656D6F29F",
       "posted": "2026-09-01",
       "fingerprint": "4432c5c076e5f414d929329986b1b66d570ac44032f1ed7137dac4e8de420dce",
@@ -12884,11 +12931,12 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
-      "track": "Program operations",
+      "review": "ready",
+      "track": "Events & regulation",
       "fit": 4,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "workable:schoolinks"
+      "gap": "The application lists remote work with an Austin hybrid preference. Confirm Kentucky eligibility. The $77,000–$88,000 figure is on-target earnings. Travel to three to five events per quarter. Ask at first contact whether annual base pay reaches $72,000.",
+      "source": "workable:schoolinks",
+      "rationale": "Combine campus recreation logistics, esports competitions and four years of regulated events to document five years of event execution. Prepare examples of both in-person and virtual logistics."
     },
     {
       "id": "workday:https://americanredcross.wd1.myworkdayjobs.com/wday/cxs/americanredcross/American_Red_Cross_Careers:/job/Lexington-KY/Community-Disaster-Program-Manager_RC92720",
@@ -12921,7 +12969,7 @@
       "company": "Cambium Assessment",
       "track": "Learning & curriculum",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "pay": "",
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-I_REQ-4702",
@@ -12929,7 +12977,7 @@
       "checked": "2026-12-13",
       "requirement": "Bachelor’s degree in Education or a related field + 0-3 years’ experience",
       "rationale": "An education degree and original curriculum assessments meet the broad entry requirement. Use a short sample showing how a passage, question, and scoring guide fit together.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "Entry-level item writing. Use an original reading and scoring example. Travel is one to six weeks annually. Ask at first contact whether annual base pay reaches $72,000.",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "rank": 8,
       "fingerprint": "601d0ef0594f3eb50d95aa4d9bfbadf4399906c4b39efb21ca4bf44e4f5143f4",
@@ -12944,7 +12992,7 @@
       "company": "Cambium Assessment",
       "track": "Learning & curriculum",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "pay": "",
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-II-ELA-Test-Development_REQ-4719",
@@ -12952,7 +13000,7 @@
       "checked": "2026-12-13",
       "requirement": "2-3 years of relevant professional experience in education, curriculum development, assessment development, content creation, or a related field.",
       "rationale": "Highlight original source readings, assessment items, and criteria-based review. Connect Social Studies education and literacy-oriented curriculum work to the related-degree provision.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer allows a related discipline. Show literacy work from social studies and a sample of your original passages and assessments. Ask at first contact whether annual base pay reaches $72,000.",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "rank": 7,
       "fingerprint": "131e4544c9727cad10246acf9d7be0fcac7e4b68bdddae95c50d4be6b860d459",
@@ -12971,13 +13019,13 @@
       "posted": "2026-10-29",
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "pay": "",
       "requirement": "Bachelor’s degree or 2 to 4 years of relevant experience.",
       "rationale": "Use full-cycle regulatory event coordination and your familiarity with school assessment. The employer prefers Central or Eastern hours.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "Requisition 4695 prefers Eastern or Central time. Expect four to five trips per year, each lasting two to four days. Ask at first contact whether annual base pay reaches $72,000.",
       "rank": 6,
       "fingerprint": "a44e24bc786a44ac910e4ad71aab40e9302b7de89d7ec45df5661a6797fa0b64",
       "fit": 2,
@@ -12994,13 +13042,13 @@
       "posted": "2026-11-03",
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "pay": "",
       "requirement": "Bachelor’s degree or 2 to 4 years of relevant experience",
       "rationale": "Lead with event scheduling, records, reporting, and coordinating work between public stakeholders. The role accepts a relevant degree or experience and works in educational assessment.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "Requisition 4703 lists up to 20% travel per quarter. Include examples of using Office and Google tools for team coordination. Ask at first contact whether annual base pay reaches $72,000.",
       "rank": 5,
       "fingerprint": "f4d83932725578e9380ee80de522a88987785f696bbfbfddce7934ba4429cfb3",
       "fit": 2,
@@ -13008,6 +13056,27 @@
         "Bachelor’s degree or 2 to 4 years of relevant experience",
         "Experience with MS Office applications and Google Suite"
       ]
+    },
+    {
+      "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Psychometric-Support-Assistant_REQ-4733",
+      "company": "Cambium Assessment",
+      "title": "Psychometric Support Assistant",
+      "location": "Remote · United States",
+      "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Psychometric-Support-Assistant_REQ-4733",
+      "posted": "2026-12-08",
+      "fingerprint": "cc1ed25c6edeba1d7d7da7e64a618a43f51e0df3fee05b4a5277e03b0dcbdc3d",
+      "requirements": [
+        "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Learning & curriculum",
+      "fit": 0,
+      "gap": "U.S. remote. Confirm that the social studies education degree meets the field requirement. Ask at first contact whether annual base pay reaches $72,000.",
+      "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
+      "rationale": "The role accepts a social sciences background. Connect secondary social studies, original assessment design and use of student results to item review, data quality checks and validity studies. R is a plus.",
+      "requirement": "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
@@ -13039,13 +13108,13 @@
       "posted": "2026-11-14",
       "checked": "2026-12-13",
       "status": "open",
-      "review": "followup",
+      "review": "ready",
       "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "pay": "",
       "requirement": "3 to 5 years of relevant experience required",
       "rationale": "Show how you keep regulated deliverables on schedule, coordinate stakeholders, and set up predictable work. Assessment design and digital prototyping make the education setting relevant.",
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "Show how you tracked project milestones and tested digital tools. Name the planning software you used. Ask at first contact whether annual base pay reaches $72,000.",
       "rank": 4,
       "fingerprint": "ef68b803f0b9c8d3730fe72e8c48cb602318b25fb0d8782d5405054051d0967c",
       "fit": 2,
@@ -13142,7 +13211,7 @@
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Customer-Success-Manager_REQ-1918",
       "posted": "2022-06-02",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
@@ -13154,7 +13223,8 @@
         "Elementary or secondary teaching and/or administrative experience, preferably with a background in literacy",
         "Experience in the development and delivery of professional learning for K-12 educators and administrators",
         "Experience with data-driven instruction and blended learning models"
-      ]
+      ],
+      "excludedAfterReview": true
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities:/job/Remote/K-12-Education-Sales-Representative_REQ-1924",
@@ -13180,13 +13250,14 @@
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Professional-Learning-Facilitator_REQ-1925",
       "posted": "2022-06-02",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "71b3301fe0c6464ebec370fc6a34c61f3238f7d12294b375ab0f02afd8fc8e32",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement."
+      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
+      "excludedAfterReview": true
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities:/job/Remote/Program-Manager_REQ-1926",
@@ -13196,7 +13267,7 @@
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Program-Manager_REQ-1926",
       "posted": "2022-06-02",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
@@ -13208,7 +13279,8 @@
         "Experience working directly with senior-level clients",
         "Must have experience working in large-scale assessment",
         "Experience working with on-line, secure delivery systems a plus"
-      ]
+      ],
+      "excludedAfterReview": true
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities:/job/Remote/Technical-Project-Manager--SQL_REQ-1928",
@@ -13753,6 +13825,31 @@
         "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ]
+    },
+    {
+      "id": "workday:https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers:/job/Remote-Location/Educational-Program-Coordinator_R163766-2",
+      "company": "The Ohio State University",
+      "title": "Educational Program Coordinator",
+      "location": "Columbus, OH · Fully virtual option",
+      "url": "https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Remote-Location/Educational-Program-Coordinator_R163766-2",
+      "posted": "2026-12-07",
+      "fingerprint": "626df08101f2145224dc6eeeff4ac60d1a021a7dda9882d6ca6a545c2fc3b50e",
+      "requirements": [
+        "Required: Bachelor's degree or equivalent education/experience. 4 years of relevant experience.",
+        "Desired: Advanced degree in relevant field. 4-8 years of relevant experience.",
+        "The starting pay range for this position is $56,300 to $73,000 The offer for this position will fall within this range based on internal equity, the unit’s available budget, and the selected candidate’s qualifications."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Program operations",
+      "fit": 2,
+      "gap": "The posting allows fully virtual work. Confirm Kentucky payroll eligibility and a starting offer of $72,000 or more. Travel is 15–20%.",
+      "source": "workday:https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers",
+      "rationale": "Four years of relevant experience are required. Connect residence life and campus recreation with curriculum development and event logistics to show how you would run education programs for housing professionals.",
+      "pay": "$56,300–$73,000",
+      "salaryQuote": "The starting pay range for this position is $56,300 to $73,000",
+      "requirement": "Bachelor's degree or equivalent education/experience. 4 years of relevant experience."
     },
     {
       "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Assistant-Professor--Full-Time---Nursing-Prelicensure-BSN-Program--GuidedPath_R31469",
@@ -16969,6 +17066,11 @@
       "count": 6
     },
     {
+      "company": "brightwheel",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "company": "Brookings Institution",
       "status": "ok",
       "count": 6
@@ -16981,7 +17083,7 @@
     {
       "company": "Cambium Learning Group",
       "status": "ok",
-      "count": 45
+      "count": 46
     },
     {
       "company": "Cengage Group",
@@ -16997,6 +17099,11 @@
       "company": "CivicPlus",
       "status": "ok",
       "count": 8
+    },
+    {
+      "company": "ClassDojo",
+      "status": "ok",
+      "count": 11
     },
     {
       "company": "ClearGov",
@@ -17174,6 +17281,11 @@
       "count": 63
     },
     {
+      "company": "ISC2",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "company": "ITHAKA",
       "status": "ok",
       "count": 6
@@ -17182,6 +17294,16 @@
       "company": "IXL Learning",
       "status": "ok",
       "count": 109
+    },
+    {
+      "company": "Khan Academy",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "company": "Kiddom",
+      "status": "ok",
+      "count": 19
     },
     {
       "company": "Kotter",
@@ -17214,9 +17336,19 @@
       "count": 17
     },
     {
+      "company": "MagicSchool",
+      "status": "ok",
+      "count": 3
+    },
+    {
       "company": "Mark43",
       "status": "ok",
       "count": 41
+    },
+    {
+      "company": "Merit America",
+      "status": "ok",
+      "count": 1
     },
     {
       "company": "Mindtickle",
@@ -17239,9 +17371,19 @@
       "count": 9
     },
     {
+      "company": "OpenAI",
+      "status": "ok",
+      "count": 904
+    },
+    {
       "company": "OpenSesame",
       "status": "ok",
       "count": 27
+    },
+    {
+      "company": "Outschool",
+      "status": "ok",
+      "count": 1
     },
     {
       "company": "Pathstream",
@@ -17251,7 +17393,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 21
+      "count": 22
     },
     {
       "company": "Pendo",
@@ -17260,6 +17402,11 @@
     },
     {
       "company": "PeopleGrove",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "company": "Playlab",
       "status": "ok",
       "count": 8
     },
@@ -17379,6 +17526,16 @@
       "count": 3
     },
     {
+      "company": "The Ohio State University",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "company": "The Rithm Project",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "company": "Time4Learning",
       "status": "ok",
       "count": 42
@@ -17452,56 +17609,6 @@
       "company": "Wpromote",
       "status": "ok",
       "count": 43
-    },
-    {
-      "company": "OpenAI",
-      "status": "ok",
-      "count": 904
-    },
-    {
-      "company": "ClassDojo",
-      "status": "ok",
-      "count": 11
-    },
-    {
-      "company": "MagicSchool",
-      "status": "ok",
-      "count": 3
-    },
-    {
-      "company": "Kiddom",
-      "status": "ok",
-      "count": 19
-    },
-    {
-      "company": "brightwheel",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "company": "Playlab",
-      "status": "ok",
-      "count": 8
-    },
-    {
-      "company": "Outschool",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "company": "The Rithm Project",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "company": "Merit America",
-      "status": "ok",
-      "count": 1
-    },
-    {
-      "company": "Khan Academy",
-      "status": "ok",
-      "count": 6
     }
   ]
 }
