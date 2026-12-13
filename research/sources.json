@@ -724,5 +724,72 @@
     "company": "Intermedia",
     "format": "pinpoint",
     "url": "https://intermedia.pinpointhq.com/postings.json"
+  },
+  {
+    "key": "ashby:openai",
+    "company": "OpenAI",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
+    "focus": "community engagement|educat|professional learning|curriculum|program operations|school success|instructional|implementation|customer education|workforce development|adoption|onboarding|facilitator|learning design|partner success"
+  },
+  {
+    "key": "ashby:classdojo",
+    "company": "ClassDojo",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/classdojo?includeCompensation=true",
+    "focus": "community engagement|educat|professional learning|curriculum|program operations|school success|instructional|implementation|customer education|workforce development|adoption|onboarding|facilitator|learning design|partner success"
+  },
+  {
+    "key": "ashby:magicschool",
+    "company": "MagicSchool",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/magicschool?includeCompensation=true",
+    "focus": "community engagement|educat|professional learning|curriculum|program operations|school success|instructional|implementation|customer education|workforce development|adoption|onboarding|facilitator|learning design|partner success"
+  },
+  {
+    "key": "ashby:kiddom",
+    "company": "Kiddom",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/kiddom?includeCompensation=true",
+    "focus": "community engagement|educat|professional learning|curriculum|program operations|school success|instructional|implementation|customer education|workforce development|adoption|onboarding|facilitator|learning design|partner success"
+  },
+  {
+    "key": "ashby:brightwheel",
+    "company": "brightwheel",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/brightwheel?includeCompensation=true",
+    "focus": "community engagement|educat|professional learning|curriculum|program operations|school success|instructional|implementation|customer education|workforce development|adoption|onboarding|facilitator|learning design|partner success"
+  },
+  {
+    "key": "ashby:playlab",
+    "company": "Playlab",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/playlab?includeCompensation=true",
+    "focus": "community engagement|educat|professional learning|curriculum|program operations|school success|instructional|implementation|customer education|workforce development|adoption|onboarding|facilitator|learning design|partner success"
+  },
+  {
+    "key": "ashby:outschool",
+    "company": "Outschool",
+    "format": "ashby",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/outschool?includeCompensation=true",
+    "focus": "community engagement|educat|professional learning|curriculum|program operations|school success|instructional|implementation|customer education|workforce development|adoption|onboarding|facilitator|learning design|partner success"
+  },
+  {
+    "key": "greenhouse:therithmproject",
+    "company": "The Rithm Project",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/therithmproject/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:meritamerica",
+    "company": "Merit America",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/meritamerica/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:khanacademy",
+    "company": "Khan Academy",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/khanacademy/jobs?content=true"
   }
 ]

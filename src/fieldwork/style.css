@@ -149,3 +149,7 @@ main.demo-view { margin: 0 auto; max-width: 1070px; }
 .demo-spec dt { font-weight: 780; font-size: 13px; }
 .demo-spec dd { margin: 3px 0 0; color: var(--muted); font-size: 12px; }
 @media(max-width:620px) { .demo-lab { grid-template-columns:1fr; } .demo-spec { grid-template-columns:1fr; } }
+.dash-top .next-role { font-size: clamp(31px, 4vw, 58px); line-height: 1.03; letter-spacing: -.055em; margin-top: 14px; overflow-wrap: anywhere; }
+.desk-stats > button { color: inherit; text-align: left; cursor: pointer; }
+.desk-stats > button:hover { border-color: #92a581; }
+.scan-summary { margin: -10px 0 18px; font-size: 13px; color: var(--muted); }

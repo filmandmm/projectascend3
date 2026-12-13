@@ -5,7 +5,7 @@ import bundledCatalog from '../../research/results.json'
 import { caseOutput, demo } from './demo.js'
 import { learnedAffinities } from './taste.js'
 import { hosted, request } from '../hosted.js'
-import { applicationRecord, emptyDesk, localDate, openFor, readyFor, safeLink, sortJobs } from './model.js'
+import { applicationRecord, daysBetween, emptyDesk, localDate, openFor, readyFor, safeLink, sortJobs } from './model.js'
 import { action, applicationForm, applicationsPage, dashboard, esc, frame, icon, jobDetails, jobsList, jobsPage, settingsPage, signIn } from './ui.js'
 
 const app = document.querySelector('#app')
@@ -26,6 +26,7 @@ let authorized = !hosted
 let loaded = !hosted
 let saving = false
 let queue = ''
+let visibleRows = 25
 let toastTimer
 let searchTimer
 let searchVersion = 0
@@ -80,13 +81,19 @@ function render() {
     })), ...desk.feedback,
   ])
   const weight = job => (job.fit || 0) + (affinity.get(job.track)?.score || 0)
-  const ready = queueJobs.filter(job => readyFor(job)).sort((a, b) => (a.rank ?? 1000) - (b.rank ?? 1000))
+  const today = localDate()
+  const ready = queueJobs.filter(job => readyFor(job, today)).sort((a, b) =>
+    (a.closing || '9999').localeCompare(b.closing || '9999') || (b.posted || '').localeCompare(a.posted || ''))
+  const recent = queueJobs.filter(job => {
+    const age = daysBetween(job.posted, today)
+    return age !== null && age >= 0 && age < 7
+  })
   const explore = queueJobs.filter(job => job.review === 'unreviewed').sort((a, b) => weight(b) - weight(a))
   const briefs = queueJobs.filter(job => job.review === 'followup')
   const saved = queueJobs.filter(job => desk.saved.includes(job.id))
   const active = view()
   const content = ({
-    dashboard: () => dashboard({ ready, saved, desk, result, selection: queue || (ready.length ? 'ready' : briefs.length ? 'confirm' : 'explore'), briefs, explore }),
+    dashboard: () => dashboard({ ready, recent, visibleRows, saved, desk, result, selection: queue || (ready.length ? 'ready' : briefs.length ? 'confirm' : 'explore'), briefs, explore }),
     jobs: () => jobsPage(updateJobs(all), all, filters, result),
     applications: () => applicationsPage(desk.applications),
     settings: () => settingsPage(desk, result, affinity),
@@ -216,7 +223,12 @@ const actions = {
     void indexedSearch()
     document.querySelector('#job-count')?.scrollIntoView({ block: 'nearest' })
   },
+  more() {
+    visibleRows += 25
+    render()
+  },
   queue(id) {
+    visibleRows = 25
     queue = id
     render()
     app.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true })

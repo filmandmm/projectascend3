@@ -17,7 +17,7 @@ const localMarket = /frankfort|lexington,?\s+(?:ky|kentucky)|georgetown,?\s+(?:k
 function physicalLocation(value, remote = false) {
   if (localMarket.test(value)) return true
   if (!remote && !/\bremote\b|^united states$|^u\.?s\.?a?\.?$/i.test(value)) return false
-  return !/\b(?:canada|u\.?k\.?|united kingdom|india|europe|emea|latam|australia|philippines|germany|france|japan|singapore|mexico|brazil|argentina|mena|ksa|sub.saharan africa|belgrade)\b/i.test(value) || /\b(?:united states|usa|us)\b/i.test(value)
+  return !/\b(?:somalia|pakistan|honduras|canada|u\.?k\.?|united kingdom|india|europe|emea|latam|australia|philippines|germany|france|japan|singapore|mexico|brazil|argentina|mena|ksa|sub.saharan africa|belgrade)\b/i.test(value) || /\b(?:united states|usa|us)\b/i.test(value)
 }
 
 const fingerprint = value => typeof value === 'string' && value
@@ -30,8 +30,10 @@ function cleanDate(value) {
 export function normalizeBoard(source, payload, today = localDate()) {
   const records = source.format === 'lever' ? payload : source.format === 'workday' ? payload.jobPostings : payload.jobs
   if (!Array.isArray(records)) throw new Error('Expected an employer job list.')
+  const focus = source.focus && new RegExp(source.focus, 'i')
   return records.map(row => {
     if (row.isListed === false) return null
+    if (focus && !focus.test(row.title)) return null
     const rawId = row.shortcode || row.id || row.externalPath || row.jobUrl
     const title = String(row.title || row.text || '').trim()
     const location = String(row.location?.name || row.location || row.categories?.location || row.locationsText || [row.city, row.region, row.country].filter(Boolean).join(', ') || '').trim()
@@ -42,7 +44,11 @@ export function normalizeBoard(source, payload, today = localDate()) {
     const rawDescription = source.format === 'lever'
       ? [row.description || row.descriptionPlain, ...(row.lists || []).map(list => list.content), row.additional || row.additionalPlain].filter(Boolean).join('\n')
       : row.content || row.descriptionHtml || row.description || ''
-    const { lines, salary, requirements } = extractEvidence(rawDescription)
+    const { lines, salary: quotedSalary, requirements } = extractEvidence(rawDescription)
+    const annual = row.compensation?.summaryComponents?.find(component =>
+      component.compensationType === 'Salary' && component.currencyCode === 'USD' && component.interval === '1 YEAR' &&
+      component.minValue > 0 && component.maxValue >= component.minValue)
+    const salary = annual ? { min: annual.minValue, max: annual.maxValue, quote: row.compensation.scrapeableCompensationSalarySummary } : quotedSalary
     const postingBody = lines.join(' ')
     const explicitRemote = /\b(?:(?:this (?:position|role|job)|it) is (?:a |fully )?remote|remote position with occasional travel)\b/i.test(postingBody)
     const geography = location || lines.find(line => /\b(?:united states|kentucky|remote)\b/i.test(line)) || ''
@@ -50,7 +56,9 @@ export function normalizeBoard(source, payload, today = localDate()) {
       maxBase: salary?.max ?? null, unit: row.department || row.departments?.[0]?.name,
       employment: row.employmentType || row.categories?.commitment })
     const kind = row.employmentType || row.categories?.commitment || ''
-    const unsuitable = taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
+    const hourly = postingBody.match(/(?:hourly (?:rate|pay)|pay range)[^$]{0,35}\$[\d.]+\s*[-–]\s*\$?([\d.]+)\s*(?:per hour|\/hr)/i)
+    const belowHourlyFloor = hourly && Number(hourly[1]) * 2080 < 72000
+    const unsuitable = belowHourlyFloor || taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
     const relevant = !unsuitable && (titlePattern.test(title) || taste.fit >= 5) &&
       physicalLocation(geography, explicitRemote || row.isRemote === true || row.workplaceType === 'remote' || row.telecommuting === true || row.remote === true)
     const leverDate = source.format === 'lever' && Number.isFinite(row.createdAt) && Math.abs(row.createdAt) <= 8640000000000000
@@ -59,7 +67,7 @@ export function normalizeBoard(source, payload, today = localDate()) {
       id: source.key + ':' + String(rawId), company: source.company, title, location, url,
       posted: cleanDate(row.publishedAt || row.first_published || row.jobPostDate || leverDate),
       ...(cleanDate(row.closingAt) ? { closing: cleanDate(row.closingAt) } : {}),
-      fingerprint: fingerprint(rawDescription),
+      fingerprint: fingerprint(annual ? JSON.stringify([rawDescription, annual, location, kind]) : rawDescription),
       ...(salary ? { pay: [salary.min, salary.max].map(value => '$' + value.toLocaleString('en-US')).join('–'), salaryQuote: salary.quote } : {}),
       ...(requirements.length ? { requirements } : {}),
       checked: today, status: unsuitable ? 'excluded' : 'open', review: 'unreviewed',
@@ -85,6 +93,10 @@ export function reconcile(previous, results, today = localDate()) {
     for (const item of current.values()) {
       const old = indexed.get(item.id)
       if (!old && !item.relevant) continue
+      if (old?.excludedAfterReview && old.fingerprint && old.fingerprint === item.fingerprint) {
+        indexed.set(item.id, { ...old, checked: today })
+        continue
+      }
       const { relevant, ...job } = item
       if (job.status === 'excluded' || (old?.review === 'unreviewed' && !relevant)) {
         if (old) indexed.set(job.id, { ...old, ...job, status: 'excluded', review: 'unreviewed' })
@@ -94,11 +106,12 @@ export function reconcile(previous, results, today = localDate()) {
       const preserve = old?.review && old.review !== 'unreviewed' && !isChanged
       indexed.set(item.id, {
         ...old, ...job, posted: old?.posted || job.posted,
+        ...(old?.excludedAfterReview ? { excludedAfterReview: false } : {}),
         fingerprint: job.fingerprint || old?.fingerprint || '',
         ...(job.fingerprint && old?.salaryQuote && !job.salaryQuote ? { pay: '', salaryQuote: '' } : {}),
         ...(preserve ? {
           review: old.review, track: old.track, company: old.company, location: old.location || job.location,
-          title: old.title, url: old.url, gap: old.gap || job.gap,
+          title: old.title, url: old.url, gap: old.gap ?? job.gap,
         } : isChanged ? { rationale: '', gap: 'The employer changed the posting. Review the updated requirements.', requirement: '' } : {}),
       })
     }

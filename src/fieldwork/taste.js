@@ -15,6 +15,7 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   const matches = areas.map(([track, pattern]) => [track, Math.min(4, [...text.matchAll(pattern)].length)])
     .filter(([, count]) => count > 0).sort((a, b) => b[1] - a[1])
   const reasons = []
+  if (/Somali speaking|South Korea|regional sales director|enterprise sales engineer/i.test(title)) reasons.push('Language, territory or sales requirements outside the search')
   if (deniedSectors.has(domain)) reasons.push('Excluded employer industry')
   if (/\bschool of (?:medicine|nursing|pharmacy|dentistry)|clinical sciences\b/i.test(unit)) reasons.push('Excluded hiring unit')
   if (/\b(?:human resources|hr business partner|hr manager|head of hr|talent acquisition|talent operations|ta operations|recruiting operations|people partner|people operations|people business partner|employee relations|payroll administrator)\b/i.test(title)) reasons.push('Human-resources role')
