@@ -61,7 +61,7 @@ export function createCatalog(snapshot, filename = ':memory:') {
       return { total: active.length, jobs: active.slice(position * size, (position + 1) * size) }
     },
     snapshot(today = localDate()) {
-      const rows = db.prepare('SELECT payload FROM jobs ORDER BY id').all().map(row => JSON.parse(row.payload))
+      const rows = db.prepare('SELECT payload FROM jobs ORDER BY posted IS NULL, posted DESC, company COLLATE NOCASE, title COLLATE NOCASE, id').all().map(row => JSON.parse(row.payload))
       const run = db.prepare('SELECT checked_at AS checkedAt, sources_json AS coverage FROM research_run').get()
       return {
         checkedAt: run.checkedAt,

@@ -15,6 +15,8 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   const matches = areas.map(([track, pattern]) => [track, Math.min(4, [...text.matchAll(pattern)].length)])
     .filter(([, count]) => count > 0).sort((a, b) => b[1] - a[1])
   const reasons = []
+  const excluded = outsideSearch(title, body)
+  if (excluded) reasons.push(excluded)
   if (/Somali speaking|South Korea|regional sales director|enterprise sales engineer/i.test(title)) reasons.push('Language, territory or sales requirements outside the search')
   if (deniedSectors.has(domain)) reasons.push('Excluded employer industry')
   if (/\bschool of (?:medicine|nursing|pharmacy|dentistry)|clinical sciences\b/i.test(unit)) reasons.push('Excluded hiring unit')
@@ -58,4 +60,58 @@ export function learnedAffinities(feedback) {
     byTrack.set(track, { score: previous.score + tags[action], count: previous.count + 1 })
   }
   return new Map([...byTrack].map(([key, item]) => [key, { count: item.count, score: Math.max(-3, Math.min(3, item.score / (item.count + 1))) }]))
+}
+
+// Historical choices explain interests. They never override eligibility or create a ready review.
+export function outsideSearch(title = '', body = '') {
+  if (/\b(?:(?:customer|client) success|CSM|customer (?:service|support)|(?:technical|product|help desk|user) support|support (?:agent|representative|specialist)|help desk)\b/i.test(title) ||
+      /(?:manage|resolve|triage|handle) (?:a |the |inbound |customer |high.volume |support ){0,4}(?:ticket queue|support tickets|inbound support calls)/i.test(body)) return 'Customer success or frontline support'
+  if (/\b(?:revops|bizops|(?:revenue|business|sales|commercial|go.to.market|GTM) operations|(?:sales|GTM|revenue) enablement|quota.carrying|sales manager|sales director)\b/i.test(title) ||
+      /\b(?:cold call(?:ing)?|carry (?:a |an )?(?:sales |revenue )?quota|cold outbound prospecting)\b/i.test(body)) return 'Commercial operations or sales'
+  if (/\b(?:people (?:and|&) culture|human resources|HR business partner|people operations|talent acquisition)\b/i.test(title)) return 'Human resources'
+  if (/\b(?:teacher|school principal|assistant principal|school counselor|school administrator|campus monitor)\b/i.test(title) && !/teacher (?:development|training|learning|education|engagement|support|coach)/i.test(title)) return 'School-based role'
+  const degree = /\b(?:ph\.?d\.?|j\.?d\.?|juris doctor|doctorate|doctoral degree|degree in computer science|computer science degree)\b/i
+  for (const line of body.split(/[!?;\n]|\.\s+(?=[A-Z])/)) {
+    if (degree.test(line) && /\b(?:must (?:hold|have|possess)|required|requires? (?:a |an ))\b/i.test(line) &&
+        !/\b(?:prefer\w*|optional|or|equivalent|not required|a plus)\b/i.test(line)) return 'Mandatory specialist degree'
+  }
+  return ''
+}
+
+export const directions = [
+  { name: 'Education products & implementation', track: 'Learning technology',
+    pattern: /product management|implementation|solution architect|learning analytics|platform|AI launch|outcomes technology/i,
+    why: 'Look for responsibility from identifying a school problem through testing a solution and measuring adoption.',
+    proof: 'Show how assessment results changed a digital prototype. Explain what a district would need to roll it out.',
+    check: 'Verify who owns integrations, whether prior SaaS launches are mandatory and how success is measured.' },
+  { name: 'Curriculum & professional learning', track: 'Learning & curriculum',
+    pattern: /curricul|instructional|learning (?:design|lead|specialist)|professional (?:development|learning)|training program|customer education|educational developer|coaching specialist|academy/i,
+    why: 'Favor work that lets other educators or teams reuse a course, assessment or training program.',
+    proof: 'Trace a lesson from standard to assessment, then show how colleagues adopted and revised it.',
+    check: 'Separate peer mentoring from formal adult training. Check for required LMS tools, credentials and school-site duties.' },
+  { name: 'Institutional programs & delivery', track: 'Program operations',
+    pattern: /program|project|PMO|extra.curricular|operations|credit mobility|event planner|student activation/i,
+    why: 'Prioritize responsibility for a rollout across teams, from planning and staffing to resolving exceptions.',
+    proof: 'Walk through a time-sensitive event, who made each decision and how you documented the result.',
+    check: 'Distinguish expense tracking from budget authority. Check staffing scope, travel and required years of leadership.' },
+  { name: 'District & nonprofit partnerships', track: 'Partner enablement',
+    pattern: /district partner|partner success|partnership|community engagement|partner enablement/i,
+    why: 'Look for advising institutions on adoption, with impact measured by results for learners and partner teams.',
+    proof: 'Explain how you would agree on pilot goals, coach a partner and adjust the plan using participation data.',
+    check: 'Ask whether the team owns implementation or a renewal quota, sales pipeline or ticket queue.' },
+]
+
+export function directionFor(record) {
+  if (outsideSearch(record.title)) return undefined
+  return directions.find(group => group.pattern.test(record.title))
+}
+
+export function searchHistory(records) {
+  const unique = new Map()
+  for (const item of records) {
+    const direction = directionFor(item)
+    const key = item.jobId || (item.company + '|' + item.title).toLowerCase()
+    if (direction) unique.set(key, { ...item, key, direction })
+  }
+  return [...unique.values()]
 }

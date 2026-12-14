@@ -100,7 +100,7 @@ export function reconcile(previous, results, today = localDate()) {
       }
       const { relevant, ...job } = item
       if (job.status === 'excluded' || (old?.review === 'unreviewed' && !relevant)) {
-        if (old) indexed.set(job.id, { ...old, ...job, status: 'excluded', review: 'unreviewed' })
+        if (old) indexed.set(job.id, { ...old, ...job, status: 'excluded', review: 'unreviewed', rationale: '', requirement: '' })
         continue
       }
       const isChanged = old?.fingerprint && job.fingerprint && old.fingerprint !== job.fingerprint

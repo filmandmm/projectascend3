@@ -1,3 +1,4 @@
+import { directionFor, directions, searchHistory } from './taste.js'
 import glyphs from 'lucide-static/font/codepoints.json'
 import { applicationStats, daysBetween, readyFor, safeLink, stages } from './model.js'
 
@@ -39,7 +40,7 @@ function status(job) {
 export function jobCard(job, viewpoint = 'jobs') {
   return `<button class="job-row" type="button" data-action="job" data-id="${esc(job.id)}">
     <span class="employer-mark" aria-hidden="true">${esc(job.company[0])}</span>
-    <span class="job-line"><span>${esc(job.company)} · ${esc(job.track)}</span><strong>${esc(job.title)}</strong><small>${esc(job.location || 'Location unlisted')}${job.pay ? ' · ' + esc(job.pay) : readyFor(job) ? ' · Ask about base pay' : ''}${viewpoint === 'dashboard' ? ' · ' + (job.closing ? 'Apply by ' + day(job.closing) : job.posted ? 'Posted ' + day(job.posted) : 'Date unlisted') : ''}</small></span>
+    <span class="job-line"><span>${esc(job.company)} · ${esc(job.track)}</span><strong>${esc(job.title)}</strong><small>${esc(job.location || 'Location unlisted')}${job.pay ? ' · ' + esc(job.pay) : readyFor(job) ? ' · Ask about base pay' : ''}${viewpoint === 'dashboard' ? ' · ' + (job.posted ? 'Posted ' + day(job.posted) : 'Date unlisted') + (job.closing ? ' · Apply by ' + day(job.closing) : '') : ''}</small></span>
     ${viewpoint === 'jobs' ? `<time datetime="${esc(job.posted)}">${day(job.posted)}</time>` : status(job)}
     ${icon('chevron-right')}</button>`
 }
@@ -87,10 +88,12 @@ export function jobsList(items) {
 }
 
 export function jobDetails(job, saved) {
+  const direction = directionFor(job)
   const link = safeLink(job.url)
   return `<div class="job-detail">${status(job)}
   <div class="fact-strip"><div><span>Location</span><strong>${esc(job.location || 'Unlisted')}</strong></div><div><span>Base pay</span><strong>${esc(job.pay || 'Unlisted')}</strong></div><div><span>Posted</span><strong>${day(job.posted)}</strong></div></div>
   ${job.rationale ? `<section><h3>Why this role</h3><p>${esc(job.rationale)}</p></section>` : '<section><h3>What to review</h3><p>Check the employer’s minimum qualifications, location, and pay before deciding whether to apply.</p></section>'}
+  ${direction ? `<details class="reason"><summary>Search rationale · ${esc(direction.name)}</summary><p>${esc(direction.why)}</p><p><strong>Evidence to show</strong> ${esc(direction.proof)}</p><p><strong>Check the fit</strong> ${esc(direction.check)}</p></details>` : ''}
   ${job.gap ? `<div class="gap"><strong>${readyFor(job) ? 'Application notes' : 'Check before applying'}</strong><p>${esc(job.gap)}</p></div>` : ''}
   ${job.requirement || job.requirements?.length || job.salaryQuote ? `<section><h3>From the employer posting</h3>
     ${[job.requirement || '', ...(job.requirements || []), job.salaryQuote || ''].filter(Boolean).filter((item, i, list) => list.indexOf(item) === i).map(item => `<blockquote>${esc(item)}</blockquote>`).join('')}</section>` : ''}
@@ -100,10 +103,24 @@ export function jobDetails(job, saved) {
   ${action('save-job', saved ? 'Unsave' : 'Save', 'bookmark', job.id)}${action('log', 'Log application', 'clipboard-plus', job.id)}${action('dismiss', 'Pass', 'x', job.id, 'quiet')}</div></div>`
 }
 
+function rationalePanel(records) {
+  if (!records.length) return ''
+  const history = searchHistory(records)
+  return `<section class="desk-section rationale"><header><h2>Your search rationale</h2><span class="muted">${records.length} applications · ${history.length} distinct matches</span></header>
+  <p>Look for work where you build something others use, lead its rollout and can measure the result. Repeated postings count once. Unnamed and off-target roles stay in the log.</p>
+  ${directions.map(group => {
+    const rows = history.filter(row => row.direction === group)
+    return `<details class="reason"><summary>${esc(group.name)} <span>· ${rows.length}</span></summary>
+      <p>${esc(group.why)}</p><p><strong>Evidence to show</strong> ${esc(group.proof)}</p><p><strong>Check the fit</strong> ${esc(group.check)}</p>
+      ${rows.map(row => `<button type="button" class="text-link" data-action="edit" data-id="${esc(row.id)}">${esc(row.company)} · ${esc(row.title)}</button>`).join('')}</details>`
+  }).join('')}</section>`
+}
+
 export function applicationsPage(records) {
   const stats = applicationStats(records)
   return `${section('Applications', 'Track your reasons, application dates, and first responses.')}
   <div class="desk-stats application-stats"><div><span>Awaiting first response</span><strong>${stats.waiting}</strong></div><div><span>Response rate</span><strong>${records.length ? stats.responseRate + '%' : '—'}</strong></div><div><span>Median first response</span><strong>${stats.median === null ? '—' : stats.median + ' days'}</strong></div></div>
+  ${rationalePanel(records)}
   <section class="desk-section"><header><h2>Application log</h2>${action('log', 'Log application', 'plus', '', 'primary')}</header>
   ${records.length ? [...records].sort((a, b) => b.appliedAt.localeCompare(a.appliedAt)).map(entry => `<button type="button" class="application-row" data-action="edit" data-id="${esc(entry.id)}">
     <span><strong>${esc(entry.title)}</strong><small>${esc(entry.company)} · ${entry.appliedAt ? day(entry.appliedAt) : 'Application date unrecorded'}</small></span>

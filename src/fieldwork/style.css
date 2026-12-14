@@ -153,3 +153,12 @@ main.demo-view { margin: 0 auto; max-width: 1070px; }
 .desk-stats > button { color: inherit; text-align: left; cursor: pointer; }
 .desk-stats > button:hover { border-color: #92a581; }
 .scan-summary { margin: -10px 0 18px; font-size: 13px; color: var(--muted); }
+
+.rationale { margin-bottom: 20px; }
+.rationale > p, .reason p { font-size: 14px; line-height: 1.55; color: var(--muted); }
+.rationale > p { padding: 14px 18px; }
+.reason { padding: 0 18px; border-top: 1px solid var(--line); }
+.reason summary { cursor: pointer; padding: 14px 0; font-weight: 750; font-size: 15px; }
+.reason[open] { background: #eff5e9; padding-bottom: 12px; }
+.reason p { margin: 0 0 9px; }
+.reason .text-link { display: block; padding: 7px 0; text-align: left; white-space: normal; }

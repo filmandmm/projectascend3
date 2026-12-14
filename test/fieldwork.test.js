@@ -183,3 +183,27 @@ test('a short salary label followed by a compact range still enforces the pay fl
   assert.equal(job.status, 'excluded')
   assert.equal(job.pay, '$55,000–$70,000')
 })
+
+test('application history distinguishes delivery from customer success and duplicate receipts', async () => {
+  const { searchHistory, outsideSearch } = await import('../src/fieldwork/taste.js')
+  const row = { company: 'District', title: 'Solution Architect', jobId: 'one' }
+  const history = searchHistory([row, { ...row, appliedAt: '2026-12-14' },
+    { company: 'Other', title: 'Customer Success Manager, Implementation' },
+    { company: 'Other', title: 'Position unknown' }, { company: 'Training', title: 'Customer Education Manager' }])
+  assert.deepEqual(history.map(item => item.direction.track), ['Learning technology', 'Learning & curriculum'])
+  for (const title of ['CSM', 'Product Support Specialist', 'Client Success Manager', 'RevOps Lead', 'People and Culture Business Partner', 'Sales Enablement Manager']) assert.ok(outsideSearch(title))
+  assert.ok(outsideSearch('Program Manager', 'PhD required.'))
+  assert.equal(outsideSearch('School District Partnership Lead', 'PhD preferred.'), '')
+  assert.equal(outsideSearch('Implementation Lead', 'Degree in computer science or equivalent experience required.'), '')
+})
+
+test('snapshot and paged search keep unknown posting dates last', async () => {
+  const { createCatalog } = await import('../server/catalog.js')
+  const jobs = ['', '2026-12-07', '2026-12-09'].map((posted, i) => ({ ...opening, id: String(i), posted, source: source.key, track: 'Programs' }))
+  const catalog = createCatalog({ jobs, coverage: [] })
+  try {
+    const expected = ['2026-12-09', '2026-12-07', '']
+    assert.deepEqual(catalog.snapshot(date).jobs.map(item => item.posted), expected)
+    assert.deepEqual([1, 2, 3].map(page => catalog.search({ today: date, pageSize: 1, page }).jobs[0].posted), expected)
+  } finally { catalog.close() }
+})

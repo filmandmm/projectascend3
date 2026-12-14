@@ -3,7 +3,7 @@ import '@fontsource-variable/dm-sans'
 import './style.css'
 import bundledCatalog from '../../research/results.json'
 import { caseOutput, demo } from './demo.js'
-import { learnedAffinities } from './taste.js'
+import { learnedAffinities, searchHistory, directionFor } from './taste.js'
 import { hosted, request } from '../hosted.js'
 import { applicationRecord, daysBetween, emptyDesk, localDate, openFor, readyFor, safeLink, sortJobs } from './model.js'
 import { action, applicationForm, applicationsPage, dashboard, esc, frame, icon, jobDetails, jobsList, jobsPage, settingsPage, signIn } from './ui.js'
@@ -50,7 +50,7 @@ function updateJobs(all) {
   return all.filter(job => {
     const haystack = [job.title, job.company, job.track, job.location].join(' ').toLowerCase()
     return (!filters.track || filters.track === job.track) &&
-      (!filters.review || (filters.review === 'ready' ? readyFor(job) : filters.review === job.review)) &&
+      (!filters.review || (filters.review === 'ready' ? readyFor(job) && !state.fieldwork.dismissed.includes(job.id) && !state.fieldwork.applications.some(row => samePosting(row, job)) : filters.review === job.review)) &&
       terms.every(term => haystack.includes(term))
   })
 }
@@ -75,20 +75,22 @@ function render() {
   const all = sortJobs(result.jobs.filter(job => openFor(job)))
   const hidden = new Set(desk.dismissed)
   const queueJobs = all.filter(job => !hidden.has(job.id) && !desk.applications.some(record => samePosting(record, job)))
+  const history = searchHistory(desk.applications)
+  const applied = new Set(desk.applications.map(row => row.jobId).filter(Boolean))
   const affinity = learnedAffinities([
+    ...history.map(row => ({ jobId: row.key, track: row.direction.track, action: 'applied' })),
     ...desk.signals.filter(item => item.track).map(item => ({
       jobId: item.jobId || `${item.company} · ${item.note}`, track: item.track, action: 'applied',
-    })), ...desk.feedback,
+    })), ...desk.feedback.filter(event => !applied.has(event.jobId)),
   ])
-  const weight = job => (job.fit || 0) + (affinity.get(job.track)?.score || 0)
+  const weight = job => (job.fit || 0) + (affinity.get(directionFor(job)?.track || job.track)?.score || 0)
   const today = localDate()
-  const ready = queueJobs.filter(job => readyFor(job, today)).sort((a, b) =>
-    (a.closing || '9999').localeCompare(b.closing || '9999') || (b.posted || '').localeCompare(a.posted || ''))
+  const ready = queueJobs.filter(job => readyFor(job, today))
   const recent = queueJobs.filter(job => {
     const age = daysBetween(job.posted, today)
     return age !== null && age >= 0 && age < 7
   })
-  const explore = queueJobs.filter(job => job.review === 'unreviewed').sort((a, b) => weight(b) - weight(a))
+  const explore = queueJobs.filter(job => job.review === 'unreviewed').sort((a, b) => (b.posted || '').localeCompare(a.posted || '') || weight(b) - weight(a))
   const briefs = queueJobs.filter(job => job.review === 'followup')
   const saved = queueJobs.filter(job => desk.saved.includes(job.id))
   const active = view()
@@ -105,6 +107,14 @@ function render() {
 
 async function indexedSearch() {
   const version = ++searchVersion
+  // The ready queue is personal. Apply history before pagination, never send it to the catalog.
+  if (filters.review === 'ready') {
+    const matches = updateJobs(sortJobs(result.jobs.filter(job => openFor(job))))
+    document.querySelector('#job-results').innerHTML = jobsList(matches)
+    document.querySelector('#job-count').textContent = matches.length + ' ready to apply'
+    document.querySelector('#job-pages').innerHTML = ''
+    return
+  }
   const params = new URLSearchParams({ q: filters.search, review: filters.review, track: filters.track, page: String(jobsPageNumber) })
   try {
     const response = await request('catalog/search?' + params)
