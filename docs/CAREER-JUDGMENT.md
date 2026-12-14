@@ -21,3 +21,5 @@ The search looks for the work someone will actually do. Evidence of fit comes fr
 ## Learning
 
 Keep application history private. Record only employer and dates the user has confirmed. An employer-only receipt remains an employer signal. Rank role functions and sectors with a bounded adjustment from recorded actions, including both positive and negative feedback. Keep adjacent options visible when evidence supports exploring them. Feedback never removes hard exclusions or turns an unreviewed role into Ready.
+
+Current guidance for the four tracks and duty-based exceptions is in [CEDRIC_JUDGMENT.md](../CEDRIC_JUDGMENT.md). It supersedes conflicting title exclusions above.

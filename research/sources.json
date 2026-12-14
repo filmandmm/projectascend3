@@ -834,5 +834,26 @@
     "company": "Fleetworthy",
     "format": "greenhouse",
     "url": "https://boards-api.greenhouse.io/v1/boards/bestpass/jobs?content=true"
+  },
+  {
+    "key": "greenhouse:anaplan",
+    "format": "greenhouse",
+    "company": "Anaplan",
+    "url": "https://boards-api.greenhouse.io/v1/boards/anaplan/jobs?content=true",
+    "focus": "Learning Architect|Instructional Designer"
+  },
+  {
+    "key": "lever:pointclickcare",
+    "format": "lever",
+    "company": "PointClickCare",
+    "url": "https://api.lever.co/v0/postings/pointclickcare?mode=json",
+    "focus": "Learning Designer|Customer Education"
+  },
+  {
+    "key": "jazzhr:franklinpierce",
+    "format": "jazzhr",
+    "company": "Franklin Pierce University",
+    "url": "https://franklinpierceuniversity.applytojob.com/apply/0iAoealq2A/Manager-Of-Teaching-Learning-And-Instructional-Technology",
+    "focus": "Teaching"
   }
 ]

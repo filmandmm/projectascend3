@@ -26,3 +26,7 @@ Private application histories and résumé material belong in the signed-in work
 Node.js 22.16 or later is required. Install with `npm ci`, run `npm test`, and build with `npm run build`. Use `npm run dev` for browser-local development. For the sign-in flow, set `WORKPRINT_PASSWORD` to a private passphrase and run `npm start` after building. That local server uses SQLite. The hosted version uses PostgreSQL from `DATABASE_URL`.
 
 For a new free deployment, use the `workprint-free` branch with the repository’s `render.yaml`. Configure a Neon Free connection string as `DATABASE_URL` and enter a separate Workprint passphrase in `WORKPRINT_PASSWORD`. Both fields are secrets. The existing live service already has these settings.
+
+See [current matching decisions](CEDRIC_JUDGMENT.md). The authenticated workspace owns the application log, history and response metrics. Verified receipts take precedence over imported dates. A response date records a substantive reply only.
+
+For the optional public board readers, install beautifulsoup4 with Python and playwright-core with Node. Set CHROME_PATH to the Chrome executable. The hourly workflow prepares those tools independently. Run python3 research/boards.py to inspect public results or node research/collect.js to refresh together with employer feeds. Review coverage and the number of matches before drawing conclusions from an empty feed.

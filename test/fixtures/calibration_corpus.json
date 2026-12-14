@@ -1,0 +1,164 @@
+[
+  {
+    "slot": 1,
+    "title": "Secondary educator design and coaching",
+    "track": "A",
+    "cohort": "recent"
+  },
+  {
+    "slot": 2,
+    "title": "Professional learning logistics",
+    "track": "A",
+    "cohort": "initial"
+  },
+  {
+    "slot": 3,
+    "title": "Customer education",
+    "track": "A",
+    "cohort": "recent"
+  },
+  {
+    "slot": 4,
+    "title": "Digital course design",
+    "track": "A",
+    "cohort": "recent"
+  },
+  {
+    "slot": 5,
+    "title": "Regulatory academy curriculum",
+    "track": "A",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 6,
+    "title": "Faculty development",
+    "track": "A",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 7,
+    "title": "Professional development",
+    "track": "A",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 8,
+    "title": "Reading facilitation northeast",
+    "track": "A",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 9,
+    "title": "Reading facilitation midwest",
+    "track": "A",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 10,
+    "title": "Credit mobility",
+    "track": "B",
+    "cohort": "initial"
+  },
+  {
+    "slot": 11,
+    "title": "Student program director",
+    "track": "B",
+    "cohort": "initial"
+  },
+  {
+    "slot": 12,
+    "title": "Language program management",
+    "track": "B",
+    "cohort": "recent"
+  },
+  {
+    "slot": 13,
+    "title": "AI project launch",
+    "track": "B",
+    "cohort": "recent"
+  },
+  {
+    "slot": 14,
+    "title": "Extracurricular programming",
+    "track": "B",
+    "cohort": "recent"
+  },
+  {
+    "slot": 15,
+    "title": "Workforce PMO",
+    "track": "B",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 16,
+    "title": "Workforce leadership",
+    "track": "B",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 17,
+    "title": "Creative project delivery",
+    "track": "B",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 18,
+    "title": "Education solutions architecture",
+    "track": "C",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 19,
+    "title": "Student outcomes product",
+    "track": "C",
+    "cohort": "initial"
+  },
+  {
+    "slot": 20,
+    "title": "State platform implementation",
+    "track": "C",
+    "cohort": "recent"
+  },
+  {
+    "slot": 21,
+    "title": "District implementation",
+    "track": "C",
+    "cohort": "initial"
+  },
+  {
+    "slot": 22,
+    "title": "EdTech product troubleshooting",
+    "track": "C",
+    "cohort": "initial"
+  },
+  {
+    "slot": 23,
+    "title": "Unknown receipt 1",
+    "track": "C",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 24,
+    "title": "Unknown receipt 2",
+    "track": "C",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 25,
+    "title": "District partnership",
+    "track": "D",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 26,
+    "title": "Nonprofit partner adoption",
+    "track": "D",
+    "cohort": "receipt"
+  },
+  {
+    "slot": 27,
+    "title": "School coaching and adoption",
+    "track": "D",
+    "cohort": "recent"
+  }
+]

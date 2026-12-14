@@ -1,6 +1,6 @@
 import { blankWorkspace, stages, workModes, employmentTypes } from '../src/model.js'
 import { factFields } from '../src/policy.js'
-import { safeLink, validDate, stages as deskStages } from '../src/fieldwork/model.js'
+import { canonicalApplications, safeLink, validDate, stages as deskStages } from '../src/fieldwork/model.js'
 
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value)
 const text = (value, limit = 500) => typeof value === 'string' && value.length <= limit
@@ -30,7 +30,10 @@ const validJob = item => object(item) && fields(item, ['id', 'title', 'company',
 const validDeskApplication = row => object(row) && fields(row, ['id', 'title', 'company'], 200) && text(row.jobId, 300) &&
   row.id.length > 0 && row.title.length > 0 && row.company.length > 0 && deskStages.includes(row.stage) &&
   (row.appliedAt === '' || validDate(row.appliedAt)) && (row.responseAt === '' || (validDate(row.responseAt) && (!row.appliedAt || row.responseAt >= row.appliedAt))) &&
-  text(row.url, 1500) && (!row.url || safeLink(row.url)) && text(row.rationale, 2000) && row.rationale.length > 0 && text(row.notes, 3000)
+  text(row.url, 1500) && (!row.url || safeLink(row.url)) && text(row.rationale, 2000) && row.rationale.length > 0 && text(row.notes, 3000) &&
+  maybe(row.calibrationTrack, v => ['A','B','C','D'].includes(v)) &&
+  maybe(row.replyVerified, flag => typeof flag === 'boolean') && maybe(row.unverifiedReply, validDate) && maybe(row.loggedDates, dates => items(dates, 100, validDate)) &&
+  maybe(row.confirmations, dates => items(dates, 100, d => text(d, 40) && validDate(d.slice(0,10)) && when(d)))
 
 const validSignal = item => object(item) && text(item.company, 200) && text(item.note, 800) &&
   maybe(item.track, track => text(track, 100)) && maybe(item.jobId, id => text(id, 300))
@@ -60,5 +63,9 @@ export function validWorkspace(state) {
 
 export function restoreWorkspace(state) {
   if (!validWorkspace(state)) throw new Error('Choose a valid Workprint workspace JSON export.')
+  if (state.fieldwork) {
+    state.fieldwork.applications = canonicalApplications(state.fieldwork.applications)
+    if (!validWorkspace(state)) throw new Error('Conflicting application evidence.')
+  }
   return { ...blankWorkspace(), ...state }
 }

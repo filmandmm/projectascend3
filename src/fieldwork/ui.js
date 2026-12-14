@@ -58,7 +58,7 @@ export function dashboard({ ready, recent, visibleRows, saved, desk, result, sel
     <h1 class="next-role">${esc(primary?.title || 'Review new openings')}</h1>
     <p>${primary ? [primary.company, primary.location, primary.pay].filter(Boolean).map(esc).join(' · ') : 'Newly posted roles are sorted by employer posting date.'}</p>
     ${primary?.rationale ? `<p>${esc(primary.rationale)}</p>` : ''}
-    <div class="hero-actions">${primary ? action('job', ready.length ? 'Review top match' : 'Check requirements', 'arrow-up-right', primary.id, 'primary') : '<a class="control primary" href="#jobs">Browse open jobs</a>'}<a href="#applications" class="text-link">Applied today · ${stats.today}</a></div></div>
+    <div class="hero-actions">${primary ? action('job', ready.length ? 'Review top match' : 'Check requirements', 'arrow-up-right', primary.id, 'primary') : '<a class="control primary" href="#jobs">Browse open jobs</a>'}<a href="#applications" class="text-link">Applied today · ${stats.today} · Total ${desk.applications.length}</a></div></div>
     <div class="hero-stat"><span>READY TO APPLY</span><strong>${ready.length}<small> / ${target}</small></strong><meter min="0" max="${target}" value="${Math.min(ready.length, target)}" aria-label="Ready to apply progress"></meter><p>${ready.length >= target ? 'Search target reached' : `${target - ready.length} more to reach your target`}</p>
     <p>${payListed} with published pay · ${ready.length - payListed} to ask at first contact</p>
     ${removed > 0 ? `<p>${removed} already applied to or passed</p>` : ''}</div></div>
@@ -94,6 +94,7 @@ export function jobDetails(job, saved) {
   <div class="fact-strip"><div><span>Location</span><strong>${esc(job.location || 'Unlisted')}</strong></div><div><span>Base pay</span><strong>${esc(job.pay || 'Unlisted')}</strong></div><div><span>Posted</span><strong>${day(job.posted)}</strong></div></div>
   ${job.rationale ? `<section><h3>Why this role</h3><p>${esc(job.rationale)}</p></section>` : '<section><h3>What to review</h3><p>Check the employer’s minimum qualifications, location, and pay before deciding whether to apply.</p></section>'}
   ${direction ? `<details class="reason"><summary>Search rationale · ${esc(direction.name)}</summary><p>${esc(direction.why)}</p><p><strong>Evidence to show</strong> ${esc(direction.proof)}</p><p><strong>Check the fit</strong> ${esc(direction.check)}</p></details>` : ''}
+  ${job.checks?.length ? `<section><h3>Still to verify</h3><p>${esc(job.checks.join(' '))}</p></section>` : ''}
   ${job.gap ? `<div class="gap"><strong>${readyFor(job) ? 'Application notes' : 'Check before applying'}</strong><p>${esc(job.gap)}</p></div>` : ''}
   ${job.requirement || job.requirements?.length || job.salaryQuote ? `<section><h3>From the employer posting</h3>
     ${[job.requirement || '', ...(job.requirements || []), job.salaryQuote || ''].filter(Boolean).filter((item, i, list) => list.indexOf(item) === i).map(item => `<blockquote>${esc(item)}</blockquote>`).join('')}</section>` : ''}
@@ -106,8 +107,8 @@ export function jobDetails(job, saved) {
 function rationalePanel(records) {
   if (!records.length) return ''
   const history = searchHistory(records)
-  return `<section class="desk-section rationale"><header><h2>Your search rationale</h2><span class="muted">${records.length} applications · ${history.length} distinct matches</span></header>
-  <p>Look for work where you build something others use, lead its rollout and can measure the result. Repeated postings count once. Unnamed and off-target roles stay in the log.</p>
+  return `<section class="desk-section rationale"><header><h2>Your search rationale</h2><span class="muted">${records.length} applications · ${history.length} classified roles</span></header>
+  <p>Look for work where you build something others use, lead its rollout and can measure the result. Each vacancy counts once. Historical exceptions and employer-only receipts count toward the inventory without establishing eligibility.</p>
   ${directions.map(group => {
     const rows = history.filter(row => row.direction === group)
     return `<details class="reason"><summary>${esc(group.name)} <span>· ${rows.length}</span></summary>
@@ -121,10 +122,13 @@ export function applicationsPage(records) {
   return `${section('Applications', 'Track your reasons, application dates, and first responses.')}
   <div class="desk-stats application-stats"><div><span>Awaiting first response</span><strong>${stats.waiting}</strong></div><div><span>Response rate</span><strong>${records.length ? stats.responseRate + '%' : '—'}</strong></div><div><span>Median first response</span><strong>${stats.median === null ? '—' : stats.median + ' days'}</strong></div></div>
   ${rationalePanel(records)}
-  <section class="desk-section"><header><h2>Application log</h2>${action('log', 'Log application', 'plus', '', 'primary')}</header>
+  <details class="reason"><summary>History · ${records.length} submitted</summary>
+    ${[...records].sort((a,b) => b.appliedAt.localeCompare(a.appliedAt)).map(row => `<p><strong>${esc(row.company)} · ${esc(row.title)}</strong><br>${esc(row.appliedAt || 'Unknown date')} · ${esc(row.stage)}${row.responseAt ? ' · First reply ' + day(row.responseAt) : row.unverifiedReply ? ' · Unverified event ' + day(row.unverifiedReply) : ''}<br>${esc(row.rationale)}${row.confirmations?.length ? '<br>Receipts · '+esc(row.confirmations.join(' / ')) : ''}${row.loggedDates ? '<br>Source dates · '+esc(row.loggedDates.join(' / ')) : ''}</p>`).join('')}
+  </details>
+  <section class="desk-section"><header><h2>Application log · ${records.length}</h2>${action('log', 'Log application', 'plus', '', 'primary')}</header>
   ${records.length ? [...records].sort((a, b) => b.appliedAt.localeCompare(a.appliedAt)).map(entry => `<button type="button" class="application-row" data-action="edit" data-id="${esc(entry.id)}">
     <span><strong>${esc(entry.title)}</strong><small>${esc(entry.company)} · ${entry.appliedAt ? day(entry.appliedAt) : 'Application date unrecorded'}</small></span>
-    <span class="badge">${esc(entry.stage)}</span><span>${entry.responseAt ? (entry.appliedAt ? daysBetween(entry.appliedAt, entry.responseAt) + ' days to reply' : 'Response recorded') : 'No response logged'}</span>${icon('chevron-right')}</button>`).join('') : empty('Start your application log', 'Add a role after submitting through the employer’s site.')}</section>`
+    <span class="badge">${esc(entry.stage)}</span><span>${entry.responseAt ? (entry.appliedAt ? daysBetween(entry.appliedAt, entry.responseAt) + ' days to reply' : 'Response recorded') : entry.unverifiedReply ? 'Reply unverified' : 'No response logged'}</span>${icon('chevron-right')}</button>`).join('') : empty('Start your application log', 'Add a role after submitting through the employer’s site.')}</section>`
 }
 
 export function applicationForm(entry, date) {
@@ -132,7 +136,7 @@ export function applicationForm(entry, date) {
     <div class="form-grid">${field('company', 'Employer', entry.company, 'required maxlength="150"')}${field('title', 'Role', entry.title, 'required maxlength="200"')}</div>
     ${field('url', 'Employer link', entry.url, 'type="url" maxlength="1500"')}
     <div class="form-grid">${field('appliedAt', 'Date applied (if known)', entry.id ? entry.appliedAt : date, `type="date" max="${date}"`)}
-    ${field('responseAt', 'First response date', entry.responseAt, `type="date" max="${date}"`)}</div>
+    ${field('responseAt', 'First confirmed employer reply (exclude receipts)', entry.responseAt, `type="date" max="${date}"`)}</div>
     <label class="field"><span>Current stage</span><select name="stage">${stages.map(stage => `<option ${entry.stage === stage ? 'selected' : ''}>${stage}</option>`).join('')}</select></label>
     ${area('rationale', 'Why you applied', entry.rationale, 'required rows="3" maxlength="2000"')}${area('notes', 'Notes and follow-ups', entry.notes, 'rows="3" maxlength="3000"')}
     <p class="error" role="alert" hidden></p><button type="submit" class="control primary">Save application</button></form>`
@@ -142,7 +146,7 @@ export function settingsPage(desk, { checkedAt, coverage = [] }, affinity) {
   return `${section('Settings', 'Manage your search target, private records, and source history.')}
   <section class="desk-section settings-card"><header><h2>Search target</h2></header><form data-form="settings">${field('target', 'Number of ready-to-apply jobs', desk.dailyTarget, 'type="number" min="1" max="100" required')}
   ${area('guidance', 'Private search notes', desk.privateGuidance || '', 'rows="4" maxlength="5000"')}<button class="control primary">Save settings</button><p class="error" role="alert" hidden></p></form></section>
-  <section class="desk-section settings-card"><header><h2>Search coverage</h2></header><div class="settings-body"><p>Last published search ${searchTime(checkedAt)}. Fieldwork checks employer feeds on an hourly schedule.</p>${coverage.length ? `<details><summary>Employer feed status</summary><ul>${coverage.map(source => `<li>${esc(source.company)} · ${source.status === 'ok' ? 'Read' : source.status === 'partial' ? 'Partially read' : 'Unavailable'}${Number.isInteger(source.count) ? ' · ' + source.count + ' listings read' : ''}</li>`).join('')}</ul></details>` : ''}
+  <section class="desk-section settings-card"><header><h2>Search coverage</h2></header><div class="settings-body"><p>Last published search ${searchTime(checkedAt)}. Fieldwork checks employer feeds on an hourly schedule.</p>${coverage.length ? `<details><summary>Employer feed status</summary><ul>${coverage.map(source => `<li>${esc(source.company)} ${Number.isInteger(source.unique) ? '· '+source.unique+' new to pool · '+source.matched+' employer matches · '+source.candidates+' to investigate' : ''} · ${source.status === 'ok' ? 'Read' : source.status === 'partial' ? 'Partially read' : 'Unavailable'}${Number.isInteger(source.count) ? ' · ' + source.count + ' listings read' : ''}</li>`).join('')}</ul></details>` : ''}
   ${action('restore-dismissed', 'Restore passed jobs', 'undo-2')}</div></section>
   <section class="desk-section settings-card"><header><h2>Search feedback</h2></header><div class="settings-body">
     ${affinity.size ? `<ul>${[...affinity].map(([track, { count, score }]) => `<li>${esc(track)} · ${count} decisions · ${score > 0 ? '+' : ''}${score.toFixed(1)} preference weight</li>`).join('')}</ul>` : '<p>Saving, passing, and logging applications adjusts the Explore order.</p>'}

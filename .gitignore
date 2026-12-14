@@ -3,3 +3,4 @@ dist/
 .workprint/
 .env
 .env.*
+__pycache__/

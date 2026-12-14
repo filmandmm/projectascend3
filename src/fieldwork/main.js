@@ -5,7 +5,7 @@ import bundledCatalog from '../../research/results.json'
 import { caseOutput, demo } from './demo.js'
 import { learnedAffinities, searchHistory, directionFor } from './taste.js'
 import { hosted, request } from '../hosted.js'
-import { applicationRecord, daysBetween, emptyDesk, localDate, openFor, readyFor, safeLink, sortJobs } from './model.js'
+import { canonicalApplications, sameVacancy, applicationRecord, daysBetween, emptyDesk, localDate, openFor, readyFor, safeLink, sortJobs } from './model.js'
 import { action, applicationForm, applicationsPage, dashboard, esc, frame, icon, jobDetails, jobsList, jobsPage, settingsPage, signIn } from './ui.js'
 
 const app = document.querySelector('#app')
@@ -56,9 +56,7 @@ function updateJobs(all) {
 }
 
 function samePosting(record, job) {
-  if (record.jobId) return record.jobId === job.id
-  if (record.url && record.url.split('#', 1)[0] === job.url.split('#', 1)[0]) return true
-  return record.company.toLowerCase() === job.company.toLowerCase() && record.title.toLowerCase() === job.title.toLowerCase()
+  return sameVacancy(record, { ...job, jobId: job.id })
 }
 
 function render() {
@@ -78,7 +76,7 @@ function render() {
   const history = searchHistory(desk.applications)
   const applied = new Set(desk.applications.map(row => row.jobId).filter(Boolean))
   const affinity = learnedAffinities([
-    ...history.map(row => ({ jobId: row.key, track: row.direction.track, action: 'applied' })),
+    ...history.filter(row => !/unknown|unlisted/i.test(row.title)).map(row => ({ jobId: row.key, track: row.direction.track, action: 'applied' })),
     ...desk.signals.filter(item => item.track).map(item => ({
       jobId: item.jobId || `${item.company} · ${item.note}`, track: item.track, action: 'applied',
     })), ...desk.feedback.filter(event => !applied.has(event.jobId)),
@@ -133,7 +131,7 @@ async function indexedSearch() {
 }
 
 function setRecord(record) {
-  state = { ...record, fieldwork: { ...emptyDesk(), ...record.fieldwork } }
+  state = { ...record, fieldwork: { ...emptyDesk(), ...record.fieldwork, applications: canonicalApplications(record.fieldwork?.applications || []) } }
 }
 
 async function load() {
@@ -165,6 +163,7 @@ async function save(change) {
   if (saving) throw new Error('A change is already saving.')
   const next = structuredClone(state)
   change(next.fieldwork)
+  next.fieldwork.applications = canonicalApplications(next.fieldwork.applications)
   saving = true
   try {
     if (hosted) {
@@ -285,7 +284,7 @@ const forms = {
     await load()
   },
   async application(data, form) {
-    const row = applicationRecord({ ...Object.fromEntries(data), id: form.dataset.id || crypto.randomUUID(), jobId: form.dataset.job })
+    const row = applicationRecord({ ...state.fieldwork.applications.find(r => r.id === form.dataset.id), ...Object.fromEntries(data), replyVerified: Boolean(data.get('responseAt')), id: form.dataset.id || crypto.randomUUID(), jobId: form.dataset.job })
     await save(desk => {
       const previous = desk.applications.findIndex(entry => entry.id === row.id)
       if (previous === -1) {
@@ -318,9 +317,8 @@ const forms = {
     const file = data.get('records')
     if (!file || file.size > 4 * 1024 * 1024) throw new Error('Choose a JSON file under 4 MB.')
     const stored = JSON.parse(await file.text())
-    const values = Array.isArray(stored) ? stored : stored?.fieldwork?.applications
+    const values = Array.isArray(stored) ? stored : stored?.fieldwork?.applications ?? stored?.state?.fieldwork?.applications
     if (!Array.isArray(values) || values.length > 1000) throw new Error('Choose an exported Fieldwork application log.')
-    const unique = row => [row.company.toLowerCase(), row.title.toLowerCase(), row.appliedAt].join(' | ')
     const entries = values.map(value => applicationRecord({ ...value, id: crypto.randomUUID() }))
     const signals = Array.isArray(stored?.fieldwork?.signals) ? stored.fieldwork.signals.filter(row =>
       typeof row?.company === 'string' && row.company.length <= 200 && typeof row.note === 'string' && row.note.length <= 800 &&
@@ -328,14 +326,10 @@ const forms = {
       (row.jobId === undefined || (typeof row.jobId === 'string' && row.jobId.length <= 300))) : []
     let added = 0
     await save(desk => {
-      const combined = new Map(desk.applications.map(row => [unique(row), row]))
-      for (const row of entries) {
-        if (combined.has(unique(row))) continue
-        combined.set(unique(row), row)
-        trackAction(desk, row.jobId, 'applied')
-        added++
-      }
-      desk.applications = [...combined.values()]
+      const merged = canonicalApplications([...desk.applications, ...entries])
+      for (const row of merged.slice(desk.applications.length)) trackAction(desk, row.jobId, 'applied')
+      added = merged.length - desk.applications.length
+      desk.applications = merged
       desk.signals = [...new Map([...desk.signals, ...signals].map(item => [item.company + ' | ' + item.note, item])).values()]
     })
     dialog.close()

@@ -60,7 +60,7 @@ export function normalizeBoard(source, payload, today = localDate()) {
     const belowHourlyFloor = hourly && Number(hourly[1]) * 2080 < 72000
     const futureInterest = /as soon as we have a similar opening|adding .{1,50} to our expert network, in anticipation of projects|future (?:coach|employment) opportunities only/i.test(postingBody)
     const unsuitable = futureInterest || belowHourlyFloor || taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
-    const relevant = !unsuitable && (titlePattern.test(title) || taste.fit >= 5) &&
+    const relevant = !unsuitable && (titlePattern.test(title) || taste.dutyScore >= 5) &&
       physicalLocation(geography, explicitRemote || row.isRemote === true || row.workplaceType === 'remote' || row.telecommuting === true || row.remote === true)
     const leverDate = source.format === 'lever' && Number.isFinite(row.createdAt) && Math.abs(row.createdAt) <= 8640000000000000
       ? new Date(row.createdAt).toISOString() : ''
@@ -73,6 +73,11 @@ export function normalizeBoard(source, payload, today = localDate()) {
       ...(requirements.length ? { requirements } : {}),
       checked: today, status: unsuitable ? 'excluded' : 'open', review: 'unreviewed',
       track: taste.track, fit: taste.fit, gap: taste.questions.join(' '), source: source.key,
+      checks: taste.questions,
+      ...(salary?.max ? {maxBase:salary.max} : {}),
+      ...(/client success|customer success|product support|people (?:&|and) culture/i.test(title) ? {
+        dutyEvidence: lines.filter(line => /coaching|coach|train|teachers?|district|implement|adoption|troubleshoot|platform|rollout|debug|educator/i.test(line)).join(' ').slice(0,1600)
+      } : {}),
       relevant,
     }
   }).filter(Boolean)
@@ -391,6 +396,14 @@ async function collect(source, old, today) {
 async function main() {
   const previous = JSON.parse(await readFile(new URL('./results.json', import.meta.url)))
   const sources = JSON.parse(await readFile(new URL('./sources.json', import.meta.url)))
+  const unavailable = company => ({company, rows:[], read:0, expected:1})
+  const boards = promisify(execFile)('python3', [fileURLToPath(new URL('./boards.py', import.meta.url))],
+    { timeout: 240000, maxBuffer: 16000000 }).then(({stdout}) => JSON.parse(stdout)).catch(error => {
+      console.warn('Specialist board scan unavailable', error.code)
+      return previous.coverage.filter(s => s.http).map(s => ({
+        ...unavailable(s.company), http:[], error:'Board scanner unavailable'
+      }))
+    })
   const jobs = []
   const today = localDate()
   // Separate platforms so an ATS receives at most one concurrent board request.
@@ -402,8 +415,10 @@ async function main() {
     }
   }))
   const reconciled = reconcile(previous.jobs, jobs, today)
-  const { stdout } = await promisify(execFile)('python3', [fileURLToPath(new URL('./discovery.py', import.meta.url))], { maxBuffer: 100 * 1024 * 1024 })
-  const discovery = reviewDiscovery(JSON.parse(stdout), reconciled, today)
+  const feeds = await promisify(execFile)('python3', [fileURLToPath(new URL('./discovery.py', import.meta.url))],
+    { timeout:180000, maxBuffer: 100 * 1024 * 1024 }).then(({stdout}) => JSON.parse(stdout))
+    .catch(() => ['Remote OK','We Work Remotely'].map(unavailable))
+  const discovery = reviewDiscovery([...feeds, ...await boards], reconciled, today, previous.discoveryLeads)
   const next = {
     checkedAt: new Date().toISOString(),
     jobs: reconciled,
