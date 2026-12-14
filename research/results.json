@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T01:00:54.708Z",
+  "checkedAt": "2026-12-14T04:04:59.677Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -1425,11 +1425,136 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "followup",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Confirm base pay.",
-      "source": "greenhouse:amiralearning"
+      "gap": "Confirm experience training adults and implementing software. Travel is 50%. Ask for base pay.",
+      "source": "greenhouse:amiralearning",
+      "rationale": "The employer accepts former educators with three to five years in schools."
+    },
+    {
+      "id": "greenhouse:bestpass:4731045006",
+      "company": "Fleetworthy",
+      "title": "Sr. Graphic Designer",
+      "location": "United States",
+      "url": "https://job-boards.greenhouse.io/bestpass/jobs/4731045006",
+      "posted": "2026-11-20",
+      "fingerprint": "df1f12bf7ae94877680c38d450358a856aaca2e52b73b0f7a285d3a4d5581aa3",
+      "requirements": [
+        "5+ years of graphic design experience in a mid to large-sized organization",
+        "Experience working within a brand family with multiple products",
+        "Hands-on experience with generative AI tools for image and video creation and AI assistants for prompt development (for example, Higgsfield, Claude or Gemini), with sound judgment on when AI output is and is not good enough to publish",
+        "Bonus: Experience with AI-assisted video workflows, such as generating a still image and converting it to video, plus AI voiceover tools (for example, ElevenLabs)"
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:bestpass"
+    },
+    {
+      "id": "greenhouse:bestpass:4732861006",
+      "company": "Fleetworthy",
+      "title": "Account Manager, Mid Market",
+      "location": "Remote (United States)",
+      "url": "https://job-boards.greenhouse.io/bestpass/jobs/4732861006",
+      "posted": "2026-12-07",
+      "fingerprint": "cba609e4b7efe0309726559cfe5830446dec6cfd427579cee4de2c4447e6babb",
+      "requirements": [
+        "3 to 5 years of experience, transportation and supply chain industry knowledge is a plus"
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 8,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:bestpass"
+    },
+    {
+      "id": "greenhouse:bestpass:4734458006",
+      "company": "Fleetworthy",
+      "title": "Account Manager, Enterprise",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/bestpass/jobs/4734458006",
+      "posted": "2026-12-07",
+      "fingerprint": "a995b3c3b86f45638b853dece9b0469a5edf5d92ebe972ec98f931f9ef0f3460",
+      "requirements": [
+        "5 to 7 years of experience with a proven ability to produce in an enterprise role."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:bestpass"
+    },
+    {
+      "id": "greenhouse:bestpass:4734686006",
+      "company": "Fleetworthy",
+      "title": "Customer Success Manager, Enterprise",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/bestpass/jobs/4734686006",
+      "posted": "2026-12-11",
+      "fingerprint": "94d165630707edeaeabed4e0dfc0850c1e462eb9c2879b12d9ef3920e9a47dda",
+      "requirements": [
+        "Bachelor's degree in Business, Communications or a related field",
+        "Previous experience in the transportation industry is a plus, but not required"
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:bestpass"
+    },
+    {
+      "id": "greenhouse:bestpass:4734691006",
+      "company": "Fleetworthy",
+      "title": "Implementation Specialist, Small Market Business",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/bestpass/jobs/4734691006",
+      "posted": "2026-12-11",
+      "fingerprint": "fe23a45307074a662c6fb0dd8f49d8435d5cc0f15cbab0e09918090ae162a8dd",
+      "requirements": [
+        "We are looking for a systems thinker with high potential. You do not need prior experience in transportation, tolling or compliance. You do need to be organized, curious, comfortable with data and technology, and ready to use AI tools to work faster and more consistently.",
+        "Associate's or Bachelor's degree in Business, Management, Communications or a related field, or equivalent professional experience.",
+        "1+ years of experience in customer onboarding, implementation, customer service, project management, customer success or a similar customer-facing role.",
+        "Experience with a CRM and project management tools, and proficiency in Microsoft Office. We use Salesforce, and Monday.com.",
+        "Experience in transportation, fleet, compliance or telematics is a plus, not a requirement."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "followup",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Confirm CRM experience, customer training and spreadsheet cleanup before applying. Ask for base pay.",
+      "source": "greenhouse:bestpass",
+      "rationale": "Licensing and promoter coordination translate to customer onboarding and error checking."
+    },
+    {
+      "id": "greenhouse:bestpass:4734695006",
+      "company": "Fleetworthy",
+      "title": "Implementation Specialist, Enterprise",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/bestpass/jobs/4734695006",
+      "posted": "2026-12-11",
+      "fingerprint": "2b29c050e6ac93f91c9a03e89729fc3c1ebee69b5a1b8688bc451114382e3b5a",
+      "requirements": [
+        "Bachelor's degree in Business, Management, Communications or a related field, or equivalent professional experience.",
+        "Experience with a CRM and project management tools. We use Salesforce, and Monday.com."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:bestpass"
     },
     {
       "id": "greenhouse:brainpop:4725470006",
@@ -9998,13 +10123,15 @@
       "url": "https://job-boards.greenhouse.io/springboard/jobs/6265980004",
       "posted": "2026-11-19",
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "greenhouse:springboard",
       "fingerprint": "7a81d9e31d7af50bd491f918c9b41e5999d24490d0db9c3a090bbb3268282c8f",
       "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky."
+      "gap": "Published salary ceiling below $72,000.",
+      "excludedAfterReview": true,
+      "pay": "$55,000–$70,000"
     },
     {
       "id": "greenhouse:submittable:6236293004",
@@ -10113,11 +10240,12 @@
       ],
       "checked": "2026-12-13",
       "status": "open",
-      "review": "unreviewed",
+      "review": "ready",
       "track": "Program operations",
       "fit": 4,
-      "gap": "Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:therithmproject"
+      "gap": "US remote with at least two overnight trips annually. Explain how you used AI and spreadsheets to improve a process. Fiscal sponsorship is preferred.",
+      "source": "greenhouse:therithmproject",
+      "rationale": "Four years of event operations, confidential documentation and a district course adopted by four educators directly support the three-year operations requirement."
     },
     {
       "id": "greenhouse:udacity:8426292002",
@@ -10540,6 +10668,48 @@
       "pay": "",
       "salaryQuote": "",
       "requirement": "Experience coordinating programs, meetings, events, or engagement activities."
+    },
+    {
+      "id": "jazzhr:edconnective:gkbxCO5u3n",
+      "company": "EdConnective",
+      "title": "Client Success Manager, K-12 Education",
+      "location": "Remote – US",
+      "url": "https://edconnective.applytojob.com/apply/gkbxCO5u3n/Client-Success-Manager-K12-Education",
+      "posted": "2026-11-11",
+      "closing": "2027-02-09",
+      "fingerprint": "163b2cb838c74a47ac599fe58887526ef1093c31de46f77893e304ac7705ad9e",
+      "requirements": [
+        "Relevant experience with meaningful responsibility. Typically five or more years in customer success, account management, education, school leadership, program management, and/or professional services. We care more about what you’ve owned and accomplished than your exact title."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Partner enablement",
+      "fit": 8,
+      "gap": "Confirm Kentucky payroll and a base of at least $72,000. The form asks about variable compensation and up to 15% travel. Salesforce is optional.",
+      "source": "jazzhr:edconnective",
+      "rationale": "The employer welcomes five years in education. Show how four teachers adopted a new curriculum and how you supported them."
+    },
+    {
+      "id": "jazzhr:ltc:jrNarLz9j4",
+      "company": "LTC Language Solutions",
+      "title": "Language Training Program Manager",
+      "location": "Remote – US",
+      "url": "https://ltclanguagesolutions.applytojob.com/apply/jrNarLz9j4/Language-Training-Program-Manager",
+      "posted": "2026-10-26",
+      "closing": "2027-01-24",
+      "fingerprint": "9b754948e49c37cbada96d060d8462ab683b8eefcdf6970d781e8f4888bceead",
+      "requirements": [
+        "Bachelor’s degree in linguistics, language, education, or a related field."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Learning & curriculum",
+      "fit": 6,
+      "gap": "Confirm base pay of at least $72,000 and Kentucky eligibility. Language instruction is preferred. Describe Spanish proficiency accurately.",
+      "source": "jazzhr:ltc",
+      "rationale": "An education degree, six years of teaching, program development and mentoring meet the stated background. Use a specific example of coaching a new instructor."
     },
     {
       "id": "lever:360learning:039a2147-00f8-4ff7-8780-437e2397824a",
@@ -12704,6 +12874,26 @@
       "source": "pinpoint:intermedia"
     },
     {
+      "id": "rippling:summithq:7f412ec0-6aa8-47b0-b48b-77c1fc89c465",
+      "company": "Summit",
+      "title": "Event Planner",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/summithq/jobs/7f412ec0-6aa8-47b0-b48b-77c1fc89c465",
+      "posted": "",
+      "fingerprint": "9a12e68d58614c68e0b1f0fe1bd08e562cd9a3556696dd4c0d04647d8eb7c3d9",
+      "pay": "$61,500–$78,500",
+      "salaryQuote": "The salary range for this role is $61,500 – $78,500 annually",
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "ready",
+      "track": "Events & regulation",
+      "fit": 0,
+      "gap": "Expect up to 25% travel. Ask about the upper end of the range and the hotel and vendor coordination involved.",
+      "source": "rippling:summithq",
+      "rationale": "Use a regulated event to explain coordinating promoters and staff, handling last-minute changes and reconciling expenses.",
+      "requirement": "Have experience coordinating vendors, venues, hotels, group activities, and event logistics."
+    },
+    {
       "id": "smartrecruiters:turnitin-tech-support:744000164647909",
       "company": "Turnitin",
       "title": "Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote)",
@@ -13038,7 +13228,7 @@
       "review": "followup",
       "track": "Program operations",
       "fit": 7,
-      "gap": "Confirm base pay and the on-call schedule. A valid driver’s license, one year of lead or supervisory work, and deployment outside the region at least annually are required.",
+      "gap": "Must live within 45 minutes of the Lexington chapter. Verify commute, driver eligibility, on-call work, deployment and salary.",
       "source": "workday:https://americanredcross.wd1.myworkdayjobs.com/wday/cxs/americanredcross/American_Red_Cross_Careers",
       "requirements": [
         "By joining the American Red Cross you will touch millions of lives every year and experience the greatness of the human spirit at its best. Are you ready to be part of the world's largest humanitarian network?",
@@ -17279,6 +17469,11 @@
       "count": 35
     },
     {
+      "company": "EdConnective",
+      "count": 1,
+      "status": "ok"
+    },
+    {
       "company": "Edmentum",
       "status": "ok",
       "count": 41
@@ -17302,6 +17497,11 @@
       "company": "Figma",
       "status": "ok",
       "count": 147
+    },
+    {
+      "company": "Fleetworthy",
+      "count": 6,
+      "status": "ok"
     },
     {
       "company": "General Assembly",
@@ -17421,6 +17621,11 @@
       "company": "Litmos",
       "status": "ok",
       "count": 14
+    },
+    {
+      "company": "LTC Language Solutions",
+      "count": 1,
+      "status": "ok"
     },
     {
       "company": "M-Files",
@@ -17603,6 +17808,11 @@
       "company": "Submittable",
       "status": "ok",
       "count": 8
+    },
+    {
+      "company": "Summit",
+      "count": 1,
+      "status": "ok"
     },
     {
       "company": "Superside",
