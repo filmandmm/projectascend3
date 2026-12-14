@@ -34,6 +34,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Prepare public board readers
+        working-directory: app
+        run: |
+          python3 -m pip install --target "$RUNNER_TEMP/boards" beautifulsoup4==4.13.5 || echo "::warning::Board parser unavailable"
+          npm install --ignore-scripts --prefix "$RUNNER_TEMP/readers" playwright-core@1.56.1 || echo "::warning::Rendered boards unavailable"
+          echo "PYTHONPATH=$RUNNER_TEMP/boards" >> "$GITHUB_ENV"
+          echo "NODE_PATH=$RUNNER_TEMP/readers/node_modules" >> "$GITHUB_ENV"
+          echo "CHROME_PATH=$(which google-chrome)" >> "$GITHUB_ENV"
       - name: Read public employer feeds
         working-directory: app
         run: |
