@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T20:20:38.496Z",
+  "checkedAt": "2026-12-14T20:36:28.264Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -93,7 +93,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "ashby:elevenlabs",
       "rationale": "",
       "requirement": ""
@@ -404,7 +404,7 @@
       "source": "ashby:handshake",
       "fingerprint": "1b815addeaf217a7a7bc959575cdf9c5270a4660fec9a2ffd15216a2c872b5f8",
       "fit": 4,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "requirements": [
         "Advanced Salesforce skills, plus experience with forecasting and pipeline inspection tools",
         "Hands-on experience with Gong, Nooks, Clay, Gainsight or comparable tools",
@@ -429,7 +429,7 @@
       "source": "ashby:handshake",
       "fingerprint": "bd120a6fc7b4420be95e0ad81ed60df814325b9e43fa150b202c94979e749bdf",
       "fit": 12,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "requirements": [
         "Direct experience working with federal agencies in a talent, HR tech, or workforce development context."
       ],
@@ -476,7 +476,7 @@
       "source": "ashby:handshake",
       "fingerprint": "ef0692248942b39f4380d9902cdd6e54124e587a50d9db83b2678b63587630f6",
       "fit": 12,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "requirements": [
         "Direct experience working with federal agencies in a talent, HR tech, or workforce development context."
       ],
@@ -499,7 +499,7 @@
       "source": "ashby:handshake",
       "fingerprint": "c2367cf541d96cc162d4b954d044eff82d79dc6f8abe86e5dd4cc5cdafc17a70",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "requirements": [
         "Has a minimum of 4-6 years of experience in Customer Success, Strategic Consulting, or Account Management within a high growth B2B SaaS, AI, or tech company",
         "Has a high degree of collaborative spirit"
@@ -523,7 +523,7 @@
       "source": "ashby:handshake",
       "fingerprint": "3129b3cea3b6f7aa69c26b0b62f5a455bd028ef658dfc8da519231d0e7b9ee66",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "requirements": [
         "Has a minimum of 4-6 years of experience in Customer Success, Strategic Consulting, or Account Management within a high growth B2B SaaS, AI, or tech company",
         "Has a high degree of collaborative spirit"
@@ -679,7 +679,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 5,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "ashby:instructure",
       "rationale": "",
       "requirement": ""
@@ -717,7 +717,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "ashby:instructure",
       "rationale": "",
       "requirement": ""
@@ -826,7 +826,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "ashby:instructure",
       "pay": "$145,000–$180,000",
       "salaryQuote": "$145K - $180K",
@@ -849,7 +849,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "ashby:instructure",
       "rationale": "",
       "requirement": ""
@@ -873,7 +873,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Confirm remote eligibility from Kentucky.",
       "source": "ashby:instructure",
       "pay": "$90,000–$110,000",
       "salaryQuote": "$90K - $110K",
@@ -1541,7 +1541,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 12,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:bestpass",
       "rationale": "",
       "requirement": ""
@@ -1880,7 +1880,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:cleargov",
       "requirement": "",
       "rationale": ""
@@ -2394,7 +2394,9 @@
       "track": "Partner enablement",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:codepath"
+      "source": "greenhouse:codepath",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:codepath:5307382007",
@@ -2415,7 +2417,9 @@
       "track": "Program operations",
       "fit": 10,
       "gap": "",
-      "source": "greenhouse:codepath"
+      "source": "greenhouse:codepath",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:codepath:5322306007",
@@ -2495,7 +2499,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6231094004",
@@ -2515,7 +2521,9 @@
       "requirements": [
         "Strong SQL and hands-on experience with a cloud data warehouse (BigQuery preferred).",
         "Experience with Tableau or Hex, Typeform, Airtable, Notion, and an ATS/CRM such as Recruit CRM."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6232435004",
@@ -2598,7 +2606,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6240917004",
@@ -2620,7 +2630,9 @@
       "track": "Program operations",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6240949004",
@@ -2642,7 +2654,9 @@
       "track": "Partner enablement",
       "fit": 7,
       "gap": "",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6254816004",
@@ -2706,7 +2720,9 @@
       "track": "Events & regulation",
       "fit": 11,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6284322004",
@@ -2729,7 +2745,9 @@
       "track": "Program operations",
       "fit": 7,
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6288355004",
@@ -2751,7 +2769,9 @@
       "track": "Learning & curriculum",
       "fit": 7,
       "gap": "",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:correlationone:6288357004",
@@ -2774,7 +2794,9 @@
       "track": "Partner enablement",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:correlationone"
+      "source": "greenhouse:correlationone",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:coursera:6223104004",
@@ -3570,7 +3592,9 @@
         "You have hands-on experience with online learning platforms, virtual instruction tools, and standard productivity software."
       ],
       "pay": "$45,000–$50,000",
-      "salaryQuote": "Pay range for this role: $45,000 — $50,000 USD"
+      "salaryQuote": "Pay range for this role: $45,000 — $50,000 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:edmentum:6267680004",
@@ -3637,7 +3661,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 11,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:edmentum",
       "rationale": "",
       "pay": "$85,000–$90,000",
@@ -3708,7 +3732,9 @@
         "* We are seeking an experienced Technical Lead Learning Experience Designer with a proven track record of developing technical education and capability-building programs across domains such as Software Engineering, Data Science, DevOps, and MLOps, etc. *",
         "5+ years of experience in instructional design, learning experience design, curriculum design, or a related field, with significant experience creating instructor-led training content.",
         "Experience collaborating with subject matter experts to translate complex concepts into structured, engaging, and accessible learning experiences."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8478405002",
@@ -3775,7 +3801,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:gitlab",
       "rationale": "",
       "requirement": ""
@@ -3864,7 +3890,9 @@
         "Practical experience with Kubernetes, k6, and Amazon Web Services, Google Cloud Platform, or similar cloud infrastructure."
       ],
       "pay": "$156,800–$235,200",
-      "salaryQuote": "United States Salary Range $156,800 — $235,200 USD"
+      "salaryQuote": "United States Salary Range $156,800 — $235,200 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8783485002",
@@ -3928,7 +3956,9 @@
       "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$168,000–$285,600",
-      "salaryQuote": "United States Salary Range $168,000 — $285,600 USD"
+      "salaryQuote": "United States Salary Range $168,000 — $285,600 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8845483002",
@@ -4016,7 +4046,9 @@
       "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$148,000–$248,400",
-      "salaryQuote": "United States Salary Range $148,000 — $248,400 USD"
+      "salaryQuote": "United States Salary Range $148,000 — $248,400 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8859063002",
@@ -4099,7 +4131,7 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "a2f435eff89d27d4c066aa1e3ecb3e3f515daae8ecd2c68276152c8dce03683d",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "requirements": [
         "Experience partnering with customers to define business outcomes and translate them into actionable success plans, key goals, and measures."
       ],
@@ -4128,11 +4160,13 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "0197502a5695eacba670b1260b4c032f2206be8f7e94bf748f3e6b9e29902702",
       "fit": 12,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "requirements": [
         "Demonstrated experience with infrastructure as code, GitOps, Cloud and on-premises environments with relevant experience that support GitLab deployments, including networking, identity and access management (IAM), secrets management, and deployment considerations for regulated or high-security environments",
         "Demonstrated experience partnering with customers to turn business requirements into actionable success plans, with measurable goals and verifiable business outcomes that are suitable for executive-level quarterly reporting."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8883003002",
@@ -4277,7 +4311,9 @@
       "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$148,000–$248,400",
-      "salaryQuote": "United States Salary Range $148,000 — $248,400 USD"
+      "salaryQuote": "United States Salary Range $148,000 — $248,400 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8906915002",
@@ -4494,7 +4530,9 @@
       "gap": "",
       "requirements": [
         "Hands-on experience with load and performance testing tools such as k6 or equivalent, Kubernetes, and Amazon Web Services, Google Cloud Platform, or similar cloud infrastructure."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8926445002",
@@ -4510,7 +4548,9 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "9b3161e87355b00277a7b7afdcb6265b77b9ac8d04ce39a90b2aafb565c5bd52",
       "fit": 7,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky."
+      "gap": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8927560002",
@@ -4685,9 +4725,11 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "8dab1fd377c4fc758a6fbd6d5531a7027780fee56b6d7418f0b66f9433c4f13d",
       "fit": 10,
-      "gap": "Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "pay": "$93,600–$158,400",
-      "salaryQuote": "United States Salary Range $93,600 — $158,400 USD"
+      "salaryQuote": "United States Salary Range $93,600 — $158,400 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8931347002",
@@ -4703,7 +4745,7 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "5ea34bb3e4aa7e39fc4c19ddae403048b1e2ecc3579a5b16a36d80c9e8eaa0a8",
       "fit": 9,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "discovery": [
         {
           "name": "We Work Remotely",
@@ -4779,7 +4821,9 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "2ac8c531718ca11282c897c02b4f034e680f037a7c29f87a3912c83c9b73815b",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky."
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8936715002",
@@ -4844,10 +4888,12 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "56484a293212723efae94e6f09a74aec1b4f1802b5be6b3a38ddbf9dab7e3377",
       "fit": 9,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "requirements": [
         "Proven experience in customer success, post-sales, or professional services roles with a focus on driving adoption, retention, and measurable business outcomes."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8940485002",
@@ -5114,7 +5160,9 @@
         "Experience in recruiting operations, human resources technology, or a related field."
       ],
       "pay": "$104,800–$176,400",
-      "salaryQuote": "United States Salary Range $104,800 — $176,400 USD"
+      "salaryQuote": "United States Salary Range $104,800 — $176,400 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8950794002",
@@ -5129,8 +5177,8 @@
       "track": "Program operations",
       "source": "greenhouse:gitlab",
       "pay": "$71,200–$121,200",
-      "requirement": "Hands-on experience with an applicant tracking system. Greenhouse experience is strongly preferred, not required.",
-      "rationale": "Public-sector licensing operations give you an example of controlled records, workflow accuracy, and escalations. Recruiter operations is the new domain.",
+      "requirement": "",
+      "rationale": "",
       "gap": "",
       "rank": 13,
       "fingerprint": "58a062d4006771f44b82d11a34e4a164df2bbec3f893ebae24d6e4cf9f0b267b",
@@ -5256,11 +5304,13 @@
       "source": "greenhouse:gitlab",
       "fingerprint": "7b1d10b02731d314dcdf0ce41329a127b3029fd5f8c335e8e73c66645dcd8ba4",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "requirements": [
         "Experience with a GitLab use case (SCM, CI, CD, DevSecOps, Agile Planning) to provide in-depth customer guidance and enablement",
         "Technical experience in development or systems engineering"
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8970034002",
@@ -5283,7 +5333,9 @@
       "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$168,000–$238,000",
-      "salaryQuote": "United States Salary Range $168,000 — $238,000 USD"
+      "salaryQuote": "United States Salary Range $168,000 — $238,000 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8970731002",
@@ -5457,7 +5509,9 @@
       "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$153,200–$248,400",
-      "salaryQuote": "United States Salary Range $153,200 — $248,400 USD"
+      "salaryQuote": "United States Salary Range $153,200 — $248,400 USD",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8977518002",
@@ -5519,7 +5573,9 @@
       "track": "Learning technology",
       "fit": 9,
       "gap": "",
-      "source": "greenhouse:gitlab"
+      "source": "greenhouse:gitlab",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:goguardian:4728979006",
@@ -5575,7 +5631,7 @@
       "source": "greenhouse:goguardian",
       "fingerprint": "70dd34e158806afcd9cc71cd41cbf88f5084c6f365bf4dfa218e3aaca1ef8fdd",
       "fit": 7,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "pay": "",
       "salaryQuote": "",
       "requirements": [
@@ -5639,7 +5695,7 @@
       "source": "greenhouse:goguardian",
       "fingerprint": "70dd34e158806afcd9cc71cd41cbf88f5084c6f365bf4dfa218e3aaca1ef8fdd",
       "fit": 7,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "pay": "",
       "salaryQuote": "",
       "requirements": [
@@ -5689,7 +5745,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 12,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Confirm base pay.",
       "source": "greenhouse:greatminds",
       "rationale": "",
       "requirement": ""
@@ -5753,7 +5809,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "greenhouse:guidde",
       "rationale": "",
       "requirement": ""
@@ -5915,7 +5971,9 @@
       "gap": "",
       "source": "greenhouse:ithaka",
       "pay": "$110,000–$120,000",
-      "salaryQuote": "The starting salary for this position ranges from $110,000 to $120,000 per year"
+      "salaryQuote": "The starting salary for this position ranges from $110,000 to $120,000 per year",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:ithaka:4752920005",
@@ -5936,7 +5994,9 @@
       "gap": "",
       "source": "greenhouse:ithaka",
       "pay": "$80,000–$95,000",
-      "salaryQuote": "The starting salary for this position ranges from $80,000–$95,000 per year"
+      "salaryQuote": "The starting salary for this position ranges from $80,000–$95,000 per year",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:ithaka:4754798005",
@@ -6045,7 +6105,7 @@
       "pay": "",
       "requirement": "",
       "rationale": "",
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
       "rank": 9,
       "fingerprint": "7be6778b7325f5ebd55c63bb81fbec5f7a91c4e43f9af0d40a51a31d04715890",
       "fit": 8
@@ -6073,7 +6133,7 @@
       "id": "greenhouse:kotterinternational:8040094003",
       "company": "Kotter",
       "title": "Training Business Operations Lead",
-      "location": "Remote · U.S.",
+      "location": "Remote US Based",
       "url": "https://job-boards.greenhouse.io/kotterinternational/jobs/8040094003",
       "posted": "2026-10-21",
       "checked": "2026-12-14",
@@ -6084,7 +6144,7 @@
       "pay": "$85,000–$120,000",
       "requirement": "",
       "rationale": "",
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "rank": 1,
       "fingerprint": "9070c2a3b803164388b4f2b14c26b9511089f8590fa8669067b3dcfee532b615",
       "fit": 12,
@@ -6131,7 +6191,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:litmos",
       "requirements": [
         "Experience with CS platforms (such as Planhat), CRM (such as Salesforce), product analytics (such as Pendo) , and AI/automation tools to leverage retention improvement and churn analytics",
@@ -6164,7 +6224,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "greenhouse:litmos",
       "rationale": "",
       "requirement": ""
@@ -6271,7 +6331,9 @@
       "gap": "Confirm base pay.",
       "requirements": [
         "Once your application is complete, our Talent Acquisition team will review it against role qualifications and requirements. We will evaluate your experience and fit based on our standard hiring criteria."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:navapbc:4317251009",
@@ -6483,7 +6545,9 @@
       "track": "Partner enablement",
       "fit": 9,
       "gap": "",
-      "source": "greenhouse:navapbc"
+      "source": "greenhouse:navapbc",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:newsela:8211355",
@@ -6528,7 +6592,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 11,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "greenhouse:newsela",
       "rationale": "",
       "requirement": ""
@@ -6693,7 +6757,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 10,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "greenhouse:opensesame",
       "rationale": "",
       "requirement": ""
@@ -6715,7 +6779,9 @@
       "source": "greenhouse:opensesame",
       "requirements": [
         "OpenSesame is seeking passionate students or recent graduates for a paid internship. If you’re curious, quick to learn, and full of ideas, this is your opportunity to gain hands-on experience in a dynamic, growth-focused environment."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8188645",
@@ -6780,11 +6846,13 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
-      "gap": "Confirm base pay.",
+      "gap": "",
       "source": "greenhouse:opensesame",
       "requirements": [
         "As a Sales Operations Intern, you'll become an integral part of our team, working on impactful projects that enhance OpenSesame's sales processes and drive growth. You'll gain hands-on experience in sales analytics, process optimization, and system management while collaborating across departments and engaging with our leadership team."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8418220",
@@ -6799,8 +6867,10 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
-      "gap": "Confirm base pay.",
-      "source": "greenhouse:opensesame"
+      "gap": "",
+      "source": "greenhouse:opensesame",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8418225",
@@ -6816,7 +6886,9 @@
       "track": "Partner enablement",
       "fit": 2,
       "gap": "Confirm base pay.",
-      "source": "greenhouse:opensesame"
+      "source": "greenhouse:opensesame",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8435659",
@@ -7215,7 +7287,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:publicinput",
       "rationale": "",
       "requirement": ""
@@ -7390,7 +7462,9 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7311741",
@@ -7410,7 +7484,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7311761",
@@ -7430,7 +7506,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7525300",
@@ -7478,7 +7556,9 @@
       "track": "Program operations",
       "fit": 7,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7624120",
@@ -7498,7 +7578,9 @@
       "track": "Program operations",
       "fit": 7,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7695309",
@@ -7547,7 +7629,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848363",
@@ -7567,7 +7651,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848428",
@@ -7590,7 +7676,9 @@
       "track": "Program operations",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848459",
@@ -7613,7 +7701,9 @@
       "track": "Program operations",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848486",
@@ -7636,7 +7726,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848497",
@@ -7659,7 +7751,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848501",
@@ -7682,7 +7776,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848518",
@@ -7705,7 +7801,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7848529",
@@ -7728,7 +7826,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7858719",
@@ -7753,7 +7853,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7960413",
@@ -7774,7 +7876,9 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7982331",
@@ -7795,7 +7899,9 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7982336",
@@ -7816,7 +7922,9 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7985041",
@@ -7839,7 +7947,9 @@
       "track": "Program operations",
       "fit": 9,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:7993670",
@@ -7882,7 +7992,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8029099",
@@ -7903,7 +8015,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8029100",
@@ -7924,7 +8038,9 @@
       "track": "Events & regulation",
       "fit": 9,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8053880",
@@ -7948,7 +8064,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8094156",
@@ -7971,7 +8089,9 @@
       "track": "Partner enablement",
       "fit": 9,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8132379",
@@ -7990,7 +8110,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8132381",
@@ -8048,7 +8170,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8139054",
@@ -8069,7 +8193,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8141688",
@@ -8093,7 +8219,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8148274",
@@ -8116,7 +8244,9 @@
       "track": "Program operations",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8148328",
@@ -8139,7 +8269,9 @@
       "track": "Program operations",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8172413",
@@ -8164,7 +8296,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8175608",
@@ -8207,7 +8341,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8220469",
@@ -8228,7 +8364,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8223708",
@@ -8251,7 +8389,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8223751",
@@ -8294,7 +8434,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8232209",
@@ -8316,7 +8458,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8233947",
@@ -8361,7 +8505,9 @@
       "track": "Program operations",
       "fit": 9,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8247289",
@@ -8384,7 +8530,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8247290",
@@ -8407,7 +8555,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8261007",
@@ -8481,7 +8631,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:samsara",
       "discovery": [
         {
@@ -8537,7 +8687,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8300773",
@@ -8633,7 +8785,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8315122",
@@ -8688,7 +8842,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8319750",
@@ -8707,7 +8863,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8319768",
@@ -8726,7 +8884,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325219",
@@ -8773,7 +8933,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325409",
@@ -8792,7 +8954,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325410",
@@ -8813,7 +8977,9 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325411",
@@ -8834,7 +9000,9 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325448",
@@ -8853,7 +9021,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325459",
@@ -8872,7 +9042,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325462",
@@ -8891,7 +9063,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8325473",
@@ -8910,7 +9084,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8327792",
@@ -8958,7 +9134,9 @@
       "track": "Program operations",
       "fit": 7,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8331165",
@@ -8979,7 +9157,9 @@
       "track": "Program operations",
       "fit": 5,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8331168",
@@ -9003,7 +9183,9 @@
       "track": "Program operations",
       "fit": 4,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8351204",
@@ -9024,7 +9206,9 @@
       "track": "Partner enablement",
       "fit": 11,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8353132",
@@ -9095,7 +9279,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8353153",
@@ -9194,7 +9380,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:samsara",
       "discovery": [
         {
@@ -9472,7 +9658,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8384192",
@@ -9534,12 +9722,14 @@
         "Experience in closing-sales roles or similar target driven environment"
       ],
       "checked": "2026-12-14",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:samsara"
+      "gap": "",
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8393540",
@@ -9588,7 +9778,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8396821",
@@ -9612,7 +9804,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8400940",
@@ -9635,7 +9829,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "greenhouse:samsara",
       "rationale": "",
       "requirement": ""
@@ -9661,7 +9855,9 @@
       "track": "Partner enablement",
       "fit": 9,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8404531",
@@ -9757,7 +9953,9 @@
       "track": "Partner enablement",
       "fit": 10,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8412704",
@@ -9782,7 +9980,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8415782",
@@ -9803,7 +10003,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8417647",
@@ -9852,7 +10054,9 @@
       "track": "Program operations",
       "fit": 7,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8435457",
@@ -9876,7 +10080,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8439709",
@@ -9929,7 +10135,9 @@
       "track": "Partner enablement",
       "fit": 8,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8458559",
@@ -9951,7 +10159,9 @@
       "track": "Program operations",
       "fit": 7,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:samsara:8476334",
@@ -9974,7 +10184,9 @@
       "track": "Program operations",
       "fit": 6,
       "gap": "",
-      "source": "greenhouse:samsara"
+      "source": "greenhouse:samsara",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:skillsoft:4736302005",
@@ -10038,7 +10250,9 @@
       "track": "Events & regulation",
       "fit": 10,
       "gap": "",
-      "source": "greenhouse:skillsoft"
+      "source": "greenhouse:skillsoft",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:skillsoft:4751176005",
@@ -10084,7 +10298,9 @@
         "Experience in proposing learning experiences are grounded in evidence-based principles such as relevance, application, practice, personalization, and flow of work.",
         "Experience in acting as a trusted advisor to senior leaders on talent, workforce capability, skills, and organizational transformation challenges.",
         "Experience in collaborating and executing feedback loops that improve solution quality, instructional effectiveness, and go-to-market execution over time."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:skillsoft:4754615005",
@@ -10119,7 +10335,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "greenhouse:skillsoft",
       "pay": "$145,000–$165,000",
       "salaryQuote": "Target base salary range for this job requisition is anticipated to be approximately $145,000 - $165,000 annualized",
@@ -10173,7 +10389,9 @@
       "requirements": [
         "Experience working as a CCMA or CMA in a clinical setting.",
         "5-10 years of total professional experience, at minimum."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:springboard:6102289004",
@@ -10188,8 +10406,8 @@
       "track": "Partner enablement",
       "source": "greenhouse:springboard",
       "pay": "$80,000–$110,000",
-      "requirement": "Experience sourcing and hiring talent (contracted or full-time)",
-      "rationale": "Educator mentoring and coordinating officials are relevant to onboarding and maintaining readiness for a pool of instructors.",
+      "requirement": "",
+      "rationale": "",
       "gap": "",
       "rank": 14,
       "fingerprint": "847a324dd5fff1f56cc36a692a44b89b1569e08ca5696d30563ef9265a4f79f9",
@@ -10353,7 +10571,9 @@
         "Direct experience deploying AI/ML systems in production environments.",
         "Experience working with business stakeholders or senior leadership.",
         "Compensation at Udacity, an Accenture company, varies depending on a wide array of factors, which may include but are not limited to location, role, skill set, and level of experience. As required by local law, Udacity, an Accenture company, will provide a reasonable range of compensation."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:udacity:8870172002",
@@ -10375,7 +10595,9 @@
         "Experience with testing frameworks (Jest, PyTest, Mocha, XCTest, etc.) is a plus",
         "Compensation at Udacity, an Accenture company, varies depending on a wide array of factors, which may include but are not limited to location, role, skill set, and level of experience . As required by local law, Udacity, an Accenture company, will provide a reasonable range of compensation.",
         "Compensation at Udacity, an Accenture company, varies depending on a wide array of factors, which may include but are not limited to location, role, skill set, and level of experience. As required by local law, Udacity, an Accenture company, will provide a reasonable range of compensation."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:udacity:8878231002",
@@ -10410,14 +10632,16 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 12,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:vaynermedia",
       "requirements": [
         "Education: Bachelor's degree in Business, Management, or a related field.",
         "5 to 8 years of hands-on operations experience in business operations, BPO, or shared services supporting regional operations in a multinational company.",
         "Proficiency in Google Workspace or Microsoft 365, plus hands-on experience with project tools.",
         "Unsure if you meet the qualifications? We are always looking for talent that will continue to cultivate an inclusive and representative team that will enhance our perspectives, skill sets, background, and behaviors. We encourage those who are passionate about what we do to apply!"
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:versaterm:5424878008",
@@ -10501,7 +10725,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 12,
-      "gap": "Commercial operations or sales",
+      "gap": "",
       "source": "greenhouse:versaterm",
       "requirements": [
         "Bachelor’s degree in Business, Economics, Finance, Data Analytics, or a related field.",
@@ -10526,7 +10750,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:versaterm",
       "requirements": [
         "Bachelor’s degree in Business Administration, Communications, Marketing, Psychology or related field (or equivalent experience).",
@@ -10548,7 +10772,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "greenhouse:versaterm",
       "requirements": [
         "Bachelor’s degree in Business Administration, Communications, Marketing, Psychology or related field (or equivalent experience).",
@@ -10665,7 +10889,9 @@
         "Experience working in an international organization that has a distributed workforce.",
         "Experience working within a movement with strong culture and values.",
         "Experience working with online communities, particularly as part of the free culture movement."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:wikimedia:8397050",
@@ -10778,7 +11004,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "jazzhr:edconnective",
       "rationale": "",
       "requirement": ""
@@ -10976,7 +11202,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "lever:360learning",
       "rationale": "",
       "requirement": ""
@@ -10997,7 +11223,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "lever:360learning",
       "rationale": "",
       "requirement": ""
@@ -11213,7 +11439,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "lever:360learning",
       "rationale": "",
       "requirement": ""
@@ -11736,7 +11962,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "lever:peoplegrove",
       "rationale": "",
       "requirement": ""
@@ -11785,7 +12011,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 10,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "lever:peoplegrove",
       "rationale": "",
       "requirement": ""
@@ -11847,7 +12073,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 12,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "lever:Wayground",
       "requirements": [
         "3+ years of experience in Customer Success, Account Management, or related customer-facing roles.",
@@ -11855,7 +12081,9 @@
         "Experience working with educational institutions, school networks, or public-sector education organisations.",
         "Experience working with CRM and Customer Success platforms such as Salesforce, Gainsight, HubSpot, or Zendesk.",
         "Experience working with Ministries of Education, government education departments, or public-sector education initiatives."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "lever:wpromote:01e97548-c0a3-4ebd-8aac-cfce4d867bd2",
@@ -12372,7 +12600,9 @@
       "track": "Partner enablement",
       "fit": 5,
       "gap": "",
-      "source": "oracle:pearson"
+      "source": "oracle:pearson",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "oracle:pearson:26044",
@@ -12559,7 +12789,9 @@
       "track": "Partner enablement",
       "fit": 5,
       "gap": "",
-      "source": "oracle:pearson"
+      "source": "oracle:pearson",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "oracle:pearson:26877",
@@ -13000,7 +13232,7 @@
       "id": "smartrecruiters:turnitin-tech-support:744000164647909",
       "company": "Turnitin",
       "title": "Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote)",
-      "location": "U.S. remote · Eastern time zone",
+      "location": "Washington, DC, United States",
       "url": "https://jobs.smartrecruiters.com/TurnitinLLC/744000164647909-technical-project-manager-technical-support-eastern-time-zone-usa-remote-",
       "posted": "2026-12-01",
       "fingerprint": "416f3796036b7c97756baa55e78bdfa2f0e8785b0a1022eb3e85c85736261ced",
@@ -13015,7 +13247,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "smartrecruiters:turnitin-tech-support",
       "pay": "$75,803–$126,338",
       "rationale": "",
@@ -13076,14 +13308,14 @@
       "title": "Customer Success Manager",
       "location": "Portland, United States",
       "url": "https://apply.workable.com/j/2BF80B7E27",
-      "posted": "2026-11-25",
+      "posted": "",
       "fingerprint": "1dc13c57b7f79ba2a2c8d23bb378e5bf043d746adbcac35abd54336389cd34c6",
       "checked": "2026-12-14",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "workable:busright",
       "requirements": [
         "3 to 5 years of experience as a Customer Success Manager at a SaaS company, managing your own book of business",
@@ -13243,8 +13475,8 @@
       "title": "Customer Success Manager, Enterprise",
       "location": "United States",
       "url": "https://apply.workable.com/j/2D5F1005A3",
-      "posted": "2026-10-21",
-      "fingerprint": "a587e08ba8b476de0b9772a735dbca0fbea1452df7708ef7d9db55035b11c73d",
+      "posted": "",
+      "fingerprint": "4929ee4e31091668c9cf83074f4d42d920b647518edcfa0ccf5556b77ae87765",
       "requirements": [
         "5+ Years Professional Experience in a Customer Success position",
         "3+ years experience in implementation and customer success for a SaaS company",
@@ -13256,7 +13488,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
-      "gap": "Customer success or frontline support",
+      "gap": "",
       "source": "workable:schoolinks",
       "rationale": "",
       "requirement": ""
@@ -14652,16 +14884,6 @@
       "checked": "2026-12-14"
     },
     {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-japan",
-      "company": "GitLab",
-      "title": "Customer Success Architect, Japan",
-      "track": "Partner enablement",
-      "fit": 12,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
       "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884",
       "company": "Ergomed",
@@ -14679,26 +14901,6 @@
       "track": "Partner enablement",
       "fit": 11,
       "location": "Asia Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/airtable-customer-success-manager",
-      "company": "Airtable",
-      "title": "Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 11,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/buildkite-senior-customer-success-manager",
-      "company": "Buildkite",
-      "title": "Senior Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 11,
-      "location": "USA Only",
       "checked": "2026-12-14"
     },
     {
@@ -14753,62 +14955,12 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam",
-      "company": "GitLab",
-      "title": "Customer Success LATAM",
-      "track": "Partner enablement",
-      "fit": 10,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-australia",
-      "company": "GitLab",
-      "title": "Customer Success Architect, Australia",
-      "track": "Partner enablement",
-      "fit": 10,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-customer-success-manager-east",
-      "company": "Smartsheet",
-      "title": "Sr. Customer Success Manager - East",
-      "track": "Partner enablement",
-      "fit": 10,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-revops-strategy-operations",
-      "company": "Keeper Security",
-      "title": "Director, RevOps Strategy & Operations",
-      "track": "Partner enablement",
-      "fit": 10,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil",
       "company": "Bybit",
       "title": "[Fiat] Payment Operations Specialist - Brazil",
       "track": "Events & regulation",
       "fit": 10,
       "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/servicenow-sales-operations-manager",
-      "company": "ServiceNow",
-      "title": "Sales Operations Manager",
-      "track": "Events & regulation",
-      "fit": 10,
-      "location": "USA Only",
       "checked": "2026-12-14"
     },
     {
@@ -14829,16 +14981,6 @@
       "track": "Partner enablement",
       "fit": 10,
       "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879",
-      "company": "QAD, Inc.",
-      "title": "Revenue Operations Analyst",
-      "track": "Partner enablement",
-      "fit": 9,
-      "location": "US Only",
       "checked": "2026-12-14"
     },
     {
@@ -14867,76 +15009,6 @@
       "company": "3Y Health",
       "title": "Corporate & Integration Operations Associate",
       "track": "Events & regulation",
-      "fit": 9,
-      "location": "Europe Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager-german-speaking",
-      "company": "Sonatype",
-      "title": "Customer Success Manager - German Speaking",
-      "track": "Partner enablement",
-      "fit": 9,
-      "location": "UK Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist",
-      "company": "Samsara",
-      "title": "Customer Success Adoption Specialist",
-      "track": "Partner enablement",
-      "fit": 9,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager",
-      "company": "Sonatype",
-      "title": "Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 9,
-      "location": "UK Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/nielseniq-manager-customer-success-innovation-practice",
-      "company": "NielsenIQ",
-      "title": "Manager, Customer Success - Innovation Practice",
-      "track": "Partner enablement",
-      "fit": 9,
-      "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-customer-success-enablement-business-partner",
-      "company": "Stripe",
-      "title": "Customer Success Enablement Business Partner",
-      "track": "Partner enablement",
-      "fit": 9,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/nielseniq-manager-customer-success-sa-i-sensory-product-development",
-      "company": "NielsenIQ",
-      "title": "Manager, Customer Success - SA&I - Sensory Product Development",
-      "track": "Partner enablement",
-      "fit": 9,
-      "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-france",
-      "company": "GitLab",
-      "title": "Customer Success Architect, France",
-      "track": "Partner enablement",
       "fit": 9,
       "location": "Europe Only",
       "checked": "2026-12-14"
@@ -15102,36 +15174,6 @@
       "checked": "2026-12-14"
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "company": "D2B",
-      "title": "Business Operations & Admin Coordinator",
-      "track": "Program operations",
-      "fit": 8,
-      "location": "",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia",
-      "company": "Salesforce",
-      "title": "Customer Success Manager - Digital- BRASILIA",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Latin America Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager",
-      "company": "Coinbase",
-      "title": "Sales Enablement Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager",
       "company": "YNAB",
@@ -15213,92 +15255,12 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-public-sector",
-      "company": "Samsara",
-      "title": "Enterprise Customer Success Manager - Public Sector",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii",
-      "company": "Samsara",
-      "title": "Enterprise Customer Success Manager II",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1",
-      "company": "Samsara",
-      "title": "Enterprise Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager",
-      "company": "Samsara",
-      "title": "Enterprise Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/model-n-associate-customer-engagement-director",
       "company": "Model N",
       "title": "Associate Customer Engagement Director",
       "track": "Partner enablement",
       "fit": 8,
       "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-mid-market",
-      "company": "Samsara",
-      "title": "Customer Success Account Manager, Mid-Market",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-manager-customer-success",
-      "company": "Twilio",
-      "title": "Senior Manager, Customer Success",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager",
-      "company": "Samsara",
-      "title": "Customer Success Account Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-customer-success-manager",
-      "company": "Valsoft Corporation",
-      "title": "Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Canada Only",
       "checked": "2026-12-14"
     },
     {
@@ -15313,70 +15275,10 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation",
-      "company": "Samsara",
-      "title": "Digital Customer Success Manager, AI & Automation",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-manager-scale",
-      "company": "Samsara",
-      "title": "Customer Success Manager, Scale",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/salesloft-customer-success-manager",
-      "company": "Salesloft",
-      "title": "Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations",
       "company": "Coinbase",
       "title": "Manager, WFM CX Operations",
       "track": "Events & regulation",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success",
-      "company": "Samsara",
-      "title": "AI Engineer, Customer Success",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-customer-success-manager",
-      "company": "Keeper Security",
-      "title": "Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/elation-health-enterprise-customer-success-manager",
-      "company": "Elation Health",
-      "title": "Enterprise Customer Success Manager",
-      "track": "Partner enablement",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-14"
@@ -15463,16 +15365,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-gtm-enablement-lead",
-      "company": "Affirm",
-      "title": "GTM Enablement Lead",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-associate-network-operations",
       "company": "Maven Clinic",
       "title": "Senior Associate, Network Operations",
@@ -15489,26 +15381,6 @@
       "track": "Partner enablement",
       "fit": 8,
       "location": "UK Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-client-success-operations-manager",
-      "company": "Maven Clinic",
-      "title": "Client Success Operations Manager",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-revenue-operations-analyst",
-      "company": "Maven Clinic",
-      "title": "Senior Revenue Operations Analyst",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
       "checked": "2026-12-14"
     },
     {
@@ -15563,16 +15435,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/algolia-revenue-enablement-manager-post-sales",
-      "company": "Algolia",
-      "title": "Revenue Enablement Manager, Post Sales",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/tailscale-manager-customer-experience-operations-1",
       "company": "Tailscale",
       "title": "Manager, Customer Experience Operations",
@@ -15593,29 +15455,9 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-director-revenue-enablement",
-      "company": "Tailscale",
-      "title": "Director, Revenue Enablement",
-      "track": "Partner enablement",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
       "company": "Flag Theory",
       "title": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
-      "track": "Partner enablement",
-      "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
-      "company": "Expensify",
-      "title": "Customer Success Manager",
       "track": "Partner enablement",
       "fit": 7,
       "location": "Anywhere in the World",
@@ -15629,16 +15471,6 @@
       "track": "Events & regulation",
       "fit": 7,
       "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/okta-senior-manager-customer-success",
-      "company": "Okta",
-      "title": "Senior Manager, Customer Success",
-      "track": "Partner enablement",
-      "fit": 7,
-      "location": "Anywhere in the World",
       "checked": "2026-12-14"
     },
     {
@@ -15669,36 +15501,6 @@
       "track": "Program operations",
       "fit": 7,
       "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-singapore",
-      "company": "GitLab",
-      "title": "Customer Success Engineer, Singapore",
-      "track": "Partner enablement",
-      "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-customer-success-manager-bilingual-spanish",
-      "company": "Keeper Security",
-      "title": "Customer Success Manager, Bilingual (Spanish)",
-      "track": "Partner enablement",
-      "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/tines-customer-success-manager-ii-emea",
-      "company": "Tines",
-      "title": "Customer Success Manager II - EMEA",
-      "track": "Partner enablement",
-      "fit": 7,
-      "location": "Anywhere in the World",
       "checked": "2026-12-14"
     },
     {
@@ -15769,16 +15571,6 @@
       "track": "Program operations",
       "fit": 7,
       "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-director-gtm-operations-architecture",
-      "company": "Maven Clinic",
-      "title": "Director, GTM Operations & Architecture",
-      "track": "Program operations",
-      "fit": 7,
-      "location": "Anywhere in the World",
       "checked": "2026-12-14"
     },
     {
@@ -15893,79 +15685,9 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-customer-success-systems-revenue-ops",
-      "company": "TRM Labs",
-      "title": "Customer Success Systems, Revenue Ops",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea",
-      "company": "GitLab",
-      "title": "Customer Success Engineer, MEA",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive-1",
-      "company": "Ping Identity",
-      "title": "Customer Success Executive",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive",
-      "company": "Ping Identity",
-      "title": "Customer Success Executive",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/instacart-director-of-customer-success",
-      "company": "Instacart",
-      "title": "Director of Customer Success",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/alliants-limited-customer-success-executive-apac-middle-east",
-      "company": "Alliants Limited",
-      "title": "Customer Success Executive (APAC & Middle East)",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "Asia Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/elation-health-engagement-advisor",
       "company": "Elation Health",
       "title": "Engagement Advisor",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/freestar-senior-customer-success-manager-ad-tech-experience-required",
-      "company": "Freestar",
-      "title": "Senior Customer Success Manager- Ad Tech Experience Required!",
       "track": "Partner enablement",
       "fit": 6,
       "location": "Anywhere in the World",
@@ -16043,16 +15765,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager",
-      "company": "Tailscale",
-      "title": "Senior Business Operations & Strategy Manager",
-      "track": "Program operations",
-      "fit": 6,
-      "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-technical-program-manager-infrastructure",
       "company": "Pinterest",
       "title": "Sr. Staff Technical Program Manager, Infrastructure",
@@ -16097,16 +15809,6 @@
       "company": "Smartsheet",
       "title": "Sr. Technical Program Manager (Remote Eligible in Bulgaria)",
       "track": "Program operations",
-      "fit": 6,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/everpure-lifecycle-value-manager-enterprise-customer-success-expansion-uk",
-      "company": "Everpure",
-      "title": "Lifecycle Value Manager (Enterprise Customer Success/ Expansion), UK",
-      "track": "Partner enablement",
       "fit": 6,
       "location": "Anywhere in the World",
       "checked": "2026-12-14"
@@ -16163,40 +15865,10 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-customer-support-service-delivery-program-manager",
-      "company": "Mercury",
-      "title": "Senior Customer Support Service Delivery Program Manager",
-      "track": "Program operations",
-      "fit": 5,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-executive-advisory-programs-manager",
       "company": "Stripe",
       "title": "Executive Advisory Programs Manager",
       "track": "Partner enablement",
-      "fit": 5,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist",
-      "company": "Global Dimensions, LLC",
-      "title": "Part-Time HUBZone Business Operations & Support Specialist",
-      "track": "Program operations",
-      "fit": 5,
-      "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst",
-      "company": "Ping Identity",
-      "title": "Sales Operations Analyst",
-      "track": "Program operations",
       "fit": 5,
       "location": "Anywhere in the World",
       "checked": "2026-12-14"
@@ -16393,16 +16065,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/connection-inc-remote-customer-success-support-specialist-highlevel-required",
-      "company": "Connection Inc.",
-      "title": "Remote Customer Success & Support Specialist (HighLevel Required)",
-      "track": "Partner enablement",
-      "fit": 4,
-      "location": "Canada Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/mind-computing-tier-2-3-operations-support-analyst-remote-opportunity",
       "company": "Mind Computing",
       "title": "Tier 2/3 Operations Support Analyst (Remote Opportunity)",
@@ -16457,46 +16119,6 @@
       "company": "Stripe",
       "title": "AMER Data Analyst - Sales Strategy and Operations",
       "track": "Program operations",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/livehappy-initiative-customer-success-professionals-explore-an-independent-role",
-      "company": "LiveHappy Initiative",
-      "title": "Customer Success Professionals — Explore an Independent Role",
-      "track": "Partner enablement",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-customer-success-manager",
-      "company": "Ping Identity",
-      "title": "Senior Customer Success Manager",
-      "track": "Partner enablement",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/bitwarden-principal-implementation-engineer-customer-support",
-      "company": "Bitwarden",
-      "title": "Principal Implementation Engineer, Customer Support",
-      "track": "Partner enablement",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/bitwarden-implementation-engineer-customer-support-apac",
-      "company": "Bitwarden",
-      "title": "Implementation Engineer, Customer Support (APAC)",
-      "track": "Partner enablement",
       "fit": 4,
       "location": "Anywhere in the World",
       "checked": "2026-12-14"
@@ -16782,16 +16404,6 @@
       "checked": "2026-12-14"
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
-      "company": "Salesloft",
-      "title": "Principal Revenue Enablement Manager",
-      "track": "Partner enablement",
-      "fit": 3,
-      "location": "US Only",
-      "checked": "2026-12-14"
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/aecom-project-planning-scheduling-specialist-remote",
       "company": "AECOM",
@@ -16907,16 +16519,6 @@
       "company": "Reddit",
       "title": "Machine Learning Manager, Feed Ecosystems",
       "track": "Program operations",
-      "fit": 3,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/salesloft-principal-revenue-enablement-manager",
-      "company": "Salesloft",
-      "title": "Principal Revenue Enablement Manager",
-      "track": "Partner enablement",
       "fit": 3,
       "location": "Anywhere in the World",
       "checked": "2026-12-14"
@@ -17059,16 +16661,6 @@
       "track": "Partner enablement",
       "fit": 2,
       "location": "USA Only",
-      "checked": "2026-12-14"
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-revenue-enablement-manager-product",
-      "company": "Mercury",
-      "title": "Revenue Enablement Manager - Product",
-      "track": "Partner enablement",
-      "fit": 2,
-      "location": "Anywhere in the World",
       "checked": "2026-12-14"
     },
     {
@@ -17325,8 +16917,7 @@
     },
     {
       "company": "American Red Cross",
-      "status": "ok",
-      "count": 41
+      "status": "unavailable"
     },
     {
       "company": "Amira Learning",
@@ -17370,13 +16961,11 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "ok",
-      "count": 45
+      "status": "unavailable"
     },
     {
       "company": "Cengage Group",
-      "status": "ok",
-      "count": 45
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -17425,8 +17014,7 @@
     },
     {
       "company": "College Board",
-      "status": "ok",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "CommonLit",
@@ -17441,7 +17029,7 @@
     {
       "company": "Coursera",
       "status": "ok",
-      "count": 43
+      "count": 42
     },
     {
       "company": "D2L",
@@ -17456,7 +17044,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 194
+      "count": 193
     },
     {
       "company": "DonorsChoose",
@@ -17620,8 +17208,7 @@
     },
     {
       "company": "Lexia Learning",
-      "status": "ok",
-      "count": 13
+      "status": "unavailable"
     },
     {
       "company": "Litmos",
@@ -17775,8 +17362,7 @@
     },
     {
       "company": "Scholastic",
-      "status": "ok",
-      "count": 38
+      "status": "unavailable"
     },
     {
       "company": "SchooLinks",
@@ -17805,13 +17391,11 @@
     },
     {
       "company": "Strategic Education",
-      "status": "ok",
-      "count": 38
+      "status": "unavailable"
     },
     {
       "company": "Stride",
-      "status": "ok",
-      "count": 72
+      "status": "unavailable"
     },
     {
       "company": "Submittable",
@@ -17835,8 +17419,7 @@
     },
     {
       "company": "The Ohio State University",
-      "status": "ok",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "The Rithm Project",
@@ -17845,8 +17428,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "ok",
-      "count": 42
+      "status": "unavailable"
     },
     {
       "company": "Turnitin",
@@ -17870,8 +17452,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "ok",
-      "count": 100
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -17905,8 +17486,7 @@
     },
     {
       "company": "Western Governors University",
-      "status": "ok",
-      "count": 64
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
