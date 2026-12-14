@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:59:07.202Z",
+  "checkedAt": "2026-12-14T01:00:54.708Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -380,14 +380,18 @@
       "review": "unreviewed",
       "track": "Program operations",
       "source": "ashby:handshake",
-      "fingerprint": "1558beb6e3ea9bab9056110c8ac667d366f1201cdb42c11b5008c6f1434a971c",
+      "fingerprint": "1b815addeaf217a7a7bc959575cdf9c5270a4660fec9a2ffd15216a2c872b5f8",
       "fit": 4,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Advanced Salesforce skills, plus experience with forecasting and pipeline inspection tools",
         "Hands-on experience with Gong, Nooks, Clay, Gainsight or comparable tools",
         "Management consulting, investment banking or private equity experience paired with in-house operating experience"
-      ]
+      ],
+      "pay": "$147,200–$184,000",
+      "salaryQuote": "$147.2K - $184K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:handshake:45b712a7-9b9b-4c4d-bc63-99cfb12d65ba",
@@ -401,12 +405,16 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "ashby:handshake",
-      "fingerprint": "e63530e97d6406a746c81511765e1d44c4283580e965b1971a78c3a57fc00aff",
+      "fingerprint": "bd120a6fc7b4420be95e0ad81ed60df814325b9e43fa150b202c94979e749bdf",
       "fit": 12,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Direct experience working with federal agencies in a talent, HR tech, or workforce development context."
-      ]
+      ],
+      "pay": "$168,000–$210,000",
+      "salaryQuote": "$168K - $210K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:handshake:5fd7dcf2-d2a2-4d82-bc8a-82d701768b43",
@@ -420,13 +428,17 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "ashby:handshake",
-      "fingerprint": "5806c6d0be71936412bb0e760fc1f607ad0a74aaf2ec10c1e53d5b5626f26258",
+      "fingerprint": "8bf5bcd807ec2d8995c63b8759efbe1f3e0642ebcc457fbfde2fdf3426464ea5",
       "fit": 2,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "We care more about demonstrated research capability, technical judgment, and a builder’s mindset than a specific title, degree, or career path.",
         "Hands-on experience with modern ML tooling, particularly PyTorch and large-scale data, training, or evaluation workflows."
-      ]
+      ],
+      "pay": "$200,000–$350,000",
+      "salaryQuote": "$200K - $350K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:handshake:a1e2aef1-666c-4c0e-9cec-70bbd3392b6d",
@@ -440,12 +452,16 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "ashby:handshake",
-      "fingerprint": "e63530e97d6406a746c81511765e1d44c4283580e965b1971a78c3a57fc00aff",
+      "fingerprint": "ef0692248942b39f4380d9902cdd6e54124e587a50d9db83b2678b63587630f6",
       "fit": 12,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Direct experience working with federal agencies in a talent, HR tech, or workforce development context."
-      ]
+      ],
+      "pay": "$168,000–$210,000",
+      "salaryQuote": "$168K - $210K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:handshake:a4d765fd-567b-4d27-b614-a2735af19f0a",
@@ -459,13 +475,17 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "ashby:handshake",
-      "fingerprint": "a2e85647004fcd33abfa215419f15612c59c29a536f5e8b9658730b0a3fe0640",
+      "fingerprint": "c2367cf541d96cc162d4b954d044eff82d79dc6f8abe86e5dd4cc5cdafc17a70",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Has a minimum of 4-6 years of experience in Customer Success, Strategic Consulting, or Account Management within a high growth B2B SaaS, AI, or tech company",
         "Has a high degree of collaborative spirit"
-      ]
+      ],
+      "pay": "$140,000–$175,000",
+      "salaryQuote": "$140K - $175K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:handshake:a9f89a81-db49-491a-a4ce-35b85b7f4b7f",
@@ -479,13 +499,17 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "ashby:handshake",
-      "fingerprint": "a2e85647004fcd33abfa215419f15612c59c29a536f5e8b9658730b0a3fe0640",
+      "fingerprint": "3129b3cea3b6f7aa69c26b0b62f5a455bd028ef658dfc8da519231d0e7b9ee66",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Has a minimum of 4-6 years of experience in Customer Success, Strategic Consulting, or Account Management within a high growth B2B SaaS, AI, or tech company",
         "Has a high degree of collaborative spirit"
-      ]
+      ],
+      "pay": "$119,000–$175,000",
+      "salaryQuote": "$119K - $175K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:handshake:b046387a-0f77-4c50-a19e-711b4cb29bc1",
@@ -499,9 +523,13 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "ashby:handshake",
-      "fingerprint": "e5beebd7c27b948528927a7b73d93e95f187428c1733d8323b7a96eaa2181e98",
+      "fingerprint": "24fcb6ef920addc5d2d0c6442b90eeb878f48ad61697a02b33f68011ec760c78",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky."
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "pay": "$140,000–$175,000",
+      "salaryQuote": "$140K - $175K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:handshake:e268b973-f9b3-46b8-afe8-31254a430451",
@@ -510,7 +538,7 @@
       "location": "San Francisco, CA",
       "url": "https://jobs.ashbyhq.com/handshake/e268b973-f9b3-46b8-afe8-31254a430451",
       "posted": "2026-11-20",
-      "fingerprint": "55fc0fe501213343a66bc2c992677006c40a2cc92520d34ea36eb8c665fbdffe",
+      "fingerprint": "826758b649c86178a0e27b2c3cbe0d42539f5c004d52f31620154d3f366bbef3",
       "requirements": [
         "Production experience with LLM APIs (Claude, OpenAI): prompt design, evals, and the difference between a demo and something you'd trust in production"
       ],
@@ -519,8 +547,12 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "ashby:handshake"
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "source": "ashby:handshake",
+      "pay": "$180,000–$225,000",
+      "salaryQuote": "$180K - $225K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:instructure:231aa82d-6162-450a-bf2d-4f89798c7554",
@@ -567,7 +599,7 @@
       "location": "US-REMOTE",
       "url": "https://jobs.ashbyhq.com/instructure/51b85ce4-ae12-49bb-bbde-be9b42b7cc72",
       "posted": "2026-11-05",
-      "fingerprint": "33c7bab5656ad8a8cced878f8445c6312cb80506ca6f5aa0a086715a03d2ae18",
+      "fingerprint": "f163531c906ab34e791262090a49ea14daa2677b660f5d392efa85703f23036d",
       "requirements": [
         "Hands-on experience putting AI or automation to work in post-sale operations, with results you can measure.",
         "Experience with customer success platforms, CRM, and product analytics tools, including implementing and improving them.",
@@ -578,8 +610,12 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "ashby:instructure"
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "source": "ashby:instructure",
+      "pay": "$165,000–$180,000",
+      "salaryQuote": "$165K - $180K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:instructure:65d04ca2-786a-4dbb-8008-ef859f4d9e57",
@@ -588,7 +624,7 @@
       "location": "United States",
       "url": "https://jobs.ashbyhq.com/instructure/65d04ca2-786a-4dbb-8008-ef859f4d9e57",
       "posted": "2026-12-02",
-      "fingerprint": "d794dae2e449125dd8d3a583a7cacb06be1572aa56105cfbaea58a53241cf73e",
+      "fingerprint": "1426a4a2f637dfc347adc3c58d7683c6c20a8cf870ff22b56c2aa46ecf99b54f",
       "requirements": [
         "15+ years of business development, partnerships, or sales experience in B2B SaaS; education sector experience highly preferred.",
         "Experience with high-level negotiations and stakeholder management at the C-suite level."
@@ -598,8 +634,12 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "ashby:instructure"
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "source": "ashby:instructure",
+      "pay": "$250,000–$290,000",
+      "salaryQuote": "$250K - $290K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:instructure:73b5f4de-92ae-459a-8af3-9b7d6ae28f67",
@@ -663,7 +703,7 @@
       "location": "United States",
       "url": "https://jobs.ashbyhq.com/instructure/8cf82d8d-7bf9-4d2e-a251-61cac1a87e97",
       "posted": "2026-10-30",
-      "fingerprint": "b2394c84351bda7bcdc80b1944e4025096eee6817e508fde7c3aaec820f04d53",
+      "fingerprint": "04542df4afdeaf4eb1fad639678c0bb420ffae571396d99b1c303d5ff0780d5a",
       "requirements": [
         "Minimum of 10 years of progressive experience in sales leadership roles within the B2B software or technology sector, with at least 5 years managing regional sales teams",
         "Bachelor’s degree in Business Administration, Marketing, or a related field; MBA preferred"
@@ -673,8 +713,12 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 5,
-      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
-      "source": "ashby:instructure"
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "source": "ashby:instructure",
+      "pay": "$154,000–$180,000",
+      "salaryQuote": "$154K - $180K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:instructure:c0f0d662-e016-4e09-a95a-3942fc303b43",
@@ -747,7 +791,7 @@
       "location": "United States",
       "url": "https://jobs.ashbyhq.com/instructure/eb8245ca-98f9-4fc6-a8fc-85820b4548f9",
       "posted": "2026-09-18",
-      "fingerprint": "b12060f5b7ae1dfa08773d32f254d6d9930ff91f2fdb4591a418371b743b35b7",
+      "fingerprint": "8772a6605b1eeec385585b26794da118c03e9d46ab9c7c2b9456019ad25af10c",
       "requirements": [
         "5+ years of experience in management consulting, corporate strategy, or business operations at a high-growth SaaS company."
       ],
@@ -756,8 +800,12 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "ashby:instructure"
+      "gap": "The employer changed the posting. Review the updated requirements.",
+      "source": "ashby:instructure",
+      "pay": "$145,000–$180,000",
+      "salaryQuote": "$145K - $180K",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:instructure:ee3a7057-d1b0-4450-b6a5-d1e65cf03230",
@@ -2261,7 +2309,7 @@
         "Experience with safety and quality standards (e.g., OSHA, 5S, FOD)"
       ],
       "checked": "2026-12-13",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -2368,7 +2416,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:correlationone"
     },
     {
@@ -2390,7 +2438,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:correlationone"
     },
     {
@@ -2412,7 +2460,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:correlationone"
     },
     {
@@ -2521,7 +2569,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 7,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:correlationone"
     },
     {
@@ -2544,7 +2592,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:correlationone"
     },
     {
@@ -3252,7 +3300,9 @@
       "source": "greenhouse:edmentum",
       "fingerprint": "5215c1badff46c8d4fc17265d11889d8c5b03637497c338185e97d880a699e05",
       "fit": 5,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky."
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "pay": "$140,000–$150,000",
+      "salaryQuote": "Pay range for this role: $140,000 — $150,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6167086004",
@@ -3268,10 +3318,12 @@
       "source": "greenhouse:edmentum",
       "fingerprint": "854b2bdcf1b4b25df54106cdd3861ccdb5b19ed53c6396ed6ada08c3ee0ec441",
       "fit": 4,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "Confirm remote eligibility from Kentucky.",
       "requirements": [
         "You bring 4–6 years of experience in sales or customer-facing roles—bonus if it’s in EdTech or Education."
-      ]
+      ],
+      "pay": "$110,000–$125,000",
+      "salaryQuote": "Pay range for this role: $110,000 — $125,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6206869004",
@@ -3287,11 +3339,13 @@
       "source": "greenhouse:edmentum",
       "fingerprint": "2377e53c218cd609e6ba229865cacdfb2591bba239730fc1ef97539f912cdc53",
       "fit": 5,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "Confirm remote eligibility from Kentucky.",
       "requirements": [
         "You have 7+ years of progressive experience in event marketing, field marketing, or demand generation, including ownership of national-scale events",
         "You bring education sector event experience (a plus, but not required)"
-      ]
+      ],
+      "pay": "$105,000–$115,000",
+      "salaryQuote": "Pay range for this role: $105,000 — $115,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6238468004",
@@ -3309,8 +3363,10 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:edmentum"
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:edmentum",
+      "pay": "$140,000–$160,000",
+      "salaryQuote": "Pay range for this role: $140,000 — $160,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6260863004",
@@ -3326,12 +3382,14 @@
       "source": "greenhouse:edmentum",
       "fingerprint": "8654f35ef6953377563f41a0f555a60417125d06d3a3dd9febe4b62e84b9594f",
       "fit": 4,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "requirements": [
         "You hold a Bachelor’s degree in Education or a related field and an active Alabama , New Mexico and/or Virginia teaching license endorsed in Special Education grades K-12.",
         "You have experience teaching in virtual and/or in-person settings and are comfortable with the unique demands of a live online classroom.",
         "You have hands-on experience with online learning platforms, virtual instruction tools, and standard productivity software."
-      ]
+      ],
+      "pay": "$45,000–$50,000",
+      "salaryQuote": "Pay range for this role: $45,000 — $50,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6267680004",
@@ -3356,7 +3414,8 @@
       "source": "greenhouse:edmentum",
       "rationale": "Six years of curriculum design, mentoring, and original digital learning tools match the K–12 and instructional design requirements.",
       "pay": "$100,000–$110,000",
-      "closing": "2027-01-04"
+      "closing": "2027-01-04",
+      "salaryQuote": "Pay range for this role: $100,000 — $110,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6267682004",
@@ -3378,7 +3437,8 @@
       "source": "greenhouse:edmentum",
       "rationale": "District curriculum adoption and public operations provide relevant context.",
       "pay": "$115,000–$125,000",
-      "closing": "2027-01-04"
+      "closing": "2027-01-04",
+      "salaryQuote": "Pay range for this role: $115,000 — $125,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6270029004",
@@ -3400,7 +3460,8 @@
       "source": "greenhouse:edmentum",
       "rationale": "The employer accepts K–12 implementation and related customer-facing work. Curriculum adoption and using performance data are relevant.",
       "pay": "$85,000–$90,000",
-      "closing": "2027-01-08"
+      "closing": "2027-01-08",
+      "salaryQuote": "Pay range for this role: $85,000 — $90,000 USD"
     },
     {
       "id": "greenhouse:edmentum:6270032004",
@@ -3420,8 +3481,10 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 7,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "source": "greenhouse:edmentum"
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "greenhouse:edmentum",
+      "pay": "$120,000–$130,000",
+      "salaryQuote": "Pay range for this role: $120,000 — $130,000 USD"
     },
     {
       "id": "greenhouse:generalassembly:8268476",
@@ -3766,7 +3829,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 11,
-      "gap": "Confirm whether the location is a travel territory or a residency requirement.",
+      "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$148,000–$248,400",
       "salaryQuote": "United States Salary Range $148,000 — $248,400 USD"
@@ -4025,7 +4088,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 11,
-      "gap": "Confirm whether the location is a travel territory or a residency requirement.",
+      "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$148,000–$248,400",
       "salaryQuote": "United States Salary Range $148,000 — $248,400 USD"
@@ -5203,7 +5266,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 5,
-      "gap": "Confirm whether the location is a travel territory or a residency requirement.",
+      "gap": "",
       "source": "greenhouse:gitlab",
       "pay": "$153,200–$248,400",
       "salaryQuote": "United States Salary Range $153,200 — $248,400 USD"
@@ -5267,7 +5330,7 @@
       "review": "unreviewed",
       "track": "Learning technology",
       "fit": 9,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:gitlab"
     },
     {
@@ -8826,7 +8889,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:samsara"
     },
     {
@@ -9701,7 +9764,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "gap": "",
       "source": "greenhouse:samsara"
     },
     {
@@ -10474,8 +10537,8 @@
       "gap": "Confirm an offer of $72,000 or more. Up to 10% travel and occasional extended hours. The posting excludes California.",
       "source": "icims:isc2",
       "rationale": "The member program role accepts community engagement or related service. Event coordination, supporting regulated participants, tracking records and using AI tools all transfer.",
-      "pay": "$62,805–$74,730",
-      "salaryQuote": "The pay range for this position is $62,805 - $74,730/Yr.",
+      "pay": "",
+      "salaryQuote": "",
       "requirement": "Experience coordinating programs, meetings, events, or engagement activities."
     },
     {
@@ -12111,6 +12174,30 @@
       "source": "oracle:pearson",
       "requirement": "4+ years of Product Management or related experience, with success owning initiatives from concept to launch and iteration.",
       "rationale": "District curriculum adoption and operational process design translate to simplifying school workflows. Show an example of gathering feedback, building a solution and measuring adoption."
+    },
+    {
+      "id": "oracle:pearson:26748",
+      "company": "Pearson",
+      "title": "Principal, Client Partner",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26748",
+      "posted": "2026-12-01",
+      "fingerprint": "58d15d5a97fadc8635779d03c438a13ec12cd304a233defa0bf08c85a75603a5",
+      "pay": "$115,000–$130,000",
+      "salaryQuote": "The full-time salary range for this role is $115,000 – $130,000",
+      "requirements": [
+        "• Bachelor’s degree or equivalent experience.",
+        "• 8+ years of relevant experience in B2B sales, partnership development, or business development, with demonstrated success advancing complex opportunities through close and carrying revenue responsibility.",
+        "• Experience securing partnerships with executive-level leadership, including presidents, provosts, deans, and other senior institutional decision-makers ; ideally in the higher education and / or continuing and professional education department",
+        "• Experience in higher education, continuing education, workforce training, or education technology preferred; familiarity with workforce funding is a plus."
+      ],
+      "checked": "2026-12-13",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Confirm remote eligibility from Kentucky.",
+      "source": "oracle:pearson"
     },
     {
       "id": "oracle:pearson:26781",
@@ -15434,6 +15521,16 @@
       "checked": "2026-12-13"
     },
     {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-program-manager-onboarding-growth-yield-coinbase-1138902",
+      "company": "Coinbase",
+      "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+      "track": "Partner enablement",
+      "fit": 6,
+      "location": "US Only",
+      "checked": "2026-12-13"
+    },
+    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-gtm-territory-operations-senior-lead",
       "company": "Stripe",
@@ -15741,6 +15838,16 @@
       "track": "Program operations",
       "fit": 6,
       "location": "Anywhere in the World",
+      "checked": "2026-12-13"
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-program-manager-cdp-coinbase-for-agents-coinbase-1138903",
+      "company": "Coinbase",
+      "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
+      "track": "Partner enablement",
+      "fit": 5,
+      "location": "US Only",
       "checked": "2026-12-13"
     },
     {
@@ -16604,16 +16711,6 @@
       "checked": "2026-12-13"
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
-      "company": "HILLSIDE ASSETS LIMITED",
-      "title": "Entry Level Market Specialist ( Full Training Provide",
-      "track": "Partner enablement",
-      "fit": 2,
-      "location": "",
-      "checked": "2026-12-13"
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout",
       "company": "Affirm",
@@ -17037,8 +17134,7 @@
     },
     {
       "company": "American Red Cross",
-      "status": "ok",
-      "count": 41
+      "status": "unavailable"
     },
     {
       "company": "Amira Learning",
@@ -17068,7 +17164,7 @@
     {
       "company": "brightwheel",
       "status": "ok",
-      "count": 20
+      "count": 2
     },
     {
       "company": "Brookings Institution",
@@ -17082,13 +17178,11 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "ok",
-      "count": 46
+      "status": "unavailable"
     },
     {
       "company": "Cengage Group",
-      "status": "ok",
-      "count": 47
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -17103,7 +17197,7 @@
     {
       "company": "ClassDojo",
       "status": "ok",
-      "count": 11
+      "count": 1
     },
     {
       "company": "ClearGov",
@@ -17137,8 +17231,7 @@
     },
     {
       "company": "College Board",
-      "status": "ok",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "CommonLit",
@@ -17153,7 +17246,7 @@
     {
       "company": "Coursera",
       "status": "ok",
-      "count": 44
+      "count": 45
     },
     {
       "company": "D2L",
@@ -17228,7 +17321,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 229
+      "count": 230
     },
     {
       "company": "GoGuardian",
@@ -17303,7 +17396,7 @@
     {
       "company": "Kiddom",
       "status": "ok",
-      "count": 19
+      "count": 1
     },
     {
       "company": "Kotter",
@@ -17322,8 +17415,7 @@
     },
     {
       "company": "Lexia Learning",
-      "status": "ok",
-      "count": 13
+      "status": "unavailable"
     },
     {
       "company": "Litmos",
@@ -17338,7 +17430,7 @@
     {
       "company": "MagicSchool",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "company": "Mark43",
@@ -17373,7 +17465,7 @@
     {
       "company": "OpenAI",
       "status": "ok",
-      "count": 904
+      "count": 17
     },
     {
       "company": "OpenSesame",
@@ -17383,7 +17475,7 @@
     {
       "company": "Outschool",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "company": "Pathstream",
@@ -17393,7 +17485,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 22
+      "count": 24
     },
     {
       "company": "Pendo",
@@ -17408,7 +17500,7 @@
     {
       "company": "Playlab",
       "status": "ok",
-      "count": 8
+      "count": 1
     },
     {
       "company": "PlayOn! Sports",
@@ -17458,7 +17550,7 @@
     {
       "company": "Renaissance Learning North America",
       "status": "ok",
-      "count": 9
+      "count": 6
     },
     {
       "company": "Riot Games",
@@ -17468,12 +17560,11 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 315
+      "count": 317
     },
     {
       "company": "Scholastic",
-      "status": "ok",
-      "count": 39
+      "status": "unavailable"
     },
     {
       "company": "SchooLinks",
@@ -17502,13 +17593,11 @@
     },
     {
       "company": "Strategic Education",
-      "status": "ok",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "Stride",
-      "status": "ok",
-      "count": 71
+      "status": "unavailable"
     },
     {
       "company": "Submittable",
@@ -17527,8 +17616,7 @@
     },
     {
       "company": "The Ohio State University",
-      "status": "ok",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "The Rithm Project",
@@ -17537,8 +17625,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "ok",
-      "count": 42
+      "status": "unavailable"
     },
     {
       "company": "Turnitin",
@@ -17562,8 +17649,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "ok",
-      "count": 103
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -17592,13 +17678,12 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2438,
+      "count": 2434,
       "status": "ok"
     },
     {
       "company": "Western Governors University",
-      "status": "ok",
-      "count": 65
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
