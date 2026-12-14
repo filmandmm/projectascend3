@@ -810,5 +810,29 @@
     "format": "icims",
     "url": "https://careers-isc2.icims.com/jobs/2754/member-program-specialist/job?in_iframe=1",
     "publicRoot": "https://careers-isc2.icims.com/jobs/2754/member-program-specialist/job"
+  },
+  {
+    "key": "jazzhr:edconnective",
+    "company": "EdConnective",
+    "format": "jazzhr",
+    "url": "https://edconnective.applytojob.com/apply/gkbxCO5u3n/Client-Success-Manager-K12-Education"
+  },
+  {
+    "key": "jazzhr:ltc",
+    "company": "LTC Language Solutions",
+    "format": "jazzhr",
+    "url": "https://ltclanguagesolutions.applytojob.com/apply/jrNarLz9j4/Language-Training-Program-Manager"
+  },
+  {
+    "key": "rippling:summithq",
+    "company": "Summit",
+    "format": "rippling",
+    "url": "https://ats.rippling.com/summithq/jobs/7f412ec0-6aa8-47b0-b48b-77c1fc89c465"
+  },
+  {
+    "key": "greenhouse:bestpass",
+    "company": "Fleetworthy",
+    "format": "greenhouse",
+    "url": "https://boards-api.greenhouse.io/v1/boards/bestpass/jobs?content=true"
   }
 ]

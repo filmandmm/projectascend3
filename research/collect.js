@@ -214,13 +214,40 @@ export function icimsRows(source, html) {
     publishedAt: posting.datePosted }]
 }
 
+export function applicationRows(source, html) {
+  const path = new URL(source.url).pathname
+  if (source.format === 'jazzhr') {
+    const scripts = html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)
+    const job = Array.from(scripts, match => JSON.parse(match[1])).find(row => row['@type'] === 'JobPosting')
+    if (!job && /position (?:has been filled|is no longer available)/i.test(html)) return []
+    if (!job?.description || job.url !== source.url || !/<form[^>]+id="form_submit_new_resume"/i.test(html)) {
+      throw new Error('Cannot verify application form')
+    }
+    if (job.jobLocationType !== 'TELECOMMUTE' || job.applicantLocationRequirements?.name !== 'US' ||
+      job.employmentType !== 'FULL_TIME') return []
+    return [{ id: path.split('/')[2], title: job.title, content: job.description,
+      jobUrl: source.url, location: 'Remote – US', publishedAt: job.datePosted, closingAt: job.validThrough }]
+  }
+  const data = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/)
+  const job = data && JSON.parse(data[1]).props?.pageProps?.apiData?.jobPost
+  if (!job?.uuid || !path.endsWith('/' + job.uuid)) throw new Error('Unexpected posting')
+  if (job.unlistedFromSearch || job.activeJobApplication === null) return []
+  if (!job.activeJobApplication || !job.description?.role || !/<button[^>]*data-disabled="false"[^>]*data-testid="Apply now"/.test(html)) {
+    throw new Error('Cannot verify application button')
+  }
+  if (job.employmentType?.label !== 'SALARIED_FT' || !job.workLocations?.includes('Remote (United States)')) return []
+  return [{ id: job.uuid, title: job.name, content: job.description.role,
+    jobUrl: source.url, location: 'Remote (United States)' }]
+}
+
 async function collect(source, old, today) {
   try {
-    if (source.format === 'icims') {
+    if (['icims', 'jazzhr', 'rippling'].includes(source.format)) {
       const response = await fetch(source.url, { signal: AbortSignal.timeout(12000) })
       if ([404, 410].includes(response.status)) return { source, items: [], complete: true, count: 0 }
       if (!response.ok) throw new Error('Job unavailable')
-      const rows = icimsRows(source, await response.text())
+      const parse = source.format === 'icims' ? icimsRows : applicationRows
+      const rows = parse(source, await response.text()).filter(row => !row.closingAt || row.closingAt.slice(0, 10) >= today)
       return { source, items: normalizeBoard(source, { jobs: rows }, today), complete: true, count: rows.length }
     }
     if (source.format === 'smartrecruiters-detail') {

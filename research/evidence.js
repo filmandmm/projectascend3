@@ -13,7 +13,7 @@ export function postingText(value) {
 }
 
 export function payEvidence(lines) {
-  const qualified = /\b(?:base (?:pay|salary|compensation)|salary range|pay range for this role|starting salary|hiring range|compensation range|annual salary|annual pay|salary grade)\b/i
+  const qualified = /\b(?:base (?:pay|salary|compensation)|salary(?=\s*:)|salary range|pay range for this role|starting salary|hiring range|compensation range|annual salary|annual pay|salary grade)\b/i
   const unqualified = /total (?:compensation|cash|pay|target(?:ed)? earnings)|on[- ](?:target|track)|\bote\b|combined with variable pay|including (?:commission|bonus)|hourly|per hour/i
   const pattern = /\$\s*(\d(?:[\d,.]*\d)?)\s*([kK])?\s*(?:USD\s*)?(?:to|[-–—])\s*\$?\s*(\d(?:[\d,.]*\d)?)\s*([kK])?/i
   const bare = /\b(\d{1,3}(?:,\d{3})+|\d{5,7})\s*(k)?\s*(?:to|[-–—])\s*(\d{1,3}(?:,\d{3})+|\d{5,7})(k)?/i

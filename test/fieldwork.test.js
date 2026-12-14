@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { applicationRecord, applicationStats, emptyDesk, readyFor, sortJobs } from '../src/fieldwork/model.js'
-import { normalizeBoard, reconcile } from '../research/collect.js'
+import { applicationRows, normalizeBoard, reconcile } from '../research/collect.js'
 import { blankWorkspace } from '../src/model.js'
 import { validWorkspace } from '../server/validation.js'
 
@@ -149,4 +149,37 @@ test('interest pools cannot appear as active jobs even with a working applicatio
   }] }, date)
   assert.equal(pool.status, 'excluded')
   assert.equal(pool.relevant, false)
+})
+
+test('JazzHR requires a matching live form and explicitly US remote full-time terms', () => {
+  const url = 'https://example.org/apply/abc/Role'
+  const source = { format: 'jazzhr', url }
+  const job = { '@type': 'JobPosting', title: 'Role', url, description: 'Manage programs',
+    jobLocationType: 'TELECOMMUTE', applicantLocationRequirements: { name: 'US' }, employmentType: 'FULL_TIME' }
+  const markup = () => '<script type="application/ld+json">' + JSON.stringify(job) + '</script>'
+  const form = '<form id="form_submit_new_resume">'
+  assert.equal(applicationRows(source, markup() + form)[0].id, 'abc')
+  assert.throws(() => applicationRows(source, markup()))
+  job.employmentType = 'PART_TIME'
+  assert.deepEqual(applicationRows(source, markup() + form), [])
+  assert.deepEqual(applicationRows(source, 'Position has been filled'), [])
+})
+
+test('Rippling distinguishes a closed application from a failed page load', () => {
+  const source = { format: 'rippling', url: 'https://example.org/jobs/abc' }
+  const jobPost = { uuid: 'abc', name: 'Event Planner', activeJobApplication: {},
+    workLocations: ['Remote (United States)'], employmentType: { label: 'SALARIED_FT' }, description: { role: 'Plan events' } }
+  const page = () => '<script id="__NEXT_DATA__" type="application/json">' +
+    JSON.stringify({ props: { pageProps: { apiData: { jobPost } } } }) + '</script>'
+  assert.equal(applicationRows(source, page() + '<button data-disabled="false" data-testid="Apply now">')[0].title, 'Event Planner')
+  assert.throws(() => applicationRows(source, page()))
+  jobPost.activeJobApplication = null
+  assert.deepEqual(applicationRows(source, page()), [])
+  assert.throws(() => applicationRows(source, 'Unavailable'))
+})
+
+test('a short salary label followed by a compact range still enforces the pay floor', () => {
+  const [job] = normalizeBoard(source, { jobs: [{ ...posting, content: '<strong>Salary:</strong> $55K-70K' }] }, date)
+  assert.equal(job.status, 'excluded')
+  assert.equal(job.pay, '$55,000–$70,000')
 })
