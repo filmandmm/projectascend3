@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T18:01:21.385Z",
+  "checkedAt": "2026-12-17T00:10:51.494Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -1539,6 +1539,34 @@
       "requirement": ""
     },
     {
+      "id": "ashby:instructure:c0394994-81bd-4a2a-8e6f-799f94a29966",
+      "company": "Instructure",
+      "title": "Customer Marketing Manager, Business & Government, North America",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/c0394994-81bd-4a2a-8e6f-799f94a29966",
+      "posted": "2026-12-16",
+      "fingerprint": "fc22902a4633f96899037456bd0fbceb2480f3057980f2b18b8d50f2e2c35808",
+      "pay": "$110,000–$135,000",
+      "salaryQuote": "$110K - $135K",
+      "requirements": [
+        "Hands-on experience with Marketo, Salesforce, and customer success platforms such as Gainsight.",
+        "Experience supporting expansion or cross-sell programs in close partnership with Sales and Customer Success teams.",
+        "Experience with a product-to-product migration or upgrade campaign.",
+        "Experience in learning, training, or workforce development software."
+      ],
+      "checked": "2026-12-16",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "ashby:instructure",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 135000
+    },
+    {
       "id": "ashby:instructure:c0f0d662-e016-4e09-a95a-3942fc303b43",
       "company": "Instructure",
       "title": "Regional Director - Canvas - Southeast",
@@ -1610,7 +1638,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 10,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
       "source": "ashby:instructure",
       "checks": [
         "Confirm base pay.",
@@ -3005,6 +3033,33 @@
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 150000
+    },
+    {
+      "id": "greenhouse:civicplus:4482648009",
+      "company": "CivicPlus",
+      "title": "Principal Platform Engineer",
+      "location": "Remote, USA",
+      "url": "https://job-boards.greenhouse.io/civicplus/jobs/4482648009",
+      "posted": "2026-11-13",
+      "fingerprint": "09524cbfa24bbfa50805ceec6048bea2951a9d1153b7a91eb03797765a0235ad",
+      "pay": "$155,100–$241,900",
+      "salaryQuote": "Estimated Salary Grade Range: $155,100 - $241,900",
+      "requirements": [
+        "12+ years of engineering experience with sustained, demonstrated impact in platform engineering, infrastructure, or cloud architecture at scale",
+        "Experience with SaaS platforms serving government or regulated industries (SOC 2, FedRAMP, GovRAMP, PCI-DSS, CJIS, or equivalent)",
+        "The actual salary offer will carefully consider a wide range of factors, including your skills, qualifications, experience and is based on a 40-hour work week."
+      ],
+      "checked": "2026-12-16",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:civicplus",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 241900
     },
     {
       "id": "greenhouse:civicplus:4482787009",
@@ -4624,7 +4679,7 @@
         "Experience with digital analytics, experimentation, and merchandising platforms such as Amplitude, Tableau, Optimizely, Adobe Analytics, Contentful, or similar technologies."
       ],
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
@@ -8608,6 +8663,28 @@
       "requirement": ""
     },
     {
+      "id": "greenhouse:gitlab:8965446002",
+      "company": "GitLab",
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "location": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965446002",
+      "posted": "2026-12-16",
+      "fingerprint": "3213d605367a6e615e5971b31a7bb6c328cc17a18c3db5799039bde8a6631e7a",
+      "pay": "$168,000–$238,000",
+      "salaryQuote": "United States Salary Range $168,000 — $238,000 USD",
+      "checked": "2026-12-16",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 238000
+    },
+    {
       "id": "greenhouse:gitlab:8968436002",
       "company": "GitLab",
       "title": "Customer Success Engineer, MEA",
@@ -9026,10 +9103,10 @@
       "id": "greenhouse:gitlab:8981301002",
       "company": "GitLab",
       "title": "Counsel, Senior Compliance Specialist",
-      "location": "Remote",
+      "location": "Remote, Netherlands",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
       "posted": "2026-12-15",
-      "fingerprint": "5d08c7d618638b12037f50d101231d7dfbbd45cf4ba060a110a496fac5874a17",
+      "fingerprint": "3d74e78c5cde092e4e7952fe167d6bb5b8e1c8f5e7b32cba6b55ce00a5e4aa18",
       "requirements": [
         "Hands-on experience in works council matters, including consulting and negotiating with council representatives about workplace changes.",
         "Helpful, not required: cross-border works council or employment law experience, team member relations or people operations experience, or proficiency in German, Dutch, or French."
@@ -9039,12 +9116,14 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:gitlab",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8987667002",
@@ -10434,7 +10513,7 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/navapbc/jobs/4556333009",
       "posted": "2026-12-16",
-      "fingerprint": "b8b06a97fd493d0ee626512204e96a3158cb3d2372b4b6cfc2f92922128a6d82",
+      "fingerprint": "a0d12f049c165c11fa09fa6ee860f84855a1a239311945604ea1d6270a41c04f",
       "requirements": [
         "Minimum of 8+ years of software/data engineering experience (or M.S. in Computer Science with 6+ years of experience), including demonstrated technical leadership or team lead experience",
         "Experience with professional software engineering practices using tools and methodologies such as Agile Software Development, Test Driven Development (TDD), CI/CD, and Source Code Management",
@@ -10446,11 +10525,13 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
-      "gap": "Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:navapbc",
       "checks": [
         "Confirm base pay."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:newsela:8211355",
@@ -10523,7 +10604,7 @@
         "Final compensation will be determined based on the candidate’s individual skills, qualifications, and experience. Total compensation for this role also includes incentive stock options and benefits. This role will also will also be eligible for variable compensation."
       ],
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 20,
@@ -10548,7 +10629,7 @@
         "Final compensation will be determined based on the candidate’s individual skills, qualifications, and experience. Total compensation for this role also includes incentive stock options and benefits."
       ],
       "checked": "2026-12-16",
-      "status": "closed",
+      "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 15,
@@ -11709,7 +11790,7 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/relaygraduateschoolofeducation/jobs/8486613",
       "posted": "2026-12-15",
-      "fingerprint": "4c8de6fdfe49dfb32c56bebe3c63cfa0ec0c2e495486ef946b2f7563779351f5",
+      "fingerprint": "8954309579bf99c0d77874f9d56df046b73beb6d37e1d52b140d0ed2c77810e2",
       "requirements": [
         "Over eight (8) years of experience in integration, application development, or data engineering, including over three (3) years setting direction for a technical function",
         "Experience with cloud-based integration platforms, including the development, deployment, troubleshooting, and monitoring of production services",
@@ -11722,12 +11803,14 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 13,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:relaygraduateschoolofeducation",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:relaygraduateschoolofeducation:8487521",
@@ -14740,7 +14823,7 @@
         "Bachelor’s degree or higher; business, finance, economics, or engineering focus is a plus.",
         "Experience in a Sales Operations or other support function supporting a public sector sales team (e.g., state/local government, K–12, higher education, or federal) is a plus."
       ],
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
@@ -15002,7 +15085,7 @@
         "Bachelor’s degree or higher; business, finance, economics, or engineering focus is a plus.",
         "Experience in a Sales Operations or other support function supporting a public sector sales team (e.g., state/local government, K–12, higher education, or federal) is a plus."
       ],
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
@@ -17635,6 +17718,30 @@
       ]
     },
     {
+      "id": "lever:peoplegrove:25d3e9ac-2048-4d4f-82ca-6166ccc405a8",
+      "company": "PeopleGrove",
+      "title": "Client Strategist",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/peoplegrove/25d3e9ac-2048-4d4f-82ca-6166ccc405a8",
+      "posted": "2026-07-14",
+      "fingerprint": "f525a9f568ca5350241915e0241a28458ec1a547d77a62a50542982a579b2925",
+      "requirements": [
+        "Experience with customer success or CRM platforms such as ChurnZero and Salesforce.",
+        "Bachelor's degree in a related field; advanced degree a plus."
+      ],
+      "checked": "2026-12-16",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 13,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "lever:peoplegrove",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
       "id": "lever:peoplegrove:341975d6-0eef-441a-986b-776bc61bca2f",
       "company": "PeopleGrove",
       "title": "QA Lead, AI and Automation",
@@ -18088,7 +18195,7 @@
       "url": "https://jobs.lever.co/wpromote/52f7af5c-8803-41af-b4d3-3afd936e90bd",
       "posted": "2026-10-10",
       "checked": "2026-12-16",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "lever:wpromote",
@@ -19035,7 +19142,7 @@
       "location": "Georgia",
       "url": "https://intermedia.pinpointhq.com/en/postings/59c6038b-429c-4040-91ab-dc9ff41d933c",
       "posted": "",
-      "fingerprint": "530b1707c34f37dd60d19842f6e33069c09a1adfb0867f4b4632046d4458ac00",
+      "fingerprint": "d01c9aaa58bdc349728412140e691556ea14b9b4ed326d4759cdcfe48045a5f4",
       "requirements": [
         "Bachelor’s degree or equivalent combination of education and experience",
         "Strong experience with Linux administration",
@@ -19948,7 +20055,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4703-1",
       "posted": "2026-11-03",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -21166,7 +21273,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---FL---Remote/High-School-Academic-Administrator_JR117109",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-16",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -21194,7 +21301,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---NC---Remote/Elementary-School-Assistant-Academic-Administrator_JR116585",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-16",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -21250,7 +21357,7 @@
       "location": "US Nationwide - Remote",
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/Product-Support-Specialist_JR117102",
       "posted": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-16",
       "requirement": "",
       "rationale": "",
       "gap": "Kentucky eligibility is unverified. Verify coaching, implementation or product duties and rule out queues and quotas.",
@@ -21788,17 +21895,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report",
-      "company": "Reddit",
-      "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
-      "track": "Partner enablement",
-      "fit": 11,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-16",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/tailscale-people-services-partner-operations-compliance",
       "company": "Tailscale",
       "title": "People Services Partner, Operations & Compliance",
@@ -21924,6 +22020,17 @@
       "company": "Carrot",
       "title": "Sr. Security Operations Manager",
       "track": "Events & regulation",
+      "fit": 11,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report",
+      "company": "Reddit",
+      "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
+      "track": "Partner enablement",
       "fit": 11,
       "location": "Anywhere in the World",
       "checked": "2026-12-16",
@@ -22459,17 +22566,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
-      "company": "JetBrains",
-      "title": "Technical Program Manager - Business Systems",
-      "track": "Program operations",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-16",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/a-line-medicaid-program-operations-specialist-178828",
       "company": "A-Line",
       "title": "Medicaid Program Operations Specialist {178828}",
@@ -22509,6 +22605,17 @@
       "track": "Events & regulation",
       "fit": 8,
       "location": "USA Only",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+      "company": "JetBrains",
+      "title": "Technical Program Manager - Business Systems",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "Anywhere in the World",
       "checked": "2026-12-16",
       "posted": ""
     },
@@ -22756,6 +22863,17 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/everyday-electric-director-utility-partnerships-remote-us",
+      "company": "Everyday Electric",
+      "title": "Director, Utility Partnerships (Remote, US)",
+      "track": "Program operations",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations",
       "company": "TRM Labs",
       "title": "Senior Product Manager, Data Product & Integrations",
@@ -22920,17 +23038,6 @@
       "posted": ""
     },
     {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/capslock-creative-marketing-project-coordinator-1",
-      "company": "CapsLock",
-      "title": "Creative Marketing Project Coordinator",
-      "track": "Program operations",
-      "fit": 7,
-      "location": "Remote",
-      "checked": "2026-12-16",
-      "posted": ""
-    },
-    {
       "name": "Skip",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Curriculum-Developer--Remote-_R31224",
       "company": "Crowdstrike",
@@ -22951,6 +23058,17 @@
       "location": "Full-Time $65k – $80k Remote United States",
       "checked": "2026-12-16",
       "posted": "2026-11-23"
+    },
+    {
+      "name": "Built In",
+      "url": "https://builtin.com/job/instructor-record-school-director-contract/13665431",
+      "company": "Aceable",
+      "title": "Instructor of Record / School Director (Contract)",
+      "track": "Events & regulation",
+      "fit": 7,
+      "location": "Easy Apply Remote or Hybrid USA Easy Apply",
+      "checked": "2026-12-16",
+      "posted": ""
     },
     {
       "name": "Remote Rocketship",
@@ -23636,6 +23754,17 @@
     },
     {
       "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "company": "Foodsmart",
+      "title": "Referral Operations Representative (Bilingual - Spanish)",
+      "track": "Events & regulation",
+      "fit": 4,
+      "location": "US Only",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
       "company": "NVIDIA",
       "title": "Senior Forward Deployed Engineer, Post-Training",
@@ -23919,17 +24048,6 @@
       "location": "Remote (United States)",
       "checked": "2026-12-16",
       "posted": "2026-12-04"
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3587118/director-of-career-pathways-and-workforce-development/",
-      "company": "Maryland Institute College of Art",
-      "title": "Director of Career Pathways and Workforce Development",
-      "track": "Workforce development",
-      "fit": 4,
-      "location": "Baltimore, Maryland (US)",
-      "checked": "2026-12-16",
-      "posted": ""
     },
     {
       "name": "Remote Rocketship",
@@ -24262,17 +24380,6 @@
       "posted": ""
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3587127/programmer-analyst-iii/",
-      "company": "San Diego Community College District",
-      "title": "Programmer Analyst III",
-      "track": "Other",
-      "fit": 2,
-      "location": "San Diego",
-      "checked": "2026-12-16",
-      "posted": ""
-    },
-    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "The Flagstone Initiative, Inc.",
@@ -24412,17 +24519,6 @@
       "track": "Other",
       "fit": 1,
       "location": "Remote - US (select states)",
-      "checked": "2026-12-16",
-      "posted": ""
-    },
-    {
-      "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/fde6e639460449619a5fa8cf9f285e05-director-of-strategic-partnerships-development-texas-civil-rights-project-austin",
-      "company": "Texas Civil Rights Project",
-      "title": "Director of Strategic Partnerships & Development",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote Texas, US",
       "checked": "2026-12-16",
       "posted": ""
     },
@@ -24615,12 +24711,56 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3587106/academic-assistant-i/",
-      "company": "University of Florida",
-      "title": "Academic Assistant I",
+      "url": "https://careers.insidehighered.com/job/3587283/assistant-director-of-financial-aid-mnscu-academic-professional-2/",
+      "company": "Northland Community & Technical College",
+      "title": "Assistant Director of Financial Aid MnSCU Academic Professional 2",
       "track": "Other",
       "fit": 0,
-      "location": "Gainesville",
+      "location": "NLND - Thief River Falls Campus",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3587282/instructional-associate-s03931-/",
+      "company": "Montgomery College",
+      "title": "Instructional Associate (S03931)",
+      "track": "Other",
+      "fit": 0,
+      "location": "Maryland - Montgomery County",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3587281/instructional-associate-s03080-/",
+      "company": "Montgomery College",
+      "title": "Instructional Associate (S03080)",
+      "track": "Other",
+      "fit": 0,
+      "location": "Maryland - Montgomery County",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3587264/associate-director-for-programming/",
+      "company": "University of South Carolina",
+      "title": "Associate Director for Programming",
+      "track": "Other",
+      "fit": 0,
+      "location": "Columbia",
+      "checked": "2026-12-16",
+      "posted": ""
+    },
+    {
+      "name": "Work for Good",
+      "url": "https://app.workforgood.org/candidate",
+      "company": "Hope thru Soap, Inc.",
+      "title": "Youth Outreach and Engagement Specialist",
+      "track": "Other",
+      "fit": 0,
+      "location": "· Salary $40,000.00 – $48,000.00 ·",
       "checked": "2026-12-16",
       "posted": ""
     },
@@ -24654,17 +24794,6 @@
       "track": "Other",
       "fit": 0,
       "location": "Full-time $185k – $195k 2 weeks ago",
-      "checked": "2026-12-16",
-      "posted": ""
-    },
-    {
-      "name": "Work for Good",
-      "url": "https://app.workforgood.org/candidate",
-      "company": "Hope thru Soap, Inc.",
-      "title": "Youth Outreach and Engagement Specialist",
-      "track": "Other",
-      "fit": 0,
-      "location": "· Salary $40,000.00 – $48,000.00 ·",
       "checked": "2026-12-16",
       "posted": ""
     },
@@ -24765,7 +24894,7 @@
     {
       "company": "American Institutes for Research",
       "status": "ok",
-      "count": 25
+      "count": 27
     },
     {
       "company": "American Red Cross",
@@ -24829,7 +24958,7 @@
       "count": 10,
       "unique": 9,
       "matched": 1,
-      "candidates": 2,
+      "candidates": 3,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -24844,12 +24973,12 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -24859,7 +24988,7 @@
     {
       "company": "CivicPlus",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
       "company": "ClassDojo",
@@ -24874,7 +25003,7 @@
     {
       "company": "Clever",
       "status": "ok",
-      "count": 6
+      "count": 4
     },
     {
       "company": "Code and Theory",
@@ -24899,7 +25028,7 @@
     {
       "company": "College Board",
       "status": "ok",
-      "count": 37
+      "count": 36
     },
     {
       "company": "CommonLit",
@@ -24914,7 +25043,7 @@
     {
       "company": "Coursera",
       "status": "ok",
-      "count": 25
+      "count": 15
     },
     {
       "company": "D2L",
@@ -24929,7 +25058,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 195
+      "count": 196
     },
     {
       "company": "DonorsChoose",
@@ -24963,8 +25092,8 @@
     },
     {
       "company": "EdSurge",
-      "count": 19,
-      "unique": 19,
+      "count": 18,
+      "unique": 18,
       "matched": 0,
       "candidates": 4,
       "actionable": 0,
@@ -24990,17 +25119,17 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 92
+      "count": 90
     },
     {
       "company": "FanDuel",
       "status": "ok",
-      "count": 109
+      "count": 110
     },
     {
       "company": "Figma",
       "status": "ok",
-      "count": 153
+      "count": 154
     },
     {
       "company": "Fleetworthy",
@@ -25046,7 +25175,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 28
+      "count": 29
     },
     {
       "company": "Girls Who Code",
@@ -25076,7 +25205,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 72
+      "count": 73
     },
     {
       "company": "HigherEdJobs",
@@ -25094,7 +25223,7 @@
     {
       "company": "Hillel International",
       "status": "ok",
-      "count": 60
+      "count": 59
     },
     {
       "company": "HiringCafe",
@@ -25112,14 +25241,14 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 40
+      "count": 42
     },
     {
       "company": "Idealist",
-      "count": 20,
-      "unique": 20,
+      "count": 19,
+      "unique": 19,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25136,9 +25265,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 20,
+      "unique": 18,
       "matched": 0,
-      "candidates": 3,
+      "candidates": 4,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25149,7 +25278,7 @@
     {
       "company": "Instructure",
       "status": "ok",
-      "count": 48
+      "count": 50
     },
     {
       "company": "Instrument",
@@ -25228,7 +25357,7 @@
     {
       "company": "Mark43",
       "status": "ok",
-      "count": 40
+      "count": 38
     },
     {
       "company": "Merit America",
@@ -25243,7 +25372,7 @@
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 21
+      "count": 22
     },
     {
       "company": "New Engen",
@@ -25253,7 +25382,7 @@
     {
       "company": "Newsela",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "OpenAI",
@@ -25278,7 +25407,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 24
+      "count": 26
     },
     {
       "company": "Pendo",
@@ -25288,7 +25417,7 @@
     {
       "company": "PeopleGrove",
       "status": "ok",
-      "count": 8
+      "count": 9
     },
     {
       "company": "Philanthropy News Digest",
@@ -25321,12 +25450,12 @@
     {
       "company": "PrizePicks",
       "status": "ok",
-      "count": 20
+      "count": 19
     },
     {
       "company": "Procare Solutions",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "company": "PublicInput",
@@ -25358,7 +25487,7 @@
       "count": 100,
       "unique": 98,
       "matched": 2,
-      "candidates": 7,
+      "candidates": 8,
       "actionable": 0,
       "status": "ok"
     },
@@ -25384,7 +25513,7 @@
     {
       "company": "Riot Games",
       "status": "ok",
-      "count": 193
+      "count": 187
     },
     {
       "company": "Samsara",
@@ -25439,12 +25568,13 @@
     },
     {
       "company": "Stride",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 40
     },
     {
       "company": "Submittable",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "company": "Summit",
@@ -25498,8 +25628,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "partial",
-      "count": 3
+      "status": "unavailable"
     },
     {
       "company": "Turnitin",
@@ -25543,7 +25672,7 @@
     {
       "company": "WalkMe",
       "status": "ok",
-      "count": 36
+      "count": 37
     },
     {
       "company": "Wayground",
@@ -25552,8 +25681,8 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2249,
-      "unique": 2163,
+      "count": 2251,
+      "unique": 2165,
       "matched": 22,
       "candidates": 235,
       "actionable": 1,
@@ -25587,7 +25716,8 @@
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 20
     },
     {
       "company": "Wikimedia Foundation",
@@ -25596,16 +25726,17 @@
     },
     {
       "company": "Work for Good",
-      "count": 0,
-      "unique": 0,
+      "count": 12,
+      "unique": 12,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 2,
       "actionable": 0,
-      "status": "unavailable",
+      "status": "ok",
       "http": [
-        429
+        200
       ],
-      "error": "Blocked or unavailable"
+      "rendered": 200,
+      "error": ""
     },
     {
       "company": "Wpromote",
