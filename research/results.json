@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T13:13:18.397Z",
+  "checkedAt": "2026-12-17T18:31:00.080Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -6168,7 +6168,7 @@
         "You have experience in K to 12 education, and ideally with state education agencies or statewide programs."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "stretch",
       "track": "Partner enablement",
       "fit": 15,
@@ -8425,7 +8425,7 @@
         "Experience in business-to-business software as a service is helpful, as is domain knowledge of development and operations (DevOps) or development, security and operations (DevSecOps)."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 15,
@@ -9151,6 +9151,33 @@
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 235200
+    },
+    {
+      "id": "greenhouse:gitlab:8988862002",
+      "company": "GitLab",
+      "title": "Solutions Architect - PubSec",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988862002",
+      "posted": "2026-12-17",
+      "fingerprint": "1699ca9f00835d08285cfe8aad5c7108aff4a04e84ffe109b3d87c4a1f551254",
+      "pay": "$113,400–$191,700",
+      "salaryQuote": "United States Salary Range $113,400 — $191,700 USD",
+      "requirements": [
+        "- Technical experience: Hands-on experience with Git, CI/CD pipelines and containers, and working knowledge of on-premises, self-managed and restricted-network environments alongside cloud, including installation, configuration, upgrades and integration with existing enterprise tooling.",
+        "- Experience with technical pre-sales, or as a professional in the field of information technology.",
+        "- Experience with cloud computing platforms and related technologies in regulated or security conscious environments.Familiarity with federal security and compliance frameworks, such as FedRAMP, DoD Impact Levels, NIST 800-53 and the Risk Management Framework, DISA STIGs and FIPS 140, and how they shape deployment and tooling decisions."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 20,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 191700
     },
     {
       "id": "greenhouse:goguardian:4728979006",
@@ -11031,6 +11058,33 @@
       "requirement": ""
     },
     {
+      "id": "greenhouse:pathstream:7804528003",
+      "company": "Pathstream",
+      "title": "Professional Coach and Content Educator",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/pathstream/jobs/7804528003",
+      "posted": "2026-07-14",
+      "fingerprint": "cd6b3f9fa1836247ad5c417417edd9e70bfdb0599d945279d2efedeebe27c42f",
+      "requirements": [
+        "We impact companies' bottom lines with improved productivity, increased retention, and differentiated quality of customer experience — while employees experience greater success in their current roles and unlock future professional growth.",
+        "3+ years of experience in career, executive, workplace, or life coaching with a track record of effective 1:1 support",
+        "Previous professional experience in one or more of the following areas: financial services, sales, customer service, management, operations, project management, data analytics",
+        "Previous professional experience in education (classroom teaching, 1:1 tutoring, professional training, etc.)",
+        "Previous professional experience in banking/financial services"
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:pathstream",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
       "id": "greenhouse:pathstream:8221094003",
       "company": "Pathstream",
       "title": "Senior Product Manager, Authoring",
@@ -11858,6 +11912,84 @@
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
+      "fit": 11,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:relaygraduateschoolofeducation",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
+      "id": "greenhouse:relaygraduateschoolofeducation:8487881",
+      "company": "Relay Graduate School of Education",
+      "title": "Senior Director, Program Evaluation",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/relaygraduateschoolofeducation/jobs/8487881",
+      "posted": "2026-12-17",
+      "fingerprint": "c046408710794d6532f62b4acbaa4fbd89133d6136530e122e8d74c4ee846216",
+      "requirements": [
+        "Master's degree in education, public policy, research, or a related field",
+        "Over eight (8) years of experience in program evaluation or applied education research",
+        "Experience with K-12 education data or context",
+        "Experience in a service-oriented or client-facing evaluation function",
+        "Experience managing partnerships with external research organizations or funders"
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 9,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:relaygraduateschoolofeducation",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
+      "id": "greenhouse:relaygraduateschoolofeducation:8488146",
+      "company": "Relay Graduate School of Education",
+      "title": "Manager, Program Evaluation",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/relaygraduateschoolofeducation/jobs/8488146",
+      "posted": "2026-12-17",
+      "fingerprint": "85fe10e2870f063a500fec4ac53ecbe01f2afbd62051d7e5d670f5f80dad0295",
+      "requirements": [
+        "Bachelor's degree or equivalent experience",
+        "At least three (3) years of relevant experience in program evaluation, research, or data analysis",
+        "Experience with K-12 education data or context",
+        "Experience with survey and data collection platforms",
+        "Experience with dashboard or data visualization tools (e.g., Tableau, Power BI)"
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Other",
+      "fit": 5,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:relaygraduateschoolofeducation",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
+      "id": "greenhouse:relaygraduateschoolofeducation:8488326",
+      "company": "Relay Graduate School of Education",
+      "title": "Manager, Regulatory Operations & Evidence",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/relaygraduateschoolofeducation/jobs/8488326",
+      "posted": "2026-12-17",
+      "fingerprint": "de78ed616e93db3d6f260ace36afa660e3ebc32d7aa8faab73079695ad817cf1",
+      "requirements": [
+        "At least five (5) years of progressively responsible experience in regulatory operations, compliance, accreditation, project management, higher education administration, or a related field",
+        "Experience in higher education, educator preparation, or another regulated environment"
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
       "fit": 11,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:relaygraduateschoolofeducation",
@@ -14103,7 +14235,7 @@
         "Displays strong interpersonal skills, and a high degree of initiative, with the ability to work in and across teams."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
@@ -15830,6 +15962,32 @@
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 165000
+    },
+    {
+      "id": "greenhouse:submittable:6298214004",
+      "company": "Submittable",
+      "title": "Sales Development Manager",
+      "location": "Remote, US",
+      "url": "https://job-boards.greenhouse.io/submittable/jobs/6298214004",
+      "posted": "2026-12-17",
+      "fingerprint": "c0dbf9363d0fa693425f1f3c59ffa30b0ab7161824ea47fea966831b841112f4",
+      "requirements": [
+        "5+ years of experience in B2B sales, sales development, or business development, including at least 2 years managing or leading a sales development team.",
+        "Working experience with a CRM and a sales engagement platform; experience with Salesforce, Salesloft, and Gong preferred, and AI and data tool experience is ideal",
+        "Compensation: The base salary range for this role is $85,000–$105,000, with total on-target earnings (OTE) of $113,000–$140,000. Variable compensation is tied to team performance. Final compensation will be determined based on experience, skills, and qualifications. This role is also eligible for equity and Submittable's benefits package.",
+        "We believe our approach streamlines the hiring process and respects your time by ensuring that every conversation is substantive and focused on your unique qualifications. We appreciate your cooperation and look forward to learning more about you."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:submittable",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
     },
     {
       "id": "greenhouse:teachinglab:4313929009",
@@ -18807,7 +18965,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 17,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "source": "oracle:pearson",
       "requirement": "",
       "rationale": "",
@@ -19121,6 +19279,34 @@
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 150000
+    },
+    {
+      "id": "oracle:pearson:26910",
+      "company": "Pearson",
+      "title": "Senior Manager, Sales",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26910",
+      "posted": "2026-12-17",
+      "closing": "2026-12-31",
+      "fingerprint": "ecd6655644174bd50852d8cce8ca527460609c44c30cac03281a81260460baf9",
+      "pay": "$110,000–$130,000",
+      "salaryQuote": "The full-time salary range for this role is $110,000-$130,000 ",
+      "requirements": [
+        "Bachelor's degree or an equivalent combination of education and relevant professional experience.",
+        "Experience leading a sales team or serving in a significant sales leadership capacity.",
+        "Experience working with Higher Education, workforce development organizations, employers, government agencies, or Correctional Education programs."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 18,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "oracle:pearson",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 130000
     },
     {
       "id": "oracle:pearson:26951",
@@ -21165,12 +21351,12 @@
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Academic-Program-Director--Bachelor-of-Social-Work_R31197",
       "posted": "2026-12-14",
       "fingerprint": "574959aa09081400709c789198f5faac264471607547f107e7fcf48a1bc5e118",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Learning & curriculum",
-      "fit": 15,
-      "gap": "Kentucky eligibility is unverified.",
+      "track": "Other",
+      "fit": 1,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "pay": "$95,100–$142,600",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
@@ -21182,7 +21368,8 @@
         "All degrees must be conferred and from a regionally accredited institution. Copies of required certificates and licenses and unofficial transcripts for all graduate degrees with the institution and conferred degree and date must be attached."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
       "maxBase": 142600
     },
@@ -21193,7 +21380,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Assistant-Professor--Full-Time---Nursing-Prelicensure-BSN-Program--GuidedPath_R31469",
       "posted": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
@@ -21215,14 +21402,14 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Enrollment-and-Financial-Operations-Manager-1_R31646",
       "posted": "2026-12-04",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "8209559fdf9af5597cc882a04e55cfeecde6b226a79704b975e83665b79f675f",
-      "fit": 9,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$67,700–$101,500",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -21233,7 +21420,8 @@
         "Experience with Salesforce, Excel, and other data analysis tools strongly preferred."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
       "maxBase": 101500
     },
@@ -21245,12 +21433,12 @@
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Manager--Implementation-Project-Management_R31709",
       "posted": "2026-12-10",
       "fingerprint": "4fa062a9fe73ace41c1d184d7e89faabf1569733eac2399d97d38cfb7284fe3c",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 12,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 5,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "pay": "$95,100–$142,600",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
@@ -21259,7 +21447,8 @@
         "Experience working with technical teams and familiarity with developing new products or enhancing existing ones in an agile environment."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
       "maxBase": 142600
     },
@@ -21270,7 +21459,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Part-Time-Faculty--Doctoral-Mentor---Applied-Behavior-Analysis--GuidedPath_R31244",
       "posted": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -21292,14 +21481,14 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Practice-Education-Specialist_R31689",
       "posted": "2026-12-07",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Events & regulation",
+      "track": "Other",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "584268d57cfe6bc285a1d71b8de6d8aaa2d5e6dbb2ac2dc46ee04c8a6bafae0b",
-      "fit": 16,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$75,800–$113,700",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -21307,7 +21496,8 @@
         "3-5 years’ experience in clinical practice; prior clinical coordinator experience, preferable."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
       "maxBase": 113700
     },
@@ -21318,14 +21508,14 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Sr-Product-Manager--Product-Design---User-Research--Sophia-Learning_R31355-1",
       "posted": "2026-11-13",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Other",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "bedf75b57e6e85710849a1325639a3934210e71cf43d3863e1cb4d3fd36a3db4",
-      "fit": 14,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 1,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$133,600–$200,400",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -21335,7 +21525,8 @@
         "Bachelor’s degree in Design, Human-Computer Interaction, Computer Science, Engineering, Data Science, Cognitive Science, Learning Science, or a related field, (Master’s preferred) or equivalent work experience."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
       "maxBase": 200400
     },
@@ -21513,7 +21704,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/School-Operations-Senior-Specialist_JR117085",
       "posted": "2026-12-10",
       "fingerprint": "ec133bde4e5dc44ec4c737e799bfad2db53495a3c45f57ef82687a24b1feca70",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "stretch",
       "track": "Partner enablement",
@@ -22830,17 +23021,6 @@
       "posted": ""
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
-      "company": "Workiva",
-      "title": "Product Marketing Operations Director",
-      "track": "Program operations",
-      "fit": 7,
-      "location": "US Only",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
       "company": "Flag Theory",
@@ -22879,17 +23059,6 @@
       "company": "Thomson Reuters",
       "title": "Sales Executive, Partnerships & Alliances - Small Law",
       "track": "Partner enablement",
-      "fit": 7,
-      "location": "USA Only",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/ottimate-payment-operations-team-lead",
-      "company": "Ottimate",
-      "title": "Payment Operations Team Lead",
-      "track": "Program operations",
       "fit": 7,
       "location": "USA Only",
       "checked": "2026-12-17",
@@ -23095,10 +23264,10 @@
     },
     {
       "name": "Skip",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Curriculum-Developer--Remote-_R31224",
-      "company": "Crowdstrike",
-      "title": "Curriculum Developer (Remote)",
-      "track": "Learning & curriculum",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d33f3f31-743f-48fe-bcc9-d83c20f00331&ccId=19000101_000001&lang=en_US&source=CC2&selectedMenuKey=CurrentOpenings&jobId=601926",
+      "company": "Teach+",
+      "title": "Program and Operations Associate",
+      "track": "Program operations",
       "fit": 7,
       "location": "Remote",
       "checked": "2026-12-17",
@@ -23134,6 +23303,17 @@
       "track": "Learning & curriculum",
       "fit": 7,
       "location": "$88k – $111k Remote United States Entry",
+      "checked": "2026-12-17",
+      "posted": "2026-12-17"
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/curriculum-designer-6/",
+      "company": "Greystar",
+      "title": "Curriculum Designer",
+      "track": "Learning & curriculum",
+      "fit": 7,
+      "location": "$73k – $88k Remote United States Entry",
       "checked": "2026-12-17",
       "posted": "2026-12-17"
     },
@@ -24239,17 +24419,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/barn2-partnerships-outbound-growth-specialist",
-      "company": "Barn2",
-      "title": "Partnerships & Outbound Growth Specialist",
-      "track": "Partner enablement",
-      "fit": 3,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager",
       "company": "Lattice",
       "title": "Staff AI Product Manager",
@@ -24331,6 +24500,17 @@
       "company": "Coinbase",
       "title": "Group Product Manager, Customer Engagement & Experience",
       "track": "Events & regulation",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/barn2-partnerships-outbound-growth-specialist",
+      "company": "Barn2",
+      "title": "Partnerships & Outbound Growth Specialist",
+      "track": "Partner enablement",
       "fit": 3,
       "location": "Anywhere in the World",
       "checked": "2026-12-17",
@@ -24799,6 +24979,17 @@
       "posted": ""
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3588245/director-of-academic-advising/",
+      "company": "Eastern Oregon University",
+      "title": "Director of Academic Advising",
+      "track": "Other",
+      "fit": 0,
+      "location": "La Grande, Oregon",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "Hope thru Soap, Inc.",
@@ -24970,7 +25161,7 @@
     {
       "company": "Brainlabs",
       "status": "ok",
-      "count": 17
+      "count": 16
     },
     {
       "company": "BrainPOP",
@@ -25007,13 +25198,11 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "partial",
-      "count": 15
+      "status": "unavailable"
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 41
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -25023,7 +25212,7 @@
     {
       "company": "CivicPlus",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "company": "ClassDojo",
@@ -25038,17 +25227,17 @@
     {
       "company": "Clever",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "company": "Code and Theory",
       "status": "ok",
-      "count": 49
+      "count": 50
     },
     {
       "company": "Code for America",
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     {
       "company": "Code.org",
@@ -25092,7 +25281,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 199
+      "count": 201
     },
     {
       "company": "DonorsChoose",
@@ -25102,7 +25291,7 @@
     {
       "company": "Duolingo",
       "status": "ok",
-      "count": 60
+      "count": 61
     },
     {
       "company": "EAB",
@@ -25117,7 +25306,7 @@
     {
       "company": "Edmentum",
       "status": "ok",
-      "count": 35
+      "count": 33
     },
     {
       "company": "EdReports",
@@ -25153,7 +25342,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 90
+      "count": 91
     },
     {
       "company": "FanDuel",
@@ -25163,7 +25352,7 @@
     {
       "company": "Figma",
       "status": "ok",
-      "count": 155
+      "count": 157
     },
     {
       "company": "Fleetworthy",
@@ -25209,7 +25398,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 29
+      "count": 30
     },
     {
       "company": "Girls Who Code",
@@ -25219,7 +25408,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 239
+      "count": 236
     },
     {
       "company": "GoGuardian",
@@ -25257,7 +25446,7 @@
     {
       "company": "Hillel International",
       "status": "ok",
-      "count": 59
+      "count": 60
     },
     {
       "company": "HiringCafe",
@@ -25275,12 +25464,12 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 46
+      "count": 47
     },
     {
       "company": "Idealist",
-      "count": 18,
-      "unique": 18,
+      "count": 8,
+      "unique": 8,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -25301,7 +25490,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25312,7 +25501,7 @@
     {
       "company": "Instructure",
       "status": "ok",
-      "count": 50
+      "count": 49
     },
     {
       "company": "Instrument",
@@ -25322,12 +25511,11 @@
     {
       "company": "Intermedia",
       "status": "ok",
-      "count": 60
+      "count": 62
     },
     {
       "company": "ISC2",
-      "status": "ok",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "ITHAKA",
@@ -25357,7 +25545,7 @@
     {
       "company": "Leading Educators",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "company": "LearnUpon",
@@ -25436,12 +25624,12 @@
     {
       "company": "Pathstream",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 26
+      "count": 24
     },
     {
       "company": "Pendo",
@@ -25474,7 +25662,7 @@
     {
       "company": "PlayOn! Sports",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "PointClickCare",
@@ -25514,14 +25702,14 @@
     {
       "company": "Relay Graduate School of Education",
       "status": "ok",
-      "count": 5
+      "count": 10
     },
     {
       "company": "Remote OK",
       "count": 100,
       "unique": 98,
       "matched": 2,
-      "candidates": 9,
+      "candidates": 8,
       "actionable": 0,
       "status": "ok"
     },
@@ -25547,16 +25735,17 @@
     {
       "company": "Riot Games",
       "status": "ok",
-      "count": 187
+      "count": 186
     },
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 302
+      "count": 303
     },
     {
       "company": "Scholastic",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 44
     },
     {
       "company": "SchooLinks",
@@ -25576,8 +25765,8 @@
     {
       "company": "Skip",
       "count": 4,
-      "unique": 2,
-      "matched": 2,
+      "unique": 3,
+      "matched": 1,
       "candidates": 1,
       "actionable": 0,
       "status": "ok",
@@ -25598,16 +25787,18 @@
     },
     {
       "company": "Strategic Education",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 30
     },
     {
       "company": "Stride",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Submittable",
       "status": "ok",
-      "count": 8
+      "count": 9
     },
     {
       "company": "Summit",
@@ -25629,7 +25820,7 @@
       "count": 15,
       "unique": 15,
       "matched": 0,
-      "candidates": 5,
+      "candidates": 6,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25640,7 +25831,7 @@
     {
       "company": "Tech Jobs for Good",
       "count": 30,
-      "unique": 29,
+      "unique": 30,
       "matched": 0,
       "candidates": 2,
       "actionable": 0,
@@ -25717,7 +25908,7 @@
       "count": 2210,
       "unique": 2127,
       "matched": 22,
-      "candidates": 231,
+      "candidates": 230,
       "actionable": 1,
       "status": "ok"
     },
@@ -25749,7 +25940,8 @@
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 56
     },
     {
       "company": "Wikimedia Foundation",
@@ -25773,7 +25965,7 @@
     {
       "company": "Wpromote",
       "status": "ok",
-      "count": 44
+      "count": 46
     }
   ]
 }
