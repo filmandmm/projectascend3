@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T18:31:00.080Z",
+  "checkedAt": "2026-12-17T22:52:20.796Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -2632,9 +2632,9 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "greenhouse:amiralearning",
-      "fingerprint": "fcda852e3d67d1d826badfef7921d2c81069ad362554c9315b146f8dc424c4c9",
+      "fingerprint": "7d55ae88bec60d768ea026bf136a359a006b70fd2c21e87b506e0862777b4187",
       "fit": 14,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Qualifications (Education and Experience):",
         "5+ years of experience in customer success operations, marketing operations, or similar technical operations role",
@@ -2645,7 +2645,9 @@
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:amiralearning:4483490009",
@@ -2654,17 +2656,17 @@
       "location": "Remote-US",
       "url": "https://job-boards.greenhouse.io/amiralearning/jobs/4483490009",
       "posted": "2026-11-05",
-      "fingerprint": "e388a2adc55b66716173b67280e7b2b8ffc532dc576e552f8a31cf4dbdd95715",
+      "fingerprint": "2a6eb5b1930252035c6ddfd567182d3d96e9dd2b8d63a173fb8b9130a46092f9",
       "requirements": [
         "Qualifications (Education and Experience):",
         "8+ years of experience in customer success, account management, or school district leadership (e.g., as a Principal, Superintendent, or District Administrator)."
       ],
       "checked": "2026-12-17",
-      "status": "excluded",
+      "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
-      "fit": 9,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 10,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:amiralearning",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -2680,7 +2682,7 @@
       "location": "Remote - US",
       "url": "https://job-boards.greenhouse.io/amiralearning/jobs/4483499009",
       "posted": "2026-11-05",
-      "fingerprint": "b96f88ed8644e2a68d49c7918e2a68bfd5727675a8e3fe9917008efda6012686",
+      "fingerprint": "37d46a71bfe795c7ff1a167752d174f5d364802b5aa9c0c39bfdb997c8ce5177",
       "requirements": [
         "Qualifications (Education and Experience):",
         "3-5 years of experience in customer success, implementation, professional development, or a former K-12 educator role (e.g., Instructional Coach, Teacher).",
@@ -2689,16 +2691,17 @@
       ],
       "checked": "2026-12-17",
       "status": "open",
-      "review": "followup",
+      "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 14,
-      "gap": "Confirm experience training adults and implementing software. Travel is 50%. Ask for base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:amiralearning",
-      "rationale": "The employer accepts former educators with three to five years in schools.",
+      "rationale": "",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
-      ]
+      ],
+      "requirement": ""
     },
     {
       "id": "greenhouse:bestpass:4731045006",
@@ -3878,7 +3881,7 @@
       "url": "https://job-boards.greenhouse.io/codeorg/jobs/4724220005",
       "posted": "2026-08-19",
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "greenhouse:codeorg",
@@ -4858,7 +4861,7 @@
         "Demonstrated experience with public procurement and contracting frameworks in one or more LATAM countries, including developing terms of reference (TORs), navigating competitive bidding processes, and managing government budgets or institutional agreements."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 17,
@@ -5307,7 +5310,7 @@
         "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -5474,6 +5477,32 @@
       ],
       "rationale": "",
       "requirement": ""
+    },
+    {
+      "id": "greenhouse:dept:8464714",
+      "company": "DEPT",
+      "title": "Group Director, Paid Social (Client Partnership)",
+      "location": "US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8464714",
+      "posted": "2026-12-17",
+      "fingerprint": "d3f085dccf93b338578aea3e496c18137633ee4dc71802108f2798851b8ec717",
+      "requirements": [
+        "10+ years of experience in consumer media or performance marketing ideally at a leading agency, consultancy, or platform.",
+        "Experience working with complex, matrixed client orgs with multiple stakeholders and objectives.",
+        "Education/Experience: 10+ years of media activation, in a digital marketing and brand awareness focused environment with brand lift studies at the forefront. Bachelor's degree or equivalent degree of education relevant to the industry.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
     },
     {
       "id": "greenhouse:dept:8474091",
@@ -9472,7 +9501,7 @@
         "Experience partnering with senior fundraising professionals and cultivating trusted relationships with funders and philanthropic stakeholders."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -10189,6 +10218,32 @@
       "fit": 9,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:mark43",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
+      "id": "greenhouse:meritamerica:6218309004",
+      "company": "Merit America",
+      "title": "Director, Instruction and Learner Experience",
+      "location": "Remote",
+      "url": "https://meritamerica.org/join-our-team/open-roles/?gh_jid=6218309004",
+      "posted": "2026-10-06",
+      "fingerprint": "9e0d2f385f118f180443f6acfc7ed180a1e424e3885bf2b56ab290d9570e1ae5",
+      "requirements": [
+        "Bachelor's degree required ; Master's degree in higher education administration, public policy, or a related field strongly preferred",
+        "8+ years in higher education , with direct experience building or leading academic programs, not only administering them. Experience with competency-based, online, or workforce-aligned models serving working adults is strongly preferred.",
+        "Experience building in a start-up environment , including new program launch, or fast-scaling organization. A track record of creating structure, systems, and process where none existed.",
+        "Experience working with student services staff , with a background in academic support services, and advising."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning & curriculum",
+      "fit": 13,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:meritamerica",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
@@ -11060,11 +11115,11 @@
     {
       "id": "greenhouse:pathstream:7804528003",
       "company": "Pathstream",
-      "title": "Professional Coach and Content Educator",
+      "title": "Professional Coach and Content Educator - Remote in UK",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/pathstream/jobs/7804528003",
       "posted": "2026-07-14",
-      "fingerprint": "cd6b3f9fa1836247ad5c417417edd9e70bfdb0599d945279d2efedeebe27c42f",
+      "fingerprint": "869eb08dbbb0d3bfb62302800c9bf5cd13cac39c9365efc7b57ffdaf47ddc3a9",
       "requirements": [
         "We impact companies' bottom lines with improved productivity, increased retention, and differentiated quality of customer experience — while employees experience greater success in their current roles and unlock future professional growth.",
         "3+ years of experience in career, executive, workplace, or life coaching with a track record of effective 1:1 support",
@@ -11077,12 +11132,14 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:pathstream",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:pathstream:8221094003",
@@ -11161,7 +11218,7 @@
         "Creative production experience across both in-house technology companies and agency environments."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -13459,7 +13516,7 @@
         "Prior experience with Salesforce, Zendesk, Jira, Gainsight, Tableau, and AI (Gemini preferred)."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -15420,7 +15477,7 @@
         "Interest in or experience with automation and workflow tools (such as ATS automations, scheduling tools, Slack, or AI automations) to reduce manual work."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -15970,7 +16027,7 @@
       "location": "Remote, US",
       "url": "https://job-boards.greenhouse.io/submittable/jobs/6298214004",
       "posted": "2026-12-17",
-      "fingerprint": "c0dbf9363d0fa693425f1f3c59ffa30b0ab7161824ea47fea966831b841112f4",
+      "fingerprint": "f7a6c96896b165b62068537f222cd168933ee74570dd154db06bb153ddc87cdd",
       "requirements": [
         "5+ years of experience in B2B sales, sales development, or business development, including at least 2 years managing or leading a sales development team.",
         "Working experience with a CRM and a sales engagement platform; experience with Salesforce, Salesloft, and Gong preferred, and AI and data tool experience is ideal",
@@ -15982,12 +16039,14 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:submittable",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:teachinglab:4313929009",
@@ -17545,6 +17604,30 @@
       ]
     },
     {
+      "id": "lever:bounteous:49eea81c-43c6-4d28-8f7b-0c0df415288e",
+      "company": "Bounteous",
+      "title": "Senior Manager of NBX Decisioning Strategy",
+      "location": "Dallas, TX",
+      "url": "https://jobs.lever.co/bounteous/49eea81c-43c6-4d28-8f7b-0c0df415288e",
+      "posted": "2026-12-17",
+      "fingerprint": "32821f4585c97be098178b6a4b6b8d7ac0262e5a8f4c1499179b8269cd627ad6",
+      "requirements": [
+        "The right person brings hands-on experience owning next-best-action or real-time personalization use cases on an enterprise platform. Familiarity with Pega adaptive modeling and Adobe’s AI capabilities is strongly preferred; Pega experience overall is a strong plus but not required.",
+        "✓ Bachelor’s degree in Business, Marketing, Statistics, Computer Science or a related field, or equivalent experience."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 7,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:bounteous",
+      "checks": [
+        "Confirm base pay.",
+        "Confirm remote eligibility from Kentucky."
+      ]
+    },
+    {
       "id": "lever:bounteous:49f00dae-52b5-4a7f-a229-203ae4ef867b",
       "company": "Bounteous",
       "title": "Project Owner/Manager - (Full-time)",
@@ -17752,6 +17835,29 @@
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
+      ]
+    },
+    {
+      "id": "lever:bounteous:cd9f445d-f90e-4ea9-9f80-8e08e64767a4",
+      "company": "Bounteous",
+      "title": "Director of Personalization & Decisioning Strategy",
+      "location": "Dallas, TX",
+      "url": "https://jobs.lever.co/bounteous/cd9f445d-f90e-4ea9-9f80-8e08e64767a4",
+      "posted": "2026-12-17",
+      "fingerprint": "f5070d8b6742b240664b850ee3944a93282a9d1b5189994403433a002724abf8",
+      "requirements": [
+        "✓ Bachelor’s degree in Business, Marketing, Computer Science, Statistics or a related field, or equivalent experience. An advanced degree is a plus."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "lever:bounteous",
+      "checks": [
+        "Confirm base pay.",
+        "Confirm remote eligibility from Kentucky."
       ]
     },
     {
@@ -17968,7 +18074,7 @@
         "Bachelor's degree in a related field; advanced degree a plus."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 13,
@@ -18004,6 +18110,30 @@
       ],
       "rationale": "",
       "requirement": ""
+    },
+    {
+      "id": "lever:peoplegrove:c250dbe1-7e93-4042-ac17-a84a1a947ddb",
+      "company": "PeopleGrove",
+      "title": "Student Project Manager",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/peoplegrove/c250dbe1-7e93-4042-ac17-a84a1a947ddb",
+      "posted": "2026-11-06",
+      "fingerprint": "ad60948b2057bd32f93aead4da030fb6757117a614e5104a70e8bc3467d71251",
+      "requirements": [
+        "3+ years of experience in a role that combines outreach, sales, recruitment, or business development with project or program management.",
+        "Bachelor’s degree; relevant experience may substitute."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 11,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "lever:peoplegrove",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
     },
     {
       "id": "lever:peoplegrove:e3c26ef4-fa52-46a2-89b4-1277621352a7",
@@ -22692,6 +22822,17 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/think-ahead-project-manager",
+      "company": "Think Ahead",
+      "title": "Project Manager",
+      "track": "Program operations",
+      "fit": 9,
+      "location": "USA Only",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/chime-financial-inc-senior-manager-learning-programs-training-delivery",
       "company": "Chime Financial, Inc",
       "title": "Senior Manager, Learning Programs & Training Delivery",
@@ -24825,6 +24966,17 @@
       "posted": ""
     },
     {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/nonprofit-job/446064171c4d4d62b4c2b836879a9380-peer-specialist-training-coordinator-depression-and-bipolar-support-alliance-chicago",
+      "company": "Depression and Bipolar Support Alliance",
+      "title": "Peer Specialist Training Coordinator",
+      "track": "Other",
+      "fit": 1,
+      "location": "Remote Illinois, US",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
       "name": "Wellfound",
       "url": "https://wellfound.com/jobs/5316294-field-readiness-enablement-lead",
       "company": "Stuut",
@@ -24980,12 +25132,23 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3588245/director-of-academic-advising/",
-      "company": "Eastern Oregon University",
-      "title": "Director of Academic Advising",
+      "url": "https://careers.insidehighered.com/job/3588400/recurrent-faculty-member-maternal-fetal-medicine-odessa/",
+      "company": "Texas Tech University Health Sciences Center",
+      "title": "Recurrent Faculty Member - Maternal Fetal Medicine - Odessa",
       "track": "Other",
       "fit": 0,
-      "location": "La Grande, Oregon",
+      "location": "Odessa",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3588390/project-manager-epic-projects/",
+      "company": "Texas Tech University Health Sciences Center",
+      "title": "Project Manager - Epic Projects",
+      "track": "Other",
+      "fit": 0,
+      "location": "Lubbock",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -25119,7 +25282,7 @@
     {
       "company": "American Institutes for Research",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "company": "American Red Cross",
@@ -25156,7 +25319,7 @@
     {
       "company": "Bounteous",
       "status": "ok",
-      "count": 36
+      "count": 39
     },
     {
       "company": "Brainlabs",
@@ -25202,7 +25365,8 @@
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "CivicActions",
@@ -25232,7 +25396,7 @@
     {
       "company": "Code and Theory",
       "status": "ok",
-      "count": 50
+      "count": 51
     },
     {
       "company": "Code for America",
@@ -25242,12 +25406,12 @@
     {
       "company": "Code.org",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "company": "CodePath",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "company": "College Board",
@@ -25266,7 +25430,7 @@
     {
       "company": "Coursera",
       "status": "ok",
-      "count": 9
+      "count": 0
     },
     {
       "company": "D2L",
@@ -25281,7 +25445,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 201
+      "count": 203
     },
     {
       "company": "DonorsChoose",
@@ -25306,7 +25470,7 @@
     {
       "company": "Edmentum",
       "status": "ok",
-      "count": 33
+      "count": 32
     },
     {
       "company": "EdReports",
@@ -25352,7 +25516,7 @@
     {
       "company": "Figma",
       "status": "ok",
-      "count": 157
+      "count": 156
     },
     {
       "company": "Fleetworthy",
@@ -25398,7 +25562,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 30
+      "count": 27
     },
     {
       "company": "Girls Who Code",
@@ -25408,7 +25572,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 236
+      "count": 237
     },
     {
       "company": "GoGuardian",
@@ -25428,7 +25592,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 74
+      "count": 73
     },
     {
       "company": "HigherEdJobs",
@@ -25446,7 +25610,7 @@
     {
       "company": "Hillel International",
       "status": "ok",
-      "count": 60
+      "count": 59
     },
     {
       "company": "HiringCafe",
@@ -25468,10 +25632,10 @@
     },
     {
       "company": "Idealist",
-      "count": 8,
-      "unique": 8,
+      "count": 20,
+      "unique": 20,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25490,7 +25654,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25511,7 +25675,7 @@
     {
       "company": "Intermedia",
       "status": "ok",
-      "count": 62
+      "count": 63
     },
     {
       "company": "ISC2",
@@ -25525,7 +25689,7 @@
     {
       "company": "IXL Learning",
       "status": "ok",
-      "count": 111
+      "count": 110
     },
     {
       "company": "Khan Academy",
@@ -25584,7 +25748,7 @@
     {
       "company": "Merit America",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "company": "Mindtickle",
@@ -25594,7 +25758,7 @@
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 22
+      "count": 23
     },
     {
       "company": "New Engen",
@@ -25634,7 +25798,7 @@
     {
       "company": "Pendo",
       "status": "ok",
-      "count": 20
+      "count": 19
     },
     {
       "company": "PeopleGrove",
@@ -25692,7 +25856,7 @@
     {
       "company": "R/GA",
       "status": "ok",
-      "count": 15
+      "count": 16
     },
     {
       "company": "Raptor Technologies",
@@ -25702,7 +25866,7 @@
     {
       "company": "Relay Graduate School of Education",
       "status": "ok",
-      "count": 10
+      "count": 8
     },
     {
       "company": "Remote OK",
@@ -25740,12 +25904,11 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 303
+      "count": 306
     },
     {
       "company": "Scholastic",
-      "status": "ok",
-      "count": 44
+      "status": "unavailable"
     },
     {
       "company": "SchooLinks",
@@ -25787,13 +25950,11 @@
     },
     {
       "company": "Strategic Education",
-      "status": "partial",
-      "count": 30
+      "status": "unavailable"
     },
     {
       "company": "Stride",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Submittable",
@@ -25876,12 +26037,13 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 76
     },
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 85
+      "count": 87
     },
     {
       "company": "Versaterm",
@@ -25896,7 +26058,7 @@
     {
       "company": "WalkMe",
       "status": "ok",
-      "count": 38
+      "count": 37
     },
     {
       "company": "Wayground",
@@ -25905,10 +26067,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2210,
-      "unique": 2127,
-      "matched": 22,
-      "candidates": 230,
+      "count": 2215,
+      "unique": 2133,
+      "matched": 21,
+      "candidates": 231,
       "actionable": 1,
       "status": "ok"
     },
@@ -25940,8 +26102,7 @@
     },
     {
       "company": "Western Governors University",
-      "status": "partial",
-      "count": 56
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
