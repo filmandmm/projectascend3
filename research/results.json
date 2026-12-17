@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T05:58:44.984Z",
+  "checkedAt": "2026-12-17T13:13:18.397Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -10192,6 +10192,33 @@
       ]
     },
     {
+      "id": "greenhouse:meritamerica:6297878004",
+      "company": "Merit America",
+      "title": "Vice President of Academic Affairs & Institutional Readiness",
+      "location": "Remote",
+      "url": "https://meritamerica.org/join-our-team/open-roles/?gh_jid=6297878004",
+      "posted": "2026-12-17",
+      "fingerprint": "03ab4afcba77f0efcca504cbc29d2bad8304642bd0cc5c8d5edf419d4759cb38",
+      "requirements": [
+        "Design a Scalable Associate Degree Program - 25%",
+        "Lead the design and operationalization of the institution's initial academic portfolio, beginning with an associate degree program and expanding to additional credentials and pathways over time.",
+        "Experience managing accreditation processes in a higher education setting, including partnering with compliance teams and consultants",
+        "High degree of accountability, transparency, and ability to execute with urgency",
+        "Experience with competency-based education or alternative credential models"
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning & curriculum",
+      "fit": 19,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:meritamerica",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
       "id": "greenhouse:navapbc:4140898009",
       "company": "Nava PBC",
       "title": "Program/Project Management Resume Drop Off",
@@ -15249,6 +15276,30 @@
       "requirement": ""
     },
     {
+      "id": "greenhouse:samsara:8489312",
+      "company": "Samsara",
+      "title": "Recruiting Coordinator",
+      "location": "Remote - London",
+      "url": "https://www.samsara.com/company/careers/roles/8489312?gh_jid=8489312",
+      "posted": "2026-12-17",
+      "fingerprint": "beb5b3b40810d81878d14f1d7c61302f7d08761addd262511c5b8ec594581944",
+      "requirements": [
+        "Hands-on experience with ATS platforms such as Greenhouse, Lever, or Workday, and with scheduling or project management tools used for calendar and event coordination.",
+        "Interest in or experience with automation and workflow tools (such as ATS automations, scheduling tools, Slack, or AI automations) to reduce manual work."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 6,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:samsara",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
       "id": "greenhouse:skillsoft:4736302005",
       "company": "Skillsoft",
       "title": "Senior Director, Commercial Operations",
@@ -18737,11 +18788,11 @@
     {
       "id": "oracle:pearson:26744",
       "company": "Pearson",
-      "title": "Advanced Specialist, Product Management — School Experience",
+      "title": "Senior Specialist, Product Management",
       "location": "Remote · United States",
       "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26744",
       "posted": "2026-12-09",
-      "fingerprint": "302e737cc7d7b84e0b74a16030f242ab8beca5e397a8bdc3f9162bea3f719533",
+      "fingerprint": "17df9a2c8a0163bd05a7dc49d3146d065191a2d9acc97e3e27a1917347fd0082",
       "pay": "$110,000–$130,000",
       "salaryQuote": "The full-time salary range for this role is between $110,000 - $130,000",
       "requirements": [
@@ -18753,13 +18804,13 @@
       ],
       "checked": "2026-12-17",
       "status": "open",
-      "review": "followup",
-      "track": "Learning technology",
+      "review": "unreviewed",
+      "track": "Partner enablement",
       "fit": 17,
-      "gap": "Confirm that you have a specific example of helping others evaluate and integrate third-party technology. Employer lists $110,000–$130,000 and occasional trips.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "oracle:pearson",
-      "requirement": "4+ years of Product Management or related experience, with success owning initiatives from concept to launch and iteration.",
-      "rationale": "District curriculum adoption and operational process design translate to simplifying school workflows. Show an example of gathering feedback, building a solution and measuring adoption.",
+      "requirement": "",
+      "rationale": "",
       "checks": [
         "Kentucky eligibility is unverified."
       ],
@@ -20132,12 +20183,12 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
-      "company": "Time4Learning",
+      "company": "Cambium Learning Group",
       "title": "Senior Implementation Security Engineer",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
       "posted": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -20210,6 +20261,26 @@
       ]
     },
     {
+      "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
+      "company": "Cambium Learning Group",
+      "title": "Senior Technical Project Manager",
+      "location": "Remote",
+      "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
+      "posted": "",
+      "fingerprint": "",
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Other",
+      "fit": 1,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
       "company": "Time4Learning",
       "title": "Senior Technical Project Manager (ITS & Authoring Systems)",
@@ -20259,18 +20330,18 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Technical-Project-Manager-II_REQ-4735",
-      "company": "Time4Learning",
+      "company": "Cambium Learning Group",
       "title": "Technical Project Manager II",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Technical-Project-Manager-II_REQ-4735",
       "posted": "2026-12-01",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "f7f23d98b63e9a9b71f4364c1ea2dfaa47cafbf8dd21921b63f0fdaf85ef4dfe",
-      "fit": 11,
+      "fit": 1,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Bachelor's degree in Computer Science, Information Technology, Software Engineering, Business Information Systems, or a related field with 3+ years of relevant experience; or a Master's degree in a related field with 2+ years of relevant experience."
@@ -20436,13 +20507,13 @@
       "location": "United States",
       "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/United-States/Business-Development-Director--Strategic-Workforce-Funding-Partnerships_R2026-1105",
       "posted": "2026-11-04",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Workforce development",
+      "track": "Other",
       "source": "workday:https://cengage.wd5.myworkdayjobs.com/wday/cxs/cengage/CengageNorthAmericaCareers",
       "fingerprint": "902f8b8678aa5406b74729208031022a38e66f243c60fbf6841c725e96cb7b14",
-      "fit": 4,
+      "fit": 0,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Bachelor's degree or equivalent related experience.",
@@ -21979,17 +22050,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-engagement-manager",
-      "company": "Smartsheet",
-      "title": "Engagement Manager",
-      "track": "Program operations",
-      "fit": 11,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist-air-gapped-solutions",
       "company": "Keeper Security",
       "title": "Technical Implementation Specialist, Air-Gapped Solutions",
@@ -22573,17 +22633,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/everpure-program-acquisition-executive-sled",
-      "company": "Everpure",
-      "title": "Program Acquisition Executive, SLED",
-      "track": "Program operations",
-      "fit": 9,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote",
       "company": "Meowtel",
       "title": "Community Specialist (Support & Social Media) - Remote",
@@ -22720,17 +22769,6 @@
       "company": "Coinbase",
       "title": "Product Manager II, Payment Experiences",
       "track": "Events & regulation",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager",
-      "company": "Zscaler",
-      "title": "Principal Product Manager",
-      "track": "Program operations",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-17",
@@ -23078,6 +23116,28 @@
       "posted": "2026-11-23"
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/lead-professional-learning/",
+      "company": "aiEDU",
+      "title": "Lead, Professional Learning",
+      "track": "Learning & curriculum",
+      "fit": 7,
+      "location": "$110k – $120k Remote United States Senior",
+      "checked": "2026-12-17",
+      "posted": "2026-12-17"
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/curriculum-content-developer-3/",
+      "company": "CodeAI",
+      "title": "Curriculum Content Developer",
+      "track": "Learning & curriculum",
+      "fit": 7,
+      "location": "$88k – $111k Remote United States Entry",
+      "checked": "2026-12-17",
+      "posted": "2026-12-17"
+    },
+    {
       "name": "Built In",
       "url": "https://builtin.com/job/instructor-record-school-director-contract/13665431",
       "company": "Aceable",
@@ -23217,17 +23277,6 @@
       "track": "Events & regulation",
       "fit": 6,
       "location": "USA Only",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-network-operations-manager-contracting",
-      "company": "Maven Clinic",
-      "title": "Network Operations Manager, Contracting",
-      "track": "Program operations",
-      "fit": 6,
-      "location": "Anywhere in the World",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -23406,6 +23455,17 @@
       "location": "USA Only",
       "checked": "2026-12-17",
       "posted": ""
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/instructional-designer-564/",
+      "company": "University of Kentucky",
+      "title": "Instructional Designer",
+      "track": "Learning & curriculum",
+      "fit": 6,
+      "location": "$48k – $79k On-Site Lexington, KY Entry",
+      "checked": "2026-12-17",
+      "posted": "2026-12-17"
     },
     {
       "name": "Remote Rocketship",
@@ -23692,6 +23752,17 @@
       "location": "Anywhere in the World",
       "checked": "2026-12-17",
       "posted": ""
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/manager-learning-operations-enablement/",
+      "company": "Advarra",
+      "title": "Manager, Learning Operations & Enablement",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "$89k – $163k Remote United States Manager",
+      "checked": "2026-12-17",
+      "posted": "2026-12-17"
     },
     {
       "name": "EdSurge",
@@ -24212,6 +24283,17 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-director-production-engineering-1",
+      "company": "Tailscale",
+      "title": "Director, Production Engineering",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/dragos-manager-threat-intelligence-enablement",
       "company": "Dragos",
       "title": "Manager, Threat Intelligence Enablement",
@@ -24288,17 +24370,6 @@
       "posted": "2026-12-02"
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3587599/associate-dean-medical-education-/",
-      "company": "RMIT University",
-      "title": "Associate Dean, Medical Education",
-      "track": "Learning & curriculum",
-      "fit": 3,
-      "location": "Bundoora, Australia",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38570/",
       "company": "Stand for Children Leadership Center",
@@ -24316,7 +24387,7 @@
       "title": "Nuclear Operations Engineer III",
       "track": "Program operations",
       "fit": 3,
-      "location": "Full-time $135k – $185k Remote • Santa Clara 6 days ago",
+      "location": "Full-time $135k – $185k Remote • Santa Clara 7 days ago",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -24329,6 +24400,17 @@
       "fit": 3,
       "location": "Remote United States",
       "checked": "2026-12-14",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+      "company": "Unisys",
+      "title": "Data Ctr Operations Support",
+      "track": "Program operations",
+      "fit": 2,
+      "location": "Latin America",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
@@ -24416,6 +24498,17 @@
       "track": "Program operations",
       "fit": 2,
       "location": "Atlanta, GA, USA · Workplace Remote",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/4639896-education-engineer",
+      "company": "Arize AI",
+      "title": "Education Engineer",
+      "track": "Other",
+      "fit": 2,
+      "location": "Full-time $100k – $175k 3 months ago",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -24558,7 +24651,7 @@
       "title": "Field Readiness & Enablement Lead",
       "track": "Other",
       "fit": 1,
-      "location": "Full-time $140k – $200k Remote • New York City yesterday",
+      "location": "Full-time $140k – $200k Remote • New York City 2 days ago",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -24569,40 +24662,7 @@
       "title": "Staff Product Manager, Billing, Identity & Marketplace",
       "track": "Other",
       "fit": 1,
-      "location": "Full-time $200k – $268k Remote • United States 6 days ago",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5316396-senior-product-manager-retention-5m-to-50m-users",
-      "company": "Jerry.ai",
-      "title": "Senior Product Manager, Retention (5M to 50M users)",
-      "track": "Other",
-      "fit": 1,
-      "location": "Full-time $160k – $210k Remote • San Francisco yesterday",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5198628-product-manager",
-      "company": "Quilter",
-      "title": "Product Manager",
-      "track": "Other",
-      "fit": 1,
-      "location": "Full-time $200k – $240k Remote • Los Angeles 1 week ago",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/4125080-staff-product-manager-enterprise-industries",
-      "company": "Stripe",
-      "title": "Staff Product Manager, Enterprise (Industries)",
-      "track": "Other",
-      "fit": 1,
-      "location": "Full-time Remote only • Remote 12 years of exp 3 days ago",
+      "location": "Full-time $200k – $268k Remote • United States 7 days ago",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -24768,17 +24828,6 @@
       "track": "Other",
       "fit": 0,
       "location": "Chicago, Illinois",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5137784-group-product-manager-investor-experience",
-      "company": "YipitData",
-      "title": "Group Product Manager, Investor Experience",
-      "track": "Other",
-      "fit": 0,
-      "location": "Full-time $185k – $195k 2 weeks ago",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -24958,12 +25007,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 15
     },
     {
       "company": "Cengage Group",
       "status": "partial",
-      "count": 1
+      "count": 41
     },
     {
       "company": "CivicActions",
@@ -25027,7 +25077,7 @@
     {
       "company": "Coursera",
       "status": "ok",
-      "count": 15
+      "count": 9
     },
     {
       "company": "D2L",
@@ -25042,7 +25092,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 196
+      "count": 199
     },
     {
       "company": "DonorsChoose",
@@ -25113,7 +25163,7 @@
     {
       "company": "Figma",
       "status": "ok",
-      "count": 154
+      "count": 155
     },
     {
       "company": "Fleetworthy",
@@ -25225,12 +25275,12 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 43
+      "count": 46
     },
     {
       "company": "Idealist",
-      "count": 8,
-      "unique": 8,
+      "count": 18,
+      "unique": 18,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -25251,7 +25301,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25272,7 +25322,7 @@
     {
       "company": "Intermedia",
       "status": "ok",
-      "count": 63
+      "count": 60
     },
     {
       "company": "ISC2",
@@ -25346,7 +25396,7 @@
     {
       "company": "Merit America",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "company": "Mindtickle",
@@ -25471,7 +25521,7 @@
       "count": 100,
       "unique": 98,
       "matched": 2,
-      "candidates": 8,
+      "candidates": 9,
       "actionable": 0,
       "status": "ok"
     },
@@ -25492,7 +25542,7 @@
     {
       "company": "Renaissance Learning North America",
       "status": "ok",
-      "count": 7
+      "count": 5
     },
     {
       "company": "Riot Games",
@@ -25502,7 +25552,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 301
+      "count": 302
     },
     {
       "company": "Scholastic",
@@ -25567,7 +25617,7 @@
     {
       "company": "Superside",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "company": "Teaching Lab",
@@ -25579,7 +25629,7 @@
       "count": 15,
       "unique": 15,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 5,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25635,8 +25685,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "partial",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -25656,7 +25705,7 @@
     {
       "company": "WalkMe",
       "status": "ok",
-      "count": 37
+      "count": 38
     },
     {
       "company": "Wayground",
@@ -25665,10 +25714,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2244,
-      "unique": 2159,
+      "count": 2210,
+      "unique": 2127,
       "matched": 22,
-      "candidates": 234,
+      "candidates": 231,
       "actionable": 1,
       "status": "ok"
     },
@@ -25688,9 +25737,9 @@
     {
       "company": "Wellfound",
       "count": 56,
-      "unique": 47,
+      "unique": 51,
       "matched": 0,
-      "candidates": 7,
+      "candidates": 4,
       "actionable": 0,
       "status": "ok",
       "http": [
