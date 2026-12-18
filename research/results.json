@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T09:41:10.635Z",
+  "checkedAt": "2026-12-18T16:17:28.858Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -3834,6 +3834,41 @@
       "dutyEvidence": "At CivicPlus, we strive to bring our company vision to life through innovation and collaboration. Supported by approachable leadership and transparent communication, we're empowered to make an impact on local government and the residents they serve. Grow your career alongside great people, where authenticity is welcome, successes are celebrated, and potential is nurtured. The Manager, IT Operations leads corporate IT at CivicPlus, owning the identity, endpoint, network, collaboration, and service desk operations that keep a distributed workforce secure and productive. As a hands on player coach, you'll direct the IT Operations team day to day while working directly in the systems the team supports. You'll turn a mix of tools, legacy platforms, and informal processes into a reliable, well documented, and measurable service that supports the public sector standards our customers count on, including GovRAMP, CJIS, PCI DSS, and SOC 2. As a Manager, IT Operations, you will: Lead, coach, and develop the IT Operations team, setting priorities and running a weekly operating rhythm that gives leadership clear visibility into service metrics, projects, and risks. Direct identity and access management across Active Directory and Entra ID, including SSO, MFA, automated provisioning from UKG, and periodic access reviews. Modernize endpoint management on Microsoft Intune and Azure Virtual Desktop, owning the device lifecycle and patching for a remote workforce. Maintain secure corporate network infrastructure and partner with Security on the move from traditional VPN to zero trust access through Cloudflare One. Execute the IT controls behind GovRAMP, CJIS, PCI DSS, and SOC 2 compliance, and manage the IT Operations budget, roadmap, and vendor contracts. 8+ years of experience in IT operations or systems administration, including 3+ years leading an IT operations or infrastructure team with direct reports. Experience supporting a distributed workforce, including managing next generation firewalls, VPN, and zero trust or SASE solutions. Track record of leading platform migrations through to completion, including retiring legacy systems, and of managing IT budgets and vendor relationships. Working knowledge of IT service management practices for incidents, requests, and changes (ITIL aligned or similar). The chance to shape a function, turning a mix of tools, legacy platforms, and informal processes into a reliable, documented, and measured service. A player coach role where you lead the team and also work directly in the systems you support. Modernization work with real scope, including standardizing on Intune and Azure Virtual Desktop, moving toward zero trust access through Cloudflare One, and enabling secure adoption of enterprise AI tools. Clear visibility with leadership through a weekly operating rhythm on service metrics, projects, and risks. Interview with the Hiring Manager Panel Interview with CivicPlus team members, including an interview project acti"
     },
     {
+      "id": "greenhouse:civicplus:4555552009",
+      "company": "CivicPlus",
+      "title": "Partner Manager",
+      "location": "Remote, USA",
+      "url": "https://job-boards.greenhouse.io/civicplus/jobs/4555552009",
+      "domain": "",
+      "sector": "",
+      "unit": "Corporate Development",
+      "employment": "",
+      "posted": "2026-12-18",
+      "contextKey": "4e48043d830012104ea267213e57eb6d868874cf9b1cf08900ce59cb8eccd705",
+      "fingerprint": "58e76c6c7ed6d34b64b21449a6bb921ba0bc2fde21d41f845664fc05e0cf86d6",
+      "pay": "$119,100–$181,100",
+      "salaryQuote": "Estimated Salary Grade Range: $119,100 - $181,100",
+      "requirements": [
+        "5+ years of experience in partner or channel management, alliances, business development, or account management, preferably in B2B SaaS",
+        "Experience with joint business planning, pipeline management, and forecasting",
+        "Experience in the local government or public sector market is a plus",
+        "Bachelor's degree in Business, Marketing, or a related field preferred; equivalent experience considered",
+        "The actual salary offer will carefully consider a wide range of factors, including your skills, qualifications, experience and is based on a 40-hour work week."
+      ],
+      "checked": "2026-12-18",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:civicplus",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 181100,
+      "dutyEvidence": "At CivicPlus, we strive to bring our company vision to life through innovation and collaboration. Supported by approachable leadership and transparent communication, we're empowered to make an impact on local government and the residents they serve. Grow your career alongside great people, where authenticity is welcome, successes are celebrated, and potential is nurtured. The Partner Manager activates and grows CivicPlus's signed partners, serving as their day to day point of contact and turning those relationships into revenue. This role sits within Corporate Development and works across Sales, Product, Marketing, Finance, Legal, and Partner Operations to keep partners and CivicPlus accountable to their commitments. As a Partner Manager, you will: Guide newly signed partners through onboarding and enablement to their first closed deal Serve as the day to day business point of contact for assigned partners and build working and executive level relationships with their stakeholders Lead partner pipeline reviews and coordinate deal work between partners and CivicPlus sellers, including partner level forecasts Run partner business reviews and QBRs, assess performance, and tier partners up or down or exit under performing partners Manage the QA and delivery of revenue share, including month end reconciliation and partner payouts, with accounting and finance teams Detect and resolve channel conflict, enforce rules of engagement, and manage partner escalations 5+ years of experience in partner or channel management, alliances, business development, or account management, preferably in B2B SaaS Experience managing reseller, channel, or strategic partnerships Experience with joint business planning, pipeline management, and forecasting Strong sales, commercial, and financial acumen, including comfort with revenue share, reconciliation, and contract terms Excellent written and verbal communication and presentation skills, including leading business reviews with partner leadership Solid technical fluency to engage credibly in partner evaluations and implementation discussions The chance to turn partnerships into revenue alongside Sales, Product, Marketing, Finance, Legal, and Partner Operations A connective role between external partners and internal teams A direct line for partner and end customer feedback to Product, Sales, Marketing, and Finance Interview with the Hiring Manager Panel Interview with CivicPlus team members, including an interview project activity At CivicPlus, we embrace AI and automation as tools that help people work smarter, move faster, and focus on higher-value work that strengthens communities. We encourage thoughtful, responsible use of technology to improve efficiency, support innovation, and enhance the employee and customer experience—while keeping human judgment, collaboration, and accountability at the center of what we do. CivicPlus is proud to be an Equal Employment Opportunity employer. We celebrate and support diversity f"
+    },
+    {
       "id": "greenhouse:cleargov:4430195009",
       "company": "ClearGov",
       "title": "Director, Product & Solution Marketing",
@@ -4322,7 +4357,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:codeandtheory",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -4390,7 +4425,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:codeandtheory",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -6670,7 +6705,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:dept",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -6751,6 +6786,108 @@
       "contextKey": "9b9d124b550bda606d986e7c1ad9a9cc249c47b9b45c92e16c94d22fb1c85427",
       "maxBase": null,
       "dutyEvidence": "The Associate Director, Programmatic is a strategic leadership role focused on account health and craft innovation. You steer the programmatic direction for a portfolio of accounts, moving beyond the tactical to act as a senior consultant on automated buying. You are responsible for identifying how programmatic can bridge the gap between brand awareness and performance, while navigating the complexities of an evolving, privacy-first digital landscape. As a leader within the craft, you ensure our strategies are not only meeting KPIs but pushing the boundaries of what automated media can achieve. Strategic Oversight: Steer the programmatic strategy for high-profile clients, ensuring that automated media buying is integrated into their broader business and marketing goals. Data Innovation: Direct the implementation of 1st and 3rd party data strategies, helping clients navigate the cookie-less future through identity solutions and privacy-centric targeting. Senior Client Advisory: Act as a trusted advisor to senior client stakeholders, translating technical programmatic complexities into clear business value and growth opportunities. Technology Evaluation: Lead the evaluation and onboarding of new programmatic tech partners, including DSPs, SSPs, and Dynamic Creative Optimization (DCO) platforms. Total Media Synergy: Partner with Search, Social, and SEO leads to drive a \"Total Media\" approach, ensuring programmatic inventory complements other digital touchpoints. Team Leadership: Manage and mentor a team of Managers and Associates, overseeing their tactical output and providing a clear path for their professional development. 5–7 years of programmatic experience , with a proven track record of strategic planning and account leadership within an agency setting. Expertise in the Ecosystem: Deep knowledge of the programmatic landscape, including SSP dynamics, Header Bidding, Clean Rooms, and Attribution modeling. Platform Mastery: Advanced proficiency in multiple DSPs (e.g., The Trade Desk, DV360, Amazon DSP, Walmart Connect) and Ad Servers (CM360). Leadership Presence: The ability to influence cross-functional teams and build implicit trust with senior client stakeholders. Proactive Problem Solving: A \"get sh*t done\" mentality when it comes to troubleshooting technical issues or navigating industry shifts. Better Together Spirit: A passion for collaboration and a commitment to nurturing talent within the Programmatic craft. WE SUPPORT YOU BEING YOU: DEPT® is an equal opportunity employer (EOE). We believe our work is its best when our people feel safe and free to be themselves. We’re committed to an inclusive and barrier-free recruitment and selection process and workplace, regardless of anyone’s identity, background, beliefs, lifestyle or disabilities. So tell us about any accommodations you need. It’s totally confidential and only used to make sure you feel fully supported at every step. DEPT® is a Growth Invention company built to help the world’s m"
+    },
+    {
+      "id": "greenhouse:dept:8500581",
+      "company": "DEPT",
+      "title": "Director, Visual Design - Creative - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8500581",
+      "domain": "",
+      "sector": "",
+      "unit": "Visual Design",
+      "employment": "",
+      "posted": "2026-12-18",
+      "contextKey": "e0d7d3f0c6c9a9f0f2fa92e7d18f99b664eed0be8a73d4495881950bf3ba0477",
+      "fingerprint": "c9749a160b91a071c28fa6e6e3d33ee034961f6dead87f32d041fc9ec4982a4c",
+      "pay": "$138,000–$160,000",
+      "salaryQuote": "New York, NY Salary Range $138,000 — $160,000 USD",
+      "requirements": [
+        "8+ years of proven experience in design and interactive work for leading brands, including 2+ years in a leadership role.",
+        "Bachelor’s Degree in Design, Visual Arts, or a related field, or equivalent professional experience.",
+        "Strong knowledge and experience in visual design. Experience developing and maintaining a robust design system.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-18",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 160000,
+      "dutyEvidence": "The Director, Visual Design, is the leader of the Visual Design discipline, responsible for defining the vision, standards, and future direction of design across the organization. Part visionary, part practitioner, and entirely uncompromising when it comes to quality, you serve as both a strategic leader and a hands-on creative partner who elevates the work, the team, and the discipline. Working closely with Creative Directors, Motion, Production, and cross-functional leadership, you will shape how design is practiced across campaigns, digital experiences, product-inspired marketing, and emerging creative platforms. You are responsible for establishing a clear point of view on craft, design systems, AI-enabled workflows, and the evolving role of design in modern creative organizations. You are a tastemaker with an intuitive understanding of culture, technology, and visual communication. You know how to balance creative ambition with operational excellence, helping teams produce work that is both aesthetically exceptional and built to scale. Through mentorship, discipline leadership, and a relentless commitment to craft, you create an environment where designers can do the best work of their careers. As a member of the creative leadership team, you will play a critical role in shaping the long-term evolution of the design discipline. You will help define future capabilities, champion emerging technologies and AI-assisted workflows, and ensure the organization continues to raise the bar for design excellence across every touchpoint. Define and evolve the vision, standards, and long-term direction of the Visual Design discipline. Establish a culture of design excellence, setting a high bar for craft, systems thinking, usability, and execution across all work. Lead, mentor, and inspire Associate Design Directors, Principal Visual Designers, and broader design teams, helping develop talent and future leaders within the organization. Partner closely with Creative Directors, Motion, Production, and cross-functional stakeholders to ensure design is integrated effectively across campaigns, experiences, and emerging platforms. Serve as the senior authority on design systems, visual consistency, and scalable creative production. Champion the adoption of AI-assisted design workflows, automation, and emerging creative technologies that improve efficiency, scalability, and creative impact. Establish the long-term roadmap for design capabilities, including talent development, workflow innovation, design systems, and future-facing creative technologies. Provide strategic guidance on complex creative initiatives, helping teams navigate ambiguity and elevate the quality of design solutions. Build trusted relationships with senior client stakeholders, helping communicate the value of design and guide organizations toward successful outcomes. 8+ years of proven experience in design and interactive work for leading brands, including 2+ years in a leadership role. Bac"
+    },
+    {
+      "id": "greenhouse:dept:8500613",
+      "company": "DEPT",
+      "title": "Associate Director, Visual Design - Creative - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8500613",
+      "domain": "",
+      "sector": "",
+      "unit": "Visual Design",
+      "employment": "",
+      "posted": "2026-12-18",
+      "contextKey": "3e3fea704436a931068ac041cd2021eb4b0ee8d7d73df33bade784777aff369b",
+      "fingerprint": "f49f311ed36368d6020a95da478d6bc0841fbe91a78f818e7db7b96a4138b799",
+      "pay": "$138,000–$160,000",
+      "salaryQuote": "New York, NY Salary Range $138,000 — $160,000 USD",
+      "requirements": [
+        "5+ years of experience in visual, digital, or marketing design— with a strong focus on B2B brands and performance creative —including experience leading design teams and scaling high-quality creative work across multiple workstreams.",
+        "Bachelor’s Degree in Design, Visual Arts, or a related field, or equivalent professional experience.",
+        "Strong knowledge and experience in visual design, digital and performance marketing (e.g., paid social, display, landing pages, lifecycle) , creative design systems, brand development, and scalable production workflows.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-18",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 11,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 160000,
+      "dutyEvidence": "The Associate Director, Visual Design, is responsible for leading the Visual Design discipline, ensuring teams consistently deliver high-quality, results-driven work across B2B campaigns, performance creative , digital experiences, and marketing initiatives. This role combines strong design expertise, people leadership, and operational excellence to help scale creative production while maintaining exceptional standards of craft, consistency, and measurable impact. Working closely with the Director, Visual Design, Creative Directors, Motion, Production, and cross-functional partners, you will help translate creative vision and performance insights into polished, production-ready execution. You will oversee the day-to-day health of the Visual Design discipline, supporting designers across multiple pods while helping establish the systems, workflows, and standards that enable teams to do their best work. This role is ideal for someone who enjoys developing talent, improving processes, and building scalable creative systems designed for both brand integrity and conversion. You understand that exceptional creative—especially in the B2B and performance space—requires strong design craft, data-informed iteration, and strong operational foundations. Through thoughtful leadership, mentorship, and systems thinking, you help ensure work is delivered efficiently, consistently, and at the highest level of quality. As a leader within the design organization, you will partner closely with the Director, Visual Design to evolve design systems, production workflows, AI-assisted processes, and team operations that support the continued growth of the business. Lead and develop Visual Designers across multiple pods, providing mentorship, feedback, and opportunities for growth while fostering a collaborative and high-performing team culture. Establish and uphold design standards, ensuring all work reflects a high level of craft, consistency, and effectiveness across B2B campaigns, performance marketing assets , digital experiences, and broader marketing initiatives. Partner closely with Creative Directors, Art Directors, Copywriters, Motion teams, Performance Marketing , Producers, and cross-functional stakeholders to translate creative vision and audience insights into high-converting execution. Conduct design reviews and provide clear, actionable feedback that elevates both the visual craft and the strategic effectiveness of work across the Visual Design discipline, incorporating A/B testing learnings and performance metrics into creative iterations. Oversee the adoption, maintenance, and continuous improvement of design systems, modular performance templates , asset libraries, and production frameworks that support scalable, high-velocity creative output. Partner with production and project management teams to support staffing, capacity planning, prioritization, and successful delivery across multiple workstreams. Identify opportunities to improve workflows, reduce"
+    },
+    {
+      "id": "greenhouse:dept:8500635",
+      "company": "DEPT",
+      "title": "Associate Director, Visual Design - Creative - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8500635",
+      "domain": "",
+      "sector": "",
+      "unit": "Visual Design",
+      "employment": "",
+      "posted": "2026-12-18",
+      "contextKey": "3e3fea704436a931068ac041cd2021eb4b0ee8d7d73df33bade784777aff369b",
+      "fingerprint": "0f3b3d61ae91d3f84067549d68135b0f9793dce71c711815b9f32f51cd36c3b4",
+      "pay": "$120,000–$148,000",
+      "salaryQuote": "New York, NY Salary Range $120,000 — $148,000 USD",
+      "requirements": [
+        "5+ years of experience in visual, digital, or marketing design, including experience leading design teams and scaling high-quality creative work across multiple workstreams.",
+        "Bachelor’s Degree in Design, Visual Arts, or a related field, or equivalent professional experience.",
+        "Strong knowledge and experience in visual design, digital marketing, creative design systems, brand development, and scalable production workflows.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-18",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 9,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 148000,
+      "dutyEvidence": "Lead and develop Visual Designers across multiple pods, providing mentorship, feedback, and opportunities for growth while fostering a collaborative and high-performing team culture. Establish and uphold design standards, ensuring all work reflects a high level of craft, consistency, and attention to detail across campaigns, digital experiences, and marketing initiatives. Partner closely with Creative Directors, Art Directors, Copywriters, Motion teams, Producers, and cross-functional stakeholders to translate creative vision into high-quality execution. Conduct design reviews and provide clear, actionable feedback that elevates the quality, consistency, and effectiveness of work across the Visual Design discipline. Oversee the adoption, maintenance, and continuous improvement of design systems, templates, asset libraries, and production frameworks that support scalable creative output. Partner with production and project management teams to support staffing, capacity planning, prioritization, and successful delivery across multiple workstreams. Identify opportunities to improve workflows, reduce inefficiencies, and strengthen collaboration across creative, production, and design teams. Support the implementation of AI-assisted design workflows, automation, and emerging technologies that improve efficiency and help teams scale creative production. Build strong relationships with internal and client stakeholders, serving as a trusted design partner and advocate for quality, consistency, and operational excellence. 5+ years of experience in visual, digital, or marketing design, including experience leading design teams and scaling high-quality creative work across multiple workstreams. Bachelor’s Degree in Design, Visual Arts, or a related field, or equivalent professional experience. Mastery of Figma (including components, variants, and auto layout) and familiarity with essential collaboration tools (e.g., Google Workspace, Slack, project management platforms). Strong knowledge and experience in visual design, digital marketing, creative design systems, brand development, and scalable production workflows. Experience developing and maintaining design systems, production frameworks, templates, and operational processes that support large-scale creative output. Demonstrated ability to lead teams, develop talent, provide actionable creative feedback, and improve creative operations while maintaining a high standard of craft. Experience implementing AI-assisted design workflows, automation, and emerging creative technologies to improve efficiency, consistency, and scalability across design teams. Curiosity around AI, creative technology, and evolving ways of working, with a desire to help teams responsibly adopt new tools and processes. Excellent presentation and communication skills with the ability to clearly articulate design decisions to clients, stakeholders, and internal teams. WE SUPPORT YOU BEING YOU: DEPT® is an equal opportunity employer (EO"
     },
     {
       "id": "greenhouse:donorschoose:8639348002",
@@ -7246,7 +7383,7 @@
       "source": "greenhouse:edmentum",
       "fingerprint": "2377e53c218cd609e6ba229865cacdfb2591bba239730fc1ef97539f912cdc53",
       "fit": 10,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "requirements": [
         "You have 7+ years of progressive experience in event marketing, field marketing, or demand generation, including ownership of national-scale events",
         "You bring education sector event experience (a plus, but not required)"
@@ -7282,7 +7419,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "source": "greenhouse:edmentum",
       "pay": "$140,000–$160,000",
       "salaryQuote": "Pay range for this role: $140,000 — $160,000 USD",
@@ -7587,7 +7724,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 12,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "source": "greenhouse:edmentum",
       "pay": "$120,000–$130,000",
       "salaryQuote": "Pay range for this role: $120,000 — $130,000 USD",
@@ -9460,7 +9597,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929468002",
       "posted": "2026-11-06",
       "checked": "2026-12-18",
-      "status": "open",
+      "status": "closed",
       "review": "stretch",
       "track": "Program operations",
       "source": "greenhouse:gitlab",
@@ -12132,7 +12269,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 14,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "source": "greenhouse:leadingeducators",
       "checks": [
         "Kentucky eligibility is unverified."
@@ -12300,7 +12437,7 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 12,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:mark43",
       "requirements": [
         "We’re looking for a Federal Compliance Program Manager with extensive experience leading compliance programs in SaaS or technology companies. This role requires strong technical understanding of cloud systems and security controls, sound compliance judgment, and the ability to guide cross-functional teams through ambiguity.",
@@ -12460,6 +12597,37 @@
       "salaryQuote": "Salary: $216,000",
       "maxBase": 216000,
       "dutyEvidence": "Meritus College is a new kind of not-for-profit online college, built from the ground up to meet the needs of working adults and career-changers who’ve been overlooked by traditional higher education. The problem is clear: only 33% of Pell grant recipients complete their degrees at two-year colleges within six years. College has become too rigid, too expensive, and too disconnected from both student realities and career outcomes. Meritus College is different. Our online, asynchronous programs and \"workplace as laboratory\" approach allow students to learn and apply new skills directly to their jobs, while receiving personalized support from dedicated coaches every step of the way. We focus on real-world skills and stackable credentials in high-demand fields, ensuring graduates are prepared for today's jobs and tomorrow's opportunities. Founded in 2025 with an inaugural Associate of Applied Science in Technology and Innovation degree, Meritus College is building a mainstream pathway to economic mobility—one designed not for the privileged few, but for the talented many who’ve too often been left behind. The Vice President of Academic Affairs & Institutional Readiness is a leader responsible for the academic accreditation, authorization, and compliance foundation of Meritus College, a new, degree-granting higher education institution serving low-income adult learners through flexible, accessible and impactful programs. This role carries responsibility for academic quality, regulatory compliance, and the coordination of the Merit America shared services the College depends on, within a highly regulated environment. The Vice President will bring deep knowledge of academic programs, accreditation, and cross-functional coordination to ensure the College's work with Merit America's shared services is aligned with state authorization, accreditation, and eventual federal financial aid (Title IV) requirements. The work is to build a college tied to the core principles of Merit America, balancing mission impact, financial sustainability, and regulatory risk. The Vice President of Academic Affairs & Institutional Readiness will report directly to the Chief Program and Academic Officer and will work in close collaboration with other college leaders and Merit America's senior teams across Program, Growth, Finance and Development. This leader will 1) lead authorization, accreditation, and compliance functions 2) coordinate the shared services and cross-functional teams the College depends on, and 3) design the academic strategy, curriculum, and operational plan and operationalize the new degree program by recruiting faculty and learners. The responsibilities of the Vice President of Academic Affairs will include, but are not limited to, the following: Executive & Institutional Leadership - 20% Serve as a leader of the College, providing leadership during the institution's formation, launch, and scale. Act as a primary institutional representative to accreditors,"
+    },
+    {
+      "id": "greenhouse:meritamerica:6300150004",
+      "company": "Merit America",
+      "title": "Grants and Reporting Manager",
+      "location": "Remote",
+      "url": "https://meritamerica.org/join-our-team/open-roles/?gh_jid=6300150004",
+      "domain": "",
+      "sector": "",
+      "unit": "Development",
+      "employment": "",
+      "posted": "2026-12-18",
+      "contextKey": "4c9da475c55de4302d6f84b7414661351a898782452be5e58a4537ed55c17ed2",
+      "fingerprint": "46710fd364774a9e293ed7ef5c0832f68bd50cac80ae653bdac4f165c9d7ab05",
+      "pay": "$97,300–$97,300",
+      "salaryQuote": "Salary: $97,300",
+      "requirements": [
+        "Experience with Salesforce and data tools such as Lightdash or comparable BI platforms"
+      ],
+      "checked": "2026-12-18",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:meritamerica",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 97300,
+      "dutyEvidence": "The American economy is broken. Today, 53 million working adults–nearly half of the U.S. workforce–do not earn a living wage. These talented workers have few options to advance: college is too long and expensive, full-time boot camp programs don’t offer enough flexibility, and online courses don’t have the structure or support to translate learning into a new career. The result? Talented workers, disproportionately people of color and women, get stuck in low-wage roles with no way to build a better life for themselves and their families. Merit America is a national nonprofit that creates pathways to family-sustaining careers for Americans stuck in low-wage work. Our fast, flexible solutions are built for working adults: We start by analyzing tens of millions of job postings to identify in-demand, high-paying tech careers and then work with industry-recognized partners to train for these roles with part-time programs that combine flexible online learning with best-in-class coaching. Finally, we support our learners in their job search, helping them connect with a broad constellation of local and national employers such as JPMorgan Chase and Infosys to land higher-earning, family-sustaining jobs. Merit America is on a mission to build a scalable pathway for workers to join the middle class through merit, not money. Since our founding in 2018, we’ve generated a projected $1 billion in near-term wage gains for our learners. The primary mission of the Grants and Reporting Manager is to ensure that every institutional funder in Merit America’s portfolio is accurately, compellingly, and consistently informed of the results their investment makes possible. You will own the reporting and stewardship experience for a portfolio of 30+ funders, turning program data and learner outcomes into persuasive narratives, and you will help build the pipeline of funders who come next. The Grants and Reporting Manager will report directly to the Associate Director, Grants and Impact, and will work primarily with the Development team as well as cross-functionally across Merit America. This is a writing-forward, relationship-oriented role for someone who takes pride in high-quality and accurate funder communications, works with a high degree of independence, and uses AI tools as a core part of their workflow to enhance efficiency, storytelling, and research. The responsibilities of the Grants and Reporting Manager will include, but are not limited to, the following: Own the development of customized grant reports for our portfolio of 30+ funders, aligned to each funder’s priorities and deliverables; translate program data and learner outcomes into clear, persuasive narratives with minimal oversight Support impact measurement frameworks aligned with funder priorities Develop and refresh learner and alumni stories tailored to specific funder interests and geographies Data Management & Administration (25%) Monitor progress toward funder deliverables and flag risks early to "
     },
     {
       "id": "greenhouse:navapbc:4140898009",
@@ -13182,7 +13350,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -13498,7 +13666,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -13527,7 +13695,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14081,7 +14249,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 10,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "source": "greenhouse:prizepicks",
       "checks": [
         "Kentucky eligibility is unverified."
@@ -14286,18 +14454,18 @@
       "location": "Atlanta, GA preferred, Remote",
       "url": "https://prizepicks.com/position?gh_jid=8208519003",
       "posted": "2026-11-18",
-      "fingerprint": "8d121c0cdb90eaf85c74ab69a5b5d4a3efe7ec4df0633797cdaf1e12e057ec41",
+      "fingerprint": "469bb500b2efec64ae6faa5bb2fe74abcec21940ba71b2348b601c9b0eaccc5a",
       "pay": "$120,000–$175,000",
       "salaryQuote": "The typical salary range for this position is $120,000 to $175,000",
       "requirements": [
         "5+ years of experience as a reliability-focused engineer in a fast-paced, rapidly growing, enterprise environment."
       ],
       "checked": "2026-12-18",
-      "status": "closed",
+      "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
-      "gap": "Kentucky eligibility is unverified.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:prizepicks",
       "checks": [
         "Kentucky eligibility is unverified."
@@ -14308,7 +14476,9 @@
       "unit": "Engineering",
       "employment": "",
       "contextKey": "6749004636f962b2bb767b0fbfe32a81bdc547fb5cdde2b69fda615169549913",
-      "dutyEvidence": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together? We are seeking a highly skilled and experienced Senior Site Reliability Engineer to join our team. We are passionate about delivering cutting-edge solutions and pushing the boundaries of what's possible. As a Senior Site Reliability Engineer, you'll play a pivotal role in ensuring the reliability, scalability, and performance of our infrastructure as we continue to scale and expand our operations. Design, implement, maintain, and monitor reliable production systems at scale. Create and support observability/monitoring tools and vendor integrations. Train and mentor other engineers. Deep understanding of tooling and application development in these areas: Developing applications in languages such as python, ruby, or go. Deploying and supporting applications in Kubernetes at scale. Implementing monitoring in tools like grafana, new relic, or datadog. Experience debugging live, critical production issues. While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote The typical salary range for this position is $120,000 to $175,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your In addition to your great compensation package, full-time employees will be eligible for the following perks: Generous paid leave programs, including 16-week paid parental leave and disability benefits Lifestyle enhancement program Annual performance reviews with opportunities for growth and career development"
+      "dutyEvidence": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together? We are seeking a highly skilled and experienced Senior Site Reliability Engineer to join our team. We are passionate about delivering cutting-edge solutions and pushing the boundaries of what's possible. As a Senior Site Reliability Engineer, you'll play a pivotal role in ensuring the reliability, scalability, and performance of our infrastructure as we continue to scale and expand our operations. Design, implement, maintain, and monitor reliable production systems at scale. Create and support observability/monitoring tools and vendor integrations. Train and mentor other engineers. Deep understanding of tooling and application development in these areas: Developing applications in languages such as python, ruby, or go. Deploying and supporting applications in Kubernetes at scale. Implementing monitoring in tools like grafana, new relic, or datadog. Experience debugging live, critical production issues. While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote The typical salary range for this position is $120,000 to $175,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your In addition to your great compensation package, full-time employees will be eligible for the following perks: Generous paid leave programs, including 16-week paid parental leave and disability benefits Lifestyle enhancement program Annual performance reviews with opportunities for growth and career development",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:prizepicks:8210814003",
@@ -20383,7 +20553,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 12,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:wikimedia",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -20475,7 +20645,7 @@
         "Experience: 3–5 years of progressive experience in instructional design, faculty development, or educational technology in higher education, including at least 1–2 years of project leadership, mentoring, and/or supervisory experience."
       ],
       "checked": "2026-12-18",
-      "status": "open",
+      "status": "closed",
       "review": "followup",
       "track": "Learning & curriculum",
       "fit": 12,
@@ -20513,7 +20683,7 @@
         "Bachelor’s degree in linguistics, language, education, or a related field."
       ],
       "checked": "2026-12-18",
-      "status": "open",
+      "status": "closed",
       "review": "ready",
       "track": "Learning & curriculum",
       "fit": 11,
@@ -20698,7 +20868,7 @@
         "Experience with dbt is a strong advantage."
       ],
       "checked": "2026-12-18",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 10,
@@ -23457,12 +23627,12 @@
     {
       "id": "oracle:pearson:26823",
       "company": "Pearson",
-      "title": "Advanced Sales Specialist - K12 College Ready OK, LA",
+      "title": "Senior Specialist, Sales- K12 College Ready OK, LA",
       "location": "Remote · United States",
       "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26823",
       "posted": "2026-12-09",
       "closing": "2027-01-15",
-      "fingerprint": "79e2aea4f174648c80fc7e6b89bfc0b80011a3e247993e77e5713676e8e0eb04",
+      "fingerprint": "5c1ebf1b4df7c7bf5ee8631335857db78f49c02f54bc2a6871302d4fb8eced32",
       "pay": "$110,000–$120,000",
       "salaryQuote": "The full-time salary range for this role is $ 110,000 - $120,000 ",
       "requirements": [
@@ -23474,7 +23644,7 @@
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 8,
+      "fit": 0,
       "gap": "Kentucky eligibility is unverified.",
       "source": "oracle:pearson",
       "checks": [
@@ -23487,8 +23657,8 @@
       "sector": "",
       "unit": "",
       "employment": "Full time",
-      "contextKey": "14c6a57ba8926dd22c327bec0b1021bcdd1968b7ebe2e10eb492ad830ca38b9c",
-      "dutyEvidence": "As an Executive Account Sales Manager and Large Opportunity Specialist at Pearson, you'll be a crucial part of our College Readiness efforts. Working from a home office, you'll provide solutions to Public, Parochial, Charter schools and Juvenile Justice Agencies, helping students prepare for college and careers. If you're a driven problem-solver and relationship builder, we want to meet you! This role involves managing a sales territory through prospecting, product demonstrations, proposals, and closing sales. You'll need deep product knowledge, the ability to influence and engage educators, and strong strategic thinking skills to provide immediate responses to customer needs. Close New Partnerships: Identify and secure new district partnership opportunities to exceed revenue goals. Strategic Solutions: Develop and implement strategic solutions aligned with organizational goals to meet partner needs. Lead Management: Manage leads within your territory, identifying the best solutions for each prospect. Resource Utilization: Leverage organizational tools and resources to optimize sales efforts. End-to-End Sales: Oversee all sales stages, from prospecting to closing deals and building relationships. Sales and Negotiations: Achieve or exceed quarterly and annual sales targets, and negotiate win-win deals that solve customer problems profitably. Driven Sales Professional: 4+ years in direct customer sales or experience as a curriculum/CTI education buyer. Educational and Tech Savvy: Experience in technology or educational sales is a plus; a Bachelor’s degree required, with a background in education being beneficial. Exceptional Skills: Outstanding time management, problem-solving, organizational, and communication skills, including presentation abilities. Proven Success: Demonstrated track record of sales achievement and deep understanding of consultative selling. Adaptable and Mobile: Proficient in MS Office, experience with CRM systems like Salesforce a plus, and willingness to travel for in-person meetings (30-50%). Valid driver’s license required. This position is eligible to participate in Pearson’s sales incentive plan. Information on benefits can be found here."
+      "contextKey": "a2fa7a8f7944b4832f1c02aab5c745ba624d1ed3df1e1b1e1c86e9ed558d95f6",
+      "dutyEvidence": "As a Senior Specialist, Sales at Pearson, you'll be a crucial part of our College Readiness efforts. Working from a home office, you'll provide solutions to Public, Parochial, Charter schools and Juvenile Justice Agencies, helping students prepare for college and careers. If you're a driven problem-solver and relationship builder, we want to meet you! This role involves managing a sales territory through prospecting, product demonstrations, proposals, and closing sales. You'll need deep product knowledge, the ability to influence and engage educators, and strong strategic thinking skills to provide immediate responses to customer needs. Close New Partnerships: Identify and secure new district partnership opportunities to exceed revenue goals. Strategic Solutions: Develop and implement strategic solutions aligned with organizational goals to meet partner needs. Lead Management: Manage leads within your territory, identifying the best solutions for each prospect. Resource Utilization: Leverage organizational tools and resources to optimize sales efforts. End-to-End Sales: Oversee all sales stages, from prospecting to closing deals and building relationships. Sales and Negotiations: Achieve or exceed quarterly and annual sales targets, and negotiate win-win deals that solve customer problems profitably. Driven Sales Professional: 4+ years in direct customer sales or experience as a curriculum/CTI education buyer. Educational and Tech Savvy: Experience in technology or educational sales is a plus; a Bachelor’s degree required, with a background in education being beneficial. Exceptional Skills: Outstanding time management, problem-solving, organizational, and communication skills, including presentation abilities. Proven Success: Demonstrated track record of sales achievement and deep understanding of consultative selling. Adaptable and Mobile: Proficient in MS Office, experience with CRM systems like Salesforce a plus, and willingness to travel for in-person meetings (30-50%). Valid driver’s license required. This position is eligible to participate in Pearson’s sales incentive plan. Information on benefits can be found here."
     },
     {
       "id": "oracle:pearson:26825",
@@ -24982,7 +25152,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4703-1",
       "posted": "2026-11-03",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -25021,7 +25191,7 @@
       "requirements": [
         "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
       ],
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -26713,7 +26883,13 @@
       "contextKey": "87a5f2f0724ed01e039b9db04a9b188ed3a809876156b8ab847278736d0f1237",
       "maxBase": null,
       "dutyEvidence": "Driven by a mission to expand access to higher education through online, competency-based degree programs, WGU is also committed to being a great place to work for a diverse workforce of student-focused professionals. The university has pioneered a new way to learn in the 21st century, one that has received praise from academic, industry, government, and media leaders. Whatever your role, working for WGU gives you a part to play in helping students graduate, creating a better tomorrow for themselves and their families. The salary range for this position takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. Grade: Management_Executive 606 The Manager, Training and Quality manages all aspects of department quality, training, and development to ensure the highest performance and service delivery standards. They manage the department's overall training direction and development, including ownership and delivery of training materials and modules. They will work to identify and address employee and leadership development needs and implement contact center operational strategies. They maintain and enforce quality management measures to drive continuous improvement and innovation. They will manage the maintenance and development of the staff-facing department knowledge platforms. Oversee the development and implementation of training programs for contact center agents, focusing on customer service skills, product knowledge, and compliance requirements. Responsible for designing, developing, and testing highly customized AI-driven applications across all quality, training, and knowledge platforms. Will curate high-quality language datasets and topics for use in driving the effectiveness of the quality management and training program. Collaborate with cross-functional teams to implement AI-driven solutions to improve the student experience and operational efficiency. Identifies and prioritizes the efforts of training, quality, and knowledge management personnel to deliver effective training. Lead learning and quality employees, providing feedback, coaching, and support to ensure continuous improvement. Manages the organization, storage, and accessibility of staff training, quality, and knowledge materials. Researches and educates self and team on the newest technologies and methodologies for improving training delivery and quality management. Plans and delivers on crucial training initiatives; ensures that deadlines and project goals are met. Work closely with leadership to ensure efforts, priorities, and messaging align with broader university goals. Applies knowledge, training, and communication skills when handling complex issues while empowering the team to do the same. Quickly learn systems from diverse areas (procurement, security, etc.) to deliver training materials f",
-      "stateQuote": "limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs"
+      "stateQuote": "limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs",
+      "discovery": [
+        {
+          "name": "Teamed for Learning",
+          "url": "https://www.teamedforlearning.com/job-v2/manager-training-quality/"
+        }
+      ]
     },
     {
       "id": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External:/job/United-States/School-of-Business--Program-Mentor--Full-Time-_JR-026898-1",
@@ -27248,19 +27424,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report",
-      "company": "Reddit",
-      "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
-      "fit": 11,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-18",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/tailscale-people-services-partner-operations-compliance",
       "company": "Tailscale",
       "title": "People Services Partner, Operations & Compliance",
@@ -27417,6 +27580,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report",
+      "company": "Reddit",
+      "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
+      "fit": 11,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/tether-operations-limited-technical-product-manager-p2p-core-100-remote",
       "company": "Tether Operations Limited",
       "title": "Technical Product Manager, P2P Core (100% Remote)",
@@ -27477,6 +27653,19 @@
       "dutyEvidence": "Flexigrant is one of the specialist software businesses within a portfolio of Fluent Software Group, which is an operating group under Valsoft Corporation, an acquirer of specialist vertical-market software businesses with a long-term, buy-and-hold approach. Â Being part of the wider group provides additional stability, expertise and opportunities to collaborate with other specialist software businesses, while allowi",
       "fit": 10,
       "location": "UK Only",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/veeva-systems-product-manager-veeva-qms-ai",
+      "company": "Veeva Systems",
+      "title": "Product Manager - Veeva QMS - AI",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Massachusetts - Boston Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Succ",
+      "fit": 10,
+      "location": "USA Only",
       "checked": "2026-12-18",
       "posted": ""
     },
@@ -27971,6 +28160,19 @@
       "dutyEvidence": "Headquarters: Remote - Canada: Select locations Role Description The Finance Transformation team helps the CFO organization improve how Finance work gets done through AI, automation, self-service tools and process redesign. We turn business problems into prioritized roadmaps, build practical solutions, and stay involved through validation, adoption and measurement of results. We partner with Finance Systems and Finan",
       "fit": 9,
       "location": "Anywhere in the World",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+      "company": "CDW",
+      "title": "Senior Product Manager - AI Services",
+      "track": "Program operations",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Sr. Product Manager position involves being responsible for leading the activities surrounding the business analysis, product development, product management, sales enablement and financial success of AI services, including CDW's first-party AI hyperscaler services, while maintaining a high standard of quality and team leadership. The Sr. Product Manager will lead performance reporting for their service and own t",
+      "fit": 8,
+      "location": "US Only",
       "checked": "2026-12-18",
       "posted": ""
     },
@@ -28482,45 +28684,6 @@
       "posted": "2026-11-23"
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/lead-professional-learning/",
-      "company": "aiEDU",
-      "title": "Lead, Professional Learning",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Lead, Professional Learning aiEDU Employee, Full-Time $110k – $120k Remote United States Senior Instructional Design Dec 17, 2026",
-      "fit": 7,
-      "location": "$110k – $120k Remote United States Senior",
-      "checked": "2026-12-18",
-      "posted": "2026-12-17"
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/curriculum-content-developer-3/",
-      "company": "CodeAI",
-      "title": "Curriculum Content Developer",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Curricul. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Curriculum Content Developer CodeAI Employee, Full-Time $88k – $111k Remote United States Entry Mid-level Instructional Design Dec 17, 2026",
-      "fit": 7,
-      "location": "$88k – $111k Remote United States Entry",
-      "checked": "2026-12-18",
-      "posted": "2026-12-17"
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/curriculum-designer-6/",
-      "company": "Greystar",
-      "title": "Curriculum Designer",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Curricul. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Curriculum Designer Greystar Employee, Full-Time $73k – $88k Remote United States Entry Instructional Design Dec 17, 2026",
-      "fit": 7,
-      "location": "$73k – $88k Remote United States Entry",
-      "checked": "2026-12-18",
-      "posted": "2026-12-17"
-    },
-    {
       "name": "Built In",
       "url": "https://builtin.com/job/instructor-record-school-director-contract/13665431",
       "company": "Aceable",
@@ -28530,19 +28693,6 @@
       "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 2 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
-      "checked": "2026-12-18",
-      "posted": ""
-    },
-    {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887",
-      "company": "Lyra Health",
-      "title": "Project Manager, Commercialization",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clin",
-      "fit": 6,
-      "location": "US Only",
       "checked": "2026-12-18",
       "posted": ""
     },
@@ -28885,19 +29035,6 @@
       "posted": ""
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/instructional-designer-564/",
-      "company": "University of Kentucky",
-      "title": "Instructional Designer",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Instruction. Confirm base pay.",
-      "dutyEvidence": "Instructional Designer University of Kentucky Employee, Full-Time $48k – $79k On-Site Lexington, KY Entry Instructional Design Dec 17, 2026",
-      "fit": 6,
-      "location": "$48k – $79k On-Site Lexington, KY Entry",
-      "checked": "2026-12-18",
-      "posted": "2026-12-17"
-    },
-    {
       "name": "Remote Rocketship",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/curriculum-developer--remote-_r31224",
       "company": "CrowdStrike",
@@ -29221,19 +29358,6 @@
       "location": "Anywhere in the World",
       "checked": "2026-12-18",
       "posted": ""
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/manager-learning-operations-enablement/",
-      "company": "Advarra",
-      "title": "Manager, Learning Operations & Enablement",
-      "track": "Program operations",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Manager, Learning Operations & Enablement Advarra Employee, Full-Time $89k – $163k Remote United States Manager Learning Technology Administration Dec 17, 2026",
-      "fit": 5,
-      "location": "$89k – $163k Remote United States Manager",
-      "checked": "2026-12-18",
-      "posted": "2026-12-17"
     },
     {
       "name": "EdSurge",
@@ -30172,15 +30296,41 @@
       "posted": ""
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3589000/lecturer-of-geosciences-limited-term-faculty-department-of-chemistry-and-geosciences/",
-      "company": "Valdosta State University",
-      "title": "Lecturer of Geosciences (Limited Term Faculty) - Department of Chemistry and Geosciences",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Lecturer of Geosciences (Limited Term Faculty) - Department of Chemistry and Geosciences Location: Valdosta State University Regular/Temp",
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/senior-elearning-developer-2/",
+      "company": "Delinea",
+      "title": "Senior eLearning Developer",
+      "track": "Learning & curriculum",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Senior eLearning Developer Delinea Employee, Full-Time $112k – $140k Remote United States Senior Instructional Design Dec 18, 2026",
       "fit": 2,
-      "location": "Valdosta State University",
+      "location": "$112k – $140k Remote United States Senior",
+      "checked": "2026-12-18",
+      "posted": "2026-12-18"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589249/research-project-assistant-ii-soe-institute-for-education-policy-/",
+      "company": "Johns Hopkins University",
+      "title": "Research Project Assistant II (SOE - Institute for Education Policy)",
+      "track": "Other",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Research Project Assistant II who will support the conduct of a research project. Collects and organizes data through study-specific",
+      "fit": 2,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589242/editorial-assistant-academic-and-business-centers-books-acquisitions-/",
+      "company": "Johns Hopkins University",
+      "title": "Editorial Assistant (Academic and Business Centers-Books Acquisitions)",
+      "track": "Other",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Johns Hopkins University Press seeks an Editorial Assistant to join a team of exceptional professionals committed to bringing the benefits of discove",
+      "fit": 2,
+      "location": "Johns Hopkins University",
       "checked": "2026-12-18",
       "posted": ""
     },
@@ -30341,6 +30491,19 @@
       "posted": "2026-12-01"
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589253/research-project-coordinator-school-of-public-health-epidemiology-/",
+      "company": "Johns Hopkins University",
+      "title": "Research Project Coordinator (School of Public Health-Epidemiology)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Research Project Coordinator who will administratively coordinate research protocol implementation, typically for a single study. Wi",
+      "fit": 1,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38571/",
       "company": "Coforma",
@@ -30350,6 +30513,19 @@
       "dutyEvidence": "Senior Product Manager, Innovation Lab Coforma Remote - US (select states) - $150K - $169K Product Partners & Advocates Public Service & Civic Engagement Human Rights & Equality Coforma designs creative solutions and builds technology products that elevate human needs. We’re dedicated to reshaping the way communities access and utilize technology products. Together. Posted 1 week ago | Application deadline: December ",
       "fit": 1,
       "location": "Remote - US (select states)",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/nonprofit-job/c670fff29d2f49c381e17262000e81e5-us-program-partnerships-specialist-technovation-menlo-park",
+      "company": "Technovation",
+      "title": "U.S. Program Partnerships Specialist",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "U.S. Program Partnerships Specialist Technovation Remote United States Full Time USD $65,000 - $75,000 / year Posted 21 days ago",
+      "fit": 1,
+      "location": "Remote United States",
       "checked": "2026-12-18",
       "posted": ""
     },
@@ -30433,19 +30609,6 @@
     },
     {
       "name": "Remote Rocketship",
-      "url": "https://jobs.ashbyhq.com/delinea/a6399bef-8c48-435a-826a-372b79539baf",
-      "company": "Delinea",
-      "title": "Senior eLearning Developer",
-      "track": "Other",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior eLearning Developer building interactive courses, videos, and simulations for Delinea’s identity security platform. Supporting certification assessments and owning training product portfolios.",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
       "url": "https://boards.greenhouse.io/cybermediatechnologies/jobs/5510823008",
       "company": "Cybermedia Technologies, LLC (CTEC)",
       "title": "eLearning / Multimedia Developer",
@@ -30524,14 +30687,92 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3589008/assistant-program-manager-of-facilities/",
-      "company": "Georgia Gwinnett College",
-      "title": "Assistant Program Manager of Facilities",
+      "url": "https://careers.insidehighered.com/job/3589256/admissions-officer-wse-academic-affairs-grad-/",
+      "company": "Johns Hopkins University",
+      "title": "Admissions Officer (WSE-Academic Affairs Grad)",
       "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Assistant Program Manager of Facilities Location: Georgia Gwinnett College Regular/Temporary: Regular Full/Part Time: Full-Time Job ID:",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking an Admissions Officer who will provide application review, admissions processing, and pre-enrollment support for the Whiting School of",
       "fit": 0,
-      "location": "Georgia Gwinnett College",
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589255/student-engagement-coordinator-libraries-homewood-museum-/",
+      "company": "Johns Hopkins University",
+      "title": "Student Engagement Coordinator (Libraries-Homewood Museum)",
+      "track": "Other",
+      "reason": "Matched role terms: Engagement. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Student Engagement Coordinator who will report to the Director of JHU Museums. The position primarily supports student engagement ac",
+      "fit": 0,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589254/sr-administrative-coordinator-uss-student-living-and-community-standards-/",
+      "company": "Johns Hopkins University",
+      "title": "Sr. Administrative Coordinator (USS-Student Living & Community Standards)",
+      "track": "Other",
+      "reason": "Matched role terms: Community. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Sr. Administrative Coordinator to provide high-level administrative and operational support for Student Living & Community Standards",
+      "fit": 0,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589251/assistant-director-of-development-krieger-school-of-arts-and-sciences/",
+      "company": "Johns Hopkins University",
+      "title": "Assistant Director of Development, Krieger School of Arts & Sciences",
+      "track": "Other",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Krieger School of Arts and Sciences (KSAS) seeks an Assistant Director of Development to join our team in achieving our annual, major, and planne",
+      "fit": 0,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589248/sr-financial-manager-school-of-medicine-radiology-/",
+      "company": "Johns Hopkins University",
+      "title": "Sr. Financial Manager (School of Medicine-Radiology)",
+      "track": "Other",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Sr. Financial Manager who will be responsible for fiscal management for a complex environment, which may include large and multiple",
+      "fit": 0,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589244/research-project-coordinator-som-dom-bay-geriatric-medicine-/",
+      "company": "Johns Hopkins University",
+      "title": "Research Project Coordinator (SOM DOM Bay Geriatric Medicine)",
+      "track": "Other",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Department of Medicine, Division of Geriatrics is seeking a Research Project Coordinator to administratively coordinate research protocol impleme",
+      "fit": 0,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-18",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589243/sr-medical-office-coordinator-school-of-medicine-surgery-/",
+      "company": "Johns Hopkins University",
+      "title": "Sr. Medical Office Coordinator (School of Medicine-Surgery)",
+      "track": "Other",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Department of Surgery is seeking a Sr. Medical Office Coordinator to assist in coordinating activities and provide other support for a multi-face",
+      "fit": 0,
+      "location": "Johns Hopkins University",
       "checked": "2026-12-18",
       "posted": ""
     },
@@ -30683,7 +30924,7 @@
     {
       "company": "360Learning",
       "status": "ok",
-      "count": 41
+      "count": 40
     },
     {
       "company": "Age of Learning",
@@ -30693,7 +30934,7 @@
     {
       "company": "Allego",
       "status": "ok",
-      "count": 16
+      "count": 17
     },
     {
       "company": "American Institutes for Research",
@@ -30734,8 +30975,7 @@
     },
     {
       "company": "Bounteous",
-      "status": "ok",
-      "count": 39
+      "status": "unavailable"
     },
     {
       "company": "Brainlabs",
@@ -30781,8 +31021,7 @@
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 41
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -30792,7 +31031,7 @@
     {
       "company": "CivicPlus",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
       "company": "ClassDojo",
@@ -30802,7 +31041,7 @@
     {
       "company": "ClearGov",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "company": "Clever",
@@ -30861,7 +31100,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 210
+      "count": 222
     },
     {
       "company": "DonorsChoose",
@@ -30871,7 +31110,7 @@
     {
       "company": "Duolingo",
       "status": "ok",
-      "count": 61
+      "count": 60
     },
     {
       "company": "EAB",
@@ -30922,7 +31161,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 90
+      "count": 92
     },
     {
       "company": "FanDuel",
@@ -30932,7 +31171,7 @@
     {
       "company": "Figma",
       "status": "ok",
-      "count": 155
+      "count": 156
     },
     {
       "company": "Fleetworthy",
@@ -30968,7 +31207,7 @@
     {
       "company": "Franklin Pierce University",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "company": "General Assembly",
@@ -30978,7 +31217,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "company": "Girls Who Code",
@@ -30988,7 +31227,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 234
+      "count": 227
     },
     {
       "company": "GoGuardian",
@@ -31044,14 +31283,14 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 47
+      "count": 48
     },
     {
       "company": "Idealist",
       "count": 18,
       "unique": 18,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31068,9 +31307,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 20,
+      "unique": 19,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 10,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31081,7 +31320,7 @@
     {
       "company": "Instructure",
       "status": "ok",
-      "count": 49
+      "count": 51
     },
     {
       "company": "Instrument",
@@ -31130,7 +31369,7 @@
     {
       "company": "LearnUpon",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "Lexia Learning",
@@ -31144,7 +31383,7 @@
     {
       "company": "LTC Language Solutions",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "company": "M-Files",
@@ -31164,7 +31403,7 @@
     {
       "company": "Merit America",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "company": "Mindtickle",
@@ -31174,7 +31413,7 @@
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 24
+      "count": 23
     },
     {
       "company": "New Engen",
@@ -31209,7 +31448,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 22
+      "count": 20
     },
     {
       "company": "Pendo",
@@ -31242,7 +31481,7 @@
     {
       "company": "PlayOn! Sports",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "company": "PointClickCare",
@@ -31252,7 +31491,7 @@
     {
       "company": "PrizePicks",
       "status": "ok",
-      "count": 18
+      "count": 19
     },
     {
       "company": "Procare Solutions",
@@ -31315,12 +31554,12 @@
     {
       "company": "Riot Games",
       "status": "ok",
-      "count": 191
+      "count": 192
     },
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 310
+      "count": 308
     },
     {
       "company": "Scholastic",
@@ -31394,9 +31633,9 @@
     {
       "company": "Teamed for Learning",
       "count": 15,
-      "unique": 15,
-      "matched": 0,
-      "candidates": 6,
+      "unique": 14,
+      "matched": 1,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31428,7 +31667,8 @@
     },
     {
       "company": "Time4Learning",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 2
     },
     {
       "company": "Turnitin",
@@ -31443,7 +31683,7 @@
     {
       "company": "Understood",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "company": "University of Kentucky",
@@ -31457,7 +31697,7 @@
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 86
+      "count": 82
     },
     {
       "company": "Versaterm",
@@ -31481,10 +31721,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2164,
-      "unique": 2082,
-      "matched": 21,
-      "candidates": 223,
+      "count": 2147,
+      "unique": 2066,
+      "matched": 20,
+      "candidates": 224,
       "actionable": 1,
       "status": "ok"
     },
