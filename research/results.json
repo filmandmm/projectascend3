@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T22:52:20.796Z",
+  "checkedAt": "2026-12-18T02:25:12.747Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -2634,7 +2634,7 @@
       "source": "greenhouse:amiralearning",
       "fingerprint": "7d55ae88bec60d768ea026bf136a359a006b70fd2c21e87b506e0862777b4187",
       "fit": 14,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Qualifications (Education and Experience):",
         "5+ years of experience in customer success operations, marketing operations, or similar technical operations role",
@@ -2666,7 +2666,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 10,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:amiralearning",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -2694,7 +2694,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 14,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:amiralearning",
       "rationale": "",
       "checks": [
@@ -8964,7 +8964,7 @@
         "If you bring transferable experience in an adjacent domain, we encourage you to apply."
       ],
       "checked": "2026-12-17",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Learning technology",
       "fit": 16,
@@ -10643,6 +10643,32 @@
       "requirement": ""
     },
     {
+      "id": "greenhouse:navapbc:4558975009",
+      "company": "Nava PBC",
+      "title": "Senior Project Manager",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/navapbc/jobs/4558975009",
+      "posted": "2026-12-17",
+      "fingerprint": "207447e138a011dad20c629874e6521a97034c71d3cf20fb2ad8b32eda50ad69",
+      "requirements": [
+        "5 years of experience as a Project Manager, Delivery Manager, Scrum Master, or Product Manager in a complex software development environment with multiple stakeholders",
+        "Experience with both the use and management of ticketing systems. Jira and Confluence are used on this project so experience with them specifically is ideal, but it's more important that you’re diligent at tracking down issues and documenting them clearly",
+        "Ability to demonstrate experience leading projects with significant complexity, including managing milestones, dependencies, and integrations with significant risk, uncertainty or scale",
+        "Experience working with product, design, and engineering teams as a cohesive unit and maintaining open lines of communication in a multi-disciplinary environment",
+        "Experience launching new production systems with high public visibility in a fast-changing regulatory environment"
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Confirm base pay.",
+      "source": "greenhouse:navapbc",
+      "checks": [
+        "Confirm base pay."
+      ]
+    },
+    {
       "id": "greenhouse:newsela:8211355",
       "company": "Newsela",
       "title": "Senior Marketing Operations Analyst",
@@ -11132,7 +11158,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:pathstream",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -15489,6 +15515,35 @@
       ]
     },
     {
+      "id": "greenhouse:samsara:8498922",
+      "company": "Samsara",
+      "title": "Scaled Implementation Consultant, Canada",
+      "location": "Remote - Toronto",
+      "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
+      "posted": "2026-12-17",
+      "fingerprint": "e60238d8f5c65228dab215afe80b8d19614bc3cf9f9538a2983517d425edd7aa",
+      "pay": "$87,125–$102,500",
+      "salaryQuote": "Annual Base Salary $87,125 — $102,500 CAD",
+      "requirements": [
+        "2-4 years of experience in a Customer Success, account management, or consulting role. Scaled SaaS experience preferred",
+        "Experience supporting or working with technical products",
+        "Excellent consultative skills with experience in end-to-end system implementations",
+        "Bachelor’s degree from a 4-year institution",
+        "Has experience managing a high-volume customer base in B2B SaaS"
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:samsara",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 102500
+    },
+    {
       "id": "greenhouse:skillsoft:4736302005",
       "company": "Skillsoft",
       "title": "Senior Director, Commercial Operations",
@@ -16039,7 +16094,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:submittable",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -16423,6 +16478,31 @@
       ]
     },
     {
+      "id": "greenhouse:versaterm:5514456008",
+      "company": "Versaterm",
+      "title": "Senior Manager, Renewals",
+      "location": "U.S. (Remote)",
+      "url": "https://job-boards.greenhouse.io/versaterm/jobs/5514456008",
+      "posted": "2026-12-17",
+      "fingerprint": "6caee969c60f9f17079b18b3e18b9eb45ff8d283c7f88a01e6ce80d0c134b8a3",
+      "requirements": [
+        "Balance customer experience with commercial discipline and risk management.",
+        "Bachelor’s degree in Business Administration, Finance, Economics, Marketing, or a related field (or equivalent experience).",
+        "5-8 years of experience in renewals, deal desk, customer success operations, or commercial account management with at least 1-3+ years of people leadership experience, including coaching and performance management."
+      ],
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:versaterm",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ]
+    },
+    {
       "id": "greenhouse:wikimedia:8138079",
       "company": "Wikimedia Foundation",
       "title": "Principal, Executive Communications",
@@ -16506,7 +16586,7 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8319366",
       "posted": "2026-10-28",
-      "fingerprint": "dd22c0a0a8d915c280bc8193e8dfb393bdac64439c30a81823186286d5f8f091",
+      "fingerprint": "6ff51dad0ee6503cd231f357f425aaa2af56ffe71c276db9276a4675d5a01212",
       "requirements": [
         "5+ years of experience contributing on design teams.",
         "Bachelor's degree and/or Masters degree, or equivalent in related work experience",
@@ -22976,6 +23056,17 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+      "company": "JetBrains",
+      "title": "Technical Program Manager - Business Systems",
+      "track": "Program operations",
+      "fit": 8,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/a-line-medicaid-program-operations-specialist-178828",
       "company": "A-Line",
       "title": "Medicaid Program Operations Specialist {178828}",
@@ -23015,17 +23106,6 @@
       "track": "Events & regulation",
       "fit": 8,
       "location": "USA Only",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
-      "company": "JetBrains",
-      "title": "Technical Program Manager - Business Systems",
-      "track": "Program operations",
-      "fit": 8,
-      "location": "Anywhere in the World",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -24967,12 +25047,12 @@
     },
     {
       "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/446064171c4d4d62b4c2b836879a9380-peer-specialist-training-coordinator-depression-and-bipolar-support-alliance-chicago",
-      "company": "Depression and Bipolar Support Alliance",
-      "title": "Peer Specialist Training Coordinator",
+      "url": "https://www.idealist.org/en/nonprofit-job/4d91aac8aff341409dd48448a992ccf1-center-for-high-school-success-chss-director-of-data-solutions-analytics-stand-for-children-portland",
+      "company": "Stand for Children",
+      "title": "Center for High School Success (CHSS) Director of Data Solutions & Analytics",
       "track": "Other",
       "fit": 1,
-      "location": "Remote Illinois, US",
+      "location": "Remote United States",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -25127,28 +25207,6 @@
       "track": "Other",
       "fit": 0,
       "location": "Anywhere in the World",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3588400/recurrent-faculty-member-maternal-fetal-medicine-odessa/",
-      "company": "Texas Tech University Health Sciences Center",
-      "title": "Recurrent Faculty Member - Maternal Fetal Medicine - Odessa",
-      "track": "Other",
-      "fit": 0,
-      "location": "Odessa",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3588390/project-manager-epic-projects/",
-      "company": "Texas Tech University Health Sciences Center",
-      "title": "Project Manager - Epic Projects",
-      "track": "Other",
-      "fit": 0,
-      "location": "Lubbock",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -25365,8 +25423,7 @@
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -25440,12 +25497,12 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 25
+      "count": 26
     },
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 203
+      "count": 204
     },
     {
       "company": "DonorsChoose",
@@ -25516,7 +25573,7 @@
     {
       "company": "Figma",
       "status": "ok",
-      "count": 156
+      "count": 155
     },
     {
       "company": "Fleetworthy",
@@ -25572,7 +25629,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 237
+      "count": 233
     },
     {
       "company": "GoGuardian",
@@ -25632,8 +25689,8 @@
     },
     {
       "company": "Idealist",
-      "count": 20,
-      "unique": 20,
+      "count": 18,
+      "unique": 18,
       "matched": 0,
       "candidates": 1,
       "actionable": 0,
@@ -25654,7 +25711,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25758,7 +25815,7 @@
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 23
+      "count": 24
     },
     {
       "company": "New Engen",
@@ -25793,7 +25850,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 24
+      "count": 25
     },
     {
       "company": "Pendo",
@@ -25899,12 +25956,12 @@
     {
       "company": "Riot Games",
       "status": "ok",
-      "count": 186
+      "count": 189
     },
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 306
+      "count": 310
     },
     {
       "company": "Scholastic",
@@ -25963,8 +26020,7 @@
     },
     {
       "company": "Summit",
-      "status": "ok",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Superside",
@@ -26037,18 +26093,17 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "partial",
-      "count": 76
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 87
+      "count": 86
     },
     {
       "company": "Versaterm",
       "status": "ok",
-      "count": 35
+      "count": 37
     },
     {
       "company": "Vox Media",
@@ -26067,8 +26122,8 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2215,
-      "unique": 2133,
+      "count": 2213,
+      "unique": 2131,
       "matched": 21,
       "candidates": 231,
       "actionable": 1,
