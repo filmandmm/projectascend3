@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T02:25:12.747Z",
+  "checkedAt": "2026-12-18T02:53:30.011Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -3913,19 +3913,26 @@
       "pay": "$88,200–$111,000",
       "salaryQuote": "The expected salary range for this position is $88,200 - $111,000",
       "requirements": [
-        "Our team will review all applications on an ongoing basis and if we believe your qualifications would make a great fit, we'll contact you to schedule an informational interview."
+        "4-6+ years working in CS and AI education, ideally including recent classroom experience teaching CS and AI"
       ],
       "checked": "2026-12-17",
       "status": "open",
-      "review": "unreviewed",
+      "review": "stretch",
       "track": "Learning & curriculum",
       "fit": 11,
-      "gap": "Kentucky eligibility is unverified.",
+      "gap": "Verify four to six years working in CS and AI education. General classroom teaching and use of AI tools alone do not establish that experience.",
       "source": "greenhouse:codeorg",
       "checks": [
         "Kentucky eligibility is unverified."
       ],
-      "maxBase": 111000
+      "maxBase": 111000,
+      "discovery": [
+        {
+          "name": "Remote Rocketship",
+          "url": "https://boards.greenhouse.io/codeorg/jobs/4764269005"
+        }
+      ],
+      "rationale": "Developing entire courses and teacher materials aligns with the work. The subject-specific requirement is a substantial gap."
     },
     {
       "id": "greenhouse:codepath:5045607007",
@@ -10666,6 +10673,12 @@
       "source": "greenhouse:navapbc",
       "checks": [
         "Confirm base pay."
+      ],
+      "discovery": [
+        {
+          "name": "Remote Rocketship",
+          "url": "https://boards.greenhouse.io/navapbc/jobs/4558975009"
+        }
       ]
     },
     {
@@ -12036,7 +12049,7 @@
       "title": "Manager, Program Evaluation",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/relaygraduateschoolofeducation/jobs/8488146",
-      "posted": "2026-12-17",
+      "posted": "2026-12-16",
       "fingerprint": "85fe10e2870f063a500fec4ac53ecbe01f2afbd62051d7e5d670f5f80dad0295",
       "requirements": [
         "Bachelor's degree or equivalent experience",
@@ -12047,15 +12060,18 @@
       ],
       "checked": "2026-12-17",
       "status": "open",
-      "review": "unreviewed",
+      "review": "followup",
       "track": "Other",
       "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "Confirm three years of evaluation or analysis, survey platforms and dashboard tools. Apply by January 8 for full consideration.",
       "source": "greenhouse:relaygraduateschoolofeducation",
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
-      ]
+        "Confirm remote employment from Kentucky and occasional travel."
+      ],
+      "pay": "$77,700–$105,900",
+      "salaryQuote": "Relay compensation models are differentiated based on the cost of labor of where the job will be performed. The offer range for this position is $86,600-$116,500 for high cost-of-labor markets (New York City, San Francisco/Bay Area, Seattle, and Los Angeles metropolitan statistical areas), and $77,700-$105,900 for all other cost-of-labor markets.",
+      "maxBase": 105900,
+      "rationale": "Teaching provides K–12 context and experience using performance data to adjust instruction."
     },
     {
       "id": "greenhouse:relaygraduateschoolofeducation:8488326",
@@ -12063,23 +12079,28 @@
       "title": "Manager, Regulatory Operations & Evidence",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/relaygraduateschoolofeducation/jobs/8488326",
-      "posted": "2026-12-17",
+      "posted": "2026-12-15",
       "fingerprint": "de78ed616e93db3d6f260ace36afa660e3ebc32d7aa8faab73079695ad817cf1",
       "requirements": [
         "At least five (5) years of progressively responsible experience in regulatory operations, compliance, accreditation, project management, higher education administration, or a related field",
-        "Experience in higher education, educator preparation, or another regulated environment"
+        "Experience managing complex processes involving multiple contributors, deadlines, and dependencies",
+        "Experience building and maintaining structured records, tracking systems, or evidence repositories",
+        "Strong spreadsheet, data management, document-management, and reporting skills, with the ability to learn new platforms"
       ],
       "checked": "2026-12-17",
       "status": "open",
-      "review": "unreviewed",
+      "review": "ready",
       "track": "Events & regulation",
       "fit": 11,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "Rolling review. Apply by January 5 for full consideration. Show how you tracked missing credentials, coordinated officials and resolved issues before an event. Document five years across related roles without counting overlapping dates twice.",
       "source": "greenhouse:relaygraduateschoolofeducation",
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
-      ]
+        "Confirm remote employment from Kentucky and occasional travel."
+      ],
+      "pay": "$77,700–$105,900",
+      "salaryQuote": "Relay compensation models are differentiated based on the cost of labor of where the job will be performed. The offer range for this position is $85,500-$116,500 for high cost-of-labor markets (New York City, San Francisco/Bay Area, Seattle, and Los Angeles metropolitan statistical areas), and  $77,700-$105,900 for all other cost-of-labor markets.",
+      "maxBase": 105900,
+      "rationale": "State licensing work covers confidential records, credential checks, deadlines and official reporting. Earlier campus recreation management adds experience coordinating staff and implementing policy in higher education."
     },
     {
       "id": "greenhouse:renaissancelearning-nam:5288102008",
@@ -16786,10 +16807,10 @@
       ],
       "checked": "2026-12-17",
       "status": "open",
-      "review": "ready",
+      "review": "followup",
       "track": "Program operations",
       "fit": 7,
-      "gap": "Confirm an offer of $72,000 or more. Up to 10% travel and occasional extended hours. The posting excludes California.",
+      "gap": "The application page returned HTTP 504. Verify that the form is available again before applying.",
       "source": "icims:isc2",
       "rationale": "The member program role accepts community engagement or related service. Event coordination, supporting regulated participants, tracking records and using AI tools all transfer.",
       "pay": "",
@@ -20422,7 +20443,7 @@
       "url": "https://americanredcross.wd1.myworkdayjobs.com/American_Red_Cross_Careers/job/Lexington-KY/Community-Disaster-Program-Manager_RC92720",
       "posted": "2026-11-25",
       "fingerprint": "9568a413bfb3249d66585e4f7c4983192690ebf7ce613b1754efc8ab9c902121",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -20453,7 +20474,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-I_REQ-4702",
       "posted": "2026-10-29",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "requirement": "Bachelor’s degree in Education or a related field + 0-3 years’ experience",
       "rationale": "An education degree and original curriculum assessments meet the broad entry requirement. Use a short sample showing how a passage, question, and scoring guide fit together.",
       "gap": "Entry-level item writing. Use an original reading and scoring example. Travel is one to six weeks annually. Ask at first contact whether annual base pay reaches $72,000.",
@@ -20480,7 +20501,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-II-ELA-Test-Development_REQ-4719",
       "posted": "2026-11-19",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "requirement": "2-3 years of relevant professional experience in education, curriculum development, assessment development, content creation, or a related field.",
       "rationale": "Highlight original source readings, assessment items, and criteria-based review. Connect Social Studies education and literacy-oriented curriculum work to the related-degree provision.",
       "gap": "The employer allows a related discipline. Show literacy work from social studies and a sample of your original passages and assessments. Ask at first contact whether annual base pay reaches $72,000.",
@@ -20504,7 +20525,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4695-1",
       "posted": "2026-10-29",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -20531,7 +20552,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4703-1",
       "posted": "2026-11-03",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -20563,7 +20584,7 @@
       "requirements": [
         "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -20579,7 +20600,7 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
-      "company": "Cambium Learning Group",
+      "company": "Time4Learning",
       "title": "Senior Implementation Security Engineer",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
@@ -20639,7 +20660,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
       "posted": "2026-09-23",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -20658,22 +20679,27 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
-      "company": "Cambium Learning Group",
+      "company": "Time4Learning",
       "title": "Senior Technical Project Manager",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
-      "posted": "",
-      "fingerprint": "",
+      "posted": "2026-12-16",
+      "fingerprint": "6ce70d5abb165a78c086c4368f0c3eda8fb46663d6d496ecb28684436da0b91e",
       "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
-      "fit": 1,
+      "track": "Program operations",
+      "fit": 9,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
+      ],
+      "requirements": [
+        "Bachelor's degree in Computer Science, Engineering, Information Systems, Data Analytics or a related technology-focused discipline.",
+        "Database Skills: Hands-on experience with SQL Server, including the ability to write custom scripts from scratch.",
+        "Ideal candidates will also demonstrate strong proficiency in Jira and Confluence, prior experience in production support environment, and an understanding of AI system integration."
       ]
     },
     {
@@ -20683,7 +20709,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
       "posted": "2026-10-05",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -20708,7 +20734,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Sr-Agile-Project-Manager_REQ-4676",
       "posted": "2026-10-28",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -20726,7 +20752,7 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Technical-Project-Manager-II_REQ-4735",
-      "company": "Cambium Learning Group",
+      "company": "Time4Learning",
       "title": "Technical Project Manager II",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Technical-Project-Manager-II_REQ-4735",
@@ -20734,10 +20760,10 @@
       "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "f7f23d98b63e9a9b71f4364c1ea2dfaa47cafbf8dd21921b63f0fdaf85ef4dfe",
-      "fit": 1,
+      "fit": 11,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Bachelor's degree in Computer Science, Information Technology, Software Engineering, Business Information Systems, or a related field with 3+ years of relevant experience; or a Master's degree in a related field with 2+ years of relevant experience."
@@ -20754,7 +20780,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Customer-Success-Manager_REQ-1918",
       "posted": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -20784,7 +20810,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/K-12-Education-Sales-Representative_REQ-1924",
       "posted": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -20805,7 +20831,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Professional-Learning-Facilitator_REQ-1925",
       "posted": "2022-06-02",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -20822,7 +20848,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Program-Manager_REQ-1926",
       "posted": "2022-06-02",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
@@ -20845,7 +20871,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Technical-Project-Manager--SQL_REQ-1928",
       "posted": "2022-06-02",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -20906,10 +20932,10 @@
       "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Workforce development",
       "source": "workday:https://cengage.wd5.myworkdayjobs.com/wday/cxs/cengage/CengageNorthAmericaCareers",
       "fingerprint": "902f8b8678aa5406b74729208031022a38e66f243c60fbf6841c725e96cb7b14",
-      "fit": 0,
+      "fit": 4,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Bachelor's degree or equivalent related experience.",
@@ -20930,14 +20956,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-Science-Assessment-Development_REQ003048",
       "posted": "2026-11-23",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "3671513b300551baca0f60d0a6e9bf8cc9b3701a590f53e0d1c851b287c567dd",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 11,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$60,000–$100,000",
       "salaryQuote": "The hiring range for this role is $60,000–$100,000",
       "requirements": [
@@ -20947,8 +20973,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 100000
     },
@@ -20960,7 +20985,7 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-State-Experience-Operations_REQ003078",
       "posted": "2026-12-14",
       "fingerprint": "3856de03b4c2609abcc38c54d3bed36ea5a78d5a4cd9096d86c2167311eca54b",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -20993,7 +21018,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--Test-Security-and-Score-Validity_REQ003060",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "requirement": "",
       "rationale": "",
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
@@ -21021,14 +21046,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AI-Assisted-Solutions-1_REQ002932",
       "posted": "2026-10-01",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "d80d2f20f3000247b212a63fd515b4dd390d15f4dea35a87df6fb8df733289a7",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 15,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$88,000–$135,000",
       "salaryQuote": "The hiring range for this role is $88,000 - $135,000",
       "requirements": [
@@ -21039,8 +21064,7 @@
         "A master’s degree or equivalent education and experience is strongly preferred."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 135000
     },
@@ -21051,7 +21075,7 @@
       "location": "Remote · U.S.",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Assessment-Production_REQ003038",
       "posted": "2026-11-17",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -21082,14 +21106,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Italian-Language-and-Culture--Curriculum-and-Assessment_REQ003027",
       "posted": "2026-11-13",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "930fcf0b6237053e6fe414bf4911c0aa8bb4665bad7655e35965f26ec72ddb9f",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
@@ -21099,8 +21123,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 135000
     },
@@ -21110,19 +21133,27 @@
       "title": "Director, AP State Experience Funding and Implementation",
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-State-Experience-Funding-and-Implementation_REQ003079",
-      "posted": "",
-      "fingerprint": "",
-      "checked": "2026-12-16",
+      "posted": "2026-12-15",
+      "fingerprint": "4b40ea9639dfc0dec82f7573c8269810da66925d6c41da7d63891319f53b76ba",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 11,
+      "gap": "Kentucky eligibility is unverified.",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
-      ]
+        "Kentucky eligibility is unverified."
+      ],
+      "pay": "$80,000–$130,000",
+      "salaryQuote": "The hiring range for this role i s s $80,000 - $130,000",
+      "requirements": [
+        "A master’s degree in public policy, education policy, finance, or a related field",
+        "Experience with CTE funding or career cluster reporting",
+        "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
+        "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
+      ],
+      "maxBase": 130000
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--Educator-Community-Implementation_REQ003068",
@@ -21156,14 +21187,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Higher-Education-Data-Strategy---Analytics_REQ003015",
       "posted": "2026-12-08",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "5d2c7c649bcf06370ffda1994e0da0b3203b92e6acdf5b8ff49db7479378483a",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 12,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$80,000–$125,000",
       "salaryQuote": "The hiring range for this role is $80,000–$125,000",
       "requirements": [
@@ -21174,8 +21205,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 125000
     },
@@ -21186,14 +21216,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950",
       "posted": "2026-11-23",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "39b2a70e005778b6e2be02ccb2e41313b021f219f34d8c5575b3740c5fd26815",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$88,000–$140,000",
       "salaryQuote": "The hiring range for this role is $88,000–$140,000",
       "requirements": [
@@ -21204,8 +21234,7 @@
         "At College Board, we offer more than a paycheck- we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 140000
     },
@@ -21242,14 +21271,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Student-Activation-Partnerships_REQ003052",
       "posted": "2026-11-24",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f55cf2d63a398f5f666e3e8bbcb426c187e65471a632fd79e4d4f092566f73c3",
-      "fit": 1,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 8,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$80,000–$130,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $130,000",
       "requirements": [
@@ -21259,8 +21288,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 130000
     },
@@ -21271,7 +21299,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Student-Activation-Programs_REQ003047",
       "posted": "2026-11-24",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -21303,14 +21331,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Talent-Enablement-Program-Manager_REQ003036",
       "posted": "2026-11-17",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "b702009f292b96350fdded8e23ff4cdd362cc8f1afc4e883042b91c06bcf61b2",
-      "fit": 1,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $135,000",
       "requirements": [
@@ -21321,8 +21349,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 135000
     },
@@ -21333,14 +21360,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director-I--AP-Calculus-Curriculum-and-Assessment_REQ003041",
       "posted": "2026-11-19",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f73454a313c5d3a7f16c331c2f45ea0b41f88a954284e933b411a0ce1a8dd2c9",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
@@ -21350,8 +21377,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 135000
     },
@@ -21362,14 +21388,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Executive-Director--AP-Curriculum---Assessment-Operations-and-Change-Management_REQ003065",
       "posted": "2026-12-04",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "e45a156030af0b518fcc05f3320c42b4c23929bdb48b53767784ca391cf6a351",
-      "fit": 7,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 17,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$136,000–$195,000",
       "salaryQuote": "The hiring range for this role is $136,000–$195,000",
       "requirements": [
@@ -21378,8 +21404,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 195000
     },
@@ -21391,12 +21416,12 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Curriculum-and-Assessment---AP-Spanish-and-World-Languages_REQ003076",
       "posted": "2026-12-10",
       "fingerprint": "7f136f67d1ee40cc94d94c22eb69f480c2cda7aaecafa52b5626122dd4d92685",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 17,
+      "gap": "Kentucky eligibility is unverified.",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "pay": "$108,000–$165,000",
       "salaryQuote": "The hiring range for this role is $108,000-$165,000",
@@ -21407,8 +21432,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 165000
     },
@@ -21442,14 +21466,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Manager--AP-Social-Science--Curriculum-and-Assessment_REQ003053-1",
       "posted": "2026-11-30",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "5d7df8ba1e01d6a44fecd74ebdcdf9cca7b158dc75e7ac5c252442a08e0bd720",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 17,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$108,000–$165,000",
       "salaryQuote": "The hiring range for this role is $108,000 - $165,000",
       "requirements": [
@@ -21459,8 +21483,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 165000
     },
@@ -21471,14 +21494,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Vice-President--State-and-District-Partnerships_REQ003072",
       "posted": "2026-12-08",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "1f1a1a27fbc18ef0229b9a8ee408c27895d4f08be7d4b958fd972d513b7128cd",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 16,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$349,000–$446,000",
       "salaryQuote": "The hiring range for this role is $349,000 - $446,000",
       "requirements": [
@@ -21489,8 +21512,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 446000
     },
@@ -21501,14 +21523,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Vice-President--Sales-Strategy-and-Operations_REQ003074-1",
       "posted": "2026-12-08",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Program operations",
+      "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "41caef3f8a11f1eb75fcb5bd5f48dda22f0ee158686467312b8f7accbd4a55fc",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$209,000–$306,000",
       "salaryQuote": "The hiring range for this role is $209,000–$306,000",
       "requirements": [
@@ -21519,8 +21541,7 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 306000
     },
@@ -21564,9 +21585,9 @@
       "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
-      "fit": 1,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "track": "Learning & curriculum",
+      "fit": 15,
+      "gap": "Kentucky eligibility is unverified.",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "pay": "$95,100–$142,600",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
@@ -21578,8 +21599,7 @@
         "All degrees must be conferred and from a regionally accredited institution. Copies of required certificates and licenses and unofficial transcripts for all graduate degrees with the institution and conferred degree and date must be attached."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 142600
     },
@@ -21618,8 +21638,8 @@
       "track": "Program operations",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "8209559fdf9af5597cc882a04e55cfeecde6b226a79704b975e83665b79f675f",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 9,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$67,700–$101,500",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -21630,8 +21650,7 @@
         "Experience with Salesforce, Excel, and other data analysis tools strongly preferred."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 101500
     },
@@ -21647,8 +21666,8 @@
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 12,
+      "gap": "Kentucky eligibility is unverified.",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "pay": "$95,100–$142,600",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
@@ -21657,8 +21676,7 @@
         "Experience working with technical teams and familiarity with developing new products or enhancing existing ones in an agile environment."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 142600
     },
@@ -21694,11 +21712,11 @@
       "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Events & regulation",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "584268d57cfe6bc285a1d71b8de6d8aaa2d5e6dbb2ac2dc46ee04c8a6bafae0b",
-      "fit": 3,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 16,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$75,800–$113,700",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -21706,8 +21724,7 @@
         "3-5 years’ experience in clinical practice; prior clinical coordinator experience, preferable."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 113700
     },
@@ -21721,11 +21738,11 @@
       "checked": "2026-12-17",
       "status": "open",
       "review": "unreviewed",
-      "track": "Other",
+      "track": "Partner enablement",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "bedf75b57e6e85710849a1325639a3934210e71cf43d3863e1cb4d3fd36a3db4",
-      "fit": 1,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified.",
       "pay": "$133,600–$200,400",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -21735,8 +21752,7 @@
         "Bachelor’s degree in Design, Human-Computer Interaction, Computer Science, Engineering, Data Science, Cognitive Science, Learning Science, or a related field, (Master’s preferred) or equivalent work experience."
       ],
       "checks": [
-        "Kentucky eligibility is unverified.",
-        "Confirm base pay."
+        "Kentucky eligibility is unverified."
       ],
       "maxBase": 200400
     },
@@ -21747,7 +21763,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Sr-Sales-Operations-Analyst_R31584",
       "posted": "",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Program operations",
@@ -21774,7 +21790,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---FL---Remote/High-School-Academic-Administrator_JR117109",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -21802,7 +21818,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---NC---Remote/Elementary-School-Assistant-Academic-Administrator_JR116585",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -21826,7 +21842,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/Extra-Curricular-Manager_JR117207",
       "posted": "2026-12-11",
       "fingerprint": "fb789732b3cd503f9f9c678020151347494a92742f71d47b4ac82b5b7df19a32",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "status": "open",
       "review": "followup",
       "track": "Learning & curriculum",
@@ -21961,6 +21977,60 @@
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
+      ]
+    },
+    {
+      "id": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External:/job/United-States/Manager--Training---Quality_JR-026904",
+      "company": "Western Governors University",
+      "title": "Manager, Training & Quality",
+      "location": "United States",
+      "url": "https://wgu.wd5.myworkdayjobs.com/External/job/United-States/Manager--Training---Quality_JR-026904",
+      "posted": "2026-12-17",
+      "fingerprint": "270cbd952e0a3466ded97c08be36aa37e6ed4ded8c8a12ceff351adad8287a4f",
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "requirements": [
+        "Knowledge and experience with technology integrations.",
+        "Bachelor’s degree in information technology, Computer Science, Business, Instructional Design, or related field.",
+        "Experience with ServiceNow or other IT incident management software.",
+        "Experience with Genesys workforce management and workforce engagement.",
+        "Experience with Articulate, Adobe Suite, or other media creation tools."
+      ]
+    },
+    {
+      "id": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External:/job/United-States/School-of-Business--Program-Mentor--Full-Time-_JR-026898-1",
+      "company": "Western Governors University",
+      "title": "School of Business: Program Mentor (Full-Time)",
+      "location": "United States",
+      "url": "https://wgu.wd5.myworkdayjobs.com/External/job/United-States/School-of-Business--Program-Mentor--Full-Time-_JR-026898-1",
+      "posted": "2026-12-17",
+      "fingerprint": "c2b91dddcdd0fc9dc6184ab7968c49d0fc7c4ae692703523cab98954c640d52e",
+      "checked": "2026-12-17",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 4,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "workday:https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "requirements": [
+        "Masters or Advanced degree in Business, Education or related field.",
+        "Minimum 3 years of experience providing student support, mentoring, coaching and/or instruction.",
+        "Strong experience with distance education and distance learning students is preferred.",
+        "Department Specific Minimum Qualifications:",
+        "Separate qualifications and/or licensure may be required for some degree programs."
       ]
     }
   ],
@@ -23133,17 +23203,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/benzinga-product-manager-backend-systems",
-      "company": "Benzinga",
-      "title": "Product Manager - Backend Systems",
-      "track": "Program operations",
-      "fit": 8,
-      "location": "USA Only",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
       "company": "Maven Clinic",
       "title": "Senior Provider Operations Manager",
@@ -23550,17 +23609,6 @@
       "posted": ""
     },
     {
-      "name": "Remote Rocketship",
-      "url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/us---remote-any-location/instructional-designer_47019",
-      "company": "Guidehouse",
-      "title": "Instructional Designer",
-      "track": "Learning & curriculum",
-      "fit": 7,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
       "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887",
       "company": "Lyra Health",
@@ -23870,35 +23918,24 @@
     },
     {
       "name": "Remote Rocketship",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/curriculum-developer--remote-_r31224",
+      "company": "CrowdStrike",
+      "title": "Curriculum Developer",
+      "track": "Learning & curriculum",
+      "fit": 6,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
       "url": "https://eetz.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2600793",
       "company": "GP Strategies Corporation",
       "title": "Learning Architect",
       "track": "Learning & curriculum",
       "fit": 6,
       "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/f631d597336939b4041fbf6f99b99804/jobs/197164",
-      "company": "Index Analytics LLC",
-      "title": "Instructional Designer",
-      "track": "Learning & curriculum",
-      "fit": 6,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://boards.greenhouse.io/dlhcorporation/jobs/5318576007",
-      "company": "DLH Corporation",
-      "title": "Assessment and Implementation Project Manager",
-      "track": "Partner enablement",
-      "fit": 6,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
@@ -24177,6 +24214,17 @@
       "posted": "2026-11-30"
     },
     {
+      "name": "EDUCAUSE",
+      "url": "https://jobs.educause.edu/job/associate-ciso-operations/87224068/",
+      "company": "Princeton University",
+      "title": "Associate CISO, Operations",
+      "track": "Program operations",
+      "fit": 5,
+      "location": "Associate CISO, Operations",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
       "name": "Built In",
       "url": "https://builtin.com/job/senior-product-manager-data-analytics/13520397",
       "company": "ClassWallet",
@@ -24199,25 +24247,47 @@
       "posted": ""
     },
     {
-      "name": "EDUCAUSE",
-      "url": "https://jobs.educause.edu/job/associate-ciso-operations/87224068/",
-      "company": "Princeton University",
-      "title": "Associate CISO, Operations",
-      "track": "Program operations",
+      "name": "Remote Rocketship",
+      "url": "https://intervarsity.wd1.myworkdayjobs.com/intervarsitychristianfellowshipcareers/job/remote---usa/digital-learning-designer_r0002222",
+      "company": "CNE Christian Foundation",
+      "title": "Digital Learning Designer",
+      "track": "Learning & curriculum",
       "fit": 5,
-      "location": "Associate CISO, Operations",
-      "checked": "2026-12-14",
+      "location": "Remote United States",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
-      "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/234qdlloi5a0h287",
-      "company": "Precision Tune Auto Care",
-      "title": "Director of Corporate Owned Center Operations",
-      "track": "Program operations",
+      "name": "Remote Rocketship",
+      "url": "https://apply.ukg.com/careers/job/893399160669",
+      "company": "UKG",
+      "title": "Lead Learning Experience Designer",
+      "track": "Learning & curriculum",
       "fit": 5,
-      "location": "Ashburn, Virginia, United States",
-      "checked": "2026-12-14",
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://fleetpride.wd1.myworkdayjobs.com/fleetpridecareer/job/remote-indiana/technician-instructional-designer_req26-24739",
+      "company": "FleetPride",
+      "title": "Senior Manager, Technician Instructional Designer",
+      "track": "Learning & curriculum",
+      "fit": 5,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://jobs.livingstonintl.com/job/Instructional-Designer-Customs-Brokerage-TX/1458905400/",
+      "company": "Livingston International",
+      "title": "Instructional Designer – Customs Brokerage",
+      "track": "Learning & curriculum",
+      "fit": 5,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
@@ -24228,18 +24298,7 @@
       "track": "Learning & curriculum",
       "fit": 5,
       "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dd9e72a2-3085-442e-ae2f-e6ed8e5053a2&ccId=9200471619926_2&jobId=530531",
-      "company": "Goodwill Industries International",
-      "title": "Senior Specialist, Instructional Designer",
-      "track": "Learning & curriculum",
-      "fit": 5,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
@@ -24540,6 +24599,39 @@
       "posted": "2026-12-04"
     },
     {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/nonprofit-job/4669a9ae08fa41a48134b4a8d068019b-vice-president-for-operations-shift-project-ltd-new-york",
+      "company": "Shift Project Ltd",
+      "title": "Vice President for Operations",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/instructional-designer_r055748-1",
+      "company": "Ensemble Health Partners",
+      "title": "Instructional Designer",
+      "track": "Learning & curriculum",
+      "fit": 4,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://boards.greenhouse.io/cybermediatechnologies/jobs/5510819008",
+      "company": "Cybermedia Technologies, LLC (CTEC)",
+      "title": "Instructional Designer / Content Developer",
+      "track": "Learning & curriculum",
+      "fit": 4,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
       "name": "Remote Rocketship",
       "url": "https://jobs.lever.co/pointclickcare/b5d0760b-92bb-4f7f-9ab7-b38006e44bcb",
       "company": "PointClickCare",
@@ -24547,95 +24639,51 @@
       "track": "Partner enablement",
       "fit": 4,
       "location": "Remote United States",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
       "name": "Remote Rocketship",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Professional-Instructional-Designer-TX-99999/1457487900/",
-      "company": "Gainwell Technologies",
-      "title": "Professional Instructional Designer",
-      "track": "Learning & curriculum",
+      "url": "https://lmcu.wd5.myworkdayjobs.com/lmcucareersite/job/remote-oh/project-manager-iii_req-2026-7148-1",
+      "company": "LMCU",
+      "title": "Project Manager III",
+      "track": "Events & regulation",
       "fit": 4,
       "location": "Remote United States",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
       "name": "Remote Rocketship",
-      "url": "https://seattlechildrens.wd5.myworkdayjobs.com/external/job/washington-remote/learning-experience-designer---people---culture_r264914",
-      "company": "Seattle Children's",
-      "title": "Learning Experience Designer – People & Culture",
+      "url": "https://boards.greenhouse.io/lottebiologicsusallc/jobs/5514383008",
+      "company": "LOTTE BIOLOGICS",
+      "title": "Senior Project Manager, Project Management Office (PMO)",
+      "track": "Program operations",
+      "fit": 4,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://apply.clearcompany.com/slipstream-it?jobId=19b3c649-3cb5-4796-9b11-52356d79b5a2",
+      "company": "Slipstream IT",
+      "title": "Data Lake Project Manager",
       "track": "Partner enablement",
       "fit": 4,
       "location": "Remote United States",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
       "name": "Remote Rocketship",
-      "url": "https://boards.greenhouse.io/anaplan/jobs/8971919002",
-      "company": "Anaplan",
-      "title": "Learning Architect and Designer",
-      "track": "Learning & curriculum",
-      "fit": 4,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://neovance.rec.pro.ukg.net/END1501EDBL/JobBoard/da8670b9-9a55-418b-a572-6644687cc480/OpportunityDetail?opportunityId=b7f0dc03-7f90-46aa-b934-a26a8cd6013d",
-      "company": "Neovance",
-      "title": "Project Manager",
-      "track": "Program operations",
-      "fit": 4,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://yale.wd1.myworkdayjobs.com/terminated_layoff_external_career_site/job/off-campus-within-connecticut/it--project-manager-1_140071wd-1",
-      "company": "Yale University",
-      "title": "IT Project Manager",
-      "track": "Program operations",
-      "fit": 4,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://jobs.ashbyhq.com/lumin-digital/54d216d9-c7b4-4ac9-bc70-ce2c04be20e4",
-      "company": "Lumin Digital",
-      "title": "Project Manager",
-      "track": "Partner enablement",
-      "fit": 4,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://ioausa.wd5.myworkdayjobs.com/ioa_careers/job/florida-remote/senior-project-manager---project-management-office_r-1713",
-      "company": "Insurance Office of America",
-      "title": "Senior Project Manager – Project Management Office",
-      "track": "Program operations",
-      "fit": 4,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://pinnaclegroup.wd1.myworkdayjobs.com/pinnaclegroup/job/remote-mi/program-manager_jr1322",
-      "company": "Pinnacle Group, Inc.",
+      "url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/us--tx--remote/program-manager_j0110349",
+      "company": "Iron Mountain",
       "title": "Program Manager",
-      "track": "Program operations",
+      "track": "Partner enablement",
       "fit": 4,
       "location": "Remote United States",
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
@@ -24771,6 +24819,28 @@
       "posted": "2026-12-02"
     },
     {
+      "name": "ATD",
+      "url": "https://jobs.td.org/job/2027-future-talent-program-3dt-operations-co-op/87523663/",
+      "company": "Merck",
+      "title": "2027 Future Talent Program - 3DT Operations - Co-op",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "New",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "ATD",
+      "url": "https://jobs.td.org/job/2027-future-talent-program-value-and-implementation-outcom/87523585/",
+      "company": "Merck",
+      "title": "2027 Future Talent Program - Value and Implementation Outcom…",
+      "track": "Partner enablement",
+      "fit": 3,
+      "location": "New",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38570/",
       "company": "Stand for Children Leadership Center",
@@ -24778,6 +24848,50 @@
       "track": "Other",
       "fit": 3,
       "location": "Remote (US)",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://promedica.wd12.myworkdayjobs.com/external_careers/job/remote---us/epic-elearning-design-specialist_jr-10741",
+      "company": "ProMedica",
+      "title": "Epic eLearning Design Specialist",
+      "track": "Other",
+      "fit": 3,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://aah.wd115.myworkdayjobs.com/external/job/remote/events-project-manager---clinician-recruitment--remote-_r281151",
+      "company": "Advocate Health",
+      "title": "Events Project Manager – Clinician Recruitment",
+      "track": "Other",
+      "fit": 3,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://boards.greenhouse.io/energysolutions/jobs/5320713007",
+      "company": "EnergySolutions",
+      "title": "Senior Project Manager, Energy Efficiency",
+      "track": "Program operations",
+      "fit": 3,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://solvenergy.wd1.myworkdayjobs.com/solv_external_career/job/winslow-az/hv-project-manager--remote-_j14386",
+      "company": "SOLV Energy",
+      "title": "HV Project Manager",
+      "track": "Events & regulation",
+      "fit": 3,
+      "location": "Remote United States",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -24790,17 +24904,6 @@
       "fit": 3,
       "location": "Full-time $135k – $185k Remote • Santa Clara 7 days ago",
       "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://promedica.wd12.myworkdayjobs.com/external_careers/job/remote---us/epic-elearning-design-specialist_jr-10741",
-      "company": "ProMedica",
-      "title": "Epic eLearning Design Specialist",
-      "track": "Other",
-      "fit": 3,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
       "posted": ""
     },
     {
@@ -24903,6 +25006,61 @@
       "posted": ""
     },
     {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/afc6l7o6s3n7uzui",
+      "company": "Siemens",
+      "title": "Project Manager - Building Automation",
+      "track": "Events & regulation",
+      "fit": 2,
+      "location": "Norcross, Georgia, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/xwp0p3k5lxp9u2ya",
+      "company": "University of Illinois Urbana-Champaign",
+      "title": "Education",
+      "track": "Other",
+      "fit": 2,
+      "location": "Urbana, Illinois, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://leidos.wd5.myworkdayjobs.com/external/job/remote-us/project-analyst_r-00198979",
+      "company": "Leidos",
+      "title": "Project Analyst",
+      "track": "Program operations",
+      "fit": 2,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://coreandmain.wd1.myworkdayjobs.com/coreandmain/job/remote---north-carolina/project-manager---cig_46906-1",
+      "company": "Core & Main",
+      "title": "Project Manager – CIG",
+      "track": "Program operations",
+      "fit": 2,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/associate-project-manager_r0035550",
+      "company": "Epiq",
+      "title": "Associate Project Manager",
+      "track": "Program operations",
+      "fit": 2,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
       "name": "Wellfound",
       "url": "https://wellfound.com/jobs/4639896-education-engineer",
       "company": "Arize AI",
@@ -24911,72 +25069,6 @@
       "fit": 2,
       "location": "Full-time $100k – $175k 3 months ago",
       "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/yneua7ybvqyea9wo",
-      "company": "Shawnee State University",
-      "title": "Academic and Career Advisor, College of Arts & Sciences",
-      "track": "Other",
-      "fit": 2,
-      "location": "Portsmouth, Ohio, United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/8xrhidysmxm2pts4",
-      "company": "Prairie Restorations, Inc.",
-      "title": "Project Manager-Mgmt (APRIL/MAY START)",
-      "track": "Events & regulation",
-      "fit": 2,
-      "location": "Princeton, Minnesota, United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/united-states-remote/principal---sr-principal-technical-trainer--instructional-systems-designer-_r10262890-1",
-      "company": "Northrop Grumman",
-      "title": "Principal / Senior Principal Technical Trainer, Instructional Systems Designer",
-      "track": "Learning & curriculum",
-      "fit": 2,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/us---remote-any-location/jira-project-admin_47021",
-      "company": "Guidehouse",
-      "title": "Jira/Project Admin",
-      "track": "Partner enablement",
-      "fit": 2,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://poolcorp.wd1.myworkdayjobs.com/poolcorp/job/remote-la/it-project-manager-i--bmac-design_r22505-1",
-      "company": "POOLCORP",
-      "title": "IT Project Manager I, BMAC Design",
-      "track": "Partner enablement",
-      "fit": 2,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://careers-decisionpointcorp.icims.com/jobs/6018/senior-project-control-analyst/job?in_iframe=1",
-      "company": "DecisionPoint Corporation",
-      "title": "Senior Project Control Analyst",
-      "track": "Events & regulation",
-      "fit": 2,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
       "posted": ""
     },
     {
@@ -25047,9 +25139,174 @@
     },
     {
       "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/4d91aac8aff341409dd48448a992ccf1-center-for-high-school-success-chss-director-of-data-solutions-analytics-stand-for-children-portland",
-      "company": "Stand for Children",
-      "title": "Center for High School Success (CHSS) Director of Data Solutions & Analytics",
+      "url": "https://www.idealist.org/en/nonprofit-job/7ca07811f0d54fdea7fb01c50ffd9a99-us-program-consultant-rfp-american-india-foundation-new-york",
+      "company": "American India Foundation",
+      "title": "US Program Consultant RFP",
+      "track": "Other",
+      "fit": 1,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/0g558bj0ho1ngrgq",
+      "company": "URGOOD",
+      "title": "Creator Partnerships Intern",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Dallas, Texas, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/abs6xvmqntzfrt07",
+      "company": "Zora's House Inc",
+      "title": "Senior Programs Manager",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Columbus, Ohio, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/b34a2b7dnqwfs0ag",
+      "company": "City of Richmond, Indiana",
+      "title": "Community Recreation Coordinator",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Richmond, Indiana, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/bjj09ccdbpdrk1br",
+      "company": "EPIC `Ohana",
+      "title": "Family Finding Program Manager (Oahu, Full-Time)",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Honolulu County, Hawaii, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/hhi6cc8ophbmctmj",
+      "company": "Concacaf",
+      "title": "Commercial Partnerships Supervisor",
+      "track": "Program operations",
+      "fit": 1,
+      "location": "Miami, Florida, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/hy56itx152rzmoy8",
+      "company": "Girl Scouts of the Green and White Mountains",
+      "title": "Program Delivery Manager and Overnight Camp Director",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Thetford or Bedford or Portsmouth or Richmond",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/cpprqqg54krs7cmz",
+      "company": "Girl Scouts of the Green and White Mountains",
+      "title": "Program Delivery Specialist and Day Camp Director",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Bedford or Portsmouth or Richmond or Thetford",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/fc4kce7ukfe5uime",
+      "company": "Kitchell",
+      "title": "Senior Project Manager",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Half Moon Bay, California, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/bqei8q6k1c0cw2pw",
+      "company": "Kitchell",
+      "title": "Project Engineer",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Santa Rosa, California, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/7a3q21jdnidcwud2",
+      "company": "MAC Inc. Area Agency on Aging",
+      "title": "Dementia Community Health Worker (CCHW)",
+      "track": "Events & regulation",
+      "fit": 1,
+      "location": "Salisbury, Maryland, United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://jobs.ashbyhq.com/delinea/a6399bef-8c48-435a-826a-372b79539baf",
+      "company": "Delinea",
+      "title": "Senior eLearning Developer",
+      "track": "Other",
+      "fit": 1,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://boards.greenhouse.io/cybermediatechnologies/jobs/5510823008",
+      "company": "Cybermedia Technologies, LLC (CTEC)",
+      "title": "eLearning / Multimedia Developer",
+      "track": "Other",
+      "fit": 1,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/76cf0b70-8c1d-4cca-8793-2e15c843641a",
+      "company": "hims & hers",
+      "title": "Senior Program and Project Lead, Diagnostics and Devices",
+      "track": "Other",
+      "fit": 1,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://cpsi.wd1.myworkdayjobs.com/cpsi/job/remote---us/program-manager_jr102565",
+      "company": "TruBridge",
+      "title": "Program Manager",
+      "track": "Other",
+      "fit": 1,
+      "location": "Remote United States",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/chicago-il/retail-architect-project-manager--aviation-travel-speciality_req551504-1",
+      "company": "Jones Lang LaSalle Americas, Inc.",
+      "title": "Senior Project Manager, Retail Architecture",
       "track": "Other",
       "fit": 1,
       "location": "Remote United States",
@@ -25079,116 +25336,6 @@
       "posted": ""
     },
     {
-      "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/juopxhlbxv73nrh5",
-      "company": "Home Instead of the Black Hills",
-      "title": "Training and Quality Assurance Coordinator",
-      "track": "Events & regulation",
-      "fit": 1,
-      "location": "Rapid City, South Dakota, United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/fcbukfd2lvsmenfd",
-      "company": "Beaufort County South Carolina",
-      "title": "Community Outreach Coordinator",
-      "track": "Events & regulation",
-      "fit": 1,
-      "location": "Beaufort, South Carolina, United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/0lpoi8hve92qrdn3",
-      "company": "Prairie Restorations, Inc.",
-      "title": "Project Manager-Install (APRIL/MAY START DATE)",
-      "track": "Events & regulation",
-      "fit": 1,
-      "location": "Princeton, Minnesota, United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://jci.wd5.myworkdayjobs.com/jci/job/milwaukee-wisconsin-united-states-of-america/senior-project-manager--digital-remote_wd30287664",
-      "company": "Johnson Controls",
-      "title": "Senior Project Manager, Digital",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://ferguson.wd1.myworkdayjobs.com/ferguson_experienced/job/remote/construction-sales-project-manager---northeast-waterworks_r-142989",
-      "company": "Ferguson",
-      "title": "Construction Sales Project Manager – Northeast Waterworks",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://ignite-hr-solutions.breezy.hr/p/0f7dad666b6f-godoy-project-coordinator",
-      "company": "Ignite HR Solutions",
-      "title": "Project Coordinator",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://jobs.ashbyhq.com/e-source/b566c4c4-6a4d-4836-bba3-7433cfd90e21",
-      "company": "E Source",
-      "title": "Project Manager, Asset Data Collection",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/us---remote-any-location/technical-project-manager_47013",
-      "company": "Guidehouse",
-      "title": "Technical Project Manager",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://careers-nakupuna.icims.com/jobs/8032/senior-technical-project-manager/job?in_iframe=1",
-      "company": "Nakupuna Companies",
-      "title": "Senior Technical Project Manager",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://vetsez.breezy.hr/p/11ce93544be901-project-manager-remote-opportunity",
-      "company": "VetsEZ",
-      "title": "Project Manager",
-      "track": "Other",
-      "fit": 1,
-      "location": "Remote United States",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india",
       "company": "TransPerfect",
@@ -25207,6 +25354,61 @@
       "track": "Other",
       "fit": 0,
       "location": "Anywhere in the World",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "ATD",
+      "url": "https://jobs.td.org/job/2027-future-talent-program-aircraft-technician-intern/87523748/",
+      "company": "Merck",
+      "title": "2027 Future Talent Program - Aircraft Technician - Intern",
+      "track": "Other",
+      "fit": 0,
+      "location": "New",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "ATD",
+      "url": "https://jobs.td.org/job/2027-future-talent-program-global-sqm-intern/87523679/",
+      "company": "Merck",
+      "title": "2027 Future Talent Program - Global SQM Intern",
+      "track": "Other",
+      "fit": 0,
+      "location": "New",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "ATD",
+      "url": "https://jobs.td.org/job/2027-future-talent-program-3dt-materials-process-co-op/87523668/",
+      "company": "Merck",
+      "title": "2027 Future Talent Program - 3DT Materials & Process Co-op",
+      "track": "Other",
+      "fit": 0,
+      "location": "New",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "ATD",
+      "url": "https://jobs.td.org/job/manager-emerging-talent-program-delivery-commercial-bank-p/87508704/",
+      "company": "BMO Harris Bank",
+      "title": "Manager, Emerging Talent Program Delivery (Commercial Bank P…",
+      "track": "Other",
+      "fit": 0,
+      "location": "New",
+      "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "EDUCAUSE",
+      "url": "https://jobs.educause.edu/job/programmer-and-applications-analyst/87533816/",
+      "company": "Butte-Glenn Community College",
+      "title": "Programmer and Applications Analyst",
+      "track": "Other",
+      "fit": 0,
+      "location": "Programmer and Applications Analyst",
       "checked": "2026-12-17",
       "posted": ""
     },
@@ -25244,80 +25446,36 @@
       "posted": ""
     },
     {
-      "name": "ATD",
-      "url": "https://jobs.td.org/job/2027-future-talent-program-vaccine-manufacturing-automatio/87359955/",
-      "company": "Merck",
-      "title": "2027 Future Talent Program - Vaccine Manufacturing Automatio…",
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/applyclick/0/ciuart1368x68f0d",
+      "company": "URGOOD",
+      "title": "Partnerships & Business Development Intern",
       "track": "Other",
       "fit": 0,
-      "location": "2027 Future Talent Program - Vaccine Manufacturing Automatio…",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "ATD",
-      "url": "https://jobs.td.org/job/2027-future-talent-program-manufacturing-and-reliability-e/87359839/",
-      "company": "Merck",
-      "title": "2027 Future Talent Program - Manufacturing and Reliability E…",
-      "track": "Other",
-      "fit": 0,
-      "location": "2027 Future Talent Program - Manufacturing and Reliability E…",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "ATD",
-      "url": "https://jobs.td.org/job/2027-future-talent-program-vaccine-manufacturing-co-op/87359835/",
-      "company": "Merck",
-      "title": "2027 Future Talent Program - Vaccine Manufacturing Co-op",
-      "track": "Other",
-      "fit": 0,
-      "location": "2027 Future Talent Program - Vaccine Manufacturing Co-op",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "ATD",
-      "url": "https://jobs.td.org/job/2027-future-talent-program-large-molecule-analytical-scien/87359809/",
-      "company": "Merck",
-      "title": "2027 Future Talent Program - Large Molecule Analytical Scien…",
-      "track": "Other",
-      "fit": 0,
-      "location": "2027 Future Talent Program - Large Molecule Analytical Scien…",
-      "checked": "2026-12-14",
-      "posted": ""
-    },
-    {
-      "name": "ATD",
-      "url": "https://jobs.td.org/job/2027-future-talent-program-biochemistry-and-biophysics-pha/87359772/",
-      "company": "Merck",
-      "title": "2027 Future Talent Program - Biochemistry and Biophysics Pha…",
-      "track": "Other",
-      "fit": 0,
-      "location": "2027 Future Talent Program - Biochemistry and Biophysics Pha…",
-      "checked": "2026-12-14",
+      "location": "Dallas, Texas, United States",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
       "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/75tw8cvv17vskkml",
-      "company": "Lewis Group of Companies",
-      "title": "Assistant Project Manager",
+      "url": "https://hiringcafe.com/applyclick/0/dbtdo5hnonrc6o4t",
+      "company": "Avita Property Management LLC",
+      "title": "Job Code: Concierge Leasing Agent – Luxury River Walk Apartment Community",
       "track": "Other",
       "fit": 0,
-      "location": "Sacramento, California, United States",
-      "checked": "2026-12-14",
+      "location": "San Antonio, Texas, United States",
+      "checked": "2026-12-17",
       "posted": ""
     },
     {
       "name": "HiringCafe",
-      "url": "https://hiringcafe.com/applyclick/0/72hnbh4edez4vvoy",
-      "company": "Garden Spot Village",
-      "title": "Volunteer Engagement Coordinator",
+      "url": "https://hiringcafe.com/applyclick/0/nm219asvvbjv6e76",
+      "company": "Seymour Community School District",
+      "title": "Middle School Girls Basketball Coach",
       "track": "Other",
       "fit": 0,
-      "location": "New Holland, Pennsylvania, United States",
-      "checked": "2026-12-14",
+      "location": "Seymour, Wisconsin, United States",
+      "checked": "2026-12-17",
       "posted": ""
     }
   ],
@@ -25344,7 +25502,8 @@
     },
     {
       "company": "American Red Cross",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 41
     },
     {
       "company": "Amira Learning",
@@ -25363,16 +25522,17 @@
     },
     {
       "company": "ATD",
-      "count": 0,
-      "unique": 0,
+      "count": 25,
+      "unique": 18,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 6,
       "actionable": 0,
-      "status": "unavailable",
+      "status": "ok",
       "http": [
-        403
+        200
       ],
-      "error": "Blocked or unavailable"
+      "rendered": 200,
+      "error": ""
     },
     {
       "company": "Bounteous",
@@ -25419,11 +25579,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 45
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 42
     },
     {
       "company": "CivicActions",
@@ -25472,7 +25634,8 @@
     },
     {
       "company": "College Board",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 37
     },
     {
       "company": "CommonLit",
@@ -25549,21 +25712,22 @@
     },
     {
       "company": "EDUCAUSE",
-      "count": 0,
-      "unique": 0,
+      "count": 25,
+      "unique": 23,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 2,
       "actionable": 0,
-      "status": "unavailable",
+      "status": "ok",
       "http": [
-        403
+        200
       ],
-      "error": "Blocked or unavailable"
+      "rendered": 200,
+      "error": ""
     },
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 91
+      "count": 90
     },
     {
       "company": "FanDuel",
@@ -25582,16 +25746,16 @@
     },
     {
       "company": "FlexJobs",
-      "count": 0,
+      "count": 50,
       "unique": 0,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
-      "status": "unavailable",
+      "status": "ok",
       "http": [
-        0
+        200
       ],
-      "error": "Blocked or unavailable"
+      "error": ""
     },
     {
       "company": "Foundation List",
@@ -25671,16 +25835,16 @@
     },
     {
       "company": "HiringCafe",
-      "count": 0,
-      "unique": 0,
+      "count": 124,
+      "unique": 124,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 15,
       "actionable": 0,
-      "status": "unavailable",
+      "status": "ok",
       "http": [
-        403
+        200
       ],
-      "error": "Blocked or unavailable"
+      "error": ""
     },
     {
       "company": "Hudl",
@@ -25689,10 +25853,10 @@
     },
     {
       "company": "Idealist",
-      "count": 18,
-      "unique": 18,
+      "count": 20,
+      "unique": 20,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -25775,7 +25939,8 @@
     },
     {
       "company": "Lexia Learning",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 13
     },
     {
       "company": "Litmos",
@@ -25871,9 +26036,9 @@
       "actionable": 0,
       "status": "unavailable",
       "http": [
-        200
+        403
       ],
-      "error": "No visible posting cards"
+      "error": "Blocked or unavailable"
     },
     {
       "company": "Playlab",
@@ -25936,17 +26101,17 @@
     },
     {
       "company": "Remote Rocketship",
-      "count": 0,
-      "unique": 0,
-      "matched": 0,
-      "candidates": 0,
+      "count": 40,
+      "unique": 36,
+      "matched": 3,
+      "candidates": 26,
       "actionable": 0,
-      "status": "unavailable",
+      "status": "ok",
       "http": [
-        403,
-        403
+        200,
+        200
       ],
-      "error": "Blocked or unavailable"
+      "error": ""
     },
     {
       "company": "Renaissance Learning North America",
@@ -25965,7 +26130,8 @@
     },
     {
       "company": "Scholastic",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 44
     },
     {
       "company": "SchooLinks",
@@ -26007,11 +26173,13 @@
     },
     {
       "company": "Strategic Education",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 35
     },
     {
       "company": "Stride",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 71
     },
     {
       "company": "Submittable",
@@ -26020,7 +26188,8 @@
     },
     {
       "company": "Summit",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 1
     },
     {
       "company": "Superside",
@@ -26060,7 +26229,8 @@
     },
     {
       "company": "The Ohio State University",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 19
     },
     {
       "company": "The Rithm Project",
@@ -26069,7 +26239,8 @@
     },
     {
       "company": "Time4Learning",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 40
     },
     {
       "company": "Turnitin",
@@ -26093,7 +26264,8 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 102
     },
     {
       "company": "VaynerMedia",
@@ -26122,10 +26294,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2213,
-      "unique": 2131,
+      "count": 2212,
+      "unique": 2130,
       "matched": 21,
-      "candidates": 231,
+      "candidates": 230,
       "actionable": 1,
       "status": "ok"
     },
@@ -26138,9 +26310,10 @@
       "actionable": 0,
       "status": "unavailable",
       "http": [
-        403
+        200
       ],
-      "error": "Blocked or unavailable"
+      "rendered": 200,
+      "error": "No visible posting cards"
     },
     {
       "company": "Wellfound",
@@ -26157,7 +26330,8 @@
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 75
     },
     {
       "company": "Wikimedia Foundation",
