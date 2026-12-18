@@ -65,14 +65,23 @@ export function catalogFeed({ initial = loadCatalog(), url = branchUrl, fetcher 
     return refreshing
   }
 
+  let initialRead
+  function poll() {
+    if (lastAttempt === -Infinity && url && !closed) {
+      initialRead = refresh().finally(()=>{initialRead=undefined})
+    } else if (!initialRead) void refresh()
+    return initialRead
+  }
+  const feedHealth = () => ({...health,refreshing:Boolean(refreshing)})
   return {
+    feedHealth,
     refresh: ()=>refresh(true),
     async snapshot() {
-      void refresh()
-      return {...current.snapshot(),feedHealth:{...health,refreshing:Boolean(refreshing)}}
+      await poll()
+      return {...current.snapshot(),feedHealth:feedHealth()}
     },
     async search(filters) {
-      void refresh()
+      await poll()
       return current.search(filters)
     },
     close() {

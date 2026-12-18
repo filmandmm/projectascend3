@@ -69,16 +69,18 @@ test('separate stale listings and safe unverified discovery leads',()=>{
   }finally{db.close()}
 })
 test('background polling never waits, revalidates and reports failure',async()=>{
-  let release,headers
-  const feed=catalogFeed({initial:createCatalog(snapshot),fetcher:async(_,opts)=>{
+  let release,headers,tick=0
+  const feed=catalogFeed({initial:createCatalog(snapshot),now:()=>tick,fetcher:async(_,opts)=>{
+    if(!tick)return Response.json({...snapshot,checkedAt:'2026-12-18'},{headers:{etag:'"v1"'}})
     headers=opts.headers
     return new Promise(resolve=>{release=resolve})
   }})
   try{
-    const cached=await Promise.race([feed.snapshot(),new Promise(r=>setTimeout(r,100))])
-    assert.equal(cached?.checkedAt,date)
-    release(Response.json({...snapshot,checkedAt:'2026-12-18'},{headers:{etag:'"v1"'}}))
-    await feed.refresh()
+    await feed.snapshot()
+    tick+=181000
+    const cached=await Promise.race([Promise.all([feed.snapshot(),feed.search({})]),new Promise(r=>setTimeout(r,200))])
+    assert.equal(cached?.[0].checkedAt,'2026-12-18')
+    assert.equal(cached[0].feedHealth.refreshing,true)
     let pending=feed.refresh()
     assert.equal(headers['If-None-Match'],'"v1"')
     release(new Response(null,{status:304}));await pending
@@ -144,7 +146,9 @@ test('proxy HTML produces a retryable error',async t=>{
 })
 test('health reports storage outage and disk HTTPS activates the configured feed',async()=>{
   const dir=mkdtempSync(join(tmpdir(),'fieldwork-probe-'))
+  let queries=0
   const connection={query:async sql=>{
+    queries++
     if(sql.startsWith('SELECT 1')) throw Error('offline')
     return {rows:[{value:'test salt'}],rowCount:1}
   },close:async()=>{}}
@@ -153,7 +157,77 @@ test('health reports storage outage and disk HTTPS activates the configured feed
   await once(app,'listening')
   try{
     const url='http://127.0.0.1:'+app.address().port
-    assert.equal((await fetch(url+'/healthz')).status,503)
+    const before=queries
+    assert.equal((await fetch(url+'/healthz')).status,200)
+    assert.equal(queries,before)
+    assert.equal((await fetch(url+'/api/health')).status,401)
+    const r=await fetch(url+'/api/health',{headers:{cookie:'__Host-workprint='+ 'a'.repeat(43)}})
+    assert.equal(r.status,503)
+    assert.equal((await r.json()).status,'storage unavailable')
     assert.equal((await (await fetch(url+'/status')).json()).feedHealth.enabled,true)
   }finally{app.close();rmSync(dir,{recursive:true,force:true})}
+})
+
+test('nested provider metadata is normalized before screening',()=>{
+  const [job]=collector.normalizeBoard(source,{jobs:[{...row,department:{label:'Programs'},employmentType:{name:'Part-time'}}]},date)
+  assert.equal(job.unit,'Programs')
+  assert.equal(job.employment,'Part-time')
+  assert.equal(job.status,'excluded')
+})
+test('remote location lists are independent of territory copy',()=>{
+  const location='Remote (OH, IN, IL)'
+  assert.ok(evaluateTaste({location,body:'Serve Kentucky schools.'}).reasons.length)
+  assert.equal(evaluateTaste({location:'Remote (OH, IN, IL, KY)'}).reasons.length,0)
+  assert.equal(evaluateTaste({location:'Remote',body:'Serve OH, IN, IL.'}).reasons.length,0)
+})
+test('collection starts all three readers before any resolve',async()=>{
+  const started=[]
+  const gate=Promise.withResolvers()
+  const readers=['employer','specialist','discovery'].map(key=>async()=>{started.push(key);await gate.promise;return key})
+  const result=collector.collectInputs(...readers)
+  await Promise.resolve()
+  gate.resolve()
+  assert.deepEqual(started,['employer','specialist','discovery'])
+  assert.deepEqual(await result,started)
+})
+test('reapplying an application draft preserves remote notes, other rows and bookmarks',()=>{
+  const row={id:'a',company:'Example',title:'Job',stage:'Submitted',appliedAt:date,responseAt:'',notes:'',rationale:'Teaching',url:'',jobId:''}
+  const base=unpack({fieldwork:{applications:[row]}})
+  const mine=structuredClone(base),latest=structuredClone(base)
+  mine.fieldwork.applications[0].stage='Interview'
+  latest.fieldwork.applications[0].notes='new note'
+  latest.fieldwork.applications.push({...row,id:'b',title:'Second'})
+  const rebased=mergeChanges(base,mine,latest)
+  assert.deepEqual(rebased.conflicts,[])
+  latest.fieldwork.applications[0].stage='Declined'
+  mine.fieldwork.saved=['one']
+  latest.fieldwork.saved=['two']
+  const {merged,conflicts}=mergeChanges(base,mine,latest)
+  assert.ok(conflicts.includes('applications'))
+  assert.equal(merged.fieldwork.applications.length,2)
+  assert.equal(merged.fieldwork.applications.find(r=>r.id==='a').notes,'new note')
+  assert.equal(merged.fieldwork.applications.find(r=>r.id==='a').stage,'Interview')
+  assert.deepEqual(merged.fieldwork.saved.sort(),['one','two'])
+})
+
+test('explanation keeps hard gates and ranking separate from hypothetical evidence',async()=>{
+  const {explainTaste}=await import('../src/fieldwork/taste.js')
+  const job=Object.freeze({sector:'Kentucky public',salaryQuote:'Annual base salary is $74,000.',location:'Remote (OH, IN, IL)',title:'Curriculum Designer'})
+  const result=explainTaste(job,10)
+  assert.equal(result.margin,-1000)
+  assert.equal(result.affinityDelta,10)
+  assert.equal(result.fit,0)
+  assert.equal(result.rules.find(r=>r.label.startsWith('Published')).quote,job.salaryQuote)
+  assert.deepEqual(result.reasons,explainTaste(job,0,{kentucky:true,pay:85000}).reasons)
+  const unknown={location:'Remote',title:'Curriculum Designer'}
+  assert.equal(explainTaste(unknown,0,{kentucky:true,pay:85000}).margin,13000)
+  assert.equal(explainTaste(unknown).margin,null)
+  assert.ok(explainTaste(unknown).rules.some(r=>r.status==='Verify'))
+})
+
+test('a date alone never verifies an employer reply',async()=>{
+  const {applicationRecord}=await import('../src/fieldwork/model.js')
+  const item=applicationRecord({id:'event',company:'Example',title:'Designer',rationale:'Curriculum',stage:'Submitted',responseAt:date},date)
+  assert.equal(applicationStats([item],date).responseRate,0)
+  assert.equal(canonicalApplications([item])[0].unverifiedReply,date)
 })

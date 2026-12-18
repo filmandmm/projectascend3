@@ -23,5 +23,12 @@ Read CEDRIC_JUDGMENT.md first. It supersedes older job-title guidance. See docs/
 
 - npm test runs the full Node suite including temporary SQLite and PGlite databases.
 - npm run build emits dist. npm run verify checks syntax, unsafe links and credential patterns, runs tests and build, verifies assets, then exercises loopback HTTP and a disposable workspace. Python syntax and browser checks report missing tools. Install playwright-core and Chromium for interaction coverage.
-- .claude/settings.json calls scripts/hook.mjs. PostToolUse checks edited source and runs focused tests. Stop runs npm run verify. Exit 2 reports a blocking failure. Correct the cause and rerun.
+- .claude/settings.json calls scripts/hook-check.mjs. PostToolUse checks edited source and runs focused tests. Stop runs npm run verify. Exit 2 reports a blocking failure. Correct the cause and rerun.
 - Never enable third-party credentials for smoke tests. Browser and HTTP tests must use synthetic data and loopback endpoints.
+
+## Release checkpoints
+
+- Preserve research/results.json byte for byte during verification. Use temporary fixtures, never run a real collection as a check.
+- Run npm ci --include=dev && npm test && npm run build on Render Free. Keep /healthz independent of Neon. Authenticated /api/health checks SELECT 1 and feed health. Await the initial remote attempt, serve warm data while refreshing.
+- Use external CSS and JS. No inline style attributes, event handlers or script URLs. Add optional workspace fields through maybe(...) in server/validation.js.
+- Check /context at stage boundaries when supported. Save the audit delta in AUDIT_PLAN.md and record checks before /clear. Resume from the last verified stage. The Stop hook skips a recursive stop_hook_active request.

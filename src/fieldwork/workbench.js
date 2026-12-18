@@ -1,19 +1,19 @@
 import {esc, action, day, field} from './ui.js'
 import {decision, applicationStats, daysBetween, localDate, stages, safeLink} from './model.js'
-import {directionFor, directions, evaluateTaste} from './taste.js'
+import {directionFor, directions, evaluateTaste, explainTaste} from './taste.js'
 import {payEvidence} from '../../research/evidence.js'
 
 const options = (pairs,current)=>pairs.map(([key,label])=>`<option value="${esc(key)}" ${key===current?'selected':''}>${esc(label)}</option>`).join('')
 export function select(name,label,pairs,current,id=''){
   return `<label class="field"><span>${esc(label)}</span><select name="${name}" data-id="${esc(id)}">${options(pairs,current)}</select></label>`
 }
-export function trace(job,delta=0,preview=false) {
-  const result=decision(job)
+export function trace(job,delta=0,preview=null) {
+  const result=explainTaste(job,delta,preview||{})
   const {reasons,questions,ceiling,floor,dutyScore,fit,affinities}=result
   const money=n=>'$'+n.toLocaleString('en-US')
-  const basis=[job.location,result.stateQuote].filter(Boolean).join(' · ')
+  const basis=[preview?.kentucky?'Assumed KY eligibility':'',job.location,result.stateQuote].filter(Boolean).join(' · ')
   const checks=[
-    ['Base pay',/pay|salary|hourly/i,job.salaryQuote||result.hourlyQuote||job.pay,ceiling==null],
+    ['Base pay',/pay|salary|hourly/i,job.salaryQuote||result.hourlyQuote||job.pay||(preview?.pay?'Assumed $85,000':''),ceiling==null],
     ['Kentucky',/state|residen|commute|remote|kentucky/i,basis,!basis],
     ['Employment',/employment|permanent/i,job.employment,!job.employment],
     ['Industry & unit',/industry|unit|regulated/i,[job.domain,job.unit].filter(Boolean).join(' · '),!job.domain],
@@ -28,8 +28,8 @@ export function trace(job,delta=0,preview=false) {
       hits.some(h=>reasons.includes(h)&&evaluateTaste({body}).reasons.includes(h)))
     return `<div class="rule"><b>${title}</b><span class="verdict ${status}">${status}</span><small>${esc(hits.join(' '))} ${esc([quote,...evidence].filter(Boolean).join(' · ')||'No source excerpt')}</small></div>`
   })
-  return `<div class="trace"><div class="score"><b>${preview?'Preview':'Evidence'} · ${fit} fit</b><span>${dutyScore} duty points · ${delta>=0?'+':''}${delta.toFixed(2)} preference</span></div>
-    <p>${esc(affinities.join(' · ')||'No matched skill signals')}<br>${money(floor)} floor · ${ceiling==null?'Margin unknown':money(ceiling-floor)+' margin'}${result.hourlyQuote?' at 2,080 hours/year':''}</p>
+  return `<div class="trace"><div class="score"><b>${preview?'Preview':'Evidence'} · ${fit} fit</b><span>${dutyScore} duty points · ${delta>=0?'+':''}${delta.toFixed(2)} preference · Explore only</span></div>
+    <p>${esc(affinities.join(' · ')||'No matched skill signals')}<br>${money(floor)} floor · ${ceiling==null?'Margin unknown':money(result.margin)+' margin'}${result.hourlyQuote?' at 2,080 hours/year':''}</p>
     ${rows.join('')}<details><summary>Inspect all ${result.rules.length} checks</summary>
     ${result.rules.map(rule=>`<div class="rule"><span>${esc(rule.label)}</span><span class="verdict ${rule.status}">${rule.status}</span>${rule.quote?`<small>${esc(rule.quote)}</small>`:''}</div>`).join('')}</details><small>Pass means no matching exclusion in the available evidence. Preferences only affect exploration.</small>
     ${job.dutyEvidence?`<details><summary>Posting evidence</summary>${esc(job.dutyEvidence)}</details>`:''}</div>`
@@ -100,7 +100,7 @@ export function pipeline(rows,filters,goal,today=localDate()){
     const stats=applicationStats(subset,today)
     const rate=k==='week'&&label.includes('7')&&goal?Math.min(100,100*subset.length/goal):stats.responseRate
     return `<button class="metric" data-action="metric" data-id="${k}/${label}" aria-pressed="${filters[k]===label}"><strong>${label} · ${subset.length}${k==='week'&&goal&&label.includes('7')?' / '+goal:''}</strong>
-      <progress max="100" value="${rate}"></progress>${subset.length?stats.responseRate+'% replies':'—'} · ${stats.median==null?'—':stats.median+'d median'}</button>`
+      <meter min="0" max="100" value="${rate}" aria-label="${label} · ${k==='week'&&label.includes('7')&&goal?'weekly goal reached':'verified reply rate'}"></meter>${subset.length?stats.responseRate+'% replies':'—'} · ${stats.median==null?'—':stats.median+'d median'}</button>`
   }).join('')}</div>`
   const matches=rows.filter(r=>(!filters.stage||filters.stage===r.stage)&&Object.keys(groups).every(k=>!filters[k]||groups[k](r)===filters[k]))
     .sort((a,b)=>b.appliedAt.localeCompare(a.appliedAt))

@@ -38,7 +38,7 @@ test('application tracking keeps rationale and computes median only from actual 
   const record = { id: '1', jobId: '', company: 'Sample', title: 'Program Lead', stage: 'Submitted',
     appliedAt: '2026-12-02', responseAt: '', rationale: 'Relevant program delivery experience.', url: posting.absolute_url }
   const waiting = applicationRecord(record, date)
-  const replied = applicationRecord({ ...record, id: '2', stage: 'Interview', responseAt: '2026-12-07' }, date)
+  const replied = applicationRecord({ ...record, id: '2', stage: 'Interview', replyVerified: true, responseAt: '2026-12-07' }, date)
   assert.throws(() => applicationRecord({ ...record, responseAt: '2026-12-01' }, date))
   assert.throws(() => applicationRecord({ ...record, url: 'javascript:alert(1)' }, date))
   assert.deepEqual(applicationStats([waiting, replied], date), { today: 0, waiting: 1, responseRate: 50, median: 5 })
@@ -126,8 +126,6 @@ test('a newer validated remote snapshot refreshes the search without a redeploy'
     fetcher: async () => Response.json(replacement), now: () => tick,
   })
   try {
-    assert.equal((await feed.snapshot()).checkedAt,start.checkedAt)
-    await feed.refresh()
     assert.equal((await feed.snapshot()).checkedAt, replacement.checkedAt)
     replacement = { ...start, checkedAt: '2026-12-10T00:00:00Z', jobs: ['bad record'] }
     tick += 11 * 60 * 1000

@@ -1,3 +1,5 @@
+import {payEvidence} from '../../research/evidence.js'
+
 const areas = [
   ['Learning & curriculum', /curricul|instructional design|faculty develop|professional learning|assessment development|digital learning|training design/gi],
   ['Partner enablement', /implement|onboard|adoption|partner success|customer success|district partn|educator coaching/gi],
@@ -23,6 +25,7 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   const text = `${title} ${title} ${body}`
   const matches = areas.map(([track, pattern]) => [track, Math.min(4, [...text.matchAll(pattern)].length)])
     .filter(([, count]) => count > 0).sort((a, b) => b[1] - a[1])
+  const floor = sector === 'Kentucky public' ? 75000 : 72000
   const reasons = [], rules = []
   function check(label,failed,evidence){
     if(failed) reasons.push(label)
@@ -41,8 +44,9 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   check('Engineering, accounting, or entry clerical role',/\b(?:(?:software|backend|data|security|infrastructure|cloud|machine learning|devops) engineer|staff accountant|junior administrative assistant|data entry clerk)\b/i.test(title), title)
   check('Legal practice role',/\b(?:legal counsel|employment counsel|attorney|paralegal)\b/i.test(title), title)
   check('Employment terms conflict with a permanent full-time search',/\b(?:part.time|contractor|temporary|internship|freelance)\b/i.test(employment), employment)
-  check('Published base-pay ceiling below the floor',Number.isFinite(maxBase) && maxBase < (sector === 'Kentucky public' ? 75000 : 72000), maxBase)
-  const restrictedStates = (location+' '+body).match(/(?:(?:must (?:live|be based) in|remote (?:in|within)|allowed states|approved states|approved remote work states)|eligible (?:remote )?states|remote (?:work )?states|fully remote options if you reside in one of the following states|must reside in (?:one of )?(?:the following states)?|only able to employ in the following states|currently hire full.time employees in the following states|remote only in|hiring only in|limited to)[\s:–-]+([^.?!]{6,800})/i)
+  check('Published base-pay ceiling below the floor',Number.isFinite(maxBase) && maxBase < floor, maxBase)
+  const locationList = location.match(/^\s*(?:US[A]?\s*[-–·]?\s*)?remote\s*[(\[:–-]\s*([^\])]+)[\])]?$/i)
+  const restrictedStates = (locationList && hasStates(locationList[1]) && !/territor|service area/i.test(location) ? locationList : null) || [location,body].map(part=>part.match(/(?:(?:must (?:live|be based) in|remote (?:in|within)|allowed states|approved states|approved remote work states)|eligible (?:remote )?states|remote (?:work )?states|fully remote options if you reside in one of the following states|must reside in (?:one of )?(?:the following states)?|only able to employ in the following states|currently hire full.time employees in the following states|remote only in|hiring only in|limited to)[\s:–-]+([^.?!]{6,800})/i)).find(m=>m && hasStates(m[1]))
   check('Kentucky is absent from the employer’s required state list',restrictedStates && hasStates(restrictedStates[1]) && !/\b(?:Kentucky|KY)\b/i.test(restrictedStates[1]), restrictedStates?.[0])
   check('Kentucky explicitly excluded',/\b(?:kentucky|ky)\b/i.test(body) && /(?:not eligible|not hire|excludes?|unable to employ).{0,60}\b(?:kentucky|ky)\b/i.test(body), body.match(/(?:not eligible|not hire|excludes?|unable to employ).{0,60}\b(?:kentucky|ky)\b/i)?.[0])
   const locationOptions = location.split(';').map(item => item.trim())
@@ -50,12 +54,12 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
   check('Employer location restricts remote work to another state',locationOptions.every(item => /^U\.?S\.?A?\.?\s*[-–]\s*(?!KY\b)[A-Z]{2}\s*[-–]\s*Remote\b/i.test(item) || remoteMarkets.test(item)), location)
   check('Non-remote outside the commute',!office.test(location) && /remote\s*(?:type)?\s*[:–-]\s*(?:not eligible|no)\b|\b100%\s*(?:on-site|onsite)\b/i.test(body), body.match(/remote\s*(?:type)?\s*[:–-]\s*(?:not eligible|no)\b|\b100%\s*(?:on-site|onsite)\b/i)?.[0])
   check('Outside the Central Kentucky commute',!office.test(location) && !/remote|virtual/i.test(location) && /on.site|hybrid|in.office/i.test(location), location)
-  check('Not permanent full time',/\b(?:contract|contractor|freelance|part.time)\b/i.test(employment) || /contract.to.hire/i.test(body), body.match(/contract.to.hire/i)?.[0])
+  check('Not permanent full time',/\b(?:contract|contractor|freelance|part.time)\b/i.test(employment) || /contract.to.hire/i.test(body), body.match(/contract.to.hire/i)?.[0] || employment)
   check('Specialist operations',/\b(?:clinical[ -]trials?|clinical research laboratory|hospital operations|insurance claims|mortgage underwriting|regulatory filings)\b/i.test(body) && !academy, body.match(/\b(?:clinical[ -]trials?|clinical research laboratory|hospital operations|insurance claims|mortgage underwriting|regulatory filings)\b/i)?.[0])
   check('Required grade experience',/\b(?:minimum|at least).{0,26}years.{0,30}(?:K[–-]6|elementary|primary) classroom teaching/i.test(body), body.match(/\b(?:minimum|at least).{0,26}years.{0,30}(?:K[–-]6|elementary|primary) classroom teaching/i)?.[0])
   const hourly = body.match(/\$([\d.]+)(?:\s*[-–]\s*\$?([\d.]+))?\s*(?:hourly|per hour|\/hr)/i)
-  check('Hourly pay below floor',hourly && Number(hourly[2] || hourly[1]) * 2080 < (sector === 'Kentucky public' ? 75000 : 72000), hourly?.[0])
-  check('Required residence outside Kentucky',!office.test(location) && /\b(?:must (?:live|reside|be based) in|residency required in) (?!Kentucky|KY\b|the US|the United States|the U\.S\.|one of|an? |the (?:east|central|midwest|southeast))/i.test(body) && !/kentucky|\bKY\b/i.test(body), body.match(/kentucky|\bKY\b/i)?.[0])
+  check('Hourly pay below floor',hourly && Number(hourly[2] || hourly[1]) * 2080 < floor, hourly?.[0])
+  check('Required residence outside Kentucky',!office.test(location) && /\b(?:must (?:live|reside|be based) in|residency required in) (?!Kentucky|KY\b|the US|the United States|the U\.S\.|one of|an? |the (?:east|central|midwest|southeast))/i.test(body) && !/kentucky|\bKY\b/i.test(body), body.match(/(?:must (?:live|reside|be based) in|residency required in) [^.?!]+/i)?.[0])
   check('Remote limited to another state',/remote\s*\((?!KY\b|US\b)[A-Z]{2} only\)/i.test(location), location)
   const questions = []
   if (/\b(?:remote|united states)\b/i.test(location) && !/\b(?:all 50 states|kentucky|ky)\b/i.test(location+' '+body)) questions.push('Kentucky eligibility is unverified.')
@@ -72,8 +76,8 @@ export function evaluateTaste({ title = '', body = '', unit = '', domain = '', l
     2 * Number(/edtech|education|district|university|nonprofit|professional learning|curriculum/i.test(text)) +
     2 * Number(/assess|curricul|educator|learning/i.test(text) && /prototype|analytics|rollout|implementation|automation|\bAI\b/i.test(text))
   const dutyScore = matches.reduce((sum, [, count]) => sum + count, 0)
-  const floor = sector === 'Kentucky public' ? 75000 : 72000
-  const ceiling = hourly ? Number(hourly[2] || hourly[1]) * 2080 : maxBase
+  const annualized = hourly ? Math.round(Number(hourly[2] || hourly[1]) * 2080) : null
+  const ceiling = annualized==null ? maxBase : Math.min(maxBase ?? Infinity,annualized)
   for(const label of questions) rules.push({label,status:'Verify',quote:''})
   return { rules, floor, ceiling, hourlyQuote:hourly?.[0], stateQuote:restrictedStates?.[0], reasons, questions, dutyScore, affinities: matches.map(([name]) => name), track: matches[0]?.[0] || 'Other', fit: reasons.length ? 0 : preference + dutyScore }
 }
@@ -152,4 +156,27 @@ export function searchHistory(records) {
     if (direction) unique.set(key, { ...item, key, direction })
   }
   return [...unique.values()]
+}
+
+export function explainTaste(job, affinityDelta=0, preview={}) {
+  const body = [job.body, job.dutyEvidence, job.hourlyQuote, job.stateQuote, job.requirement, ...(job.requirements || [])].filter(Boolean).join('. ')
+  const maxBase=job.maxBase??(job.salaryQuote?payEvidence([job.salaryQuote])?.max:null)??null
+  const input={...job,maxBase,body}
+  const original=evaluateTaste(input)
+  const assumePay=original.ceiling==null && Number.isFinite(preview.pay)
+  const result=assumePay ? evaluateTaste({...input,maxBase:preview.pay}) : original
+  // A hypothetical answer resolves only the corresponding question, never an exclusion.
+  if(preview.kentucky){
+    const locationQuestion=label=>/Kentucky eligibility|remote eligibility|travel territory/i.test(label)
+    result.questions=result.questions.filter(q=>!locationQuestion(q))
+    result.rules=result.rules.map(r=>r.status==='Verify' && locationQuestion(r.label)
+      ? {label:'Kentucky eligibility',status:'Pass',quote:'Assumed for preview'} : r)
+  }
+  for(const rule of result.rules){
+    if(rule.label.startsWith('Published base-pay')){
+      rule.quote=assumePay?'Assumed base $'+preview.pay:job.salaryQuote||rule.quote
+    }
+    if(rule.status==='Verify'&&!rule.quote) rule.quote=/Kentucky|territory/i.test(rule.label)?job.location:job.title
+  }
+  return {...result,affinityDelta,margin:result.ceiling==null?null:result.ceiling-result.floor}
 }

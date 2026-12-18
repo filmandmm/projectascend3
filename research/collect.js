@@ -52,11 +52,13 @@ export function normalizeBoard(source, payload, today = localDate()) {
     const postingBody = lines.join(' ')
     const explicitRemote = /\b(?:(?:this (?:position|role|job)|it) is (?:a |fully )?remote|remote position with occasional travel)\b/i.test(postingBody)
     const geography = location || lines.find(line => /\b(?:united states|kentucky|remote)\b/i.test(line)) || ''
-    const taste = evaluateTaste({ title, body: postingBody, location: geography, domain: source.domain, sector: source.sector,
-      maxBase: salary?.max ?? null, unit: row.department?.name || row.department || row.departments?.[0]?.name,
-      employment: row.employmentType || row.categories?.commitment })
-    const kind = row.employmentType || row.categories?.commitment || ''
-    const context = {domain:source.domain || '',sector:source.sector || '',unit:row.department?.name || row.department || row.departments?.[0]?.name || '',employment:kind}
+    const label = item => [item,item?.name,item?.label].find(v=>typeof v==='string' && v.trim())?.trim() || ''
+    const kind = label(row.employmentType) || label(row.categories?.commitment) || label(source.employment)
+    const context = {
+      domain:label(source.domain)||label(row.domain), sector:label(source.sector)||label(row.sector),
+      unit:label(row.department)||label(row.departments?.[0])||label(source.unit), employment:kind,
+    }
+    const taste = evaluateTaste({ title, body: postingBody, location: geography, ...context, maxBase: salary?.max ?? null })
     const futureInterest = /as soon as we have a similar opening|adding .{1,50} to our expert network, in anticipation of projects|future (?:coach|employment) opportunities only/i.test(postingBody)
     const unsuitable = futureInterest || taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
     const relevant = !unsuitable && (titlePattern.test(title) || taste.dutyScore >= 5) &&
@@ -432,11 +434,15 @@ export async function collectGroups(sources, read) {
   return output
 }
 
+export function collectInputs(employers, boards, discovery) {
+  return Promise.all([employers(), boards(), discovery()])
+}
+
 async function main() {
   const previous = JSON.parse(await readFile(new URL('./results.json', import.meta.url)))
   const sources = JSON.parse(await readFile(new URL('./sources.json', import.meta.url)))
   const unavailable = company => ({company, rows:[], read:0, expected:1})
-  const boards = promisify(execFile)('python3', [fileURLToPath(new URL('./boards.py', import.meta.url))],
+  const readBoards = () => promisify(execFile)('python3', [fileURLToPath(new URL('./boards.py', import.meta.url))],
     { timeout: 240000, maxBuffer: 16000000 }).then(({stdout}) => JSON.parse(stdout)).catch(error => {
       console.warn('Specialist board scan unavailable', error.code)
       return previous.coverage.filter(s => s.http).map(s => ({
@@ -444,12 +450,13 @@ async function main() {
       }))
     })
   const today = localDate()
-  const jobs = await collectGroups(sources,source=>collect(source,previous.jobs,today))
-  const reconciled = reconcile(previous.jobs, jobs, today)
-  const feeds = await promisify(execFile)('python3', [fileURLToPath(new URL('./discovery.py', import.meta.url))],
+  const readEmployers = () => collectGroups(sources,source=>collect(source,previous.jobs,today))
+  const readFeeds = () => promisify(execFile)('python3', [fileURLToPath(new URL('./discovery.py', import.meta.url))],
     { timeout:180000, maxBuffer: 100 * 1024 * 1024 }).then(({stdout}) => JSON.parse(stdout))
     .catch(() => ['Remote OK','We Work Remotely'].map(unavailable))
-  const discovery = reviewDiscovery([...feeds, ...await boards], reconciled, today, previous.discoveryLeads)
+  const [jobs, boards, feeds] = await collectInputs(readEmployers, readBoards, readFeeds)
+  const reconciled = reconcile(previous.jobs, jobs, today)
+  const discovery = reviewDiscovery([...feeds, ...boards], reconciled, today, previous.discoveryLeads)
   const next = {
     checkedAt: new Date().toISOString(),
     jobs: reconciled,

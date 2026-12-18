@@ -1,5 +1,4 @@
-import {payEvidence} from '../../research/evidence.js'
-import { evaluateTaste } from './taste.js'
+import {explainTaste} from './taste.js'
 const datePattern = /^\d{4}-\d{2}-\d{2}$/
 export const stages = ['Submitted', 'Interview', 'Offer', 'Declined', 'Withdrawn']
 export const localDate = date => new Intl.DateTimeFormat('en-CA', {
@@ -39,11 +38,7 @@ export function openFor(job, today = localDate()) {
     age !== null && age >= 0 && age <= 1 && (!job.closing || job.closing >= today)
 }
 
-export function decision(job) {
-  const body = [job.body, job.dutyEvidence, job.hourlyQuote, job.stateQuote, job.requirement, ...(job.requirements || [])].filter(Boolean).join(' ')
-  const maxBase=job.maxBase??(job.salaryQuote?payEvidence([job.salaryQuote])?.max:null)??null
-  return evaluateTaste({...job,maxBase,body})
-}
+export const decision = explainTaste
 
 export function readyFor(job, today = localDate()) {
   if (job.lead || job.review !== 'ready' || !openFor(job, today)) return false
@@ -81,7 +76,7 @@ export function applicationRecord(values, today = localDate()) {
   const stage = trimmed('stage')
   if (!stages.includes(stage)) throw new Error('Choose an application stage.')
   return {
-    ...(responseAt && (values.replyVerified === true || (values.replyVerified === undefined && !values.unverifiedReply)) ? {replyVerified:true} : {}),
+    ...(responseAt && values.replyVerified === true ? {replyVerified:true} : {}),
     ...(typeof values.payDisclosed==='boolean'?{payDisclosed:values.payDisclosed}:{}),
     id: trimmed('id'), jobId: trimmed('jobId'), title, company, appliedAt, responseAt, rationale,
     url: safeLink(link), stage, notes: trimmed('notes'),

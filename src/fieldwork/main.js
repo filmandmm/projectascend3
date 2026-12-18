@@ -4,7 +4,6 @@ import {restoreWorkspace} from '../../server/validation.js'
 import '@fontsource-variable/manrope'
 import '@fontsource-variable/dm-sans'
 import './style.css'
-import bundledCatalog from '../../research/results.json?url'
 import { caseOutput, demo } from './demo.js'
 import { learnedAffinities, searchHistory, directionFor } from './taste.js'
 import { hosted, request } from '../hosted.js'
@@ -31,6 +30,7 @@ function setCatalog(next) {
   jobById = new Map(result.jobs.map(job => [job.id, job]))
 }
 let state = { fieldwork: emptyDesk() }
+let pendingDraft
 let revision = 0
 let authorized = !hosted
 let loaded = !hosted
@@ -114,13 +114,13 @@ function render() {
     const leadMode=filters.pool==='leads'
     const pool=leadMode?leads.filter(l=>!desk.leadDismissed.includes(l.id)):filters.pool==='stale'?stale:all
     const items=updateJobs(sortJobs(pool))
-    if(filters.sort==='fit') items.sort((a,b)=>weight(b)-weight(a))
+    if(filters.sort==='fit') items.sort((a,b)=>(b.fit||0)-(a.fit||0))
     if(filters.sort==='closing') items.sort((a,b)=>(a.closing||'9999').localeCompare(b.closing||'9999'))
     if(filters.sort==='pay') items.sort((a,b)=>Number(Boolean(b.pay))-Number(Boolean(a.pay)))
     jobsPageNumber=Math.max(1,Math.min(jobsPageNumber,Math.ceil(items.length/40)))
-    const tabs=`<div class="tabs">${[['jobs','Employer jobs',all.length],['leads','Discovery leads',leads.length],['stale','Last-known-good',stale.length]].map(([id,name,n])=>`<button data-action="pool" data-id="${id}" aria-pressed="${filters.pool===id}">${name} · ${n}</button>`).join('')}</div>
+    const tabs=`<div class="tabs">${[['jobs','Employer jobs',all.length],['leads','Discovery leads',leads.length],['stale','Show stale listings',stale.length]].map(([id,name,n])=>`<button data-action="pool" data-id="${id}" aria-pressed="${filters.pool===id}">${name} · ${n}</button>`).join('')}</div>
       ${leadMode?'<p>Unverified board leads. Check the employer before applying.</p>':filters.pool==='stale'?'<p>Stale listings are for reference only. Verify availability before applying.</p>':''}
-      <div class="pulse">${select('sort','Sort',[['','Newest posted'],['fit','Highest fit + preference'],['closing','Closing soonest'],['pay','Pay listed first']],filters.sort)}
+      <div class="pulse">${select('sort','Sort',[['','Newest posted'],['fit','Highest fit'],['closing','Closing soonest'],['pay','Pay listed first']],filters.sort)}
       ${select('saved','Bookmarks',[['','All'],['yes','Saved only']],filters.saved)}</div>`
     return jobsPage(items.slice((jobsPageNumber-1)*40,jobsPageNumber*40),pool,filters,result,jobsPageNumber,items.length,tabs)
   }
@@ -130,7 +130,12 @@ function render() {
     applications: () => applicationsPage(desk.applications,pipelineFilters,desk.weeklyTarget),
     settings: () => settingsPage(desk, result, affinity, filters),
   })[active]()
-  mount(active,health(result,hosted)+(stale.length&&active==='dashboard'?action('stale','Review '+stale.length+' stale listings','clock'): '')+content)
+  const recovery=pendingDraft ? `<section class="sandbox" role="alert"><h2>Another device saved changes</h2>
+    <p>${pendingDraft.loaded?'Latest version loaded.':'Reload the latest version before saving.'} Your draft is held in this tab until you leave.
+    ${pendingDraft.replace?'Reapplying replaces the entire workspace.':'Reapplying keeps other edits and uses your version of conflicting fields.'}</p>
+    <div class="pulse">${pendingDraft.loaded?action('reapply','Reapply my draft'):action('reloadDraft','Reload latest')}
+    ${action('downloadDraft','Download draft')}${action('discardDraft','Discard draft')}</div></section>` : ''
+  mount(active,recovery+health(result,hosted)+(stale.length&&active==='dashboard'?action('stale','Review '+stale.length+' stale listings','clock'): '')+content)
   document.title = `${active[0].toUpperCase() + active.slice(1)} · Fieldwork`
 }
 function mount(active,content){
@@ -138,7 +143,7 @@ function mount(active,content){
   const key=el=>[el.name,el.dataset.action,el.dataset.id,el.getAttribute('href'),el.tagName,el.tagName==='SUMMARY'?el.textContent:''].join('|')
   const positions=['.lanes','.sheet','.tabs'].map(sel=>[sel,app.querySelector(sel)?.scrollLeft,app.querySelector(sel)?.scrollTop])
   const opened=new Set([...app.querySelectorAll('details[open]')].map(el=>el.closest('.triage')?.querySelector('.job-row').dataset.id||el.querySelector('summary')?.textContent))
-  const selection=focused.selectionStart
+  const selection=focused.selectionStart, selectionEnd=focused.selectionEnd
   const same=app.dataset.page===active
   app.innerHTML=frame(active,content,hosted)
   app.dataset.page=active
@@ -148,7 +153,7 @@ function mount(active,content){
   const target=[...app.querySelectorAll('button,input,select,a,textarea,summary')].find(el=>key(el)===key(focused))
   if(target && !dialog.open){
     target.focus({preventScroll:true})
-    if(selection!=null && target.setSelectionRange) target.setSelectionRange(selection,selection)
+    if(selection!=null && target.setSelectionRange) target.setSelectionRange(selection,selectionEnd)
   }
   window.scrollTo(0,y)
 }
@@ -160,6 +165,7 @@ function setRecord(record) {
 async function load() {
   loaded = true
   if (!hosted) {
+    const {default:bundledCatalog}=await import('../../research/results.json?url')
     const response=await fetch(bundledCatalog)
     if(!response.ok) throw Error('The bundled research file is unavailable.')
     setCatalog(await response.json())
@@ -180,6 +186,8 @@ async function load() {
 }
 
 function resetSignIn(message) {
+  pendingDraft=undefined
+  undo=undefined
   authorized = false
   if (dialog.open) dialog.close()
   dialog.replaceChildren()
@@ -187,7 +195,18 @@ function resetSignIn(message) {
   app.innerHTML = signIn(message)
 }
 
-async function save(change,replacement) {
+async function reloadDraft(){
+  const draft=pendingDraft
+  const latest=await request('workspace')
+  if(draft!==pendingDraft) return
+  revision=latest.revision
+  setRecord(latest.state)
+  draft.loaded=true
+  render()
+}
+
+async function save(change,replacement,reapply=false) {
+  if(pendingDraft && !reapply) throw Error('Reapply or discard your pending draft first.')
   if (saving) throw new Error('A change is already saving.')
   let next = structuredClone(replacement||state)
   change(next.fieldwork)
@@ -196,32 +215,23 @@ async function save(change,replacement) {
   saving = true
   try {
     if (hosted) {
-      let uploaded
-      try { uploaded = await request('workspace','PUT',{revision,state:next}) }
-      catch(error){
-        if(error.status!==409) throw error
-        const latest=await request('workspace')
-        const {merged,conflicts}=mergeChanges(state,next,latest.state)
-        if(replacement || conflicts.length){
-          const changes=replacement?'all workspace fields':conflicts.join(', ')
-          if(!confirm('Another device changed '+changes+'. OK replaces those fields with this edit. Cancel keeps the newer copy and downloads your pending version.')){
-            exportWorkspace(next)
-            error.downloaded=true
-            throw error
-          }
-        }
-        next=replacement?next:unpack(merged)
-        uploaded=await request('workspace','PUT',{revision:latest.revision,state:next})
-      }
+      const uploaded=await request('workspace','PUT',{revision,state:next})
       revision = uploaded.revision
+      pendingDraft=undefined
     } else localStorage.setItem(key, JSON.stringify(next))
     setRecord(next)
     render()
   } catch (error) {
     if (error.status === 409) {
-      if(!error.downloaded) exportWorkspace(next)
-      await load()
-      throw new Error('Another device saved a newer version. Check your changes and submit again.')
+      pendingDraft={base:state,mine:next,replace:reapply?pendingDraft.replace:Boolean(replacement),loaded:false}
+      if(dialog.open) dialog.close()
+      render()
+      try { await reloadDraft() }
+      catch(reloadError){
+        if(reloadError.status===401) resetSignIn('Your session ended. Sign in again.')
+        throw reloadError
+      }
+      throw Error('Your draft is ready to review.')
     }
     if (error.status === 401) resetSignIn('Your session ended. Sign in again.')
     throw error
@@ -273,6 +283,19 @@ function exportWorkspace(value=state) {
 }
 
 const actions = {
+  reloadDraft,
+  downloadDraft(){exportWorkspace(pendingDraft.mine)},
+  discardDraft(){
+    if(saving) return
+    pendingDraft=undefined
+    render()
+    notify('Kept the server version.')
+  },
+  async reapply(){
+    const {base,mine,replace}=pendingDraft
+    await save(()=>{},replace?mine:mergeChanges(base,mine,state).merged,true)
+    notify('Draft saved.')
+  },
   'jobs-page': id => {
     jobsPageNumber = Number(id)
     render()
@@ -462,7 +485,7 @@ window.addEventListener('hashchange', () => {
 })
 function mayRefresh() {
   const editing = document.activeElement?.closest('form, input, select, textarea, [contenteditable]')
-  return hosted && authorized && !saving && !dialog.open && !document.hidden && !editing
+  return hosted && authorized && !pendingDraft && !saving && !dialog.open && !document.hidden && !editing
 }
 
 async function syncFromHost(includeWorkspace = false) {
@@ -506,13 +529,11 @@ if (!portfolio) load().catch(() => {
 function preview(){
   const outlet=dialog.querySelector('[data-preview]')
   const original=jobById.get(outlet.dataset.preview)
-  const job={...original}
-  if(dialog.querySelector('[data-what="pay"]').checked) Object.assign(job,{maxBase:85000,salaryQuote:'Assumed base pay $85,000'})
-  if(dialog.querySelector('[data-what="ky"]').checked){
-    job.body=(job.body||'')+' Kentucky remote confirmed.'
-    if(!job.location) job.location='Remote · Kentucky'
-  }
-  outlet.innerHTML=trace(job,delta(job),true)
+  if(!original) return
+  outlet.innerHTML=trace(original,delta(original),{
+    pay:dialog.querySelector('[data-what="pay"]').checked?85000:null,
+    kentucky:dialog.querySelector('[data-what="ky"]').checked
+  })
 }
 function capture(){
   const previous=structuredClone(state.fieldwork)

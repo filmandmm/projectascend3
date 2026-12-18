@@ -105,8 +105,6 @@ export async function createWorkprintServer({ origin, password, directory, datab
       const path = url.pathname
       const method = req.method
       if (path === '/healthz' && method === 'GET') {
-        try { await storage.probe() }
-        catch { return json(res,503,{status:'storage unavailable'}) }
         return json(res, 200, { status: 'ok' })
       }
       if (path === '/status' && method === 'GET') {
@@ -120,6 +118,15 @@ export async function createWorkprintServer({ origin, password, directory, datab
         const raw = (req.headers.cookie || '').split(';').map(part => part.trim())
           .find(part => part.startsWith(cookieName + '='))?.slice(cookieName.length + 1)
         const token = /^[A-Za-z0-9_-]{43}$/.test(raw || '') ? tokenHash(raw) : null
+        if (path === '/api/health' && method === 'GET') {
+          try {
+            if (!token || !await storage.hasSession(token, now)) return json(res,401,{error:'Sign in to check storage.'})
+            await storage.probe()
+          } catch {
+            return json(res,503,{status:'storage unavailable'})
+          }
+          return json(res,200,{status:'ok',feedHealth:catalog.feedHealth?.() ?? {enabled:false}})
+        }
         const authenticated = Boolean(token && await storage.hasSession(token, now))
         if (method !== 'GET' && req.headers.origin !== publicUrl.origin) throw new RequestError(403, 'This request is from another origin.')
         if (path === '/api/session' && method === 'GET') return json(res, 200, { authenticated })
