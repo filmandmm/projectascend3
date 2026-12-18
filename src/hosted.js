@@ -8,7 +8,9 @@ export async function request(path, method = 'GET', payload) {
       body: JSON.stringify(payload),
     }),
   })
-  const data = await response.json()
+  let data
+  try { data = await response.json() }
+  catch { throw Object.assign(new Error('Service unavailable ('+response.status+'). Retry in a moment.'),{status:response.status}) }
   if (!response.ok) {
     const error = new Error(data.error || 'This request could not be completed.')
     error.status = response.status

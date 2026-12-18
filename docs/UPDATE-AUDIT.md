@@ -1,0 +1,14 @@
+# Stage A · checkout edfabc2, inspected before application edits
+
+| File | Verified Defect / Opportunity | Impact | Planned Fix |
+|---|---|---|---|
+| research/collect.js 55–82, research/sources.json | Four classification fields dropped, raw-only fingerprint misses changes, registry largely lacks tags. Duplicate range-only hourly rule | Review drift | Carry context, retain duty evidence and invalidate changed decisions. Centralize pay rules |
+| research/evidence.js 15–39, src/fieldwork/taste.js 32–52 | Single base figures missed, state list requires a sample state. Taste already handles single hourly rates | False exclusions and passes | Expand extraction and state vocabulary |
+| research/discovery.js 64, server/catalog.js 63–77, src/fieldwork/main.js, ui.js | 313 unmatched leads stored but absent from snapshot API. Reason lost | No lead review | Persist evidence and expose separate queue |
+| server/catalog-feed.js 13–60, server/http.js 48,100–118 | Blocking poll, no ETag or manual path, silent errors, disk excluded, constant health, socket-only limiter | Latency and hidden failures | Background validation, health fields, DB probe, opt-in proxy |
+| research/collect.js 87–98,134–146,397–435 | Global Workday clock, serial boards, URL grouping outside catch, one success enough, empty board closes jobs, shared cwd temp | Delays or destructive publication | Tenant clocks, bounded workers, quorum, quarantine drops and unique adjacent temp |
+| .github/workflows/fieldwork-hourly.yml | Untracked local copy lacks installs and races. Live main 2dfd495 installs readers but abandons races. boards.py 185 silently discards renderer failure | Partial coverage | Install tools, report fallback and reconcile newer data on retry |
+| src/fieldwork/model.js 35–51,106–130 | One-day freshness hides old records, lexical confirmation comparison, linear scan per record, imported replies without an explicit flag can count | Blank view, date and metric errors | Separate stale view, Eastern dates, indexed identity and explicit confirmations |
+| server/validation.js 64–71, src/hosted.js 10 | Restore mutates caller. Proxy HTML breaks JSON parse | Lost diagnostics or input | Clone and guard decoding |
+| src/fieldwork/main.js 101–132,140,176–181,316–335,399–416 and ui.js 83 | First local render capped at 80 while typing bypasses cap. Hosted has separate paging. Local parse resets silently. Conflicts reload. Import limited to 1000 and selective. DOM replacement loses context | Inconsistent or lost edits | Shared paging, recovery, conflict choice, full restore, preserve focus |
+| src/fieldwork/ui.js, demo.js, test/fieldwork.test.js 118–136 | No trace, editable sandbox, pipeline or source inspection. Test assumes blocking refresh | Opaque decisions and stale test contract | Interactive controls, explicit refresh tests, smoke harness |

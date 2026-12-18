@@ -78,6 +78,7 @@ export async function openStorage({ directory, databaseUrl, connection }) {
     for (const sql of schema) await run(sql)
     await run('INSERT INTO workprint_workspace VALUES (1, 0, $1) ON CONFLICT (id) DO NOTHING', JSON.stringify(blankWorkspace()))
     return {
+      probe: () => first('SELECT 1 AS ok'),
       close: () => database.close(),
       read: () => first('SELECT revision, data FROM workprint_workspace WHERE id = 1'),
       update: (data, revision) => run('UPDATE workprint_workspace SET data = $1, revision = revision + 1 WHERE id = 1 AND revision = $2', data, revision),

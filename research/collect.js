@@ -53,31 +53,31 @@ export function normalizeBoard(source, payload, today = localDate()) {
     const explicitRemote = /\b(?:(?:this (?:position|role|job)|it) is (?:a |fully )?remote|remote position with occasional travel)\b/i.test(postingBody)
     const geography = location || lines.find(line => /\b(?:united states|kentucky|remote)\b/i.test(line)) || ''
     const taste = evaluateTaste({ title, body: postingBody, location: geography, domain: source.domain, sector: source.sector,
-      maxBase: salary?.max ?? null, unit: row.department || row.departments?.[0]?.name,
+      maxBase: salary?.max ?? null, unit: row.department?.name || row.department || row.departments?.[0]?.name,
       employment: row.employmentType || row.categories?.commitment })
     const kind = row.employmentType || row.categories?.commitment || ''
-    const hourly = postingBody.match(/(?:hourly (?:rate|pay)|pay range)[^$]{0,35}\$[\d.]+\s*[-–]\s*\$?([\d.]+)\s*(?:per hour|\/hr)/i)
-    const belowHourlyFloor = hourly && Number(hourly[1]) * 2080 < 72000
+    const context = {domain:source.domain || '',sector:source.sector || '',unit:row.department?.name || row.department || row.departments?.[0]?.name || '',employment:kind}
     const futureInterest = /as soon as we have a similar opening|adding .{1,50} to our expert network, in anticipation of projects|future (?:coach|employment) opportunities only/i.test(postingBody)
-    const unsuitable = futureInterest || belowHourlyFloor || taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
+    const unsuitable = futureInterest || taste.reasons.length || excludedTitle.test(title) || excludedType.test(title + ' ' + kind)
     const relevant = !unsuitable && (titlePattern.test(title) || taste.dutyScore >= 5) &&
       physicalLocation(geography, explicitRemote || row.isRemote === true || row.workplaceType === 'remote' || row.telecommuting === true || row.remote === true)
     const leverDate = source.format === 'lever' && Number.isFinite(row.createdAt) && Math.abs(row.createdAt) <= 8640000000000000
       ? new Date(row.createdAt).toISOString() : ''
     return {
-      id: source.key + ':' + String(rawId), company: source.company, title, location, url,
+      id: source.key + ':' + String(rawId), company: source.company, title, location: geography, url, ...context,
       posted: cleanDate(row.publishedAt || row.first_published || row.jobPostDate || leverDate),
       ...(cleanDate(row.closingAt) ? { closing: cleanDate(row.closingAt) } : {}),
+      contextKey: fingerprint(JSON.stringify([context,geography,title])),
       fingerprint: fingerprint(annual ? JSON.stringify([rawDescription, annual, location, kind]) : rawDescription),
       ...(salary ? { pay: [salary.min, salary.max].map(value => '$' + value.toLocaleString('en-US')).join('–'), salaryQuote: salary.quote } : {}),
       ...(requirements.length ? { requirements } : {}),
       checked: today, status: unsuitable ? 'excluded' : 'open', review: 'unreviewed',
       track: taste.track, fit: taste.fit, gap: taste.questions.join(' '), source: source.key,
       checks: taste.questions,
-      ...(salary?.max ? {maxBase:salary.max} : {}),
-      ...(/client success|customer success|product support|people (?:&|and) culture/i.test(title) ? {
-        dutyEvidence: lines.filter(line => /coaching|coach|train|teachers?|district|implement|adoption|troubleshoot|platform|rollout|debug|educator/i.test(line)).join(' ').slice(0,1600)
-      } : {}),
+      maxBase:salary?.max ?? null,
+      dutyEvidence: lines.filter(line => /coach|train|teach|district|implement|adopt|troubleshoot|platform|rollout|debug|educat|course|curricul|design|develop|learning|eligib|reside|remote|states|kentucky|hourly|per hour|\/hr|quota|sales|required|mandatory|credential|operations|leadership|project|program|manage|partner|support/i.test(line)).join(' ').slice(0,3000),
+      hourlyQuote:taste.hourlyQuote,
+      stateQuote:taste.stateQuote,
       relevant,
     }
   }).filter(Boolean)
@@ -89,7 +89,15 @@ export function reconcile(previous, results, today = localDate()) {
     if (!items) continue
     const current = new Map(items.map(job => [job.id, job]))
     for (const job of verified) indexed.set(job.id, job)
-    if (complete) {
+    const before = [...indexed.values()].filter(j=>j.source===source.key && j.status==='open')
+    const retained = before.filter(j=>current.has(j.id) || verified.some(v=>v.id===j.id))
+    const drop = complete && before.length >= 3 && retained.length < before.length * .3
+    if (drop) {
+      const report = results.find(r=>r.source===source)
+      report.partial = true
+      report.error = 'Large drop in listings. Missing jobs retained pending verification.'
+    }
+    if (complete && !drop) {
       for (const job of indexed.values()) {
         if (job.source === source.key && job.status === 'open' && !current.has(job.id) && !verified.some(record => record.id === job.id)) {
           indexed.set(job.id, { ...job, status: 'closed', checked: today })
@@ -108,7 +116,7 @@ export function reconcile(previous, results, today = localDate()) {
         if (old) indexed.set(job.id, { ...old, ...job, status: 'excluded', review: 'unreviewed', rationale: '', requirement: '' })
         continue
       }
-      const isChanged = old?.fingerprint && job.fingerprint && old.fingerprint !== job.fingerprint
+      const isChanged = (old?.contextKey && old.contextKey !== job.contextKey) || old?.fingerprint && job.fingerprint && old.fingerprint !== job.fingerprint
       const preserve = old?.review && old.review !== 'unreviewed' && !isChanged
       indexed.set(item.id, {
         ...old, ...job, posted: old?.posted || job.posted,
@@ -131,10 +139,11 @@ async function json(url, init = {}) {
   return response.json()
 }
 
-let nextWorkdayRequest = 0
+const tenantClock = new Map()
 async function workday(url, init) {
-  await new Promise(resolve => setTimeout(resolve, Math.max(0, nextWorkdayRequest - Date.now())))
-  nextWorkdayRequest = Date.now() + 1100
+  const host = new URL(url).hostname
+  await new Promise(resolve => setTimeout(resolve, Math.max(0, (tenantClock.get(host)||0) - Date.now())))
+  tenantClock.set(host,Date.now()+1100)
   try {
     return await json(url, init)
   } catch (error) {
@@ -142,7 +151,7 @@ async function workday(url, init) {
       const seconds = Number(error.retryAfter)
       const date = Date.parse(error.retryAfter)
       const wait = error.retryAfter && Number.isFinite(seconds) ? seconds * 1000 : date - Date.now()
-      nextWorkdayRequest = Date.now() + Math.max(2500, Math.min(12000, Number.isFinite(wait) ? wait : 4000))
+      tenantClock.set(host, Date.now() + Math.max(2500, Number.isFinite(wait) ? wait : 4000))
     }
     throw error
   }
@@ -273,7 +282,8 @@ async function collect(source, old, today) {
         if (!response.ok) throw new Error('Employer source unavailable.')
         const body = await response.text()
         if (!body.includes(new URL(job.url).pathname + '/pre_apply')) throw new Error('Application route could not be verified.')
-        verified.push({ ...job, checked: today })
+        verified.push({ ...job, sector:source.sector||job.sector||'', domain:source.domain||job.domain||'',
+          unit:job.unit||'', employment:job.employment||'', checked: today })
       }
       return { source, items: [], complete: false, count: verified.filter(job => job.status === 'open').length, verified }
     }
@@ -393,6 +403,35 @@ async function collect(source, old, today) {
   }
 }
 
+export const quorum = rows => rows.filter(r=>r.items && !r.partial).length > rows.length/2
+
+export async function collectGroups(sources, read) {
+  const groups = new Map(), output = []
+  for (const source of sources) {
+    try {
+      const url = new URL(source.url)
+      if (!safeLink(url.href)) throw Error()
+      if (!groups.has(url.hostname)) groups.set(url.hostname,[])
+      groups.get(url.hostname).push(source)
+    } catch {
+      output.push({source:source || {company:'Invalid source'}, items:null, error:'Invalid provider URL'})
+    }
+  }
+  await Promise.all([...groups.values()].map(async group=>{
+    const limit = group.some(s=>s.format==='workday') ? 1 : 3
+    const worker = async()=>{
+      while (group.length) {
+        const source = group.shift()
+        try { output.push(await read(source)) }
+        catch { output.push({source,items:null,error:'Provider failed'}) }
+        if (group.length) await new Promise(r=>setTimeout(r,350))
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(group.length,limit)},worker))
+  }))
+  return output
+}
+
 async function main() {
   const previous = JSON.parse(await readFile(new URL('./results.json', import.meta.url)))
   const sources = JSON.parse(await readFile(new URL('./sources.json', import.meta.url)))
@@ -404,16 +443,8 @@ async function main() {
         ...unavailable(s.company), http:[], error:'Board scanner unavailable'
       }))
     })
-  const jobs = []
   const today = localDate()
-  // Separate platforms so an ATS receives at most one concurrent board request.
-  const groups = Map.groupBy(sources, source => source.format === 'workday' ? 'workday' : new URL(source.url).hostname)
-  await Promise.all([...groups.values()].map(async group => {
-    for (const source of group) {
-      jobs.push(await collect(source, previous.jobs, today))
-      await new Promise(resolve => setTimeout(resolve, 350))
-    }
-  }))
+  const jobs = await collectGroups(sources,source=>collect(source,previous.jobs,today))
   const reconciled = reconcile(previous.jobs, jobs, today)
   const feeds = await promisify(execFile)('python3', [fileURLToPath(new URL('./discovery.py', import.meta.url))],
     { timeout:180000, maxBuffer: 100 * 1024 * 1024 }).then(({stdout}) => JSON.parse(stdout))
@@ -423,16 +454,18 @@ async function main() {
     checkedAt: new Date().toISOString(),
     jobs: reconciled,
     discoveryLeads: discovery.leads,
-    coverage: jobs.map(({ source, items, count, partial }) => ({
+    coverage: jobs.map(({ source, items, count, partial, error }) => ({
+      error,
       company: source.company, status: items ? (partial ? 'partial' : 'ok') : 'unavailable', ...(items ? { count } : {}),
     })).concat(discovery.coverage).sort((a, b) => a.company.localeCompare(b.company)),
   }
-  if (!jobs.some(job => job.items)) throw new Error('No employer feeds could be read. Existing jobs were preserved.')
+  if (!quorum(jobs)) throw new Error('Insufficient healthy employer sources. Existing jobs were preserved.')
   console.log(`${jobs.filter(job => job.items).length}/${sources.length} employer boards read; ${next.jobs.filter(job => job.status === 'open').length} open relevant postings.`)
-  const directory = resolve('research')
+  const directory = fileURLToPath(new URL('.',import.meta.url))
+  const temporary = resolve(directory,crypto.randomUUID()+'.next.json')
   await mkdir(directory, { recursive: true })
-  await writeFile(resolve(directory, 'results.next.json'), JSON.stringify(next, null, 2) + '\n')
-  await rename(resolve(directory, 'results.next.json'), resolve(directory, 'results.json'))
+  await writeFile(temporary, JSON.stringify(next, null, 2) + '\n')
+  await rename(temporary, resolve(directory, 'results.json'))
 }
 
 if (process.argv[1] && import.meta.url === new URL('file:' + resolve(process.argv[1])).href) await main()

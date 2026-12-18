@@ -182,7 +182,9 @@ def run():
     plans=[[n,sources[n],v] for n,v in render.items()]
     try:
         dynamic=json.loads(subprocess.check_output(['node',str(Path(__file__).with_name('render-boards.cjs'))],input=json.dumps(plans).encode(),timeout=145))
-    except Exception: dynamic={}
+    except Exception as exc:
+        print('Optional browser unavailable:',type(exc).__name__,file=sys.stderr)
+        dynamic={}
     with concurrent.futures.ThreadPoolExecutor(5) as pool: return list(pool.map(scan,sources.items()))
 
 if __name__=='__main__': print(json.dumps(run()))

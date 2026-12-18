@@ -62,6 +62,8 @@ export function reviewDiscovery(boards, jobs, today, previous = []) {
       if (!taste.retain) continue
       stat.candidates++
       leads.push({ ...attribution, company: row.company, title: row.title, track: taste.track,
+        reason: 'Matched role terms: '+row.title.match(relevant)?.[0]+'. '+taste.questions.join(' '),
+        dutyEvidence:postingText(row.description).join(' ').slice(0,420),
         fit: taste.fit, location: row.location, checked: today, posted: validDate(row.posted) ? row.posted : '' })
     }
   }

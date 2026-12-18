@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [{"type":"command","command":"node scripts/hook.mjs edit","timeout":90}]
+      }
+    ],
+    "Stop": [
+      {"hooks":[{"type":"command","command":"node scripts/hook.mjs stop","timeout":300}]}
+    ]
+  }
+}

@@ -27,10 +27,11 @@ const validJob = item => object(item) && fields(item, ['id', 'title', 'company',
   maybe(item.postedOn, value => value === '' || when(value)) &&
   ['primary', 'sample', 'exhaustiveRegions'].every(key => maybe(item[key], value => typeof value === 'boolean'))
 
-const validDeskApplication = row => object(row) && fields(row, ['id', 'title', 'company'], 200) && text(row.jobId, 300) &&
+const validDeskApplication = row => object(row) && fields(row, ['id', 'title', 'company'], 200) && text(row.jobId, 1505) &&
   row.id.length > 0 && row.title.length > 0 && row.company.length > 0 && deskStages.includes(row.stage) &&
   (row.appliedAt === '' || validDate(row.appliedAt)) && (row.responseAt === '' || (validDate(row.responseAt) && (!row.appliedAt || row.responseAt >= row.appliedAt))) &&
   text(row.url, 1500) && (!row.url || safeLink(row.url)) && text(row.rationale, 2000) && row.rationale.length > 0 && text(row.notes, 3000) &&
+  maybe(row.payDisclosed,v=>typeof v==='boolean') &&
   maybe(row.calibrationTrack, v => ['A','B','C','D'].includes(v)) &&
   maybe(row.replyVerified, flag => typeof flag === 'boolean') && maybe(row.unverifiedReply, validDate) && maybe(row.loggedDates, dates => items(dates, 100, validDate)) &&
   maybe(row.confirmations, dates => items(dates, 100, d => text(d, 40) && validDate(d.slice(0,10)) && when(d)))
@@ -40,9 +41,11 @@ const validSignal = item => object(item) && text(item.company, 200) && text(item
 const validFeedback = item => object(item) && text(item.jobId, 300) && text(item.track, 100) &&
   ['applied', 'saved', 'passed', 'rejected'].includes(item.action) && text(item.reason, 600) && when(item.at)
 
-const validDesk = value => object(value) && items(value.applications, 5000, validDeskApplication) && unique(value.applications) &&
+const validDesk = value => object(value) &&
+  ['leadSaved','leadDismissed'].every(k=>maybe(value[k],v=>items(v,10000,id=>text(id,1505)))) && items(value.applications, 5000, validDeskApplication) && unique(value.applications) &&
   items(value.saved, 10000, item => text(item, 300)) && items(value.dismissed, 10000, item => text(item, 300)) &&
   maybe(value.signals, value => items(value, 1000, validSignal)) && maybe(value.feedback, value => items(value, 15000, validFeedback)) &&
+  maybe(value.weeklyTarget,v=>Number.isInteger(v)&&v>0&&v<=700) &&
   Number.isSafeInteger(value.dailyTarget) && value.dailyTarget >= 1 && value.dailyTarget <= 100 && text(value.privateGuidance, 5000)
 
 export function validWorkspace(state) {
@@ -63,6 +66,7 @@ export function validWorkspace(state) {
 
 export function restoreWorkspace(state) {
   if (!validWorkspace(state)) throw new Error('Choose a valid Workprint workspace JSON export.')
+  state = structuredClone(state)
   if (state.fieldwork) {
     state.fieldwork.applications = canonicalApplications(state.fieldwork.applications)
     if (!validWorkspace(state)) throw new Error('Conflicting application evidence.')

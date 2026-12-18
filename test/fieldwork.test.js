@@ -126,9 +126,13 @@ test('a newer validated remote snapshot refreshes the search without a redeploy'
     fetcher: async () => Response.json(replacement), now: () => tick,
   })
   try {
+    assert.equal((await feed.snapshot()).checkedAt,start.checkedAt)
+    await feed.refresh()
     assert.equal((await feed.snapshot()).checkedAt, replacement.checkedAt)
     replacement = { ...start, checkedAt: '2026-12-10T00:00:00Z', jobs: ['bad record'] }
     tick += 11 * 60 * 1000
+    await feed.refresh()
+    assert.ok((await feed.snapshot()).feedHealth.lastError)
     assert.equal((await feed.snapshot()).checkedAt, '2026-12-09T18:00:00Z')
   } finally {
     feed.close()

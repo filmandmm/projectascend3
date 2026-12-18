@@ -7,6 +7,11 @@ const statuses = new Set(['open', 'closed', 'excluded'])
 
 export function createCatalog(snapshot, filename = ':memory:') {
   if (!snapshot || !Array.isArray(snapshot.jobs) || !Array.isArray(snapshot.coverage)) throw new Error('Invalid employer research snapshot.')
+  const discoveryLeads = (snapshot.discoveryLeads || []).filter(l=>l && safeLink(l.url) && ['name','title','company'].every(k=>typeof l[k]==='string' && l[k]))
+    .map(({name,title,company,track,fit,url,location,posted,checked,reason,dutyEvidence})=>({
+      name,title,company,track:track||'Other',fit:Number(fit)||0,url,location,posted:validDate(posted)?posted:'',checked,reason,dutyEvidence,lead:true
+    }))
+  if(snapshot.coverage.some(s=>!s || typeof s.company!=='string'|| !['ok','partial','unavailable'].includes(s.status))) throw Error('Invalid coverage')
   const db = new DatabaseSync(filename)
   db.exec(`
     CREATE TABLE jobs (
@@ -26,6 +31,8 @@ export function createCatalog(snapshot, filename = ':memory:') {
     const index = db.prepare('INSERT INTO job_search VALUES (?, ?, ?, ?, ?)')
     for (const job of snapshot.jobs) {
       if (!job || !required.every(key => typeof job[key] === 'string' && job[key].trim()) ||
+          ['requirements','checks'].some(k=>job[k]!=null && (!Array.isArray(job[k]) || !job[k].every(v=>typeof v==='string'))) ||
+          ['domain','sector','employment','location','unit'].some(k=>job[k]!=null && typeof job[k]!=='string') ||
           !statuses.has(job.status) || !safeLink(job.url) || !validDate(job.checked)) {
         throw new Error('Employer research snapshot contains an invalid posting.')
       }
@@ -65,7 +72,8 @@ export function createCatalog(snapshot, filename = ':memory:') {
       const run = db.prepare('SELECT checked_at AS checkedAt, sources_json AS coverage FROM research_run').get()
       return {
         checkedAt: run.checkedAt,
-        coverage: JSON.parse(run.coverage),
+        coverage: JSON.parse(run.coverage), discoveryLeads,
+        staleJobs: rows.filter(j=>j.status==='open' && j.checked<today && (!j.closing || j.closing>=today) && !openFor(j,today)),
         jobs: rows.filter(job => openFor(job, today)),
         counts: {
           total: rows.length,

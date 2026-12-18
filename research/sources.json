@@ -296,6 +296,7 @@
   },
   {
     "key": "manual:uky",
+    "sector": "Kentucky public",
     "format": "direct",
     "company": "University of Kentucky",
     "url": "https://ukjobs.uky.edu/postings/659227"

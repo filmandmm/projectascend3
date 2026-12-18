@@ -11,6 +11,8 @@ if (publicHost && !directory && !databaseUrl) throw new Error('Set DATABASE_URL 
 const server = await createWorkprintServer({
   origin,
   databaseUrl,
+  catalogUrl:process.env.FIELDWORK_CATALOG_URL,
+  trustProxy:process.env.TRUST_PROXY === '1' || process.env.TRUST_PROXY === 'true',
   directory: resolve(directory || '.workprint'),
   password: process.env.WORKPRINT_PASSWORD,
   webRoot: fileURLToPath(new URL('../dist/', import.meta.url)),

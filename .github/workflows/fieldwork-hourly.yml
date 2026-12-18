@@ -1,0 +1,76 @@
+name: Fieldwork employer research
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fieldwork-hourly.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fieldwork-employer-research
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: workprint-free
+          fetch-depth: 1
+          path: app
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: fieldwork-data
+          fetch-depth: 1
+          path: data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Prepare public board readers
+        working-directory: app
+        run: |
+          python3 -m pip install --target "$RUNNER_TEMP/boards" beautifulsoup4==4.13.5
+          npm install --ignore-scripts --prefix "$RUNNER_TEMP/readers" playwright-core@1.56.1 || echo "::warning::Rendered boards unavailable"
+          echo "PYTHONPATH=$RUNNER_TEMP/boards" >> "$GITHUB_ENV"
+          echo "NODE_PATH=$RUNNER_TEMP/readers/node_modules" >> "$GITHUB_ENV"
+          echo "CHROME_PATH=$(command -v google-chrome || command -v chromium || true)" >> "$GITHUB_ENV"
+          if ! command -v google-chrome && ! command -v chromium; then echo "::warning::No browser, using static pages"; fi
+      - name: Read public employer feeds
+        working-directory: app
+        run: |
+          cp ../data/research/results.json research/results.json
+          node research/collect.js
+          node scripts/verify.mjs --static
+      - name: Publish employer snapshot
+        working-directory: data
+        run: |
+          cp ../app/research/results.json research/results.json
+          if git diff --quiet -- research/results.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/results.json
+          git commit -m "Refresh Fieldwork employer postings"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:fieldwork-data; then exit 0; fi
+            git fetch origin fieldwork-data
+            git show FETCH_HEAD:research/results.json > "$RUNNER_TEMP/latest.json"
+            if node -e "process.exit(Date.parse(require(process.argv[1]).checkedAt)>=Date.parse(require('./research/results.json').checkedAt)?0:1)" "$RUNNER_TEMP/latest.json"; then
+              echo "Keeping newer snapshot"
+              exit 0
+            fi
+            # Reapply the complete generated file on the latest data branch.
+            git checkout --detach FETCH_HEAD
+            cp ../app/research/results.json research/results.json
+            git add research/results.json
+            git commit -m "Refresh Fieldwork employer postings"
+            sleep "$attempt"
+          done
+          exit 1

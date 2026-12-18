@@ -1,3 +1,8 @@
+import { isIP } from 'node:net'
+export function clientIP(req, trust) {
+  const forwarded = req.headers['x-forwarded-for']?.split(',').at(-1)?.trim()
+  return trust && forwarded && isIP(forwarded) ? forwarded : req.socket.remoteAddress || 'unknown'
+}
 import { catalogFeed } from './catalog-feed.js'
 import { createHash, randomBytes, scrypt as scryptCallback, timingSafeEqual } from 'node:crypto'
 import { existsSync, readFileSync, createReadStream, statSync } from 'node:fs'
@@ -45,7 +50,8 @@ async function body(req, limit) {
   }
 }
 
-export async function createWorkprintServer({ origin, password, directory, databaseUrl, connection, webRoot, catalog = catalogFeed({ url: new URL(origin).protocol === 'https:' && Boolean(databaseUrl) ? undefined : '' }) }) {
+export async function createWorkprintServer({ origin, password, directory, databaseUrl, connection, webRoot, trustProxy=false, catalogUrl,
+  catalog = catalogFeed({url:catalogUrl ?? (new URL(origin).protocol === 'https:' ? undefined : '')}) }) {
   if (!password || password.length < 16 || password.length > 256) throw new Error('Set WORKPRINT_PASSWORD to a private passphrase of 16–256 characters.')
   const publicUrl = new URL(origin)
   const loopback = ['localhost', '127.0.0.1', '[::1]'].includes(publicUrl.hostname)
@@ -72,6 +78,7 @@ export async function createWorkprintServer({ origin, password, directory, datab
     await storage.close()
     throw error
   }
+  let nextRefresh = 0
   const rates = new Map()
   let inFlightLogins = 0
 
@@ -98,13 +105,15 @@ export async function createWorkprintServer({ origin, password, directory, datab
       const path = url.pathname
       const method = req.method
       if (path === '/healthz' && method === 'GET') {
+        try { await storage.probe() }
+        catch { return json(res,503,{status:'storage unavailable'}) }
         return json(res, 200, { status: 'ok' })
       }
       if (path === '/status' && method === 'GET') {
-        const { checkedAt, coverage, counts } = await catalog.snapshot()
+        const { checkedAt, coverage, counts, feedHealth } = await catalog.snapshot()
         return json(res, 200, { service: 'Fieldwork', checkedAt, sourcesRead: coverage.filter(row => row.status === 'ok').length,
           sourcesPartial: coverage.filter(row => row.status === 'partial').length,
-          sources: coverage.length, counts })
+          sources: coverage.length, counts, feedHealth })
       }
       if (path.startsWith('/api/')) {
         const now = Math.floor(Date.now() / 1000)
@@ -115,7 +124,7 @@ export async function createWorkprintServer({ origin, password, directory, datab
         if (method !== 'GET' && req.headers.origin !== publicUrl.origin) throw new RequestError(403, 'This request is from another origin.')
         if (path === '/api/session' && method === 'GET') return json(res, 200, { authenticated })
         if (path === '/api/session' && method === 'POST') {
-          const key = req.socket.remoteAddress || 'unknown'
+          const key = clientIP(req,trustProxy)
           if (!loginAllowed(key)) {
             res.setHeader('Retry-After', '600')
             throw new RequestError(429, 'Too many sign-in attempts. Try again in ten minutes.')
@@ -140,6 +149,13 @@ export async function createWorkprintServer({ origin, password, directory, datab
           if (token) await storage.deleteSession(token)
           res.setHeader('Set-Cookie', cookie('', 0))
           return json(res, 200, { authenticated: false })
+        }
+        if (path === '/api/catalog/refresh' && method === 'POST') {
+          if (!authenticated) throw new RequestError(401,'Sign in to refresh.')
+          if (Date.now()<nextRefresh) throw new RequestError(429,'Wait 15 seconds before refreshing again.')
+          nextRefresh = Date.now()+15000
+          await catalog.refresh()
+          return json(res,200,await catalog.snapshot())
         }
         if (method === 'GET' && ['/api/catalog', '/api/catalog/search'].includes(path)) {
           if (!authenticated) throw new RequestError(401, 'Sign in to open your workspace.')

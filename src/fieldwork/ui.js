@@ -1,3 +1,4 @@
+import {quick, inspector, select, pipeline, coverageView} from './workbench.js'
 import { directionFor, directions, searchHistory } from './taste.js'
 import glyphs from 'lucide-static/font/codepoints.json'
 import { applicationStats, daysBetween, readyFor, safeLink, stages } from './model.js'
@@ -33,16 +34,18 @@ export function signIn(message = '') {
 }
 
 function status(job) {
+  if (job.lead) return '<span class="badge">Unverified discovery lead</span>'
+  if (job.stale) return '<span class="badge">Stale · verify before applying</span>'
   if (readyFor(job)) return '<span class="badge ready">Ready to apply</span>'
   return `<span class="badge">${job.status === 'closed' ? 'Closed' : job.review === 'followup' ? 'Confirm first' : job.review === 'stretch' ? 'Qualification gap' : 'Needs review'}</span>`
 }
 
 export function jobCard(job, viewpoint = 'jobs') {
-  return `<button class="job-row" type="button" data-action="job" data-id="${esc(job.id)}">
+  return `<article class="triage"><button class="job-row" type="button" data-action="job" data-id="${esc(job.id)}">
     <span class="employer-mark" aria-hidden="true">${esc(job.company[0])}</span>
-    <span class="job-line"><span>${esc(job.company)} · ${esc(job.track)}</span><strong>${esc(job.title)}</strong><small>${esc(job.location || 'Location unlisted')}${job.pay ? ' · ' + esc(job.pay) : readyFor(job) ? ' · Ask about base pay' : ''}${viewpoint === 'dashboard' ? ' · ' + (job.posted ? 'Posted ' + day(job.posted) : 'Date unlisted') + (job.closing ? ' · Apply by ' + day(job.closing) : '') : ''}</small></span>
+    <span class="job-line"><span>${esc(job.company)} · ${esc(job.track)}${job.lead?' · '+esc(job.name):''}</span><strong>${esc(job.title)}</strong><small>${esc(job.location || 'Location unlisted')}${job.pay ? ' · ' + esc(job.pay) : readyFor(job) ? ' · Ask about base pay' : ''}${viewpoint === 'dashboard' ? ' · ' + (job.posted ? 'Posted ' + day(job.posted) : 'Date unlisted') + (job.closing ? ' · Apply by ' + day(job.closing) : '') : ''}</small></span>
     ${viewpoint === 'jobs' ? `<time datetime="${esc(job.posted)}">${day(job.posted)}</time>` : status(job)}
-    ${icon('chevron-right')}</button>`
+    ${icon('chevron-right')}</button>${quick(job,job.bookmarked)}</article>`
 }
 
 export function dashboard({ ready, recent, visibleRows, saved, desk, result, selection, briefs, explore }) {
@@ -73,24 +76,26 @@ export function dashboard({ ready, recent, visibleRows, saved, desk, result, sel
   ${items.length ? items.slice(0, visibleRows).map(job => jobCard(job, 'dashboard')).join('') + (items.length > visibleRows ? action('more', 'Show next ' + Math.min(25, items.length - visibleRows), 'chevron-down') : '') : empty('Nothing in this view', 'When a role meets the checks or you save it, it will appear here.')}</section>`
 }
 
-export function jobsPage(items, all, filters, result) {
+export function jobsPage(items, all, filters, result, page, total, tabs) {
   const categories = Array.from(new Set(all.map(job => job.track))).sort()
-  return `${section('Jobs', 'Most recent employer posting dates first. Postings without a published date appear last.')}
+  return `${section('Jobs', 'Compare employer postings and investigate leads separately.')}${tabs}
   <div class="browse-controls">${field('search', 'Find a job', filters.search, 'type="search" placeholder="Employer, title, or track" autocomplete="off"')}
   <label class="field"><span>Track</span><select name="filter-track"><option value="">All tracks</option>${categories.map(item => `<option ${filters.track === item ? 'selected' : ''}>${esc(item)}</option>`).join('')}</select></label>
-  <label class="field"><span>Review status</span><select name="filter-review">${[['','All open jobs'],['ready','Ready to apply'],['followup','Confirm first'],['stretch','Qualification gap'],['unreviewed','Needs review']].map(([key,label]) => `<option value="${key}" ${filters.review === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label></div>
-  <section class="desk-section"><header><h2 id="job-count" aria-live="polite">${items.length} open ${items.length === 1 ? 'job' : 'jobs'}</h2><span class="muted">Last search ${searchTime(result.checkedAt)}</span></header>
-  <div id="job-results">${jobsList(items.slice(0, 80))}</div><div id="job-pages" class="job-pages"></div></section>`
+  ${filters.pool==='leads'?select('source','Source',[['','Every board'],...[...new Set(all.map(l=>l.name))].sort().map(v=>[v,v])],filters.source):`<label class="field"><span>Review status</span><select name="filter-review">${[['','All open jobs'],['ready','Ready to apply'],['followup','Confirm first'],['stretch','Qualification gap'],['unreviewed','Needs review']].map(([key,label]) => `<option value="${key}" ${filters.review === key ? 'selected' : ''}>${label}</option>`).join('')}</select></label>`}</div>
+  <section class="desk-section"><header><h2 id="job-count" aria-live="polite">${total} ${filters.pool==='leads'?'unverified leads':filters.pool==='stale'?'stale listings':'open jobs'}</h2><span class="muted">Last search ${searchTime(result.checkedAt)}</span></header>
+  <div id="job-results">${jobsList(items)}</div><div id="job-pages" class="job-pages">
+    ${page>1?action('jobs-page','Previous','',page-1):''} Page ${page} of ${Math.max(1,Math.ceil(total/40))}
+    ${page*40<total?action('jobs-page','Next','',page+1):''}</div></section>`
 }
 
 export function jobsList(items) {
   return items.length ? items.map(job => jobCard(job)).join('') : empty('No jobs match this view', 'Clear one of the filters to see more roles.')
 }
 
-export function jobDetails(job, saved) {
+export function jobDetails(job, saved, delta) {
   const direction = directionFor(job)
   const link = safeLink(job.url)
-  return `<div class="job-detail">${status(job)}
+  return `<div class="job-detail">${status(job)}${inspector(job,delta)}
   <div class="fact-strip"><div><span>Location</span><strong>${esc(job.location || 'Unlisted')}</strong></div><div><span>Base pay</span><strong>${esc(job.pay || 'Unlisted')}</strong></div><div><span>Posted</span><strong>${day(job.posted)}</strong></div></div>
   ${job.rationale ? `<section><h3>Why this role</h3><p>${esc(job.rationale)}</p></section>` : '<section><h3>What to review</h3><p>Check the employer’s minimum qualifications, location, and pay before deciding whether to apply.</p></section>'}
   ${direction ? `<details class="reason"><summary>Search rationale · ${esc(direction.name)}</summary><p>${esc(direction.why)}</p><p><strong>Evidence to show</strong> ${esc(direction.proof)}</p><p><strong>Check the fit</strong> ${esc(direction.check)}</p></details>` : ''}
@@ -98,9 +103,9 @@ export function jobDetails(job, saved) {
   ${job.gap ? `<div class="gap"><strong>${readyFor(job) ? 'Application notes' : 'Check before applying'}</strong><p>${esc(job.gap)}</p></div>` : ''}
   ${job.requirement || job.requirements?.length || job.salaryQuote ? `<section><h3>From the employer posting</h3>
     ${[job.requirement || '', ...(job.requirements || []), job.salaryQuote || ''].filter(Boolean).filter((item, i, list) => list.indexOf(item) === i).map(item => `<blockquote>${esc(item)}</blockquote>`).join('')}</section>` : ''}
-  <p class="muted">Employer source checked ${day(job.checked)}.</p>
+  <p class="muted">${job.lead?'Board seen':'Employer checked'} ${day(job.checked)}.</p>
   ${(job.discovery || []).filter(ref => safeLink(ref.url)).map(ref => `<p>Listed on <a href="${esc(safeLink(ref.url))}" target="_blank" rel="noopener noreferrer">${esc(ref.name)}</a></p>`).join('')}
-  <div class="detail-actions">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer" class="control primary">Open employer posting ${icon('arrow-up-right')}</a>` : ''}
+  <div class="detail-actions">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer" class="control primary">${job.lead?'Open board listing':'Open employer posting'} ${icon('arrow-up-right')}</a>` : ''}
   ${action('save-job', saved ? 'Unsave' : 'Save', 'bookmark', job.id)}${action('log', 'Log application', 'clipboard-plus', job.id)}${action('dismiss', 'Pass', 'x', job.id, 'quiet')}</div></div>`
 }
 
@@ -117,18 +122,15 @@ function rationalePanel(records) {
   }).join('')}</section>`
 }
 
-export function applicationsPage(records) {
+export function applicationsPage(records,filters,goal) {
   const stats = applicationStats(records)
   return `${section('Applications', 'Track your reasons, application dates, and first responses.')}
   <div class="desk-stats application-stats"><div><span>Awaiting first response</span><strong>${stats.waiting}</strong></div><div><span>Response rate</span><strong>${records.length ? stats.responseRate + '%' : '—'}</strong></div><div><span>Median first response</span><strong>${stats.median === null ? '—' : stats.median + ' days'}</strong></div></div>
   ${rationalePanel(records)}
   <details class="reason"><summary>History · ${records.length} submitted</summary>
-    ${[...records].sort((a,b) => b.appliedAt.localeCompare(a.appliedAt)).map(row => `<p><strong>${esc(row.company)} · ${esc(row.title)}</strong><br>${esc(row.appliedAt || 'Unknown date')} · ${esc(row.stage)}${row.responseAt ? ' · First reply ' + day(row.responseAt) : row.unverifiedReply ? ' · Unverified event ' + day(row.unverifiedReply) : ''}<br>${esc(row.rationale)}${row.confirmations?.length ? '<br>Receipts · '+esc(row.confirmations.join(' / ')) : ''}${row.loggedDates ? '<br>Source dates · '+esc(row.loggedDates.join(' / ')) : ''}</p>`).join('')}
+    ${[...records].sort((a,b) => b.appliedAt.localeCompare(a.appliedAt)).map(row => `<p><strong>${esc(row.company)} · ${esc(row.title)}</strong><br>${esc(row.appliedAt || 'Unknown date')} · ${esc(row.stage)}${row.responseAt && row.replyVerified ? ' · First reply ' + day(row.responseAt) : row.unverifiedReply ? ' · Unverified event ' + day(row.unverifiedReply) : ''}<br>${esc(row.rationale)}${row.confirmations?.length ? '<br>Receipts · '+esc(row.confirmations.join(' / ')) : ''}${row.loggedDates ? '<br>Source dates · '+esc(row.loggedDates.join(' / ')) : ''}</p>`).join('')}
   </details>
-  <section class="desk-section"><header><h2>Application log · ${records.length}</h2>${action('log', 'Log application', 'plus', '', 'primary')}</header>
-  ${records.length ? [...records].sort((a, b) => b.appliedAt.localeCompare(a.appliedAt)).map(entry => `<button type="button" class="application-row" data-action="edit" data-id="${esc(entry.id)}">
-    <span><strong>${esc(entry.title)}</strong><small>${esc(entry.company)} · ${entry.appliedAt ? day(entry.appliedAt) : 'Application date unrecorded'}</small></span>
-    <span class="badge">${esc(entry.stage)}</span><span>${entry.responseAt ? (entry.appliedAt ? daysBetween(entry.appliedAt, entry.responseAt) + ' days to reply' : 'Response recorded') : entry.unverifiedReply ? 'Reply unverified' : 'No response logged'}</span>${icon('chevron-right')}</button>`).join('') : empty('Start your application log', 'Add a role after submitting through the employer’s site.')}</section>`
+  ${pipeline(records,filters,goal)}`
 }
 
 export function applicationForm(entry, date) {
@@ -138,19 +140,21 @@ export function applicationForm(entry, date) {
     <div class="form-grid">${field('appliedAt', 'Date applied (if known)', entry.id ? entry.appliedAt : date, `type="date" max="${date}"`)}
     ${field('responseAt', 'First confirmed employer reply (exclude receipts)', entry.responseAt, `type="date" max="${date}"`)}</div>
     <label class="field"><span>Current stage</span><select name="stage">${stages.map(stage => `<option ${entry.stage === stage ? 'selected' : ''}>${stage}</option>`).join('')}</select></label>
+    ${select('disclosure','Pay at application',[['','Unknown'],['yes','Disclosed'],['no','Undisclosed']],entry.payDisclosed===undefined?'':entry.payDisclosed?'yes':'no')}
     ${area('rationale', 'Why you applied', entry.rationale, 'required rows="3" maxlength="2000"')}${area('notes', 'Notes and follow-ups', entry.notes, 'rows="3" maxlength="3000"')}
     <p class="error" role="alert" hidden></p><button type="submit" class="control primary">Save application</button></form>`
 }
 
-export function settingsPage(desk, { checkedAt, coverage = [] }, affinity) {
+export function settingsPage(desk, result, affinity, filters) {
   return `${section('Settings', 'Manage your search target, private records, and source history.')}
   <section class="desk-section settings-card"><header><h2>Search target</h2></header><form data-form="settings">${field('target', 'Number of ready-to-apply jobs', desk.dailyTarget, 'type="number" min="1" max="100" required')}
+  ${field('weekly','Weekly application goal (optional)',desk.weeklyTarget||'','type="number" min="1" max="700"')}
   ${area('guidance', 'Private search notes', desk.privateGuidance || '', 'rows="4" maxlength="5000"')}<button class="control primary">Save settings</button><p class="error" role="alert" hidden></p></form></section>
-  <section class="desk-section settings-card"><header><h2>Search coverage</h2></header><div class="settings-body"><p>Last published search ${searchTime(checkedAt)}. Fieldwork checks employer feeds on an hourly schedule.</p>${coverage.length ? `<details><summary>Employer feed status</summary><ul>${coverage.map(source => `<li>${esc(source.company)} ${Number.isInteger(source.unique) ? '· '+source.unique+' new to pool · '+source.matched+' employer matches · '+source.candidates+' to investigate' : ''} · ${source.status === 'ok' ? 'Read' : source.status === 'partial' ? 'Partially read' : 'Unavailable'}${Number.isInteger(source.count) ? ' · ' + source.count + ' listings read' : ''}</li>`).join('')}</ul></details>` : ''}
+  ${coverageView(result,filters)}<section class="desk-section settings-card"><div class="settings-body">
   ${action('restore-dismissed', 'Restore passed jobs', 'undo-2')}</div></section>
   <section class="desk-section settings-card"><header><h2>Search feedback</h2></header><div class="settings-body">
     ${affinity.size ? `<ul>${[...affinity].map(([track, { count, score }]) => `<li>${esc(track)} · ${count} decisions · ${score > 0 ? '+' : ''}${score.toFixed(1)} preference weight</li>`).join('')}</ul>` : '<p>Saving, passing, and logging applications adjusts the Explore order.</p>'}
     ${desk.signals.length ? `<ul>${desk.signals.map(item => `<li>${esc(item.company)} · ${esc(item.note)}</li>`).join('')}</ul>` : ''}</div></section>
   <section class="desk-section settings-card"><header><h2>Private records</h2></header><div class="settings-body actions">
-   ${action('export', 'Download workspace backup', 'download')}${action('import-apps', 'Import application log', 'upload')}</div></section>`
+   ${action('export', 'Download workspace backup', 'download')}${action('import-apps', 'Import or restore', 'upload')}</div></section>`
 }

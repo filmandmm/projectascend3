@@ -1,7 +1,7 @@
 import { createCatalog, loadCatalog } from './catalog.js'
 
 const branchUrl = 'https://raw.githubusercontent.com/filmandmm/projectascend3/fieldwork-data/research/results.json'
-const maxBytes = 4 * 1024 * 1024
+const maxBytes = 12 * 1024 * 1024
 const refreshInterval = 3 * 60 * 1000
 
 export function catalogFeed({ initial = loadCatalog(), url = branchUrl, fetcher = fetch, now = Date.now } = {}) {
@@ -10,17 +10,22 @@ export function catalogFeed({ initial = loadCatalog(), url = branchUrl, fetcher 
   let refreshing
   let closed = false
 
-  async function refresh() {
+  const health = {lastAttemptAt:null,lastSuccessAt:null,lastStatus:null,lastError:null,etag:null,enabled:Boolean(url)}
+  function refresh(force=false) {
     if (!url || closed) return
     if (refreshing) return refreshing
-    if (now() - lastAttempt < refreshInterval) return
+    if (!force && now() - lastAttempt < refreshInterval) return
     lastAttempt = now()
+    health.lastAttemptAt = new Date(lastAttempt).toISOString()
+    health.lastStatus = null
     refreshing = (async () => {
       try {
         const response = await fetcher(url, {
           signal: AbortSignal.timeout(6000),
-          headers: { Accept: 'application/json', 'Cache-Control': 'no-cache' },
+          headers: { ...(health.etag ? {'If-None-Match':health.etag} : {}), Accept: 'application/json', 'Cache-Control': 'no-cache' },
         })
+        health.lastStatus = response.status
+        if (response.status===304 && health.etag) return true
         if (!response.ok || Number(response.headers.get('content-length')) > maxBytes || !response.body) return
         const reader = response.body.getReader()
         let size = 0
@@ -37,25 +42,37 @@ export function catalogFeed({ initial = loadCatalog(), url = branchUrl, fetcher 
         }
         const next = JSON.parse(Buffer.concat(chunks).toString('utf8'))
         const checked = Date.parse(next.checkedAt)
-        if (!Number.isFinite(checked) || checked <= (Date.parse(current.snapshot().checkedAt) || 0) || closed) return
+        if (!Number.isFinite(checked) || closed) return
+        const previousTime = Date.parse(current.snapshot().checkedAt) || 0
+        if (checked < previousTime) return
+        if (checked === previousTime) {
+          health.etag = response.headers.get('etag')
+          return true
+        }
         const catalog = createCatalog(next)
         const previous = current
         current = catalog
         previous.close()
+        health.etag = response.headers.get('etag')
+        return true
       } catch {
         // An unavailable feed never replaces the last usable employer snapshot.
       }
-    })().finally(() => { refreshing = undefined })
+    })().then(ok=>{
+      health.lastError = ok ? null : 'Feed unavailable, invalid, older or oversized'
+      if (ok) health.lastSuccessAt = new Date(now()).toISOString()
+    }).finally(() => { refreshing = undefined })
     return refreshing
   }
 
   return {
+    refresh: ()=>refresh(true),
     async snapshot() {
-      await refresh()
-      return current.snapshot()
+      void refresh()
+      return {...current.snapshot(),feedHealth:{...health,refreshing:Boolean(refreshing)}}
     },
     async search(filters) {
-      await refresh()
+      void refresh()
       return current.search(filters)
     },
     close() {
