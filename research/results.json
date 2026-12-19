@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T06:16:57.106Z",
+  "checkedAt": "2026-12-19T12:31:22.796Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -7980,26 +7980,39 @@
       "id": "greenhouse:gitlab:8478405002",
       "company": "GitLab",
       "title": "Engineering Manager, SSCS: Supply Chain",
-      "location": "Bangalore, India; Remote Ireland; Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States",
+      "location": "Bangalore, India; Remote, India; Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8478405002",
       "posted": "2026-03-27",
       "fingerprint": "b92ba882b9dc3af0ad3e623b4d583e72f52bf6de189eaa227ca257110bf2f6b9",
       "requirements": [
         "Over 3 years of experience guiding backend product engineering teams in security, DevOps, or platform engineering environments."
       ],
-      "checked": "2026-12-11",
-      "status": "closed",
+      "checked": "2026-12-19",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
-      "fit": 5,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 8,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:gitlab",
       "discovery": [
         {
           "name": "We Work Remotely",
           "url": "https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-sscs-supply-chain"
         }
-      ]
+      ],
+      "domain": "",
+      "sector": "",
+      "unit": "Sec Engineering",
+      "employment": "",
+      "contextKey": "b3393c6862da992f92e0794ead8da7d61c7cc99d2671bd0fc6942238c8034c44",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. As an Engineering Manager , you’ll guide GitLab’s dedicated Software Supply Chain Security (SSCS) Add-On engineering team as it develops core capabilities including Dependency Firewall, Build Provenance, Malicious Packages detection, and Artifact Signing . This is a founding management role where you’ll help shape how the team works, partner closely with the Staff Backend Engineer, Product Manager, and SSCS stage management, and turn a defined roadmap into steady, high-quality delivery for enterprise customers with strict security and compliance needs. You’ll focus on developing the team, creating a healthy operating rhythm, and establishing predictable execution for the SSCS SKU. You’ll join a product area where customers in regulated industries are already validating the need, and your work will help GitLab deliver software supply chain security features that customers can rely on. While technical credibility matters, your main focus will be growing a strong backend engineering team, enabling team members in their development, and creating the conditions for long-term delivery and quality. Be responsible for Drive engineering delivery for general availability milestones by aligning sequencing, scope, and dependencies with the Staff Backend Engineer and Product Manager. Develop the team by partnering with Talent Acquisition on sourcing, interview design, candidate evaluation, and hiring decisions. Run regular 1:1s, performance reviews, and career development conversations that enable growth and clear expectations. Coordinate quarterly planning and roadmap tradeoff discussions with SSCS stage leadership and Product. Work with Finance and other partners on headcount pacing and team planning as the Add-On scales. Represent the SSCS Add-On team within stage leadership discussions and help ensure strong communication across functions. Take part in on-call or operational support where your team’s ownership model requires it. Over 3 years of experien",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8556658002",
@@ -27281,19 +27294,6 @@
       "posted": ""
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
-      "company": "EVERSANA",
-      "title": "Media Operations Associate Director",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Company Description EVERSANA INTOUCHÂ®â¯is a global, full-service marketing agency network serving the life sciences industry, and is the first â and only â agency network to be part of a fully integrated commercialization platform through EVERSANAÂ®. We provide next-generation creative and media services, enterprise solutions and data analytics services for clients.Â We get fired up when people talk about getti",
-      "fit": 15,
-      "location": "US Only",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
       "company": "Justworks",
@@ -27355,6 +27355,19 @@
       "dutyEvidence": "Headquarters: Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust ",
       "fit": 15,
       "location": "EMEA Only",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
+      "company": "sa.global",
+      "title": "ReQlogic Program Coordinator",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "ROLE PURPOSE The ReQlogic Program Coordinator keeps ReQlogicâs customer lifecycle moving across orders, renewals, invoicing, implementation tracking and training administration. The role serves as the operational hub, validating commercial details, coordinating handoffs and ensuring customer and internal action items close on time. The role connects customers, partners and internal teams through accurate records, c",
+      "fit": 14,
+      "location": "US Only",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -27485,19 +27498,6 @@
       "dutyEvidence": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our intelligent, cloud ide",
       "fit": 13,
       "location": "Anywhere in the World",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-senior-implementation-consultant",
-      "company": "Thomson Reuters",
-      "title": "Senior Implementation Consultant",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Implementation. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States of America, New York, New York Senior Business Applications Consultant Job Description If you’re an experienced Senior Business Applications Consultant who is ready to take on the challenge of collaborating with stakeholders, delivering value-added professional services for client facing engagements, this could be the right job for you. This role works alongside the Engagement Manager, Sol",
-      "fit": 13,
-      "location": "USA Only",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -27736,6 +27736,19 @@
       "posted": ""
     },
     {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+      "company": "AppGate Cybersecurity, Inc.",
+      "title": "Director of AI Operations",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operations is responsible ",
+      "fit": 11,
+      "location": "US Only",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/tailscale-people-services-partner-operations-compliance",
       "company": "Tailscale",
@@ -27958,6 +27971,19 @@
     },
     {
       "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
+      "company": "Intermedia",
+      "title": "Project Manager - Business Strategy (CONTRACT)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Project Manager - ALSO Intermedia Remote, United StatesÂ Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE ? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER ? Then Intermedia is the place for y",
+      "fit": 10,
+      "location": "US Only",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
       "company": "Tilt",
       "title": "Senior Manager, AI-Enabled Operations",
@@ -27979,19 +28005,6 @@
       "dutyEvidence": "Flexigrant is one of the specialist software businesses within a portfolio of Fluent Software Group, which is an operating group under Valsoft Corporation, an acquirer of specialist vertical-market software businesses with a long-term, buy-and-hold approach. Â Being part of the wider group provides additional stability, expertise and opportunities to collaborate with other specialist software businesses, while allowi",
       "fit": 10,
       "location": "UK Only",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/veeva-systems-product-manager-veeva-qms-ai",
-      "company": "Veeva Systems",
-      "title": "Product Manager - Veeva QMS - AI",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Massachusetts - Boston Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Succ",
-      "fit": 10,
-      "location": "USA Only",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -28478,6 +28491,19 @@
     },
     {
       "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-team-coach-project-management-sa-global-1139226",
+      "company": "sa.global",
+      "title": "Team Coach (Project Management)",
+      "track": "Program operations",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "ROLE PURPOSE The Team Coach for Project Management leads the successful delivery of HomebuilderONE client projects, sa.global's industry solution for home builders, while building high-performing, self-organising project teams. The role is accountable for delivering agreed scope on time, within budget and to quality, and for the client experience throughout the engagement. What makes this role distinct is the balance",
+      "fit": 8,
+      "location": "US Only",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
       "company": "CDW",
       "title": "Senior Product Manager - AI Services",
@@ -28543,22 +28569,22 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
-      "company": "Coinbase",
-      "title": "Analyst II, Treasury Operations",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-executive-operations-r-d",
+      "company": "TRM Labs",
+      "title": "Executive Operations, R&D",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. R&D leaders make d",
       "fit": 8,
-      "location": "Anywhere in the World",
+      "location": "USA Only",
       "checked": "2026-12-19",
       "posted": ""
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-compliance-operations",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
       "company": "Coinbase",
-      "title": "Manager, WFM Compliance Operations",
+      "title": "Analyst II, Treasury Operations",
       "track": "Events & regulation",
       "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
@@ -28971,19 +28997,6 @@
       "posted": ""
     },
     {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-community-engagement-and-advocacy-manager-1",
-      "company": "Tailscale",
-      "title": "Community Engagement and Advocacy Manager",
-      "track": "Program operations",
-      "reason": "Matched role terms: Community. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection effortless by deliverin",
-      "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
       "name": "Skip",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d33f3f31-743f-48fe-bcc9-d83c20f00331&ccId=19000101_000001&lang=en_US&source=CC2&selectedMenuKey=CurrentOpenings&jobId=601926",
       "company": "Teach+",
@@ -29097,19 +29110,6 @@
       "dutyEvidence": "Headquarters: United States URL: https://www.datavant.com Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s reques",
       "fit": 6,
       "location": "USA Only",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-program-manager",
-      "company": "Stripe",
-      "title": "Marketing Operations Program Manager",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: US Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an ",
-      "fit": 6,
-      "location": "Anywhere in the World",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -29401,6 +29401,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud",
+      "company": "Dropbox",
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already used in production by AI-native companies, GPU clouds and developer platforms. Our thesis is simple: compute moves between clouds and neoclou",
+      "fit": 5,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-partner-development-manager-strategic-payment-partnerships",
       "company": "Stripe",
       "title": "Partner Development Manager, Strategic Payment Partnerships",
@@ -29500,19 +29513,6 @@
       "dutyEvidence": "Headquarters: Denver, Colorado, United States Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable",
       "fit": 5,
       "location": "USA Only",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud",
-      "company": "Dropbox",
-      "title": "Principal Product Manager, Tigris Agent Cloud",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already used in production by AI-native companies, GPU clouds and developer platforms. Our thesis is simple: compute moves between clouds and neoclou",
-      "fit": 5,
-      "location": "Anywhere in the World",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -30220,6 +30220,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey",
+      "company": "EverAI",
+      "title": "LLM Engineer — Post-Training (Remote - Turkey)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Training. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Turkey Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product",
+      "fit": 3,
+      "location": "EMEA Only",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant",
       "company": "M3USA",
       "title": "Expert Network Project Assistant",
@@ -30371,6 +30384,19 @@
       "dutyEvidence": "Director of Data Solutions & Analytics, Center for High School Success (CHSS) Stand for Children Leadership Center Remote (US) - $135K - $180K Data + Analytics Education Partners & Advocates Stand for Children is a unique catalyst for educational success and social progress, to create a brighter future for us all. Posted 1 week ago",
       "fit": 3,
       "location": "Remote (US)",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5127355-senior-manager-applied-ai-machine-learning",
+      "company": "Virta Health",
+      "title": "Senior Manager, Applied AI & Machine Learning",
+      "track": "Other",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 3,
+      "location": "Full-time $250k – $270k Remote • San Francisco 4 weeks ago",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -30577,19 +30603,6 @@
       "track": "Events & regulation",
       "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
-      "fit": 2,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-senior-product-manager-deceptive-content",
-      "company": "Pinterest",
-      "title": "Senior Product Manager, Deceptive Content",
-      "track": "Program operations",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you",
       "fit": 2,
       "location": "Anywhere in the World",
       "checked": "2026-12-19",
@@ -30804,15 +30817,28 @@
       "posted": ""
     },
     {
-      "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/446064171c4d4d62b4c2b836879a9380-peer-specialist-training-coordinator-depression-and-bipolar-support-alliance-chicago",
-      "company": "Depression and Bipolar Support Alliance",
-      "title": "Peer Specialist Training Coordinator",
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5376667-solutions-engineer-startup-programs",
+      "company": "Ashby",
+      "title": "Solutions Engineer, Startup Programs",
       "track": "Other",
-      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Peer Specialist Training Coordinator Depression and Bipolar Support Alliance Remote Illinois, US Part Time USD $23 - $26 / hour Posted 4 days ago",
+      "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
       "fit": 1,
-      "location": "Remote Illinois, US",
+      "location": "Full-time $220k – $280k Remote • United States today",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5376725-senior-product-manager-retention-5m-to-50m-users",
+      "company": "Jerry.ai",
+      "title": "Senior Product Manager, Retention (5M to 50M users)",
+      "track": "Other",
+      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 1,
+      "location": "Full-time $160k – $210k Remote • San Francisco today",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -30825,7 +30851,7 @@
       "reason": "Matched role terms: Enablement. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $140k – $200k Remote • New York City 3 days ago",
+      "location": "Full-time $140k – $200k Remote • New York City 4 days ago",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -30839,19 +30865,6 @@
       "dutyEvidence": "",
       "fit": 1,
       "location": "Full-time $200k – $268k Remote • United States 1 week ago",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5316396-senior-product-manager-retention-5m-to-50m-users",
-      "company": "Jerry.ai",
-      "title": "Senior Product Manager, Retention (5M to 50M users)",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "",
-      "fit": 1,
-      "location": "Full-time $160k – $210k Remote • San Francisco 3 days ago",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -30973,6 +30986,19 @@
       "posted": ""
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589610/program-administrator/",
+      "company": "University of North Carolina at Chapel Hill",
+      "title": "Program Administrator",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Department:Arts and Humanities Institute-311200Career Area:Academic AdministrationIs this an internal only recruitment?:NoPosting Open Date :12/17/202",
+      "fit": 0,
+      "location": "Chapel Hill",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "Hope thru Soap, Inc.",
@@ -31008,6 +31034,19 @@
       "dutyEvidence": "",
       "fit": 0,
       "location": "Chicago, Illinois",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5319761-senior-strategic-partnership-executive",
+      "company": "Alloy",
+      "title": "Senior Strategic Partnership Executive",
+      "track": "Other",
+      "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "",
+      "fit": 0,
+      "location": "Full-time $135k – $175k 3 days ago",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -31165,10 +31204,9 @@
       "actionable": 0,
       "status": "unavailable",
       "http": [
-        200
+        403
       ],
-      "rendered": 200,
-      "error": "No visible posting cards"
+      "error": "Blocked or unavailable"
     },
     {
       "company": "Bounteous",
@@ -31219,8 +31257,7 @@
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -31353,15 +31390,14 @@
       "actionable": 0,
       "status": "unavailable",
       "http": [
-        200
+        403
       ],
-      "rendered": 200,
-      "error": "No visible posting cards"
+      "error": "Blocked or unavailable"
     },
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 88
+      "count": 87
     },
     {
       "company": "FanDuel",
@@ -31427,7 +31463,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 227
+      "count": 228
     },
     {
       "company": "GoGuardian",
@@ -31487,10 +31523,10 @@
     },
     {
       "company": "Idealist",
-      "count": 20,
-      "unique": 20,
+      "count": 18,
+      "unique": 18,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31509,7 +31545,7 @@
       "count": 20,
       "unique": 19,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31728,7 +31764,7 @@
       "count": 99,
       "unique": 97,
       "matched": 2,
-      "candidates": 9,
+      "candidates": 12,
       "actionable": 0,
       "status": "ok"
     },
@@ -31763,8 +31799,7 @@
     },
     {
       "company": "Scholastic",
-      "status": "partial",
-      "count": 32
+      "status": "unavailable"
     },
     {
       "company": "SchooLinks",
@@ -31921,10 +31956,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2131,
-      "unique": 2051,
+      "count": 2093,
+      "unique": 2017,
       "matched": 20,
-      "candidates": 224,
+      "candidates": 220,
       "actionable": 1,
       "status": "ok"
     },
@@ -31943,10 +31978,10 @@
     },
     {
       "company": "Wellfound",
-      "count": 54,
-      "unique": 51,
+      "count": 55,
+      "unique": 55,
       "matched": 0,
-      "candidates": 4,
+      "candidates": 7,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31956,8 +31991,7 @@
     },
     {
       "company": "Western Governors University",
-      "status": "partial",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
