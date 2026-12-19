@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T12:31:22.796Z",
+  "checkedAt": "2026-12-19T17:40:23.612Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -12496,7 +12496,7 @@
       "employment": "",
       "posted": "2026-11-20",
       "contextKey": "39d3a6a3b3f0d50263742583632ca65e3548b694a16476bbc3b884481e926962",
-      "fingerprint": "0175423cd0d0e8ef4c70ccc72f8fd96a3bb9f7435fe86c45a73f5a63a5c20e41",
+      "fingerprint": "bff2f2aa9d2406971c9a383a4bdbeddff8913b9f72039d2b8a4d65bdd64330d9",
       "pay": "$172,036–$214,029",
       "salaryQuote": "If hired for this position, the base salary range is $172,036 to $214,029 per year",
       "requirements": [
@@ -12509,13 +12509,15 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:leadingeducators",
       "checks": [
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 214029,
-      "dutyEvidence": "At Leading Educators (LE) , we know that excellent teaching is the most important driver of student success. The moment a student steps foot in the classroom, their opportunity to learn depends on how prepared their teacher is to translate complex content knowledge, standards, and their knowledge of that student into lessons that help them learn deeply and apply their thinking to the real world. That’s a big lift, and it often happens alone. As a national nonprofit, we partner with school systems to overcome persistent instructional challenges, foster intentional collaboration and adult learning by design, and ignite new possibilities through systemic solutions at the intersection of teaching, talent, and technology. We work shoulder-to-shoulder with educators at every level of the education system to strengthen their instructional and leadership practices, bring a vision for excellent instruction to life with consistency, and ensure every student reaches their full potential. Through direct support, strategic advising, innovation pilots, and best-in-class research, we help educators work toward a future where every student is ready to thrive. Learn more about our work at leadingeducators.org . Leading Educators is seeking a Managing Director, Growth Strategy & New Business to build and execute our growth strategy across a set of states and to help shape our national growth strategy. This is a consultative business development role for a leader who sits comfortably between program delivery and sales. You'll know what we offer partners, how it works in practice, and how to turn it into the right partnership for each system. You will be accountable for new revenue. You'll sell what we do: multi-year professional learning and instructional improvement services for school systems. You'll understand our offerings well enough to shape them with partners and to hand off a signed engagement with confidence. You'll engage district leaders, charter management organizations, and state education agency leaders as a trusted thought partner, not a vendor. That means diagnosing their challenges, clarifying the outcomes they want, and co-designing solutions that fit their context and constraints. It takes executive presence, command of the work, and the ability to navigate complex public-sector systems and how decisions actually get made in them. You'll bring an established network of senior education leaders and use it to originate new, mission-aligned opportunities rather than relying on inbound leads or an inherited portfolio. You'll own the state-level growth plan: market analysis, target-setting, pipeline, forecasting, and guiding opportunities from early cultivation through signed agreement. You'll connect state strategy to our national strategy and work closely with program delivery and the Partnerships team so that what we sell is what we can deliver well. You'll also lead and coach team members as team structure evolves. This is not solution selling or "
+      "dutyEvidence": "At Leading Educators (LE) , we know that excellent teaching is the most important driver of student success. The moment a student steps foot in the classroom, their opportunity to learn depends on how prepared their teacher is to translate complex content knowledge, standards, and their knowledge of that student into lessons that help them learn deeply and apply their thinking to the real world. That’s a big lift, and it often happens alone. As a national nonprofit, we partner with school systems to overcome persistent instructional challenges, foster intentional collaboration and adult learning by design, and ignite new possibilities through systemic solutions at the intersection of teaching, talent, and technology. We work shoulder-to-shoulder with educators at every level of the education system to strengthen their instructional and leadership practices, bring a vision for excellent instruction to life with consistency, and ensure every student reaches their full potential. Through direct support, strategic advising, innovation pilots, and best-in-class research, we help educators work toward a future where every student is ready to thrive. Learn more about our work at leadingeducators.org . Leading Educators is seeking a Managing Director, Growth Strategy & New Business to build and execute our growth strategy across a set of states and to help shape our national growth strategy. This is a consultative business development role for a leader who sits comfortably between program delivery and sales. You'll know what we offer partners, how it works in practice, and how to turn it into the right partnership for each system. You will be accountable for new revenue. You'll sell what we do: multi-year professional learning and instructional improvement services for school systems. You'll understand our offerings well enough to shape them with partners and to hand off a signed engagement with confidence. You'll engage district leaders, charter management organizations, and state education agency leaders as a trusted thought partner, not a vendor. That means diagnosing their challenges, clarifying the outcomes they want, and co-designing solutions that fit their context and constraints. It takes executive presence, command of the work, and the ability to navigate complex public-sector systems and how decisions actually get made in them. You'll bring an established network of senior education leaders and use it to originate new, mission-aligned opportunities rather than relying on inbound leads or an inherited portfolio. You'll own the state-level growth plan: market analysis, target-setting, pipeline, forecasting, and guiding opportunities from early cultivation through signed agreement. You'll connect state strategy to our national strategy and work closely with program delivery and the Partnerships team so that what we sell is what we can deliver well. You'll also lead and coach team members as team structure evolves. This is not solution selling or ",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:leadingeducators:5493164008",
@@ -27567,19 +27569,6 @@
       "posted": ""
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-program-manager-murmuration-1138955",
-      "company": "Murmuration",
-      "title": "Senior IT Program Manager",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Program. Confirm base pay.",
-      "dutyEvidence": "Who We Are At Murmuration, we believe that Americaâs promise is shaped and reshaped by the best ideas and ideals of its communities, and the dreams of the people who believe in a better life for themselves, their families, and each other.Â We help organizations build power in their communities in four key ways: we organize a network of values-aligned partners; we provide deep, data-driven insights into people, plac",
-      "fit": 12,
-      "location": "US Only",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer",
       "company": "The Copper River Family of Companies",
@@ -28569,19 +28558,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-executive-operations-r-d",
-      "company": "TRM Labs",
-      "title": "Executive Operations, R&D",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. R&D leaders make d",
-      "fit": 8,
-      "location": "USA Only",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
       "company": "Coinbase",
       "title": "Analyst II, Treasury Operations",
@@ -28746,6 +28722,19 @@
       "dutyEvidence": "Headquarters: Remote URL: https://flagtheory.com/ Job Responsibilities Own the post-sale customer journey for company incorporation services across multiple jurisdictions. Guide clients through KYC and jurisdiction-specific documentation requirements with clarity and care. Maintain prompt, clear communication via email and phone; resolve issues and unblock clients quickly. Coordinate with external vendors to ensure t",
       "fit": 7,
       "location": "Anywhere in the World",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote",
+      "company": "CrowdStrike",
+      "title": "Director, Corporate Development: M&A Integration & Operations (Remote)",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic i",
+      "fit": 7,
+      "location": "USA Only",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -29348,19 +29337,6 @@
       "posted": ""
     },
     {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/blueprint-technologies-marketing-project-manager",
-      "company": "Blueprint Technologies",
-      "title": "Marketing Project Manager",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: URL: https://bpcs.com About Blueprint Blueprint is a technology solutions firm headquartered in Bellevue, Washington, with teams across the United States. We help organizations turn complex challenges into meaningful outcomes by connecting strategy and execution across AI, cloud, data, product development, and emerging technology. Our culture is built by people who care deeply about doing exceptional wo",
-      "fit": 6,
-      "location": "USA Only",
-      "checked": "2026-12-19",
-      "posted": ""
-    },
-    {
       "name": "Remote Rocketship",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/curriculum-developer--remote-_r31224",
       "company": "CrowdStrike",
@@ -29388,14 +29364,14 @@
     },
     {
       "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
-      "company": "Cloudbeds",
-      "title": "SMB Onboarding Coach",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Onboarding. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a comple",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
+      "company": "Zoom",
+      "title": "Strategist, Customer Advocacy Programs",
+      "track": "Program operations",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "What You Can Expect As Strategist, Customer Advocacy Programs, you will lead Zoom's end-to-end customer reviews strategy across Gartner Peer Insights, TrustRadius, and G2, building a sustainable, always-on program that transforms customer evidence into a strategic engine for market proof and competitive differentiation. This role sits at the intersection of customer advocacy, marketing strategy, and analyst relations",
       "fit": 5,
-      "location": "Indonesia",
+      "location": "US Only",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -30128,6 +30104,19 @@
       "posted": "2026-12-04"
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589684/ai-systems-and-operations-specialist/",
+      "company": "University of Pennsylvania",
+      "title": "AI Systems and Operations Specialist",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "University OverviewThe University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, an",
+      "fit": 4,
+      "location": "Academic Research Building",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
       "name": "Remote Rocketship",
       "url": "https://ensemblehp.wd5.myworkdayjobs.com/ensemblehealthpartnerscareers/job/remote---nationwide/instructional-designer_r055748-1",
       "company": "Ensemble Health Partners",
@@ -30648,6 +30637,32 @@
       "posted": "2026-12-18"
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589694/coordinator-md-phd-program/",
+      "company": "University of Pennsylvania",
+      "title": "Coordinator, MD/PhD Program",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "University OverviewThe University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, an",
+      "fit": 2,
+      "location": "Smilow Center-6TH Floor",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589692/program-manager/",
+      "company": "University of Pennsylvania",
+      "title": "Program Manager",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "University OverviewThe University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, an",
+      "fit": 2,
+      "location": "Perelman Center for Adv Medicine",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "The Flagstone Initiative, Inc.",
@@ -30987,14 +31002,27 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3589610/program-administrator/",
-      "company": "University of North Carolina at Chapel Hill",
-      "title": "Program Administrator",
+      "url": "https://careers.insidehighered.com/job/3589699/student-academic-success-specialist-4-positions-/",
+      "company": "San José State University",
+      "title": "Student Academic Success Specialist (4 Positions)",
       "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Department:Arts and Humanities Institute-311200Career Area:Academic AdministrationIs this an internal only recruitment?:NoPosting Open Date :12/17/202",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job no: 564624 Work type: Staff Location: San José Categories: Unit 4 - APC - Academic Professionals of California, Probationary, Full Time, Student S",
       "fit": 0,
-      "location": "Chapel Hill",
+      "location": "San José",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589696/academic-advisor/",
+      "company": "San José State University",
+      "title": "Academic Advisor",
+      "track": "Other",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job no: 564623 Work type: Staff Location: San José Categories: Unit 4 - APC - Academic Professionals of California, Probationary, Full Time, Student S",
+      "fit": 0,
+      "location": "San José",
       "checked": "2026-12-19",
       "posted": ""
     },
@@ -31257,7 +31285,8 @@
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 20
     },
     {
       "company": "CivicActions",
@@ -31523,8 +31552,8 @@
     },
     {
       "company": "Idealist",
-      "count": 18,
-      "unique": 18,
+      "count": 19,
+      "unique": 19,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -31543,9 +31572,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 19,
+      "unique": 20,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 5,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31764,7 +31793,7 @@
       "count": 99,
       "unique": 97,
       "matched": 2,
-      "candidates": 12,
+      "candidates": 11,
       "actionable": 0,
       "status": "ok"
     },
@@ -31785,7 +31814,7 @@
     {
       "company": "Renaissance Learning North America",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "company": "Riot Games",
@@ -31795,7 +31824,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 312
+      "count": 314
     },
     {
       "company": "Scholastic",
@@ -31956,10 +31985,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2093,
-      "unique": 2017,
+      "count": 2068,
+      "unique": 1992,
       "matched": 20,
-      "candidates": 220,
+      "candidates": 219,
       "actionable": 1,
       "status": "ok"
     },
