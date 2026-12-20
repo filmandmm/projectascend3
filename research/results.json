@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:23:36.726Z",
+  "checkedAt": "2026-12-20T01:01:29.639Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -29005,7 +29005,7 @@
       "title": "Instructor of Record / School Director (Contract)",
       "track": "Events & regulation",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 3 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
+      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 4 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
       "checked": "2026-12-19",
@@ -29642,7 +29642,7 @@
       "title": "Senior Product Manager, Data & Analytics",
       "track": "Partner enablement",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 4 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
+      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 5 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
       "fit": 5,
       "location": "Remote United States Senior level Senior level",
       "checked": "2026-12-19",
@@ -29655,7 +29655,7 @@
       "title": "Learning Architect",
       "track": "Other",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "CodePath.org Learning Architect 9 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs to",
+      "dutyEvidence": "CodePath.org Learning Architect 10 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
       "fit": 5,
       "location": "Easy Apply Remote United States Easy Apply",
       "checked": "2026-12-19",
@@ -30456,6 +30456,19 @@
     },
     {
       "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
+      "company": "VergeSense",
+      "title": "Project Coordinator",
+      "track": "Other",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "About VergeSense VergeSense is the Workplace AI Platform for enterprise real estate teams. Global companies use Meridian to decide how much space they need, where they need it, and how to design it, in minutes instead of months. More than 200 enterprises in 50+ countries rely on us for better, faster space planning decisions. We're a lean team with a high bar. We hire people who own outcomes, move fast, and use AI to",
+      "fit": 2,
+      "location": "US Only",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
       "company": "Unisys",
       "title": "Data Ctr Operations Support",
@@ -30936,6 +30949,19 @@
       "posted": ""
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589824/project-manager-3-government-resource-center/",
+      "company": "The Ohio State University",
+      "title": "Project Manager 3 - Government Resource Center",
+      "track": "Other",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu. If you hav",
+      "fit": 0,
+      "location": "Columbus Campus",
+      "checked": "2026-12-19",
+      "posted": ""
+    },
+    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "Hope thru Soap, Inc.",
@@ -31147,8 +31173,7 @@
     },
     {
       "company": "Bounteous",
-      "status": "ok",
-      "count": 39
+      "status": "unavailable"
     },
     {
       "company": "Brainlabs",
@@ -31460,8 +31485,8 @@
     },
     {
       "company": "Idealist",
-      "count": 7,
-      "unique": 7,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -31480,9 +31505,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 18,
+      "unique": 20,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31621,7 +31646,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 20
+      "count": 19
     },
     {
       "company": "Pendo",
@@ -31701,7 +31726,7 @@
       "count": 99,
       "unique": 97,
       "matched": 2,
-      "candidates": 11,
+      "candidates": 12,
       "actionable": 0,
       "status": "ok"
     },
@@ -31732,7 +31757,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 313
+      "count": 312
     },
     {
       "company": "Scholastic",
@@ -31874,7 +31899,7 @@
     {
       "company": "Versaterm",
       "status": "ok",
-      "count": 37
+      "count": 39
     },
     {
       "company": "Vox Media",
