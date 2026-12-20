@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T18:27:29.736Z",
+  "checkedAt": "2026-12-20T22:27:44.301Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -4673,7 +4673,7 @@
       "url": "https://job-boards.greenhouse.io/codeforamerica/jobs/8249500",
       "posted": "2026-10-14",
       "checked": "2026-12-20",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "greenhouse:codeforamerica",
@@ -27511,19 +27511,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-senior-product-manager-field-systems-salesforce",
-      "company": "Smartsheet",
-      "title": "Senior Product Manager, Field Systems (Salesforce)",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. ",
-      "dutyEvidence": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. T",
-      "fit": 14,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/qualio-data-ai-operations-director",
       "company": "Qualio",
       "title": "Data & AI Operations Director",
@@ -28117,19 +28104,6 @@
       "dutyEvidence": "Headquarters: Sacramento, CA, United States Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex chal",
       "fit": 10,
       "location": "USA Only",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/planetscale-compliance-program-manager",
-      "company": "PlanetScale",
-      "title": "Compliance Program Manager",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Program. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - US Please note that all communications regarding this position will be sent exclusively from an email address ending in @planetscale.com Any correspondence relating to this role will only originate from this domain. PlanetScale is growing rapidly and reinventing the database space. Our database platform offers developers the fastest and most reliable Postgres and Vitess/MySQL databases, enablin",
-      "fit": 10,
-      "location": "Anywhere in the World",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -30376,7 +30350,7 @@
       "title": "Director of Data Solutions & Analytics, Center for High School Success (CHSS)",
       "track": "Other",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Director of Data Solutions & Analytics, Center for High School Success (CHSS) Stand for Children Leadership Center Remote (US) - $135K - $180K Data + Analytics Education Partners & Advocates Stand for Children is a unique catalyst for educational success and social progress, to create a brighter future for us all. Posted 1 week ago",
+      "dutyEvidence": "Director of Data Solutions & Analytics, Center for High School Success (CHSS) Stand for Children Leadership Center Remote (US) - $135K - $180K Data + Analytics Education Partners & Advocates Stand for Children is a unique catalyst for educational success and social progress, to create a brighter future for us all. Posted 2 weeks ago",
       "fit": 3,
       "location": "Remote (US)",
       "checked": "2026-12-20",
@@ -30669,19 +30643,6 @@
       "posted": "2026-12-18"
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3589968/project-manager/",
-      "company": "The University of Kansas",
-      "title": "Project Manager",
-      "track": "Other",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Position OverviewAccessible Teaching, Learning, and Assessment Systems (ATLAS), a research center at the University of Kansas (KU), is seeking a Resea",
-      "fit": 2,
-      "location": "University of Kansas Lawrence Campus",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "The Flagstone Initiative, Inc.",
@@ -30847,19 +30808,6 @@
       "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 1 day ago",
       "fit": 1,
       "location": "Remote (US)",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
-      "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/4d91aac8aff341409dd48448a992ccf1-center-for-high-school-success-chss-director-of-data-solutions-analytics-stand-for-children-portland",
-      "company": "Stand for Children",
-      "title": "Center for High School Success (CHSS) Director of Data Solutions & Analytics",
-      "track": "Other",
-      "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Center for High School Success (CHSS) Director of Data Solutions & Analytics Stand for Children Remote United States Full Time USD $135,000 - $180,000 / year Posted 6 days ago",
-      "fit": 1,
-      "location": "Remote United States",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -31313,7 +31261,7 @@
     {
       "company": "Code for America",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "company": "Code.org",
@@ -31347,12 +31295,12 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 29
+      "count": 5
     },
     {
       "company": "D2L",
       "status": "ok",
-      "count": 5
+      "count": 29
     },
     {
       "company": "DEPT",
@@ -31544,10 +31492,10 @@
     },
     {
       "company": "Idealist",
-      "count": 18,
-      "unique": 18,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31564,9 +31512,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 20,
+      "unique": 19,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31700,7 +31648,7 @@
     {
       "company": "Pathstream",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "company": "Pearson",
@@ -31816,7 +31764,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 308
+      "count": 309
     },
     {
       "company": "Scholastic",
@@ -31977,10 +31925,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2004,
-      "unique": 1929,
+      "count": 1978,
+      "unique": 1905,
       "matched": 19,
-      "candidates": 214,
+      "candidates": 212,
       "actionable": 1,
       "status": "ok"
     },
