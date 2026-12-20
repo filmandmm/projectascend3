@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T06:25:25.730Z",
+  "checkedAt": "2026-12-20T13:23:46.788Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -25527,12 +25527,12 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
-      "company": "Time4Learning",
+      "company": "Cambium Learning Group",
       "title": "Senior Implementation Security Engineer",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
       "posted": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -25589,19 +25589,19 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
-      "company": "Time4Learning",
+      "company": "Cambium Learning Group",
       "title": "Senior Technical Product Manager (Sr TPM), Learning Intelligence",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
       "posted": "2026-09-23",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Learning & curriculum",
+      "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "70ebbbcc606baefba8d9ba28899581dccdc8d5d07bc0e50054ec4e69fc4f3b14",
-      "fit": 16,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Bachelor’s Degree in technology, engineering, business, or related discipline.",
         "7+ years of technical product management experience, with at least 3+ years specifically leading data science initiatives using machine learning or deeply algorithmic data products."
@@ -25613,25 +25613,27 @@
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "4612a72ea52198c5700b551db1684dd5fbdc3df89f5fa5122fb4e8a28d1e9e60",
+      "employment": "",
+      "contextKey": "b0477d85e7ee2b172fd9289213ca7b4158f98baa65d4c811b278337fb73687fb",
       "maxBase": null,
-      "dutyEvidence": "We are seeking a Senior Technical Product Manager, Learning Intelligence to pioneer the platform and data foundations of our next-generation educational software ecosystem. In this role, you will lead the technical realization and execution of the roadmap transforming our supplemental content resources into an AI-powered, context-aware Tier 1 HQIM learning pathways ecosystem. Operating deep in technical planning and execution, you will own the technical product lifecycle for our AI curation engine, external data ingestion pipelines, and adaptive recommendation algorithms, and collaborate as an execution partner with product management, engineering architecture, UX/LD, research, and data analysis teams within the structured Learning Intelligence Infrastructure (LII) framework. Your mission is to build a dynamic system that bridges data between supplemental curricula, core curricula, and assessment systems. Partner with business product management to support the platform engineering roadmap, contributing to technical specifications for interoperability & identity workflows that serve business PM requirements. Serve as the Technical Product PM Lead and key operational partner for our Learning Intelligence Infrastructure Initiative (LII), partnering closely with the initiative's primary Co-leads (Engineering Architecture, Data & Analysis, and Research) to translate architectural requirements, learner profiles, and data requirements into executable platform roadmaps. Partner with Engineering Architecture (who owns core technical principles and schema designs) to translate interoperability, report metrics, and data mappings into clear, executable technical product backlogs. Facilitate alignment across Learning Experience & Design, curriculum and content integration SMEs, and technical teams, partnering with Product Management, Engineering, Research, User Experience, and Data & Analytics (DnA) to drive strategy and delivery of accurate, explainable, privacy-aware systems that meet technical requirements and educator and learner needs. Define use cases, success criteria, guardrails, and phased implementation plans for AI-powered capabilities across curriculum metadata, learning analytics, reporting, and system-to-system workflows, ensuring alignment with the outcomes framework and persona decision maps. Analyze outcomes and support program decisions to implement technical enhancements to student learner profiles, automated recommendation systems, and growth predictive models grounded in the research team’s validation frameworks. Own technical product management planning and execution, bridging business goals with technical solutions. Build roadmaps for platform capabilities that may not always be visible to end users, broker product decisions with stakeholders, and establish iterative objectives. Support dual track continuous learning by incorporating customer questions, suggestions, and issues into product backlogs and product improvement plans. Identif"
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
-      "company": "Time4Learning",
+      "company": "Cambium Learning Group",
       "title": "Senior Technical Project Manager",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
       "posted": "2026-12-16",
       "fingerprint": "6ce70d5abb165a78c086c4368f0c3eda8fb46663d6d496ecb28684436da0b91e",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Program operations",
-      "fit": 9,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "track": "Other",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -25645,26 +25647,28 @@
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "75fd98c0e48ed78f263c2b530687f2211f75467f6ed519b4f8e31ac4f87f6cf8",
+      "employment": "",
+      "contextKey": "6fefdba5c8873b757c21e788aa6525a19f4904bf0d809799b353618c2c8afbbc",
       "maxBase": null,
-      "dutyEvidence": "This position is for a Senior Technical Project Manager (Senior TPM) on the Cambium Analysis Team. The Analysis team ensures assessment data remains accurate and flows seamlessly across our internal systems, clients, and partner teams. The Senior TPM is responsible for ensuring technical deliverables are completed on schedule and meet established quality standards. Core responsibilities include technical triage and troubleshooting, SQL Server data analysis, project execution, and maintaining configuration documentation. Additionally, this role oversees cross-team integrations and handoffs, shapes technical requirements, and drives design and release discussions. The ideal candidate will triage issues using SQL Server and adjacent systems to determine root causes and drive solutions through to release alongside engineering, QA, and program teams. You will also manage handoffs for key initiatives, including AI-enabled alerting, secure client data exchange, and analytics reporting. This requires maintaining clear visibility over dependencies, owners, and timelines, guiding teams through design decisions, and drafting comprehensive requirements to ensure successful implementation. Technical Analysis and Troubleshooting Triage complex technical issues across backend systems and services, leveraging a deep understanding of underlying data flows to evaluate systemic impact, assess severity, and manage engineering escalation paths. Conduct cross-system data validation to ensure the accuracy, integrity, and completeness of project deliverables. Project Management and Execution Drive execution and tracking in Jira, including backlog management, sprint tracking, and delivery status reporting. Translate complex technical findings and system constraints into clear, actionable insights for non-technical leadership. Oversee system deployments and maintenance windows with developers and systems engineering, and partner with QA through the development lifecycle to maintain execution standards. Own integrations and handoffs between internal teams (such as Machine Learning, Analysis Engineering, QA and Program Management): keep a dependency register with owners and dates, and run a regular checkpoint. Facilitate technical design discussions and ask the questions that help developers resolve complex logic and integration issues. Identify technical risks and roadblocks early, reduce system constraints, and escalate with options. 6+ years in technical project management, technical data analysis, product support, or technical coordination, including leading delivery initiatives spanning multiple teams. System Debugging: Proven track record of reviewing server and application logs to diagnose software defects and data pipeline failures. Ideal candidates will also demonstrate strong proficiency in Jira and Confluence, prior experience in production support environment, and an understanding of AI system integration. Exposure to incident management, production support, or "
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
-      "company": "Time4Learning",
+      "company": "Cambium Learning Group",
       "title": "Senior Technical Project Manager (ITS & Authoring Systems)",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
       "posted": "2026-10-05",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Program operations",
+      "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "7ff4d6c5ca2823745639236b377cee0516d6ea406deb627a30df9079c76fb720",
-      "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Education : Bachelor’s degree in computer science, Engineering, Information Systems, or a related technology-focused discipline.",
         "Experience : Minimum 7+ years of experience in technical project management (or Master's degree with 5+ years), including:",
@@ -25677,10 +25681,12 @@
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "5c0085d3a025887e12b3b37bc48671f41ffdf6701c4729d3438cbf519635d4e2",
+      "employment": "",
+      "contextKey": "589d39fcb9aeb3f68bfa0dfb7ec0128910eb5d89ef05e21e42b6dfefc541d005",
       "maxBase": null,
-      "dutyEvidence": "We are seeking an energetic, highly curious Senior Technical Project Manager (TPM) to manage the delivery and strategic evolution of our content authoring platforms. This person acts as a critical point of contact for project delivery, combining a software development management background with deep data literacy. Moving beyond traditional tracking, this role directly contributes to the system roadmap, shapes technical requirements, and drives technical discussions alongside engineering leads. Additionally, this role serves as the primary technical liaison with external vendors and state partners, leading discussions around system integrations, interoperability, and assessment technology standards. Roadmap Contribution & Technical Design Leadership Manage roadmap : Work closely with the Technical Directors and engineering leads to actively contribute to the system roadmap, assessing technical feasibility and infrastructure scaling needs of AI and non-AI software projects. Facilitate design discussions : Facilitate and guide technical design discussions, asking critical questions to help developers hash out complex logic blockages. Proactively manage roadblocks : Identify structural technical risks early, mitigate system constraints, and drive key technology choices. Manage external tech communications : Serve as the primary technical interface for external organizations, state educational agencies, and client integration teams. Lead data interoperability : Own technical discussions surrounding cross-platform data exchange, focusing heavily on secure integrations and standardized data pipelines. Enforce edtech standards : Oversee the implementation of core educational data frameworks and ecosystem standards (e.g., QTI ). Align external vendor APIs : Establish clear technical data mappings and interface requirements with third-party vendors to guarantee plug-and-play platform compatibility. Manage release windows : Oversee system deployments and operational maintenance windows alongside DevOps and SRE teams. Enforce quality control : Partner directly with QA engineers throughout the development lifecycle to maintain execution standards. Education : Bachelor’s degree in computer science, Engineering, Information Systems, or a related technology-focused discipline. Experience : Minimum 7+ years of experience in technical project management (or Master's degree with 5+ years), including: Management background : 5+ years directly managing software engineers, executing hands-on software development, or leading technical system design. Analysis background : 2+ years operating within data analysis, product support, or technical coordination roles. AI & Machine Learning Literacy : Strong conceptual understanding of AI foundational components (e.g., Large Language Models, generative workflows, vector search) to confidently support upcoming AI-driven platform expansions. AI Tooling Efficiency : Hands-on proficiency using AI productivity tools (such as GitHub "
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Sr-Agile-Project-Manager_REQ-4676",
@@ -25714,19 +25720,19 @@
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb:/job/Remote/Technical-Project-Manager-II_REQ-4735",
-      "company": "Time4Learning",
+      "company": "Cambium Learning Group",
       "title": "Technical Project Manager II",
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Technical-Project-Manager-II_REQ-4735",
       "posted": "2026-12-01",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "f7f23d98b63e9a9b71f4364c1ea2dfaa47cafbf8dd21921b63f0fdaf85ef4dfe",
-      "fit": 11,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Bachelor's degree in Computer Science, Information Technology, Software Engineering, Business Information Systems, or a related field with 3+ years of relevant experience; or a Master's degree in a related field with 2+ years of relevant experience."
       ],
@@ -25737,10 +25743,12 @@
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "5f9ba53182120f048bd9807d959ecfad53431099627e885b2a592d3ccb146b6e",
+      "employment": "",
+      "contextKey": "7241f85ff97a60111655b443f8275c9025d3a59c0d80376e312d7cc7d68dfc39",
       "maxBase": null,
-      "dutyEvidence": "Job Location: Remote, US. Must reside and work in the United States. The Technical Project Manager is a highly motivated individual with the ability to drive technology projects through their life-cycle, ensuring technical solutions are sound and aligned to business goals. They are responsible for the day-to-day management of projects through all stages of the implementation process. The Technical Project Manager is a professional who can anticipate and resolve any problems, bottlenecks, or scheduling conflicts. The Technical Project Manager is a sound communicator who can link developers and business units to ensure high levels of quality and timelines of projects' implementations Technical Project Planning and Delivery: Develop and manage project plans, technical requirements, budgets, resource allocations, schedules, and delivery milestones for software development projects. Take ownership of day-to-day project execution, ensuring projects are delivered on time, within budget, and in accordance with agreed-upon scope, quality standards, and client expectations. Business and Technical Requirements Management: Serve as the bridge between client business needs and technical solutions by translating business requirements into clear, actionable technical requirements and deliverables. Work closely with clients, business stakeholders, developers, and technical leads to ensure proposed solutions align with business objectives. Software Development Lifecycle (SDLC) Management: Lead and oversee projects throughout the software development lifecycle, including requirements gathering, solution design, development, testing, deployment, and implementation. Ensure project activities follow established development methodologies, technical standards, and CSSC processes. Technical Team Collaboration and Leadership: Work closely with software developers, technical leads, architects, quality assurance teams, and other technical resources to coordinate development activities, facilitate technical discussions and peer reviews, resolve technical challenges, manage dependencies, and ensure successful project delivery. Agile Project Management and Execution: Apply Agile, Scrum, Waterfall, or hybrid project management methodologies as appropriate. Facilitate project planning, sprint planning, backlog prioritization, requirements reviews, status meetings, and delivery reviews to maintain progress and alignment across project teams. Risk, Issue, Scope, and Change Management: Proactively identify, assess, and mitigate project risks, technical issues, resource constraints, and cross-team dependencies. Manage project scope, requirements, and change requests while evaluating their impact on technical solutions, budgets, schedules, resources, and deliverables. AI, Automation, and Technology Innovation: Identify opportunities to leverage Artificial Intelligence (AI), automation, and emerging technologies to streamline workflows, address business challenges, improve operationa"
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities:/job/Remote/Customer-Success-Manager_REQ-1918",
@@ -25924,7 +25932,7 @@
       "location": "United States",
       "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/United-States/Business-Development-Director--Strategic-Workforce-Funding-Partnerships_R2026-1105",
       "posted": "2026-11-04",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -25960,14 +25968,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-Science-Assessment-Development_REQ003048",
       "posted": "2026-11-23",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "3671513b300551baca0f60d0a6e9bf8cc9b3701a590f53e0d1c851b287c567dd",
-      "fit": 11,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$60,000–$100,000",
       "salaryQuote": "The hiring range for this role is $60,000–$100,000",
       "requirements": [
@@ -25977,15 +25985,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 100000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "ec6216a39ef296dd8f4254ea32b0eabaaa94f840e0b49e2072c8fd5ddb470d98",
-      "dutyEvidence": "Associate Director, Science, Assessment Development Location: This is a remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. The AP Curriculum and Assessment Team at College Board (125+ staff) collaborates with colleagues across all aspects of the AP Program to develop, manage, and deliver AP’s 43 courses in a wide variety of subject areas. AP® is a rigorous academic program built on the commitment, passion, and hard work of students and educators from secondary schools and higher education. AP provides willing and academically prepared high school students with the opportunity to study and learn at the college level. AP’s course teams comprised of educators and disciplinary experts ensure that course curricula are aligned to higher education expectations and reflect the state of the art in the discipline, contribute to instructional resources and tools for teachers, and develop assessments that allow students in these courses to demonstrate their mastery of course content and skills. AP leads in strategic use of AI to expand student access, strengthen instructional design and professional support, and enhance assessment creation and exam analysis. The Science department, which includes biology, chemistry, physics, psychology, environmental science, and Research, is currently comprised of approximately 25 people supporting 10 courses in the AP portfolio. As the Associate Director, Science Assessment Content you are responsible for sourcing texts and drafting items for use on the AP Biology and Environmental Science exams. The Associate Director, Science Assessment Development is the primary point of contact in AP for all stimulus content development and item development for AP Biology and AP Environmental Science collaborating closely with the AP Biology and AP Environmental Science Course Experts who lead all operational assessment development activities. The Associate Director may provide assessment development support in other related subject areas. You will ethically and effectively integrate AI technologies in assessment creation and review. This includes judiciously using AI assisted tools to support fairness, validity, and innovation in AP assessments. You may train SMEs on assessment development protocols, translate between academics and technical experts (psychometricians), and collaborate to develop formative assessment materials and resources to support AP Biology and AP Environmental Science. Assessment Development and Scoring (80-90%) Independently identifies, selects, reviews, and edits appropriate stimulus material for use in developing assessment items for AP Biology and AP Environmental Science and readies it for internal and external review. Facilitates the review process (internal and/or external) for all stimulus materials, and adapts future stimulus identi"
+      "employment": "",
+      "contextKey": "f98385191b3542378c3378d71c0fe931d5c756c541bdb3a10f30e350e72c1b93",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Associate-Director--AP-State-Experience-Operations_REQ003078",
@@ -26034,7 +26045,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--Test-Security-and-Score-Validity_REQ003060",
       "posted": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "requirement": "",
       "rationale": "",
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
@@ -26068,14 +26079,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AI-Assisted-Solutions-1_REQ002932",
       "posted": "2026-10-01",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Other",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "d80d2f20f3000247b212a63fd515b4dd390d15f4dea35a87df6fb8df733289a7",
-      "fit": 15,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$88,000–$135,000",
       "salaryQuote": "The hiring range for this role is $88,000 - $135,000",
       "requirements": [
@@ -26086,15 +26097,18 @@
         "A master’s degree or equivalent education and experience is strongly preferred."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 135000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "c01441588612d812eec4d4a16ca52de68bad5faa5ef0f39e69615f0569e7ca1b",
-      "dutyEvidence": "College Board – Assessment Design and Development | Learning & Assessment Location: This is a fully remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). Assessment Design & Development (AD&D) is Learning & Assessment’s content engine—the department responsible for the item and assessment development that powers the SAT Suite. AD&D is expanding its mandate: beyond sustaining operational excellence for SAT, the department is building the shared infrastructure to scale content production across programs and designing the new item types and assessment formats the future of assessments demands. Applied AI Assessment Solutions is AD&D’s team dedicated to this work: leading the shared strategy, standards, systems design, and prototype tooling that let every College Board program accelerate item development without compromising quality. The team operates as an internal, enterprise-wide consultancy: Directors, Applied AI Assessment Solutions, work across College Board’s assessment programs—including the SAT Suite, AP, ACCUPLACER, CLEP, and PAA—partnering closely with each program’s content teams to design solutions that help programs accelerate and scale item development. As a Director, Applied AI Assessment Solutions, you translate deep item-development expertise into working AI solutions for the programs you support—applying hands-on fluency in item development and review, automated item generation (AIG), retrieval-augmented generation (RAG), prompt and context engineering, agentic workflow design, and systematic output evaluation to accelerate assessment content development across College Board’s programs. Working as part of an internal consultancy, you help identify and scope the engagements where your expertise will have the greatest impact, partnering with the Executive Director and program stakeholders to assess opportunity, negotiate scope, and define what a successful engagement looks like before work begins. During engagements, you partner with a program’s content team representatives to design and build point solutions that address specific production challenges. You also contribute to longer-range AI-enablement initiatives to integrate applied AI functionality into content authoring and item banking systems. Across your engagements, you’ll play a crucial role in shaping how College Board’s programs leverage new tools to support their content teams, ethically and effectively integrating AI technology in assessment creation and review. With your team, you work to maximize ROI and efficiency of each tool, minimizing duplicative efforts across the enterprise, while meeting each program’s unique requirements. Program AI Solution Design & Implementation (60%) Lead end-to-end delivery for assigned CB assessment program engagements: apply deep item development and AI expertise to define the problem and requirements, design and build the AI tools, prompts, and workflows, and"
+      "employment": "",
+      "contextKey": "8d1b548c8c275f51a4be1240ffc420ca9e371fa1bfe70b9db08a6f2e2886ae34",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--AP-Assessment-Production_REQ003038",
@@ -26140,14 +26154,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Italian-Language-and-Culture--Curriculum-and-Assessment_REQ003027",
       "posted": "2026-11-13",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "930fcf0b6237053e6fe414bf4911c0aa8bb4665bad7655e35965f26ec72ddb9f",
-      "fit": 14,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 5,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
@@ -26157,15 +26171,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 135000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "c3ae237fce59c58b20bcd77189e2920c4c6c663ad387e8f1ddb1b513f9d35064",
-      "dutyEvidence": "Director, AP Italian Language and Culture, Curriculum and Assessment Location: This is a remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. The AP Curriculum and Assessment Team at College Board (125+ staff) collaborates with colleagues across all aspects of the AP Program to develop, manage, and deliver AP’s 43 courses in a wide variety of subject areas. AP® is a rigorous academic program built on the commitment, passion, and hard work of students and educators from secondary schools and higher education. AP provides willing and academically prepared high school students with the opportunity to study and learn at the college level. AP’s course teams comprised of educators and disciplinary experts ensure that course curricula are aligned to higher education expectations and reflect the state of the art in the discipline, contribute to instructional resources and tools for teachers, and develop assessments that allow students in these courses to demonstrate their mastery of course content and skills. AP leads in strategic use of AI to expand student access, strengthen instructional design and professional support, and enhance assessment creation and exam analysis. The English, World Languages, and Arts department, which includes English Literature, English Language, Spanish Language, Italian Language, French Language, German Language, Italian Language, Japanese Language, Latin, Music Theory, Spanish Literature, and Art and Design is currently comprised of approximately 35 people supporting 14 courses in the AP portfolio. As the Director I, AP Italian Language and Culture you will be responsible for preserving and improving the quality and validity of the AP Program’s core deliverables within the subject domain: the exam, the course curriculum, and the professional development content. You are also responsible for item development and management from authoring to administration; training and collaborating with subject-matter experts (SMEs), typically college professors and secondary school teachers. You will ethically and effectively integrate AI technologies in assessment creation and review. This includes judiciously using AI assisted tools to support fairness, validity, and innovation in AP assessments. You will train SMEs on assessment development protocols, translate between academics and technical experts (psychometricians), and collaborate to develop formative assessment materials and resources to support AP Italian Language and Culture teachers worldwide. You will serve as a point of contact in AP for committees and communities of subject-matter experts and will be responsible for the curriculum and assessment for AP Italian Language and Culture, and, in partnership with other AP teams, further the strategic growth of AP Italian Language and Culture across the globe. A"
+      "employment": "",
+      "contextKey": "e9ea7657841ce9dead291b4182a23e3577ed269988fb71f4bf3f52c2bb51b226",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--AP-State-Experience-Funding-and-Implementation_REQ003079",
@@ -26175,15 +26192,16 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-State-Experience-Funding-and-Implementation_REQ003079",
       "posted": "2026-12-15",
       "fingerprint": "4b40ea9639dfc0dec82f7573c8269810da66925d6c41da7d63891319f53b76ba",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 11,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
       "pay": "$80,000–$130,000",
       "salaryQuote": "The hiring range for this role i s s $80,000 - $130,000",
@@ -26193,13 +26211,15 @@
         "At College Board, we offer more than a paycheck: we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market.",
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
-      "maxBase": 130000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "ad5d37fff0e66a95a13e4cc0f6cddd9aa2109c3225adcc978f51f99b149d7568",
-      "dutyEvidence": "Director, AP State Funding and Implementation Location: This is a remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. AP Program Access is the operating engine that turns AP growth into lasting student participation and completion. Our Outreach team works with states, districts, and schools to expand AP offerings and secure the conditions that make growth possible: state approvals, course placement, and programmatic alignment. The AP State Experience team sits at the center of that work. We make sure states become partners in expanding AP. Course approval is only the first step. Approval can unlock funding, GPA incentives, and accountability credit, and a course only reaches students when state data systems, exam payment policies, and accountability and incentive practices line up behind it. As the Director for funding and implementation, you will be the team’s specialist on those questions. You’ll help states understand how new AP courses can fit their funding and accountability rules, work with College Board Policy team for options for financing, and make sure approved courses work in the real systems schools use. Your work decides whether approval turns into access for students. Map how course approval, placement, and codes in each state connect to funding, accountability credit, GPA weighting, and other incentives. Working with expert consultants, deliver technical assistance and training to states on eligible sources of funding for AP exam fees, teacher training, and course funding, and support implementation. Develop state-by-state funding and incentive profiles, and recommend how to position new courses to qualify. Lead funding and payment conversations with states (25%) Lead conversations with state finance, accountability, and assessment leaders on how new AP courses and exams can be funded and reimbursed. Partner with College Board Policy team on state exam payment policies and course implementation reimbursements so state commitments work in practice. Make approved courses work inside state data systems (25%) Lead conversations with state student information system and data leads on course code setup, enrollment, and reporting. Find and resolve technical barriers, such as cross-coding a course in both academic and CTE systems, and document solutions that other states can reuse. Track how changes to course code directories affect state systems, and plan for them. Turn approvals into implementation (15%) Hand off approved courses to the teams that support districts and schools, and listen for implementation problems that surface after approval. Report on funding and implementation readiness to leaders, working with the Associate Director to keep tracking current. Expertise in education funding, grants management , and accountability with 5+ years in state education f"
+      "employment": "",
+      "contextKey": "75dd41c0ce8891c8bd204b0417782fab6de88bb13207236f4c342acb098e0fe2",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--Educator-Community-Implementation_REQ003068",
@@ -26268,14 +26288,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950",
       "posted": "2026-11-23",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "39b2a70e005778b6e2be02ccb2e41313b021f219f34d8c5575b3740c5fd26815",
-      "fit": 10,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$88,000–$140,000",
       "salaryQuote": "The hiring range for this role is $88,000–$140,000",
       "requirements": [
@@ -26286,15 +26306,18 @@
         "At College Board, we offer more than a paycheck- we provide a meaningful career, a supportive team, and a comprehensive package designed to help you thrive. We’re a self-sustaining nonprofit that believes in fair and competitive compensation grounded in your qualifications, experience, impact, and the market."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 140000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "872a82da64bfca142b3cfee2bf7bf71ac742a26d7fc7ac978238ebb3fec9ccd7",
-      "dutyEvidence": "Senior Operations Research Analyst College Board - Operations Location: This is a remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. College Board’s Operations division is a best-in-class digital assessment delivery and customer engagement function that supports millions of students and thousands of test centers, annually. The Operations team is also leading exciting work to advance customer experience using innovative solutions, products, and technology to enhance the end-to-end delivery of digital assessments and all aspects of customer support. Within Operations, the Assessment Delivery Operations (ADO) team is responsible for the successful execution of digital assessments like the SAT and Advanced Placement examinations, working closely with partners across College Board, the education sector, and beyond to improve testing technologies, customer experience, and outcomes. ADO’s analytics function powers this work with the data, insights, and decision support that drive efficiency, cost savings, and a stronger customer experience. The Senior Operations Research Analyst builds predictive and optimization models that improve how Assessment Delivery Operations delivers digital assessments. Reporting to the Senior Director, Data Analytics, you will turn the analytics strategy into working models and decision-support tools. This role is critical to advancing digital transformation at College Board and in the Ops division, building predictive and decision-oriented analytics models. This includes forecasting, modeling, cost assessment, optimization, and decision support. You will own the hands-on development, validation, and deployment of these models, partnering with colleagues across Operations, Product, Program, and Technology to embed your analysis in day-to-day operational decisions and surface opportunities to reduce cost and friction while supporting our mission. Develop, validate, and deploy forecasting, optimization, and simulation models that reduce operational cost and friction Develop real options and capacity optimization models that minimize committed costs while preserving the ability to scale to student demand Build and validate models that estimate the operational and fiscal impact of potential policy changes across programs Deliver analytics reporting and dashboards that give stakeholders continuous visibility into key operational metrics and support faster decisions Research, evaluate, and adopt modern analytic tools and methods (e.g., AI-assisted coding, data synthesis) to increase the speed and scale of your work Partner across functions to embed analytics (25%) Partner with colleagues across Product, Program, Operations, and Technology to embed your analysis in operational decisions and surface opportunities to reduce cost and friction Work with Program and"
+      "employment": "",
+      "contextKey": "ab7a86d2a17bf8e737869e4cbedaf8bc41cd8ecd5e5ca24ff195652adc605ccd",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--Professional-Learning-Design---Improvement_REQ003067",
@@ -26329,14 +26352,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Student-Activation-Partnerships_REQ003052",
       "posted": "2026-11-24",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Other",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f55cf2d63a398f5f666e3e8bbcb426c187e65471a632fd79e4d4f092566f73c3",
-      "fit": 8,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$80,000–$130,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $130,000",
       "requirements": [
@@ -26346,15 +26369,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 130000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "76f417397f74e65414c532260e2f293eb76cefe54cece42d64c431d328fdadaa",
-      "dutyEvidence": "Director, Student Activation Partnerships Location: This is a remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. College Board’s Advanced Placement and Instruction (AP&I) division develops and administers coursework taken by three million students worldwide each school year, and the related subject-matter exams utilized by thousands of college and universities for course placement and awarding of college credit. The AP Program Access department within the AP&I division leads the growth and reach of the AP Program, extending first-time AP participation and ensuring those students persist through completion. To do this, the team expands course availability and strengthens educator and school support to open college and career opportunities to more students nationwide. AP Program Access comprises four coordinated mobilization functions: K-12 Outreach, Educator Community, Student Activation, and School Success. The Director, Student Activation Partnerships is part of a new team within AP Program Access responsible for direct-to-student tools and program experiences that increase program interest, first-time participation, and exam completion. This role exists to ensure students do not opt out of opportunity before they ever opt in. You will own the partnership strategy and pipeline that gives the team access to the students who need AP most, from the first conversation through a signed agreement the team can deliver against. You will decide who we partner with and how, and you will shape the terms that make those partnerships work. Shape partnership strategy and build the pipeline (40%) Research the partner landscape and collect data to understand which types of organizations best reach students in priority schools and districts Segment prospective partners into groups and design a tailored approach for each, including how we identify, prioritize, and engage them Build and manage a pipeline of partners that gives Flag emerging opportunities, risks, and gaps in the partner landscape, and recommend how the team should respond Own partnership agreements from negotiation through handoff (30%) Flag emerging opportunities, risks, and gaps in the partner landscape, and recommend how the team should respond, including which partner segments to pursue and which to deprioritize Negotiate partnership terms and set clear commitments that the team can deliver against, defining which terms are acceptable and when to walk away from a deal Own the full range of partnership agreements, including contracts and data share agreements, and finalize them with Outreach, Legal, State and District Partnerships, and other teams as needed Hand off signed agreements to the Implementation team with the context they need to deliver, and stay engaged as partnerships evolve and renew Design and execute high-qu"
+      "employment": "",
+      "contextKey": "915ab9c84dd092845828f195d27ac9d831e005782ff5a19942d670351301dda3",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director--Student-Activation-Programs_REQ003047",
@@ -26401,14 +26427,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Talent-Enablement-Program-Manager_REQ003036",
       "posted": "2026-11-17",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Program operations",
+      "track": "Other",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "b702009f292b96350fdded8e23ff4cdd362cc8f1afc4e883042b91c06bcf61b2",
-      "fit": 10,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $135,000",
       "requirements": [
@@ -26419,15 +26445,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 135000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "2d10ba7a58ef7ae93f82c62aa29b05d59a65fc1e568a231cfc3ec8ecd7a947ae",
-      "dutyEvidence": "Director, Talent Enablement Program Manager Location: This is a remote role. Candidates who live near CB offices may choose to work remotely or in a hybrid model (Tuesday/Wednesday in office). All employees are expected to travel occasionally for in-person business needs. Guided by a clear philosophy, we design with the end user in mind, use data to solve real problems, innovate thoughtfully, and communicate directly and honestly. Our work is grounded in building high-performing teams, strengthening accountable leadership, and creating the conditions for every employee to thrive. This role sits within the Talent Enablement Team, which designs and delivers the systems, tools, and learning experiences that empower employees to perform, grow, and lead. Talent Enablement defines what great performance looks like, builds the capabilities that enable it, and ensures employees have the clarity, feedback, and development needed to succeed, creating the infrastructure that drives consistency, accountability, and continuous improvement across the organization. The Director, Talent Enablement Program Manager is responsible for translating College Board’s talent strategy into accurate, well-run experiences and decision cycles for employees and managers. This role is accountable for the execution and continuous improvement of cycles such as engagement, rewards, and talent planning, ensuring they are delivered with rigor, clarity, and a strong user experience. Accountable for setting the design direction of these cycles within Talent strategy, the Director brings a clear point of view and recommends how they should evolve. This role owns and executes the processes with high visibility and the sensitivity of comp-linked and talent decisions, works in close partnership with the Senior Director and Talent leadership, and requires strong judgment and discretion. We are building towards a tech, data, and AI forward Talent function. As such, in partnership with Talent colleagues, GenAI partners, technology, and data teams, this role helps operationalize lighter-weight, AI-enabled workflows that reduce manual effort while improving quality. Cycle Design, Execution, and Continuous Improvement (50%) Own the end-to-end design, delivery, and continuous improvement of a defined portfolio of College Board’s core talent cycles and decision processes such as role-leveling, goal-setting, calibration, bonuses, promotions, talent reviews, and employee engagement, in partnership with Talent Enablement peers to keep standards and the user experience consistent. Partner with Finance, Compensation, Talent Tech, AI partners, and Data Analytics and others to identify improved systems, tools, workflows, and data that streamline processes and enable improved decisions. Build and maintain internal program sources of truth and external-facing guidance and documentation for staff and support partners. Partner with GenAI, Technology, and Data partners to deliver AI-enabled improvements to "
+      "employment": "",
+      "contextKey": "c3cefc5302da785010fad3a901b82dc989b57862f30232f1a0e7907cba725fce",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Director-I--AP-Calculus-Curriculum-and-Assessment_REQ003041",
@@ -26436,14 +26465,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director-I--AP-Calculus-Curriculum-and-Assessment_REQ003041",
       "posted": "2026-11-19",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f73454a313c5d3a7f16c331c2f45ea0b41f88a954284e933b411a0ce1a8dd2c9",
-      "fit": 14,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 5,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
@@ -26453,15 +26482,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 135000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "74edefe57051d9d53b53cd471610ea5f3df0eecaaa7e77a6a5cae91252c9e3f8",
-      "dutyEvidence": "Director I, AP Calculus Curriculum and Assessment Location: This is a remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. The AP Curriculum and Assessment Team at College Board (125+ staff) collaborates with colleagues across all aspects of the AP Program to develop, manage, and deliver AP’s 43 courses in a wide variety of subject areas. AP® is a rigorous academic program built on the commitment, passion, and hard work of students and educators from secondary schools and higher education. AP provides willing and academically prepared high school students with the opportunity to study and learn at the college level. AP’s course teams comprised of educators and disciplinary experts ensure that course curricula are aligned to higher education expectations and reflect the state of the art in the discipline, contribute to instructional resources and tools for teachers, and develop assessments that allow students in these courses to demonstrate their mastery of course content and skills. AP leads in strategic use of AI to expand student access, strengthen instructional design and professional support, and enhance assessment creation and exam analysis. The Math, Computer Science, and Cybersecurity department, which includes precalculus, calculus, statistics, computer science, cybersecurity, and networking is currently comprised of 22 people supporting 8 courses in the AP portfolio. As the Director I, AP Calculus you will be responsible for preserving and improving the quality and validity of the AP Program’s core deliverables within the subject domain: the exams, the courses curricula, and the professional development content. You are also responsible for item development and management from authoring to administration; training and collaborating with subject-matter experts (SMEs), typically college professors and secondary school teachers. You will ethically and effectively integrate AI technologies in assessment creation and review. This includes judiciously using AI assisted tools to support fairness, validity, and innovation in AP assessments. You will train SMEs on assessment development protocols, translate between academics and technical experts (psychometricians), and collaborate to develop formative assessment materials and resources to support AP Calculus teachers worldwide. You will serve as a point of contact in AP for committees and communities of subject-matter experts and will be responsible for the curriculum and assessment for AP Calculus, and, in partnership with other AP teams, further the strategic growth of AP Calculus across the globe. Additionally, you may have the opportunity to present, speak, and moderate dialogue with academic and membership audiences to ensure that ongoing change and improvement within AP courses and exams is understood, accepted, and sup"
+      "employment": "",
+      "contextKey": "7f1c3e7f81cd13e9ce5e0becff4d268908ba5d39a8117991782e0e3cdacc58ba",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Executive-Director--AP-Curriculum---Assessment-Operations-and-Change-Management_REQ003065",
@@ -26470,14 +26502,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Executive-Director--AP-Curriculum---Assessment-Operations-and-Change-Management_REQ003065",
       "posted": "2026-12-04",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "e45a156030af0b518fcc05f3320c42b4c23929bdb48b53767784ca391cf6a351",
-      "fit": 17,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 7,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$136,000–$195,000",
       "salaryQuote": "The hiring range for this role is $136,000–$195,000",
       "requirements": [
@@ -26486,15 +26518,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 195000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "7e8ae15a3b841fe41967052169eed0a47f78a521ed6e0e90912a0b702f382f52",
-      "dutyEvidence": "Executive Director, Advanced Placement, Curriculum and Assessment, Operations and Change Management Location: This is a remote role. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. The AP Curriculum and Assessment (C&A) team at College Board (140+ staff) partners with colleagues across the AP Program to develop, manage, and deliver AP’s 43 operational courses across a wide range of subject areas. AP® is a rigorous academic program built on the commitment, passion, and hard work of students and educators from secondary schools and higher education. It gives willing and academically prepared high school students the opportunity to study and learn at the college level. C&A content leads ensure course curricula align to higher education expectations and reflect the state of the art in each discipline, contribute to instructional resources and tools for teachers, and develop assessments that allow students to demonstrate mastery of course content and skills. As Executive Director, Advanced Placement, Curriculum and Assessment, Operations and Change Management, you will serve as the strategic architect and enterprise leader of the operational and change management systems that power C&A’s work. You will own the multi-year operating model for C&A operations and change management, the change management framework for all 43 AP C&A test titles, the C&A capacity strategy, the roadmap for C&A’s operational tools, and a $6.5M budget, and you will recommend, early and unprompted, how AP should invest. You will solve complex, ambiguous problems that cross teams and divisions, where no existing playbook applies, and you will persuade senior leaders to act on your recommendations. Your team owns execution; you own the systems, standards, and outcomes. You will lead the end-to-end change management lifecycle for AP course and exam updates and revisions, directing complex, cross-functional initiatives with enterprise-wide impact. As a critical integrator across AP, you will establish the governance structures, communication protocols, and performance frameworks that make course and exam changes succeed, and you will work as a peer with leaders across the division, including Program Enablement, to keep that governance aligned as the division’s structure evolves. Your most important strategic work will be building out and validating C&A’s capacity model. You will turn baseline metrics for the assessment workflow into a validated model that forecasts staffing needs and shows how competing division and enterprise projects affect assessment development. You will use it to anticipate the content-domain expertise strategic projects will require, plan team capacity around those needs, and backfill assessment work, so core assessment development and other high-priority deliverables are never put at risk. You wil"
+      "employment": "",
+      "contextKey": "9fec5b71d433b4cfa40f295c3cdc8d61b61a4c9026fd087499a0bba569a6f315",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Senior-Director--Curriculum-and-Assessment---AP-Spanish-and-World-Languages_REQ003076",
@@ -26504,12 +26539,12 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Curriculum-and-Assessment---AP-Spanish-and-World-Languages_REQ003076",
       "posted": "2026-12-10",
       "fingerprint": "7f136f67d1ee40cc94d94c22eb69f480c2cda7aaecafa52b5626122dd4d92685",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
-      "fit": 17,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 5,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "pay": "$108,000–$165,000",
       "salaryQuote": "The hiring range for this role is $108,000-$165,000",
@@ -26520,15 +26555,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 165000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "b00be184c7f0dde16f36af08d067bb81e005ada5e28bd34949e87b51d1d2d2b3",
-      "dutyEvidence": "Senior Director, Curriculum and Assessment - AP Spanish and World Languages Location – This is a remote role The AP Curriculum and Assessment Team at College Board (125+ staff) collaborates with colleagues across all aspects of the AP Program to develop, manage, and deliver AP’s 43 courses in a wide variety of subject areas. AP® is a rigorous academic program built on the commitment, passion, and hard work of students and educators from secondary schools and higher education. AP provides willing and academically prepared high school students with the opportunity to study and learn at the college level. AP’s course teams comprised of educators and disciplinary experts ensure that course curricula are aligned to higher education expectations and reflect the state of the art in the discipline, contribute to instructional resources and tools for teachers, and develop assessments that allow students in these courses to demonstrate their mastery of course content and skills. AP leads in strategic use of AI to expand student access, strengthen instructional design and professional support, and enhance assessment creation and exam analysis. The Humanities department which includes English Literature, English Language, Seminar, U.S. History, World History, European History, Art History, and African American Studies is currently made up of 25 (26 in 2027) people supporting 8 courses in the AP portfolio. The World Languages and Arts department which includes Spanish Language, Italian Language, French Language, German Language, Chinese Language, Japanese Language, Latin, Music Theory, Spanish Literature, and Art and Design is currently made up of 26 people supporting 10 courses in the AP portfolio. As Senior Director for AP Spanish and World Languages you will lead a team of World Languages and Cultures (Spanish) course experts. You will guide assessment development and deliverables while overseeing team training in assessment best practices. You will also integrate AI technologies ethically and effectively in assessment creation and review, using AI-assisted tools to support fairness, validity, and innovation in AP assessments. In this role, you serve as the primary point of contact in AP for all AP Spanish assessment content, collaborating closely with other AP World Languages and Cultures managers, and as needed, supporting assessment development in other related subject areas. You will oversee the item development lifecycle, from authoring through administration; train and partner with subject-matter experts (SMEs), including college faculty and secondary school teachers; coordinate with technical experts such as psychometricians; and contribute to formative assessment materials and resources to support AP Spanish teachers worldwide. Additionally, you may have the opportunity to present, speak, and moderate dialogue with academic and membership audiences to ensure that ongoing change and improvement within AP courses and exams is understood, accepted, an"
+      "employment": "",
+      "contextKey": "0e95203b0a8e4aba90455e83fdac1237c607161c85f94441f44a176f3ffb85e8",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Senior-Director--Editorial-Strategy-and-Operations_REQ003006",
@@ -26560,14 +26598,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Manager--AP-Social-Science--Curriculum-and-Assessment_REQ003053-1",
       "posted": "2026-11-30",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "5d7df8ba1e01d6a44fecd74ebdcdf9cca7b158dc75e7ac5c252442a08e0bd720",
-      "fit": 17,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 5,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$108,000–$165,000",
       "salaryQuote": "The hiring range for this role is $108,000 - $165,000",
       "requirements": [
@@ -26577,15 +26615,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 165000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "1d9e1cf40f3fc628f5bf608ada025ff9971687df31e9a762bb385b3e31347acd",
-      "dutyEvidence": "Senior Director, Manager, AP Social Science, Curriculum and Assessment This is a remote role. Candidates who live near CB offices may choose to work remotely or in a hybrid model (Tuesday/Wednesday in office). All employees are expected to travel occasionally for in-person business needs. The AP Curriculum and Assessment Team at College Board (125+ staff) collaborates with colleagues across all aspects of the AP Program to develop, manage, and deliver AP’s 43 courses in a wide variety of subject areas. AP® is a rigorous academic program built on the commitment, passion, and hard work of students and educators from secondary schools and higher education. AP provides willing and academically prepared high school students with the opportunity to study and learn at the college level. AP’s course teams comprised of educators and disciplinary experts ensure that course curricula are aligned to higher education expectations and reflect the state of the art in the discipline, contribute to instructional resources and tools for teachers, and develop assessments that allow students in these courses to demonstrate their mastery of course content and skills. AP leads in strategic use of AI to expand student access, strengthen instructional design and professional support, and enhance assessment creation and exam analysis. The Social Science department, which includes Human Geography, U.S. Government and Politics, Comparative Government and Politics, Macroeconomics, Microeconomics, Business with Personal Finance, and Psychology, is currently made up of 19 (22 in 2027) people supporting 7 courses in the AP portfolio. As Senior Director, AP Social Science, you will lead a team of Human Geography and Psychology course experts. You will guide assessment development and deliverables while overseeing team training in assessment best practices. You will also integrate AI technologies ethically and effectively in assessment creation and review, using AI-assisted tools to support fairness, validity, and innovation in AP assessments. In this role, you serve as the primary point of contact in AP for all AP Human Geography and Psychology assessment content, collaborating closely with other AP Social Science managers, and as needed, supporting assessment development in other related subject areas. You will oversee the item development lifecycle, from authoring through administration; train and partner with subject-matter experts (SMEs), including college faculty and secondary school teachers; coordinate with technical experts such as psychometricians; and contribute to formative assessment materials and resources to support AP Human Geography and Psychology teachers worldwide. Additionally, you may have the opportunity to present, speak, and moderate dialogue with academic and membership audiences to ensure that ongoing change and improvement within AP courses and exams is understood, accepted, and supported in secondary and post-secondary educational communities. Assessm"
+      "employment": "",
+      "contextKey": "5f6610b2c24e69d4ef1c2bd66a002ead7d2673383a02f1aed5c29f0c4b511179",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Senior-Vice-President--State-and-District-Partnerships_REQ003072",
@@ -26594,14 +26635,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Vice-President--State-and-District-Partnerships_REQ003072",
       "posted": "2026-12-08",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "1f1a1a27fbc18ef0229b9a8ee408c27895d4f08be7d4b958fd972d513b7128cd",
-      "fit": 16,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 5,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$349,000–$446,000",
       "salaryQuote": "The hiring range for this role is $349,000 - $446,000",
       "requirements": [
@@ -26612,15 +26653,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 446000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "e96a58a43dbaa0713b95df170be57e7f884d3fb02e6ea5b08e09569540852d16",
-      "dutyEvidence": "Senior Vice President, State and District Partnerships College Board – State and District Partnerships Location : This is a remote role with travel of more than 50% of working time. Candidates who live near CB offices have the option of being fully remote or hybrid (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. The State and District Partnership (SDP) team is a long-standing division within College Board in receipt of a new charge to deliver upon College Board’s mission. As College Board's primary sales arm, the team uses a consultative sales approach to cultivate new customers and strengthen relationships with existing ones. Every year, hundreds of thousands of students ready for college-level work never take an AP course, and thousands more who could use an SAT score for college or scholarships never take the test. Students miss out when their talent goes unrecognized; no one encourages them to participate, or they and others believe AP and the SAT are meant for someone else. SDP's charge is to change that pattern. The team helps education leaders understand what their own data says about their students’ strengths and needs, identify where opportunity is going unrealized, and put College Board programs to work on their long-term goals to unlock the long-term potential of students. SDP's team of 120 people spans regional field sales teams, including strategic account management, and customer success, as well as sales operations, and international sales. The team collaborates closely with College Board's program, marketing, policy, and operations teams, and treats each sale as both a mission opportunity and a partnership. Our team values winning together and learning as we go. We use data to understand our partners’ needs, invest in lasting relationships, and persist through obstacles. We make the case for College Board programs and help partners put them to work toward their long-term goals. Our aim is to grow adoption and improve student outcomes on an unprecedented scale. We value a results- and solutions-oriented approach, cross-functional collaboration, and generosity in giving and receiving feedback. We celebrate shared success, continuous learning, and innovation. As Senior Vice President, State and District Partnerships, you will lead this effort. You will report to the CEO, serve on the Executive Leadership Team, and lead College Board’s consultative sales organization. You’ll own sales strategy and execution and be accountable for ambitious annual goals that advance program adoption and expand student access. College Board is shifting sales resources toward districts with the greatest opportunity to reach more students. You’ll carry that work forward by developing a diverse team of leaders, equipping the field for stronger district conversations, and putting the pipeline management, coaching, and accountability in place to deliver consistent results. You’l"
+      "employment": "",
+      "contextKey": "0f7a5f175071983fe296dd3ea3618c9e2c098923613453ed9074e0b5b2ba2892",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Vice-President--Sales-Strategy-and-Operations_REQ003074-1",
@@ -26629,14 +26673,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Vice-President--Sales-Strategy-and-Operations_REQ003074-1",
       "posted": "2026-12-08",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "41caef3f8a11f1eb75fcb5bd5f48dda22f0ee158686467312b8f7accbd4a55fc",
-      "fit": 14,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$209,000–$306,000",
       "salaryQuote": "The hiring range for this role is $209,000–$306,000",
       "requirements": [
@@ -26647,16 +26691,18 @@
         "Your exact salary will depend on your location, experience, and how your background compares to others in similar roles at the College Board."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 306000,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "3a2bd61c3d7abc4bfe09c3559f02c86123f36578c90402d0ca595c624508b0c8",
-      "dutyEvidence": "Vice President, Sales Strategy and Operations College Board –State and District Partnerships Location: This role is remote, with a hybrid option for candidates who live near a College Board office (Tuesday and Wednesday in office). All CB employees are required to occasionally travel to meet in person for business purposes. This role is expected to travel approximately 3–4 times per quarter. The State and District Partnership (SDP) team is a long-standing division within College Board in receipt of a new charge to deliver upon College Board’s mission. As College Board's primary sales arm, the team uses a consultative sales approach to cultivate new customers and strengthen relationships with existing ones. Every year, hundreds of thousands of students ready for college-level work never take an AP course, and thousands more who could use an SAT score for college or scholarships never take the test. Students miss out when their talent goes unrecognized; no one encourages them to participate, or they and others believe AP and the SAT are meant for someone else. SDP's charge is to change that pattern. The team helps education leaders understand what their own data says about their students’ strengths and needs, identify where opportunity is going unrealized, and put College Board programs to work on their long-term goals to unlock the long-term potential of students. SDP's team of 120 people spans regional field sales teams, including strategic account management, and customer success, as well as sales operations, and international sales. The team collaborates closely with College Board's program, marketing, policy, and operations teams, and treats each sale as both a mission opportunity and a partnership. Our team values winning together and learning as we go. We use data to understand our partners’ needs, invest in lasting relationships, and persist through obstacles. We make the case for College Board programs and help partners put them to work toward their long-term goals. Our aim is to grow adoption and improve student outcomes on an unprecedented scale. We value a results- and solutions-oriented approach, cross-functional collaboration, and generosity in giving and receiving feedback. We celebrate shared success, continuous learning, and innovation. Much of what determines whether a student is offered opportunities such as AP and SAT sits well before a conversation with the district: which accounts are prioritized and how our district partnerships team is prepped with the right tools, data, plans, training, and goals. College Board wants to help educators clear a path for these students to own their futures, and we are rebuilding how we sell and support schools and districts to reach them at scale. As Vice President, Sales Strategy and Operations, you will build the engine behind that effort, not just inherit it. You report to the Senior Vice President, State and District Partnerships and lead the operating backbone of College Board’s sales org",
-      "stateQuote": "limited to: Designing and running a structured onboarding process for new hires covering College Board's products, systems and resources, and sales process, especially for those unfamiliar with K-12 sales Delivering periodic training by role and tenure to upkeep product, sales play, and resource fluency Creating ongoing opportunities for professional growth outside of designated trainings including offline resources or small group sessions Equipping frontline managers with the tools, resources, and practice to effectively coach and manage their frontline sellers and inflect change when needed Defining the outcomes each function is responsible for and create and maintain the tools to track the relevant key performance indicators; refine programs based on performance data Standardize account planning an"
+      "employment": "",
+      "contextKey": "e34654a80bbef8672f26f8846bbd62f7732294cedab06c9e40ce962c22195538",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/OSUCareers:/job/Remote-Location/Educational-Program-Coordinator_R163766-2",
@@ -26695,12 +26741,12 @@
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Academic-Program-Director--Bachelor-of-Social-Work_R31197",
       "posted": "2026-12-14",
       "fingerprint": "574959aa09081400709c789198f5faac264471607547f107e7fcf48a1bc5e118",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Learning & curriculum",
-      "fit": 15,
-      "gap": "Kentucky eligibility is unverified.",
+      "track": "Other",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "pay": "$95,100–$142,600",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
@@ -26712,15 +26758,18 @@
         "All degrees must be conferred and from a regionally accredited institution. Copies of required certificates and licenses and unofficial transcripts for all graduate degrees with the institution and conferred degree and date must be attached."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 142600,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "9033ce5e52e42d762a7aefc7038a93ef6b14f003fd0db7c2927b2ab020a82603",
-      "dutyEvidence": "The Academic Program Director (PD) is a key leadership position within the university; he/she/they promote and support a quality academic experience for learners by ensuring an engaging courseroom environment that facilitates achievement of program outcomes. The Program Director has oversight of curricula quality and rigor, and works to ensure curricula are professionally relevant, current, efficient, effective, and cohesive. This management position contributes to a range of activities related to excellence in curriculum design/delivery and assessment effectiveness, learner success, satisfaction and engagement. work closely with deans, assistant/associate deans, and faculty directors, as well as relevant university departments, to manage systems and processes related to curriculum creation and delivery. He/she/they coordinate with the relevant faculty directors to remain aware of issues related to discipline content. The Program Director acts as a liaison to other departments including Portfolio Strategy, Doctoral Affairs, Course Development, Center for Faculty Excellence, Faculty Hiring, HR, Accreditation and Institutional Effectiveness, Learner Affairs, and others as required. Spearhead and oversee the development and revision of academic offerings. Utilize analytics and evidence-based practices to develop and execute actions that drive continuous quality improvement application in learner success, teaching, engagement, academic quality, and curricula development. Preside over efforts to ensure appropriate academic programmatic accreditation and/or licensure is obtained and maintained. Ensure assigned academic offerings align with professional trends and standards, while seeking professional validation wherever possible (in the way of credentials, licensure, alignment with existing or emerging standards/programmatic requirements, etc.) Oversight of curriculum development according to external standards and in alignment with university design principles; supervision of SME course development and leadership. Lead specialized accreditation process, self-study, etc.; ensure alignment to HLC best practices in university faculty oversight of curriculum. Build and nurture internal and external partnerships and relationships that drive success of the school and academic offerings. Orchestrate and optimize course offering/scheduling. Host faculty meetings focused on program and curricula. Address learner programmatic issues (academic, professional disposition, behaviors). Teach or mentor once a quarter. — Knowledge of principles and methods for curriculum development, andragogy, and assessment. Knowledge of online teaching, competency-based education, and direct assessment. Ability to objectively analyze program/course quality data and implement recommendations relevant to improving learner outcomes. Ability to maintain program compliance with all regulatory rules, and national program accreditation standards. Familiarity with program development and e"
+      "employment": "",
+      "contextKey": "97d0eaa7a1c3c41dd2bb3882e720a83323b30fd443f458246e1166c743ed1edf",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Assistant-Professor--Full-Time---Nursing-Prelicensure-BSN-Program--GuidedPath_R31469",
@@ -26729,7 +26778,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Assistant-Professor--Full-Time---Nursing-Prelicensure-BSN-Program--GuidedPath_R31469",
       "posted": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
@@ -26758,14 +26807,14 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Enrollment-and-Financial-Operations-Manager-1_R31646",
       "posted": "2026-12-04",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "8209559fdf9af5597cc882a04e55cfeecde6b226a79704b975e83665b79f675f",
-      "fit": 9,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$67,700–$101,500",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -26776,15 +26825,18 @@
         "Experience with Salesforce, Excel, and other data analysis tools strongly preferred."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 101500,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "e7b68e2fcc6e901f01ae319186827dd4d5303f66bdd6e636683bab01232900a8",
-      "dutyEvidence": "The Enrollment and Financial Operations Manager is an individual contributor responsible for the intersection of educational provider knowledge, enrollment adjudication support, and financial operations within the Enrollment & Financial Operations team. This role ensures that the Enrollment Operations team has the provider-specific knowledge and documentation needed to adjudicate student requests accurately. It also manages the operational data exchange with educational providers and oversees invoicing for both employer clients and educational providers — ensuring financial transactions are accurate, timely, and reconciled. This role was previously titled Customer Success Manager in Enrollment & Financial Operations. It has been renamed to reflect its primary orientation: embedding provider expertise into enrollment operations and owning the financial and data workflows that connect WFE, its clients, and its educational partners. EDUCATIONAL PROVIDER KNOWLEDGE & ENROLLMENT ADJUDICATION Develop and maintain deep working knowledge of educational provider processes, program structures, eligibility rules, and documentation standards. Ensure the Enrollment Operations team understands provider-specific requirements and incorporates them into request adjudication — so that enrollment decisions reflect how each provider actually operates, not just how the benefit policy is written. Build and maintain provider process documentation and internal reference materials that support consistent, accurate adjudication across the team. Partner with the broader Enrollment Operations team to ensure provider context is embedded in adjudication workflows, training materials, and quality review processes. EDUCATIONAL PROVIDER DATA OPERATIONS Manage the day-to-day data exchange relationship between WFE and assigned educational providers — including data feeds, file submissions, enrollment confirmations, and reconciliation processes. INVOICING & FINANCIAL OPERATIONS Manage the invoicing cycle for both employer clients and educational providers — ensuring invoices are accurate, issued on time, and reconciled against enrollment and payment data. Ensure provider enrollment confirmation data is accurately captured and transmitted to support downstream billing and payment processing. Support the financial operations team by providing accurate, reconciled data for revenue share calculations and payment processing. Partner with Platform Operations to coordinate on provider integrations and resolve technical issues that span both teams. Partner with Product and Engineering to report bugs, test fixes, and validate that provider data systems function correctly. Contribute to SOP development and process documentation for Enrollment & Financial Operations workflows. Support business reviews with qualitative and quantitative data about provider and client financial operations. Strong attention to detail with a high degree of accuracy in data management and reconciliation. Ability to "
+      "employment": "",
+      "contextKey": "7ed4deccb551f09e4b2604bb967c67a1f5693bd82dcb389448cd5cd79bb8971f",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Manager--Implementation-Project-Management_R31709",
@@ -26794,12 +26846,12 @@
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Manager--Implementation-Project-Management_R31709",
       "posted": "2026-12-10",
       "fingerprint": "4fa062a9fe73ace41c1d184d7e89faabf1569733eac2399d97d38cfb7284fe3c",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 12,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 5,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "pay": "$95,100–$142,600",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
@@ -26808,15 +26860,18 @@
         "Experience working with technical teams and familiarity with developing new products or enhancing existing ones in an agile environment."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 142600,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "6271358684795c61bafb1a9a55dfa1316fad0811922f6b0cc1b720d161773a97",
-      "dutyEvidence": "The Manager, Implementation Project Management leads a team of professionals who support successful operational outcomes for Clients and Education Providers. This role plays a crucial part in ensuring successful project execution. The Manager leads a team of implementation project managers and will collaborate with cross-functional stakeholders. The Manager is responsible for achieving partner and organizational outcomes, and acts as the business owner for strategic workstreams. Project Management Leadership Coach your team to deliver successful project implementations, ensuring adherence to timelines and budget requirements. Develop and improve project plan templates and related documentation that support the team's objectives. Enable your team to prioritize tasks, manage timelines, and communicate project status to leadership. Manage cross-workstream dependencies and guide the team through trade-off decisions to keep implementations on track. Partner proactively with cross-functional teams to anticipate risks and address issues before they affect delivery. Team Leadership Develop a broad understanding of clients' needs and articulate a team vision that supports their strategic goals. Collaborate with internal groups to ensure alignment at all levels of the partner relationship. Lead post-sales efforts to build successful, repeatable processes and procedures that deliver value to clients. Advocate for customer needs and issues cross-functionally, and provide qualitative and quantitative feedback to product and support teams. Identify and manage to key metrics. Lead and coach the team toward effective practices, skill development, and situational leadership acumen. Communicate clearly and promptly across stakeholders, and coach the team to do the same. Special Project Ownership As needed, act as business owner for departmental and divisional special projects, using project management practices to communicate progress, drive outcomes, and complete them successfully. Ability to interact fluently with a variety of stakeholders across different levels of leadership, both internally and externally. Ability to build presentations, trainings, and documentation. Proficiency in project management practices, tools, and methodologies. Ability to coordinate with internal departments (Service Delivery, Operations, Client Management, Legal, etc.). Knowledge of agile methodologies applied to project management. Experience & Education: 3–5 years of proven success as a process or project leader, including at least 2 years leading people or an internal team. 1–2 years leading clients through program implementations and launching new partnerships. Bachelor's degree in Business, Administration, Management, Project/Process Management, or a related field. Experience working with technical teams and familiarity with developing new products or enhancing existing ones in an agile environment. Relevant certifications (e.g., Project Management Institute, Agile). Ability to"
+      "employment": "",
+      "contextKey": "2840ddf85eed81ceeccab7d3a5179469c778b6edf13f0b5cc55bc6b5c28b1d10",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Part-Time-Faculty--Doctoral-Mentor---Applied-Behavior-Analysis--GuidedPath_R31244",
@@ -26825,7 +26880,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Part-Time-Faculty--Doctoral-Mentor---Applied-Behavior-Analysis--GuidedPath_R31244",
       "posted": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -26854,14 +26909,14 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Practice-Education-Specialist_R31689",
       "posted": "2026-12-07",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "open",
       "review": "unreviewed",
-      "track": "Events & regulation",
+      "track": "Other",
       "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
       "fingerprint": "584268d57cfe6bc285a1d71b8de6d8aaa2d5e6dbb2ac2dc46ee04c8a6bafae0b",
-      "fit": 16,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 3,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "pay": "$75,800–$113,700",
       "salaryQuote": "SEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be",
       "requirements": [
@@ -26869,15 +26924,18 @@
         "3-5 years’ experience in clinical practice; prior clinical coordinator experience, preferable."
       ],
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 113700,
+      "maxBase": null,
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "361499bc3255f0928a068c8ea1fd90935a9b8c1323935ee906bd6da09c0477e4",
-      "dutyEvidence": "The Practice Education Specialist NHS reporting to the Dean SONHS supports the School of Nursing and Health Sciences programs' site-based learning needs and provides effective leadership for site-based learning, experiential learning, conducting site vetting and administration, and/or clinical training experiences to ensure the intended educational outcomes are met. Practice Education Specialist NHS will serve as a manager overseeing data collection, quality improvement activities, governance, operations tasks, and collaboration with internal and external partners. Ensure high-quality educational experiences for learners and faculty, focusing on SBL quality and achievement of outcomes. Engage in the ongoing review of the program, accreditation SBL Outcomes, and learner performance data; identify improvement opportunities based on regular data review. Prepare and submit analytics reports on a schedule determined by accreditation requirements and/or the school, summarizing findings and recommendations and tracking the impact of implemented changes. Approve and Manage affiliation requests. Manage affiliation database and ensure accreditors' mandates are met. Serve as liaison with multiple internal cross-functional partners. Collaborate with the SBL team, Academic Leadership Team, Program directors, Licensure Team, School Curriculum Committee, Advisory Councils, Honor Society Liaison (if relevant), and other committees as assigned. Resolve multi-faceted types of problems encountered involving courses, faculty, regulatory, or administrative issues. Maintains communications with learners, including, but not limited to, site-based learning issues, audits, and evaluations. Develop and provide SBL faculty and learner orientations/training as defined by school and/or specialized accreditation and as needed. Contribute to specialized accreditation processes, self-study development, develop and maintain relevant learner manuals and accreditation SBL standards and outcomes assessments. Ensure SBL processes are designed per accreditation standards and followed by all involved. Teach or mentor as assigned. Education — Knowledge of principles and methods for curriculum development, andragogy, and assessment. Knowledge of program/course quality data and implementation of recommendations relevant to improving learner outcomes. Ability to maintain program compliance with all regulatory rules and national program accreditation standards. Familiarity with program development and evaluation. Ability to advise and assess learning effectiveness and quality of the education experience. Navigation --Resolve multi-faceted types of problems encountered involving courses, faculty, regulatory or administrative issues. Innovation — Creativity and alternative thinking to develop new ideas for and answers to work-related problems. Leadership - Ability to operate independently (leading, collaborating, and executing) in a highly ambiguous, matrixed environment with high interdepen"
+      "employment": "",
+      "contextKey": "35f1c2d3206202046861bc59d32f51fa55925c826784af19bbf38f4ec8df0da5",
+      "dutyEvidence": "",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Sr-Product-Manager--Product-Design---User-Research--Sophia-Learning_R31355-1",
@@ -26954,7 +27012,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---FL---Remote/High-School-Academic-Administrator_JR117109",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -26989,7 +27047,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---NC---Remote/Elementary-School-Assistant-Academic-Administrator_JR116585",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-20",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -27565,6 +27623,19 @@
       "dutyEvidence": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Be",
       "fit": 13,
       "location": "Anywhere in the World",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "company": "CrowdStrike",
+      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. ",
+      "fit": 12,
+      "location": "US Only",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -28206,6 +28277,19 @@
       "posted": ""
     },
     {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "company": "CDW",
+      "title": "Onboarding Engineer - MEXICO",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Onboarding. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. Itâs why weâre coworkers, not just employees. Coworkers who genuinely believe in supporting our customers and one another. We collectively forge our path forward with a level of commitment that speaks to who we are and where weâre headed. Weâre proud to share our story ",
+      "fit": 9,
+      "location": "North America",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/bitwarden-it-operations-engineer",
       "company": "Bitwarden",
@@ -28462,6 +28546,19 @@
       "dutyEvidence": "Headquarters: Remote - Canada: Select locations Role Description The Finance Transformation team helps the CFO organization improve how Finance work gets done through AI, automation, self-service tools and process redesign. We turn business problems into prioritized roadmaps, build practical solutions, and stay involved through validation, adoption and measurement of results. We partner with Finance Systems and Finan",
       "fit": 9,
       "location": "Anywhere in the World",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266",
+      "company": "Super Dispatch",
+      "title": "Product Manager",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Super Dispatch is looking for a Product Manager to lead our Payments products, which move money between shippers, brokers, and carriers across the Super Dispatch ecosystem. The portfolio includes SuperPay, Instant Transfer, Expedited Pay, and new products such as payroll. SuperPay alone is approaching $1B in total payment volume and keeps growing. There is a lot of opportunity ahead: faster payouts, broader adoption ",
+      "fit": 8,
+      "location": "Europe",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -29753,19 +29850,6 @@
       "posted": ""
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-      "company": "NVIDIA",
-      "title": "Senior Forward Deployed Engineer, Post-Training",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Training. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Do you want to help the world build custom AI? We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, including NVIDIA Nemotron and NVIDIA Cosmos. The mission is to turn open models into production-ready AI tuned to a specific domain, from post-training through harness optimization. We want any organization to build, own, and run",
-      "fit": 4,
-      "location": "UK Only",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/strata-critical-administrative-operations-coordinator-organ-recovery",
       "company": "Strata Critical",
@@ -29851,19 +29935,6 @@
       "track": "Events & regulation",
       "reason": "Matched role terms: Partnership. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife —",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-staff-strategic-operations-program-manager-gtm",
-      "company": "Mercury",
-      "title": "Staff Strategic Operations Program Manager - GTM",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Until November 18, 1883, American railroads ran on dozens of local times. Noon in Chicago was 12:31 in Pittsburgh, and every railroad kept its own clock, so schedules collided and connections failed. That day the railroads agreed on four time zones, and clocks across the country stopped and restarted on a shared stan",
       "fit": 4,
       "location": "Anywhere in the World",
       "checked": "2026-12-20",
@@ -30326,6 +30397,19 @@
     },
     {
       "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5268044-nuclear-operations-engineer-iii",
+      "company": "Oklo",
+      "title": "Nuclear Operations Engineer III",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 3,
+      "location": "Full-time $135k – $185k Remote • Santa Clara 1 week ago",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
       "url": "https://wellfound.com/jobs/5127355-senior-manager-applied-ai-machine-learning",
       "company": "Virta Health",
       "title": "Senior Manager, Applied AI & Machine Learning",
@@ -30611,19 +30695,6 @@
       "posted": ""
     },
     {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/4639896-education-engineer",
-      "company": "Arize AI",
-      "title": "Education Engineer",
-      "track": "Other",
-      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "",
-      "fit": 2,
-      "location": "Full-time $100k – $175k 3 months ago",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
       "name": "HiringCafe",
       "url": "https://hiringcafe.com/applyclick/0/zf92xdi5u2eib81o",
       "company": "Sunbelt Solomon",
@@ -30788,20 +30859,7 @@
       "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $220k – $280k Remote • United States today",
-      "checked": "2026-12-20",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5376725-senior-product-manager-retention-5m-to-50m-users",
-      "company": "Jerry.ai",
-      "title": "Senior Product Manager, Retention (5M to 50M users)",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "",
-      "fit": 1,
-      "location": "Full-time $160k – $210k Remote • San Francisco today",
+      "location": "Full-time $220k – $280k Remote • United States yesterday",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -30814,7 +30872,7 @@
       "reason": "Matched role terms: Enablement. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $140k – $200k Remote • New York City 4 days ago",
+      "location": "Full-time $140k – $200k Remote • New York City 5 days ago",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -30950,27 +31008,53 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3589849/experiential-learning-coordinator/",
-      "company": "Kennesaw State University",
-      "title": "Experiential Learning Coordinator",
+      "url": "https://careers.insidehighered.com/job/3589930/lecturer-pool-faculty-of-theatre-and-musical-theatre-applied-voice/",
+      "company": "Sam Houston State University",
+      "title": "Lecturer-Pool Faculty of Theatre and Musical Theatre - Applied Voice",
       "track": "Other",
-      "reason": "Matched role terms: Learning. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Experiential Learning Coordinator Location: Kennesaw, Georgia Regular/Temporary: Regular Full/Part Time: Full-Time Job ID: 306931 Abou",
+      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Position Title:Lecturer-Pool Faculty of Theatre and Musical Theatre - Applied VoiceRequisition:202600077FRank:Lecturer-PoolFLSA status:ExemptHiring Sa",
       "fit": 0,
-      "location": "Kennesaw, Georgia",
+      "location": "College of Arts & Media",
       "checked": "2026-12-20",
       "posted": ""
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3589847/associate-director-strategy-assessment-and-residential-student-success/",
-      "company": "Kennesaw State University",
-      "title": "Associate Director, Strategy, Assessment, and Residential Student Success",
+      "url": "https://careers.insidehighered.com/job/3589918/research-assistant-school-of-medicine-urology-/",
+      "company": "Johns Hopkins University",
+      "title": "Research Assistant (School of Medicine-Urology)",
       "track": "Other",
-      "reason": "Matched role terms: Assessment. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Associate Director, Strategy, Assessment, and Residential Student Success Location: Kennesaw, Georgia Regular/Temporary: Regular Full/Pa",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Research Assistant in the department of Urology. The Research Assistant oversees data collection, data organization, and/or data man",
       "fit": 0,
-      "location": "Kennesaw, Georgia",
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589914/associate-director-irb-reliance-program-som-office-of-human-subjects-research-/",
+      "company": "Johns Hopkins University",
+      "title": "Associate Director IRB Reliance Program (SOM-Office of Human Subjects Research)",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Office of Human Subjects Research is seeking an Associate Director IRB Reliance Program. The Associate Director of the IRB Reliance Program overs",
+      "fit": 0,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3589912/sr-research-project-coordinator-school-of-nursing-research-administration-/",
+      "company": "Johns Hopkins University",
+      "title": "Sr. Research Project Coordinator (School of Nursing-Research Administration)",
+      "track": "Other",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Sr. Research Project Coordinator who will oversee the day-to-day activities of a single complex or multiple research projects and ma",
+      "fit": 0,
+      "location": "Johns Hopkins University",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -31022,7 +31106,7 @@
       "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "",
       "fit": 0,
-      "location": "Full-time $135k – $175k 3 days ago",
+      "location": "Full-time $135k – $175k 4 days ago",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -31154,7 +31238,8 @@
     },
     {
       "company": "American Red Cross",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 39
     },
     {
       "company": "Amira Learning",
@@ -31229,11 +31314,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 23
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 20
     },
     {
       "company": "CivicActions",
@@ -31282,7 +31369,8 @@
     },
     {
       "company": "College Board",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 31
     },
     {
       "company": "CommonLit",
@@ -31499,8 +31587,8 @@
     },
     {
       "company": "Idealist",
-      "count": 17,
-      "unique": 17,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -31521,7 +31609,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 4,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31740,7 +31828,7 @@
       "count": 99,
       "unique": 98,
       "matched": 1,
-      "candidates": 12,
+      "candidates": 14,
       "actionable": 0,
       "status": "ok"
     },
@@ -31775,7 +31863,8 @@
     },
     {
       "company": "Scholastic",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 20
     },
     {
       "company": "SchooLinks",
@@ -31817,11 +31906,13 @@
     },
     {
       "company": "Strategic Education",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 22
     },
     {
       "company": "Stride",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 39
     },
     {
       "company": "Submittable",
@@ -31870,7 +31961,8 @@
     },
     {
       "company": "The Ohio State University",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 20
     },
     {
       "company": "The Rithm Project",
@@ -31879,8 +31971,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Turnitin",
@@ -31904,7 +31995,8 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 40
     },
     {
       "company": "VaynerMedia",
@@ -31933,10 +32025,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 2025,
-      "unique": 1949,
+      "count": 2018,
+      "unique": 1942,
       "matched": 20,
-      "candidates": 216,
+      "candidates": 215,
       "actionable": 1,
       "status": "ok"
     },
@@ -31955,10 +32047,10 @@
     },
     {
       "company": "Wellfound",
-      "count": 55,
-      "unique": 55,
+      "count": 57,
+      "unique": 56,
       "matched": 0,
-      "candidates": 7,
+      "candidates": 6,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31968,7 +32060,8 @@
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 40
     },
     {
       "company": "Wikimedia Foundation",
