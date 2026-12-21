@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T22:27:44.301Z",
+  "checkedAt": "2026-12-21T02:10:57.923Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -10756,7 +10756,13 @@
       "unit": "Platforms Engineering",
       "employment": "",
       "contextKey": "b244e03b9a68b2c29fb2278eb6eba3cb951c5ba50605c7e35599306d93198606",
-      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. As the Senior Manager of GitLab Delivery, you lead the engineering organization responsible for building, releasing, and deploying GitLab across SaaS, Dedicated, and Self-Managed environments. You manage four core teams across the software value chain: Build, Release Orchestration, Continuous Delivery Platform, and Service Delivery Platform (Runway). You lead an organization of managers and engineers who turn merged code into customer-ready software. Your organization packages hundreds of application components into various Linux package variants, container images, Helm charts, and hardened FIPS-compliant images. Your mission is to decouple build from distribution, automate release pipelines, and scale platform capabilities across GitLab.com, Cells, Dedicated, and Self-Managed topologies. As an executive leader, you define the strategy for unified platform delivery using Theseus. You drive infrastructure investments, ensure supply-chain security, and reduce manual release management effort. You succeed by establishing operational excellence, improving build feedback times, and leading distributed engineering teams to deliver high-availability software. Lead the four Delivery teams (Build, Release Orchestration, Continuous Delivery Platform, and Service Delivery Platform) to ship GitLab safely and efficiently. Drive the strategy for Project Theseus to establish a single platform interface for modular components across SaaS, Dedicated, Cells, and Self-Managed deployments. Automate release management workflows to remove engineers from the critical deployment path and scale throughput. Expand Runway as the internal service delivery platform to support self-service component onboarding and multi-cloud provisioning (GKE/EKS). Hire, coach, and scale engineering managers while integrating AI-enabled and agentic workflows into delivery pipelines. You have expertise in continuous delivery platforms, release orchestration, and infrastructure automation ac"
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. As the Senior Manager of GitLab Delivery, you lead the engineering organization responsible for building, releasing, and deploying GitLab across SaaS, Dedicated, and Self-Managed environments. You manage four core teams across the software value chain: Build, Release Orchestration, Continuous Delivery Platform, and Service Delivery Platform (Runway). You lead an organization of managers and engineers who turn merged code into customer-ready software. Your organization packages hundreds of application components into various Linux package variants, container images, Helm charts, and hardened FIPS-compliant images. Your mission is to decouple build from distribution, automate release pipelines, and scale platform capabilities across GitLab.com, Cells, Dedicated, and Self-Managed topologies. As an executive leader, you define the strategy for unified platform delivery using Theseus. You drive infrastructure investments, ensure supply-chain security, and reduce manual release management effort. You succeed by establishing operational excellence, improving build feedback times, and leading distributed engineering teams to deliver high-availability software. Lead the four Delivery teams (Build, Release Orchestration, Continuous Delivery Platform, and Service Delivery Platform) to ship GitLab safely and efficiently. Drive the strategy for Project Theseus to establish a single platform interface for modular components across SaaS, Dedicated, Cells, and Self-Managed deployments. Automate release management workflows to remove engineers from the critical deployment path and scale throughput. Expand Runway as the internal service delivery platform to support self-service component onboarding and multi-cloud provisioning (GKE/EKS). Hire, coach, and scale engineering managers while integrating AI-enabled and agentic workflows into delivery pipelines. You have expertise in continuous delivery platforms, release orchestration, and infrastructure automation ac",
+      "discovery": [
+        {
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295"
+        }
+      ]
     },
     {
       "id": "greenhouse:gitlab:8968436002",
@@ -29037,7 +29043,7 @@
       "title": "Instructor of Record / School Director (Contract)",
       "track": "Events & regulation",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 4 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
+      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 5 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
       "checked": "2026-12-20",
@@ -29687,7 +29693,7 @@
       "title": "Senior Product Manager, Data & Analytics",
       "track": "Partner enablement",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 5 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
+      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 6 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
       "fit": 5,
       "location": "Remote United States Senior level Senior level",
       "checked": "2026-12-20",
@@ -29700,7 +29706,7 @@
       "title": "Learning Architect",
       "track": "Other",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "CodePath.org Learning Architect 10 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
+      "dutyEvidence": "CodePath.org Learning Architect 11 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
       "fit": 5,
       "location": "Easy Apply Remote United States Easy Apply",
       "checked": "2026-12-20",
@@ -30792,7 +30798,7 @@
       "title": "Senior Product Manager, Innovation Lab",
       "track": "Other",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Product Manager, Innovation Lab Coforma Remote - US (select states) - $150K - $169K Product Partners & Advocates Public Service & Civic Engagement Human Rights & Equality Coforma designs creative solutions and builds technology products that elevate human needs. We’re dedicated to reshaping the way communities access and utilize technology products. Together. Posted 1 week ago | Application deadline: December ",
+      "dutyEvidence": "Senior Product Manager, Innovation Lab Coforma Remote - US (select states) - $150K - $169K Product Partners & Advocates Public Service & Civic Engagement Human Rights & Equality Coforma designs creative solutions and builds technology products that elevate human needs. We’re dedicated to reshaping the way communities access and utilize technology products. Together. Posted 2 weeks ago | Application deadline: December",
       "fit": 1,
       "location": "Remote - US (select states)",
       "checked": "2026-12-20",
@@ -30805,9 +30811,22 @@
       "title": "Senior Product Manager",
       "track": "Other",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 1 day ago",
+      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 2 days ago",
       "fit": 1,
       "location": "Remote (US)",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/nonprofit-job/9cf11215d5c04c8098945ed605719b97-head-of-communications-engagement-chordoma-foundation-durham",
+      "company": "Chordoma Foundation",
+      "title": "Head of Communications & Engagement",
+      "track": "Other",
+      "reason": "Matched role terms: Engagement. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Head of Communications & Engagement Chordoma Foundation Remote United States Full Time USD $120,000 - $160,000 / year Posted 9 days ago",
+      "fit": 1,
+      "location": "Remote United States",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -30964,6 +30983,19 @@
       "dutyEvidence": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unio",
       "fit": 0,
       "location": "Anywhere in the World",
+      "checked": "2026-12-20",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3512907/future-ready-workforce-student-intern-federal-work-study/",
+      "company": "The University of North Georgia",
+      "title": "Future-Ready Workforce Student Intern - Federal Work Study",
+      "track": "Other",
+      "reason": "Matched role terms: Workforce. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job Title: Future-Ready Workforce Student Intern - Federal Work Study Location: UNG - Gainesville Regular/Temporary: Temporary Full/Part Time: Part",
+      "fit": 0,
+      "location": "UNG - Gainesville",
       "checked": "2026-12-20",
       "posted": ""
     },
@@ -31127,8 +31159,7 @@
   "coverage": [
     {
       "company": "360Learning",
-      "status": "ok",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "Age of Learning",
@@ -31492,10 +31523,10 @@
     },
     {
       "company": "Idealist",
-      "count": 3,
-      "unique": 3,
+      "count": 20,
+      "unique": 20,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31512,9 +31543,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 19,
+      "unique": 20,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31653,7 +31684,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 19
+      "count": 18
     },
     {
       "company": "Pendo",
@@ -31731,8 +31762,8 @@
     {
       "company": "Remote OK",
       "count": 99,
-      "unique": 98,
-      "matched": 1,
+      "unique": 97,
+      "matched": 2,
       "candidates": 14,
       "actionable": 0,
       "status": "ok"
@@ -31827,8 +31858,7 @@
     },
     {
       "company": "Superside",
-      "status": "ok",
-      "count": 11
+      "status": "unavailable"
     },
     {
       "company": "Teaching Lab",
