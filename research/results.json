@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T08:59:39.899Z",
+  "checkedAt": "2026-12-21T19:01:32.503Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -404,7 +404,7 @@
         "7+ years of SaaS or technology sales experience, with meaningful experience leading or scaling Mid-Market AE teams."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -922,7 +922,7 @@
         "6+ years of relevant legal experience, with a focus on privacy compliance and data governance."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
@@ -3256,6 +3256,38 @@
       "dutyEvidence": "AIR is seeking a Researcher to join the Learning Supports program and contribute to a growing portfolio of research, evaluation, and implementation projects focused on improving teaching, learning, and student outcomes. We seek a versatile researcher with strong research and project management skills who thrives in collaborative, fast-paced environments with evolving priorities. This position will contribute to and lead aspects of multiple projects, including study design and implementation, quantitative and/or qualitative data collection and analysis, participant and site recruitment, project management, client and partner engagement, and dissemination. The position requires the ability to move projects forward amid ambiguity, manage competing priorities, build productive relationships with schools and other partners, and translate research plans into effective implementation. We are particularly interested in building complementary methodological expertise for this position. Successful candidates may either have strong quantitative research and analytic expertise, or bring qualitative or mixed-methods expertise. Interest or experience in educational technology, artificial intelligence (AI), digital learning, or other emerging innovations in education is preferred. The Researcher will join AIR’s Learning Supports program, which conducts research, evaluation, and implementation support for federal and state agencies, school districts, foundations, and other education partners. The program produces rigorous evidence and practical tools to inform policy and practice, helping ensure early and equitable access to learning and the supports children and families need to succeed. This position has the flexibility to work remotely within the United States (U.S.) or from one of AIR’s U.S. office locations. This does not include U.S. territories. Founded in 1946 and headquartered in Arlington, Virginia, the American Institutes for Research (AIR) is a nonpartisan, not-for-profit organization that conducts behavioral and social science research and delivers technical assistance to address some of the most pressing challenges in the United States and globally. We generate evidence and apply data-driven solutions that expand opportunities and improve lives for all. Lead or contribute to the design and execution of rigorous research, evaluation, and implementation projects, including quantitative, qualitative, and/or mixed-methods studies. Manage small to mid-sized projects, tasks, or project components, including developing work plans, coordinating activities across team members, monitoring timelines and budgets, tracking deliverables, identifying risks, and helping projects stay on schedule. Support participant, school, district, and/or site recruitment and engagement, including developing recruitment approaches and materials, communicating with prospective partners, maintaining recruitment tracking systems, and supporting ongoing relationships with participa"
     },
     {
+      "id": "greenhouse:americaninstitutesforresearch:5517287008",
+      "company": "American Institutes for Research",
+      "title": "Payroll Associate (Temp)",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5517287008",
+      "domain": "",
+      "sector": "",
+      "unit": "CO - Controller's Office",
+      "employment": "",
+      "posted": "2026-12-21",
+      "contextKey": "c60152034d9301dc759dac74aeb585eed0e51acd3ffc81ef7de5056ba4c0aca1",
+      "fingerprint": "69b515b0f6173b0c0572ced01d6fc835fba703865511dc242bd38b23bbd41454",
+      "requirements": [
+        "Bachelor's degree in Accounting, Finance, Business Administration, or a related field, or equivalent relevant experience.",
+        "Experience supporting multi-state payroll operations, with working knowledge of federal, state, and local payroll regulations, tax withholding, and compliance requirements.",
+        "Experience with payroll reconciliations, employee deductions, payroll adjustments, and year-end processing, including familiarity with ADP, Dayforce or other comparable payroll systems."
+      ],
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 9,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:americaninstitutesforresearch",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "Join AIR as a Payroll Associate (temp) and use your experience and knowledge to support our mission. The Payroll Associate will provide temporary operational support to AIR's Corporate Finance Office, assisting with payroll processing, employee payroll records, reconciliations, and year-end payroll activities. This position plays an important role in ensuring accurate, timely, and compliant payroll operations while providing responsive support to employees and internal stakeholders. This position reports to The ideal candidate is detail-oriented, organized, and experienced in payroll administration, with the ability to manage multiple priorities, maintain confidentiality, and contribute effectively in a deadline-driven environment. This is a temporary position anticipated to run from January through March 2027, with the option to work remotely within the United States (excluding U.S. territories) or from one of our U.S. office locations. Founded in 1946 and headquartered in Arlington, Virginia, the American Institutes for Research (AIR) is a nonpartisan, not-for-profit organization that conducts behavioral and social science research and delivers technical assistance to address some of the most pressing challenges in the United States and globally. We generate evidence and apply data-driven solutions that expand opportunities and improve lives for all. Support accurate and timely payroll processing, including reviewing employee payroll information, identifying discrepancies, and maintaining payroll records. Support payroll account reconciliations and maintain accurate documentation for payroll transactions. Provide additional administrative and operational support during peak payroll periods and assist with other assigned payroll activities as needed. Experience supporting multi-state payroll operations, with working knowledge of federal, state, and local payroll regulations, tax withholding, and compliance requirements. Excellent organizational and time management skills, with the ability to prioritize multiple assignments and meet strict payroll deadlines. Disclosures: Applicants must be currently authorized to work in the U.S. on a full-time basis. Employment-based visa sponsorship (including H-1B sponsorship) is not available for this position. Depending on project work, qualified candidates may need to meet certain residency requirements. AIR’s Total Rewards Program , is designed to reward our staff competitively and motivate them to achieve our critical mission. This position offers the anticipated annual salary as listed. Salary offers are made based on internal equity within the institution and external equity with competitive markets. Please note this is the annual salary range for candidates that are based in the United States. Anticipated Hourly Rate Range"
+    },
+    {
       "id": "greenhouse:amiralearning:4474982009",
       "company": "Amira Learning",
       "title": "Success Operations Engineer",
@@ -3490,7 +3522,7 @@
         "Experience in transportation, fleet, compliance or telematics is a plus, not a requirement."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "followup",
       "track": "Partner enablement",
       "fit": 13,
@@ -6864,7 +6896,7 @@
       "employment": "",
       "posted": "2026-12-18",
       "contextKey": "e0d7d3f0c6c9a9f0f2fa92e7d18f99b664eed0be8a73d4495881950bf3ba0477",
-      "fingerprint": "c9749a160b91a071c28fa6e6e3d33ee034961f6dead87f32d041fc9ec4982a4c",
+      "fingerprint": "202d0eca5cd73439362a144fcda6a6252f74a3ecd4babad15d73ba745d6c2921",
       "pay": "$138,000–$160,000",
       "salaryQuote": "New York, NY Salary Range $138,000 — $160,000 USD",
       "requirements": [
@@ -6878,13 +6910,15 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "Kentucky eligibility is unverified.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:dept",
       "checks": [
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 160000,
-      "dutyEvidence": "The Director, Visual Design, is the leader of the Visual Design discipline, responsible for defining the vision, standards, and future direction of design across the organization. Part visionary, part practitioner, and entirely uncompromising when it comes to quality, you serve as both a strategic leader and a hands-on creative partner who elevates the work, the team, and the discipline. Working closely with Creative Directors, Motion, Production, and cross-functional leadership, you will shape how design is practiced across campaigns, digital experiences, product-inspired marketing, and emerging creative platforms. You are responsible for establishing a clear point of view on craft, design systems, AI-enabled workflows, and the evolving role of design in modern creative organizations. You are a tastemaker with an intuitive understanding of culture, technology, and visual communication. You know how to balance creative ambition with operational excellence, helping teams produce work that is both aesthetically exceptional and built to scale. Through mentorship, discipline leadership, and a relentless commitment to craft, you create an environment where designers can do the best work of their careers. As a member of the creative leadership team, you will play a critical role in shaping the long-term evolution of the design discipline. You will help define future capabilities, champion emerging technologies and AI-assisted workflows, and ensure the organization continues to raise the bar for design excellence across every touchpoint. Define and evolve the vision, standards, and long-term direction of the Visual Design discipline. Establish a culture of design excellence, setting a high bar for craft, systems thinking, usability, and execution across all work. Lead, mentor, and inspire Associate Design Directors, Principal Visual Designers, and broader design teams, helping develop talent and future leaders within the organization. Partner closely with Creative Directors, Motion, Production, and cross-functional stakeholders to ensure design is integrated effectively across campaigns, experiences, and emerging platforms. Serve as the senior authority on design systems, visual consistency, and scalable creative production. Champion the adoption of AI-assisted design workflows, automation, and emerging creative technologies that improve efficiency, scalability, and creative impact. Establish the long-term roadmap for design capabilities, including talent development, workflow innovation, design systems, and future-facing creative technologies. Provide strategic guidance on complex creative initiatives, helping teams navigate ambiguity and elevate the quality of design solutions. Build trusted relationships with senior client stakeholders, helping communicate the value of design and guide organizations toward successful outcomes. 8+ years of proven experience in design and interactive work for leading brands, including 2+ years in a leadership role. Bac"
+      "dutyEvidence": "The Director, Visual Design, is the leader of the Visual Design discipline, responsible for defining the vision, standards, and future direction of design across the organization. Part visionary, part practitioner, and entirely uncompromising when it comes to quality, you serve as both a strategic leader and a hands-on creative partner who elevates the work, the team, and the discipline. Working closely with Creative Directors, Motion, Production, and cross-functional leadership, you will shape how design is practiced across campaigns, digital experiences, product-inspired marketing, and emerging creative platforms. You are responsible for establishing a clear point of view on craft, design systems, AI-enabled workflows, and the evolving role of design in modern creative organizations. You are a tastemaker with an intuitive understanding of culture, technology, and visual communication. You know how to balance creative ambition with operational excellence, helping teams produce work that is both aesthetically exceptional and built to scale. Through mentorship, discipline leadership, and a relentless commitment to craft, you create an environment where designers can do the best work of their careers. As a member of the creative leadership team, you will play a critical role in shaping the long-term evolution of the design discipline. You will help define future capabilities, champion emerging technologies and AI-assisted workflows, and ensure the organization continues to raise the bar for design excellence across every touchpoint. This role sits firmly in the B2B space , bridging two distinct worlds of marketing. You’ll lead design vision across both high-touch ABM/Enterprise initiatives (crafting tailored, high-impact campaigns and experiences for key accounts) and high-volume SMB programs (building scalable Design Systems, Figma frameworks, and AI-enabled workflows that allow teams to move fast without compromising craft). If you’ve spent your career turning complex B2B/SaaS offerings into clear, compelling visual storytelling—and know how to balance bespoke creativity with scalable execution—we’d love to see your portfolio. Define and evolve the vision, standards, and long-term direction of the Visual Design discipline. Establish a culture of design excellence, setting a high bar for craft, systems thinking, usability, and execution across all work. Lead, mentor, and inspire Associate Design Directors, Principal Visual Designers, and broader design teams, helping develop talent and future leaders within the organization. Partner closely with Creative Directors, Motion, Production, and cross-functional stakeholders to ensure design is integrated effectively across campaigns, experiences, and emerging platforms. Serve as the senior authority on design systems, visual consistency, and scalable creative production. Champion the adoption of AI-assisted design workflows, automation, and emerging creative technologies that improve efficiency, scalabi",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:dept:8500613",
@@ -7839,7 +7873,13 @@
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 135000,
-      "dutyEvidence": "Edmentum is a dynamic educator and student-focused company dedicated to tech-enabled learning solutions. Our goal is to ensure that all students have access to flexible learning environments and educators have the tools they need to support their students. We are on a mission to create innovative, proven learning technology, partnering with educators to ignite student potential. We are a Remote First organization with a strong commitment to excellence, innovation, and customer satisfaction. As the Principal Learning Designer for Learner Variability and Accessibility, you’ll shape how Edmentum designs for the full range of learner strengths and needs across K to 12 instruction and assessment. You’ll bring a whole-child, research-based lens to how students perceive, engage with, and express learning, and you’ll serve as our internal expert on digital accessibility. You’ll collaborate across functions to make inclusive, accessible design part of how Edmentum builds everything. Lead Edmentum’s learner variability and accessibility strategy, building the frameworks, processes, and research base that guide inclusive design across products and portfolios. Serve as the internal expert on digital accessibility, guiding teams through planning, development, remediation, and compliance practices aligned to WCAG standards. Partner with product, research, engineering, and curriculum teams to design high-quality, research-aligned products and experiences that work for every learner. Lead innovation in how students perceive, engage with, and express learning, bringing whole-child and inclusive frameworks into everyday design decisions. Establish credibility of Edmentum learning design through engagement of external advisory committees, participation in industry, academic, and practitioner convenings, and contribution to Edmentum communications. Drive continuous improvement through data analysis, feedback, and training programs that embed inclusive practices across teams. You have a master’s or doctoral degree in learning design, special education, educational psychology, accessibility, curriculum and instruction, or a related field, or commensurate experience. You have 7 or more years of experience in K to 12 digital learning, curriculum, assessment, accessibility, or inclusive product design. You are an expert in learner variability research and frameworks such as Universal Design for Learning. You lead complex projects and influence cross-functional teams without direct authority. You mentor and coach multiple teams. You are data-driven and focused on improving learning outcomes. A Remote First culture that values flexibility and trust. A mission-driven team obsessed with improving education for all students. Growth opportunities and leadership that truly invests in your development. The satisfaction of knowing your work is helping shape the future of learning. We also offer a comprehensive benefits package to support your overall well-being and work-life bala"
+      "dutyEvidence": "Edmentum is a dynamic educator and student-focused company dedicated to tech-enabled learning solutions. Our goal is to ensure that all students have access to flexible learning environments and educators have the tools they need to support their students. We are on a mission to create innovative, proven learning technology, partnering with educators to ignite student potential. We are a Remote First organization with a strong commitment to excellence, innovation, and customer satisfaction. As the Principal Learning Designer for Learner Variability and Accessibility, you’ll shape how Edmentum designs for the full range of learner strengths and needs across K to 12 instruction and assessment. You’ll bring a whole-child, research-based lens to how students perceive, engage with, and express learning, and you’ll serve as our internal expert on digital accessibility. You’ll collaborate across functions to make inclusive, accessible design part of how Edmentum builds everything. Lead Edmentum’s learner variability and accessibility strategy, building the frameworks, processes, and research base that guide inclusive design across products and portfolios. Serve as the internal expert on digital accessibility, guiding teams through planning, development, remediation, and compliance practices aligned to WCAG standards. Partner with product, research, engineering, and curriculum teams to design high-quality, research-aligned products and experiences that work for every learner. Lead innovation in how students perceive, engage with, and express learning, bringing whole-child and inclusive frameworks into everyday design decisions. Establish credibility of Edmentum learning design through engagement of external advisory committees, participation in industry, academic, and practitioner convenings, and contribution to Edmentum communications. Drive continuous improvement through data analysis, feedback, and training programs that embed inclusive practices across teams. You have a master’s or doctoral degree in learning design, special education, educational psychology, accessibility, curriculum and instruction, or a related field, or commensurate experience. You have 7 or more years of experience in K to 12 digital learning, curriculum, assessment, accessibility, or inclusive product design. You are an expert in learner variability research and frameworks such as Universal Design for Learning. You lead complex projects and influence cross-functional teams without direct authority. You mentor and coach multiple teams. You are data-driven and focused on improving learning outcomes. A Remote First culture that values flexibility and trust. A mission-driven team obsessed with improving education for all students. Growth opportunities and leadership that truly invests in your development. The satisfaction of knowing your work is helping shape the future of learning. We also offer a comprehensive benefits package to support your overall well-being and work-life bala",
+      "discovery": [
+        {
+          "name": "Teamed for Learning",
+          "url": "https://www.teamedforlearning.com/job-v2/principal-learning-designer-learner-variability-and-accessibility/"
+        }
+      ]
     },
     {
       "id": "greenhouse:generalassembly:5029847",
@@ -9072,7 +9112,7 @@
         "Practical experience using artificial intelligence in software engineering, including agentic coding or AI-assisted development workflows."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 16,
@@ -11497,6 +11537,34 @@
       "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. - Build an initial consumption hypothesis and define measurable adoption outcomes. - Partner with the AE on commercial discovery, procurement and budget conversations. - Own solution design, usage-led discovery, POV evidence and adoption hypotheses for standard opportunities. - Guide technical next steps toward deployment and production adoption. - Independently connect multiple technical domains to solution design, POV success criteria and adoption plans. - Consumption experience: Independently owning a straightforward consumption-led technical motion with the AE, from usage-led discovery and technical POV through an adoption hypothesis and clear next steps toward production. - Technical experience: Hands-on experience with Git, CI/CD pipelines and containers, and working knowledge of both cloud and on-premises or self-managed environments, including installation, configuration, upgrades and integration with existing enterprise tooling. - Working knowledge of usage-based, cloud, AI or platform sales motions. - An understanding of how adoption, workload growth and usage variability affect customer value. - The ability to use evidence from a POV to recommend adoption and next steps. The Solutions Architecture team sits within GitLab Sales and partners with Account Executives, Customer Success and Product to help customers adopt GitLab and grow their usage over time. We act as technical advisors across the full software delivery lifecycle: DevOps, CI/CD, cloud-native platforms, security and software supply chain, and AI-native development. GitLab sells in a consumption-based model, so our work does not end at the proof of value. We map how customers will use GitLab, prove value with evidence, and stay close through production adoption and expansion. We share what we learn, coach each other, and care about measurable customer outcomes. How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Growth and Deve"
     },
     {
+      "id": "greenhouse:gitlab:8993229002",
+      "company": "GitLab",
+      "title": "Staff Product Manager, Secrets Manager",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
+      "domain": "",
+      "sector": "",
+      "unit": "Security & Compliance",
+      "employment": "",
+      "posted": "2026-12-21",
+      "contextKey": "7800c79bc81924ecfde9cee88be55a6e83910e4e9fa6434fe76070c06947b6fe",
+      "fingerprint": "1b0f28056d4a19480e1968a89f6e0a2f9a2767a3f11420671e1826c471719324",
+      "pay": "$168,000–$285,600",
+      "salaryQuote": "United States Salary Range $168,000 — $285,600 USD",
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 13,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 285600,
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. As the Staff Product Manager for GitLab Secrets Manager, you'll help more teams store, access, and rotate credentials in the same platform where they build and deploy software. Now that Secrets Manager is generally available, you'll own its 12- to 18-month growth strategy, from helping teams get started to turning trials into paid subscriptions. You'll be accountable for adoption, paid conversion, and revenue. This role is remote in the United States and reports to the Vice President of Product Management for Security. Lead programs with Sales, Marketing, Customer Success, and Solutions to convert trials and design partners into paying customers through outreach, webinars, and sales enablement. Design the self-serve path from discovery to purchase, including in-product prompts, onboarding, and trials. Define how you'll measure adoption, paid conversion, and revenue. Review results with senior leaders and use them to decide which product and go-to-market work to prioritize or stop. Simplify migration from continuous integration and delivery (CI/CD) variables and other secrets management tools. Work with senior engineering and design leaders to secure resources across teams for the work most likely to improve growth. Product management experience on developer, security, or infrastructure products, including owning growth after launch at Staff scope or equivalent. Experience owning adoption and revenue across multiple teams, with measurable results in activation, conversion, expansion, or retention. Experience building and scaling self-serve onboarding, trials, in-product prompts, or purchase flows, and leading cross-functional go-to-market programs that increased sales pipeline or revenue. Technical depth to discuss secrets management, credential rotation, CI/CD, and identity with platform, DevOps, and security engineers. Familiarity with HashiCorp Vault, cloud secrets managers, or OpenBao is helpful but not required. Experience mentoring product"
+    },
+    {
       "id": "greenhouse:goguardian:4728979006",
       "company": "GoGuardian",
       "title": "Channel Account Manager - Northeast",
@@ -11686,7 +11754,7 @@
       "location": "Remote",
       "url": "https://greatminds.org/careers?gh_jid=4488931009",
       "posted": "2026-11-18",
-      "fingerprint": "b788b209d8a108860a414efed220693453b6560c6f49a9ecdc26d91631f7d1fc",
+      "fingerprint": "f4ade87daf7dc502cc9386f62999b314c086af4f941b9a9e9bf257bc16eca82e",
       "requirements": [
         "5+ years of experience in print procurement, print sourcing, print manufacturing, or print operations, including direct vendor negotiation with commercial printers.",
         "Hands-on experience with, or demonstrated aptitude and enthusiasm for, applying AI tools to sourcing, procurement, or operational workflows.",
@@ -11699,7 +11767,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 17,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:greatminds",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -11711,7 +11779,9 @@
       "employment": "",
       "contextKey": "76eb8a2f9fa8ff62e93a4ef92a861f112fd68717c18d49c39945d67d15e9e49d",
       "maxBase": null,
-      "dutyEvidence": "Great Minds is a high-growth, mission-driven organization founded by educators in 2007. As a for-profit, Public Benefit Corporation, we believe all students deserve access to meaningful, challenging content—and all teachers deserve tools that are intuitive, effective, and built for the realities of today’s classrooms. We develop high-quality, knowledge-rich math, science and ELA curricula grounded in research and designed in collaboration with educators. Our materials reflect real classroom needs and are built to drive lasting student outcomes. We are committed to usability, coherence, and practical implementation—supporting teachers not just through curriculum, but with professional learning, purposeful technology, and responsive service that enable strong adoption and impact. Our products— Eureka Math and Eureka Math², Wit & Wisdom , Geodes , and the newly launched Arts & Letters ELA —are trusted by thousands of schools and districts nationwide. Eureka Math is the most widely used math curriculum in the U.S., and is focused on balancing conceptual understanding, procedural fluency, and application. Wit & Wisdom® and Arts & Letters ELA™ anchor our reading strategy with content-rich, grade-level instruction that integrates literature, history, and the arts, grounded in the science of reading. Geodes® complements our reading suite with decodable texts that pair phonics with meaningful content to support early literacy. These programs reflect a shared belief in high expectations, joyful rigor, and deep respect for educators and students. Great Minds is entering a new stage of growth and product maturity. We are focused on building more connected, customer-informed experiences across the full educator journey—from curriculum to professional learning to platform and support. Our long-term vision is to become a true partner in impact—not just delivering curriculum, but supporting educators in achieving outcomes at scale. Reporting to the Associate Director, Print Operations, the Senior Print Procurement Analyst owns strategic sourcing and procurement for Great Minds’ print manufacturing portfolio, one of the organization’s largest categories of annual spend. This role leads competitive sourcing events, builds the cost models that drive award decisions, negotiates pricing and terms with national commercial printers, and manages ongoing vendor performance to protect cost, quality, and delivery for curriculum products shipped to schools and districts nationwide. The Senior Analyst works as a direct partner to Demand Planning, which sets title, quantity, and timing needs, and aligns with Finance, Product, and Sales to confirm annual print requirements. The role is expected to lead by example in applying AI-enabled tools to procurement: generating RFQs, normalizing and comparing supplier bids, building cost scenarios, automating purchase order workflows, and continuously improving how Great Minds buys print. Lead competitive sourcing events end to end: def"
+      "dutyEvidence": "Great Minds is a high-growth, mission-driven organization founded by educators in 2007. As a for-profit, Public Benefit Corporation, we believe all students deserve access to meaningful, challenging content—and all teachers deserve tools that are intuitive, effective, and built for the realities of today’s classrooms. We develop high-quality, knowledge-rich math, science and ELA curricula grounded in research and designed in collaboration with educators. Our materials reflect real classroom needs and are built to drive lasting student outcomes. We are committed to usability, coherence, and practical implementation—supporting teachers not just through curriculum, but with professional learning, purposeful technology, and responsive service that enable strong adoption and impact. Our products— Eureka Math and Eureka Math², Wit & Wisdom , Geodes , and the newly launched Arts & Letters ELA —are trusted by thousands of schools and districts nationwide. Eureka Math is the most widely used math curriculum in the U.S., and is focused on balancing conceptual understanding, procedural fluency, and application. Wit & Wisdom® and Arts & Letters ELA™ anchor our reading strategy with content-rich, grade-level instruction that integrates literature, history, and the arts, grounded in the science of reading. Geodes® complements our reading suite with decodable texts that pair phonics with meaningful content to support early literacy. These programs reflect a shared belief in high expectations, joyful rigor, and deep respect for educators and students. Great Minds is entering a new stage of growth and product maturity. We are focused on building more connected, customer-informed experiences across the full educator journey—from curriculum to professional learning to platform and support. Our long-term vision is to become a true partner in impact—not just delivering curriculum, but supporting educators in achieving outcomes at scale. Reporting to the Associate Director, Print Operations, the Senior Print Procurement Analyst owns strategic sourcing and procurement for Great Minds’ print manufacturing portfolio, one of the organization’s largest categories of annual spend. This role leads competitive sourcing events, builds the cost models that drive award decisions, negotiates pricing and terms with national commercial printers, and manages ongoing vendor performance to protect cost, quality, and delivery for curriculum products shipped to schools and districts nationwide. The Senior Analyst works as a direct partner to Demand Planning, which sets title, quantity, and timing needs, and aligns with Finance, Product, and Sales to confirm annual print requirements. The role is expected to lead by example in applying AI-enabled tools to procurement: generating RFQs, normalizing and comparing supplier bids, building cost scenarios, automating purchase order workflows, and continuously improving how Great Minds buys print. Lead competitive sourcing events end to end: def",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:greatminds:4509256009",
@@ -11720,7 +11790,7 @@
       "location": "Remote",
       "url": "https://greatminds.org/careers?gh_jid=4509256009",
       "posted": "2026-11-18",
-      "fingerprint": "05a3015f5e4c7bcd41fffa84348fa45921e4ddacbec049c85214c490fb4e1977",
+      "fingerprint": "be0f1f69c4ff6d98316ffe36eb0a6fbea488a323c5be5936b663f05ed9ec41f1",
       "requirements": [
         "7+ years of experience in K–12 policy, applied research, or a closely related discipline, with a track record of owning and advancing substantive policy work",
         "Advanced degree in public policy, education policy, or a related field"
@@ -11730,7 +11800,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 17,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:greatminds",
       "rationale": "",
       "requirement": "",
@@ -11753,7 +11823,7 @@
       "location": "Remote",
       "url": "https://greatminds.org/careers?gh_jid=4530972009",
       "posted": "2026-12-02",
-      "fingerprint": "af50624a61e37428a8375c58b11d30d7667fe6243a94009c84aad78d8c3f01b0",
+      "fingerprint": "e0785b16813189bc9cb52e5322a032d1f20eba7a7c028d45225aaf69b7e000fc",
       "requirements": [
         "5–8 years of experience in management consulting, corporate strategy, business transformation, or a comparable role leading complex cross-functional initiatives, with at least 3 years leading engagements or teams",
         "Experience in a top-tier management consulting firm, corporate transformation office, or integration management office",
@@ -11766,7 +11836,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 17,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:greatminds",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -11778,7 +11848,9 @@
       "employment": "",
       "contextKey": "9a5ecc10a0cce0be70e3eb0b4778cc9b179c8d3e4dfd5c4186c8fb9f17a8c40e",
       "maxBase": null,
-      "dutyEvidence": "Great Minds is a high-growth, mission-driven organization founded by educators in 2007. As a for-profit, Public Benefit Corporation, we believe all students deserve access to meaningful, challenging content—and all teachers deserve tools that are intuitive, effective, and built for the realities of today’s classrooms. We develop high-quality, knowledge-rich math, science and ELA curricula grounded in research and designed in collaboration with educators. Our materials reflect real classroom needs and are built to drive lasting student outcomes. We are committed to usability, coherence, and practical implementation—supporting teachers not just through curriculum, but with professional learning, purposeful technology, and responsive service that enable strong adoption and impact. Our products— Eureka Math and Eureka Math², Wit & Wisdom , Geodes , and the newly launched Arts & Letters ELA —are trusted by thousands of schools and districts nationwide. Eureka Math is the most widely used math curriculum in the U.S., and is focused on balancing conceptual understanding, procedural fluency, and application. Wit & Wisdom® and Arts & Letters ELA™ anchor our reading strategy with content-rich, grade-level instruction that integrates literature, history, and the arts, grounded in the science of reading. Geodes® complements our reading suite with decodable texts that pair phonics with meaningful content to support early literacy. These programs reflect a shared belief in high expectations, joyful rigor, and deep respect for educators and students. Great Minds is entering a new stage of growth and product maturity. We are focused on building more connected, customer-informed experiences across the full educator journey—from curriculum to professional learning to platform and support. Our long-term vision is to become a true partner in impact—not just delivering curriculum, but supporting educators in achieving outcomes at scale. Reporting to the Chief Transformation Officer, the Director, Transformation will lead one of three pods within the Transformation Office, a small, strategic consulting team that runs the enterprise’s most strategic and complex cross-functional initiatives. The Transformation Office accelerates Great Minds toward its north star goals by optimizing growth opportunities, improving profitability and efficiency as the organization scales, and helping Great Minds become an organization focused on student-learning outcomes through change in its products, priorities, enterprise structure and capabilities, and culture. The Director serves as the day-to-day leader of one to two enterprise transformation initiatives per year, operating as a player-coach who shapes the work with executive sponsors, leads a pod of one to two analysts, and makes direct, hands-on contributions to analysis, problem solving, and execution. Initiatives in scope are core strategic priorities required to achieve the annual or long-range plan, require participation of mul"
+      "dutyEvidence": "Great Minds is a high-growth, mission-driven organization founded by educators in 2007. As a for-profit, Public Benefit Corporation, we believe all students deserve access to meaningful, challenging content—and all teachers deserve tools that are intuitive, effective, and built for the realities of today’s classrooms. We develop high-quality, knowledge-rich math, science and ELA curricula grounded in research and designed in collaboration with educators. Our materials reflect real classroom needs and are built to drive lasting student outcomes. We are committed to usability, coherence, and practical implementation—supporting teachers not just through curriculum, but with professional learning, purposeful technology, and responsive service that enable strong adoption and impact. Our products— Eureka Math and Eureka Math², Wit & Wisdom , Geodes , and the newly launched Arts & Letters ELA —are trusted by thousands of schools and districts nationwide. Eureka Math is the most widely used math curriculum in the U.S., and is focused on balancing conceptual understanding, procedural fluency, and application. Wit & Wisdom® and Arts & Letters ELA™ anchor our reading strategy with content-rich, grade-level instruction that integrates literature, history, and the arts, grounded in the science of reading. Geodes® complements our reading suite with decodable texts that pair phonics with meaningful content to support early literacy. These programs reflect a shared belief in high expectations, joyful rigor, and deep respect for educators and students. Great Minds is entering a new stage of growth and product maturity. We are focused on building more connected, customer-informed experiences across the full educator journey—from curriculum to professional learning to platform and support. Our long-term vision is to become a true partner in impact—not just delivering curriculum, but supporting educators in achieving outcomes at scale. Reporting to the Chief Transformation Officer, the Director, Transformation will lead one of three pods within the Transformation Office, a small, strategic consulting team that runs the enterprise’s most strategic and complex cross-functional initiatives. The Transformation Office accelerates Great Minds toward its north star goals by optimizing growth opportunities, improving profitability and efficiency as the organization scales, and helping Great Minds become an organization focused on student-learning outcomes through change in its products, priorities, enterprise structure and capabilities, and culture. The Director serves as the day-to-day leader of one to two enterprise transformation initiatives per year, operating as a player-coach who shapes the work with executive sponsors, leads a pod of one to two analysts, and makes direct, hands-on contributions to analysis, problem solving, and execution. Initiatives in scope are core strategic priorities required to achieve the annual or long-range plan, require participation of mul",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:greatminds:4538644009",
@@ -11787,7 +11859,7 @@
       "location": "Remote",
       "url": "https://greatminds.org/careers?gh_jid=4538644009",
       "posted": "2026-12-07",
-      "fingerprint": "9545ea84b8cc16fc9847aba435b56aeb0ff558ef3b2d7c7a244e85f6f4826c0f",
+      "fingerprint": "23874771beee9095d829741e1bcf69b391debf7abed3247e272c0e3791994969",
       "requirements": [
         "7+ years of corporate FP&A experience, ideally at a mid-to-large company, with a background that includes an early career in Accounting and progression into FP&A.",
         "Experience with balance sheet modeling, asset management, proforma modelling and working with large data sets.",
@@ -11800,7 +11872,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 15,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:greatminds",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -11812,7 +11884,9 @@
       "employment": "",
       "contextKey": "9b394b02f32c12df131d869c78439e40f466d21e186d53577ec674ff11808a98",
       "maxBase": null,
-      "dutyEvidence": "Great Minds is a high-growth, mission-driven organization founded by educators in 2007. As a for-profit, Public Benefit Corporation, we believe all students deserve access to meaningful, challenging content—and all teachers deserve tools that are intuitive, effective, and built for the realities of today’s classrooms. We develop high-quality, knowledge-rich math, science and ELA curricula grounded in research and designed in collaboration with educators. Our materials reflect real classroom needs and are built to drive lasting student outcomes. We are committed to usability, coherence, and practical implementation—supporting teachers not just through curriculum, but with professional learning, purposeful technology, and responsive service that enable strong adoption and impact. Our products— Eureka Math and Eureka Math², Wit & Wisdom , Geodes , and the newly launched Arts & Letters ELA —are trusted by thousands of schools and districts nationwide. Eureka Math is the most widely used math curriculum in the U.S., and is focused on balancing conceptual understanding, procedural fluency, and application. Wit & Wisdom® and Arts & Letters ELA™ anchor our reading strategy with content-rich, grade-level instruction that integrates literature, history, and the arts, grounded in the science of reading. Geodes® complements our reading suite with decodable texts that pair phonics with meaningful content to support early literacy. These programs reflect a shared belief in high expectations, joyful rigor, and deep respect for educators and students. Great Minds is entering a new stage of growth and product maturity. We are focused on building more connected, customer-informed experiences across the full educator journey—from curriculum to professional learning to platform and support. Our long-term vision is to become a true partner in impact—not just delivering curriculum, but supporting educators in achieving outcomes at scale. The Lead Financial Planning Analyst will take point on high-impact financial analysis and modeling that informs decision-making across the business. This role will turn complex financial data into insights, driving business performance, and building scalable models. The position will own the development of balance sheet forecasts, scenario planning, and executive-ready dashboards that help us see around corners and will act as a key partner to our Finance and cross-functional teams, leveraging the full power of tools like PowerBI, Adaptive Planning, and other modeling tools. Lead the development of forecasting and planning processes that scale with the business. Build and maintain rolling cash flow projections, and explain how business decisions flow through the income statement, balance sheet, and cash flow statement. Translate the integrated three-statement view into clear insights on liquidity, working capital, and funding needs for leaders. Plays pivotal role in the development, automation, and scalability of key reports, presenta"
+      "dutyEvidence": "Great Minds is a high-growth, mission-driven organization founded by educators in 2007. As a for-profit, Public Benefit Corporation, we believe all students deserve access to meaningful, challenging content—and all teachers deserve tools that are intuitive, effective, and built for the realities of today’s classrooms. We develop high-quality, knowledge-rich math, science and ELA curricula grounded in research and designed in collaboration with educators. Our materials reflect real classroom needs and are built to drive lasting student outcomes. We are committed to usability, coherence, and practical implementation—supporting teachers not just through curriculum, but with professional learning, purposeful technology, and responsive service that enable strong adoption and impact. Our products— Eureka Math and Eureka Math², Wit & Wisdom , Geodes , and the newly launched Arts & Letters ELA —are trusted by thousands of schools and districts nationwide. Eureka Math is the most widely used math curriculum in the U.S., and is focused on balancing conceptual understanding, procedural fluency, and application. Wit & Wisdom® and Arts & Letters ELA™ anchor our reading strategy with content-rich, grade-level instruction that integrates literature, history, and the arts, grounded in the science of reading. Geodes® complements our reading suite with decodable texts that pair phonics with meaningful content to support early literacy. These programs reflect a shared belief in high expectations, joyful rigor, and deep respect for educators and students. Great Minds is entering a new stage of growth and product maturity. We are focused on building more connected, customer-informed experiences across the full educator journey—from curriculum to professional learning to platform and support. Our long-term vision is to become a true partner in impact—not just delivering curriculum, but supporting educators in achieving outcomes at scale. The Lead Financial Planning Analyst will take point on high-impact financial analysis and modeling that informs decision-making across the business. This role will turn complex financial data into insights, driving business performance, and building scalable models. The position will own the development of balance sheet forecasts, scenario planning, and executive-ready dashboards that help us see around corners and will act as a key partner to our Finance and cross-functional teams, leveraging the full power of tools like PowerBI, Adaptive Planning, and other modeling tools. Lead the development of forecasting and planning processes that scale with the business. Build and maintain rolling cash flow projections, and explain how business decisions flow through the income statement, balance sheet, and cash flow statement. Translate the integrated three-statement view into clear insights on liquidity, working capital, and funding needs for leaders. Plays pivotal role in the development, automation, and scalability of key reports, presenta",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:guidde:5056533101",
@@ -13180,6 +13254,38 @@
       ]
     },
     {
+      "id": "greenhouse:navapbc:4540258009",
+      "company": "Nava PBC",
+      "title": "Senior/ Principal Product Manager",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/navapbc/jobs/4540258009",
+      "domain": "",
+      "sector": "",
+      "unit": "Product Management",
+      "employment": "",
+      "posted": "2026-12-21",
+      "contextKey": "c743a02efa44b138b748567fd69eca920c61cfa54b4c5a07ff45ccfdeb69f292",
+      "fingerprint": "3b3d9e3213fbbf93499faaf8aaa3245558f17a3e7992c61f1f8b35b10e52bb2d",
+      "requirements": [
+        "6-8 years of product management experience, including leading product across complex, multi-team programs, ideally in federal healthcare or another regulated environment",
+        "Bachelor's degree or equivalent experience",
+        "Experience with cloud modernization, data governance, or responsible AI initiatives"
+      ],
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Confirm base pay.",
+      "source": "greenhouse:navapbc",
+      "checks": [
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "As a client services company, we guide agencies constrained by legacy systems to a future with sharp user experiences built on secure, reliable, fault-tolerant cloud infrastructure. We bill for our time, offering our expertise and problem-solving approach to help our government partners enhance their digital products and services. People are at the heart of our work, from members of the public who rely on benefit programs to government agency staff. Through human-centered design and modern engineering best practices, we help our government partners understand user needs and deliver on their missions more effectively. This focus gives everyone at Nava the opportunity to do work that is meaningful, impactful, and deeply connected to public good. Nava is hiring a product leader to guide a large, multi-team program supporting a Hospital Quality Reporting (HQR) system. HQR supports how hospitals submit quality data, how quality measures are calculated and validated, and how results are publicly reported. In this role, you'll serve as the product lead across eight product teams responsible for ongoing operations, enhancements, and modernization. You'll partner with government product managers, other contractors' product managers and product owners, and program stakeholders to set product direction, maintain a multi-year roadmap, and turn the project's priorities into clear outcomes for each team. This role suits someone who has led product across complex, multi-team programs and can keep a production system reliable while moving modernization forward. Coordinate product direction across eight product teams with government product managers, contractor product managers and product owners, and program stakeholders Translate HQR priorities into team outcomes and Program Increment (PI) goals Manage high-level dependencies that cut across teams Balance production operations, stakeholder needs, and modernization work Partner to carry out the product vision: define measurable goals and outcomes, trace each team’s work back to them, and help refine them as needs and priorities change Give government leadership and delivery teams clear direction when priorities or requirements are ambiguous Required skills 6-8 years of product management experience, including leading product across complex, multi-team programs, ideally in federal healthcare or another regulated environment Experience balancing production operations, stakeholder needs, and modernization while managing dependencies across teams Effective communication with government leadership and delivery teams, including giving clear direction amid ambiguity Familiarity with the Scaled Agile Framework (SAFe) and PI planning, federal contract transitions, or large system-maintainer programs Legal authorization to work in the United States Health coverage — comprehensive medical, dental, and vision plans to support your overall health needs Annual bonus — when Nava meets its goals, eligible employees receive a pe",
+      "stateQuote": "fully remote options if you reside in one of the following states: Alabama, Arizona, California, Colorado, Connecticut, DC, Delaware, Florida, Georgia, Illinois, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Nevada, North Carolina, New Jersey, New York, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Texas, Tennessee, Utah, Virginia, Washington, Wisconsin *If you are not living in one of the states listed above, unfortunately, you will not be considered for a position at this time"
+    },
+    {
       "id": "greenhouse:navapbc:4540525009",
       "company": "Nava PBC",
       "title": "Workday Administrator | Integrations, Studio & Projects",
@@ -13321,7 +13427,7 @@
         "Prior experience with state or federal government data modernization initiatives and complex program data platforms"
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
@@ -18500,7 +18606,7 @@
         "Has experience serving a large and complex customer base in B2B SaaS"
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 11,
@@ -19344,7 +19450,7 @@
         "Interest in or experience with automation and workflow tools (such as ATS automations, scheduling tools, Slack, or AI automations) to reduce manual work."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 6,
@@ -22654,6 +22760,39 @@
       "dutyEvidence": "PeopleGrove is a rapidly growing SaaS company delivering workflow and engagement tools to higher education institutions. We support mission-critical programs including alumni relations management and clinical experiential learning. Our teams are distributed across the United States and India, and we move quickly with high ownership and low bureaucracy. Team development: Coach and develop your team, and take in their ideas. Work with product managers and engineers to ship good releases. Higher education experience. Remote-first: Work from anywhere in India. At PeopleGrove , we don’t just accept difference, we celebrate it, we support it, and we thrive on it for the benefit of our employees, our products, and our community. PeopleGrove is proud to be an equal opportunity workplace."
     },
     {
+      "id": "lever:peoplegrove:72a7f777-319b-4a6f-83a1-ddeec62e1837",
+      "company": "PeopleGrove",
+      "title": "AVP, Product Marketing",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/peoplegrove/72a7f777-319b-4a6f-83a1-ddeec62e1837",
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "Full Time (Remote)",
+      "posted": "2026-12-21",
+      "contextKey": "ddc047212103f86becdbbcbbe18252cfa47215e65bf06913d491479b18134388",
+      "fingerprint": "73458b9c08e9fa11022ccec7759971a3d94ffac2fb92f1df5d74d4f39ed49b25",
+      "requirements": [
+        "Bachelor's degree in marketing, business, communications, or a related field.",
+        "8+ years of B2B product or customer marketing experience, ideally in SaaS or EdTech.",
+        "Experience marketing to, or working in, career services, alumni relations, or advancement.",
+        "Hands-on experience with HubSpot, Salesforce, and Gong."
+      ],
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 13,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "lever:peoplegrove",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "You'll be the marketing team's expert on our products and our buyers. That means turning what career services, alumni relations, advancement, student success, and enrollment leaders need into messaging that lands. Working with Product, Sales, and Customer Success, you'll build the positioning, sales tools, customer stories, and adoption programs that drive pipeline, renewals, and expansion. You'll also use AI every day to research faster, test more ideas, and produce more than a traditional team could. Develop positioning and messaging for each product and each buyer. Lead go-to-market for launches and releases, from messaging through sales readiness. Partner with Product, Sales, and Finance on pricing and packaging. Build and maintain sales decks, demo narratives, one-pagers, FAQs, and ROI stories. Train Sales and SDRs on positioning, competitors, and buyer-specific talk tracks. Partner with Demand Generation on omnichannel campaigns that hit pipeline and bookings targets. Partner with Customer Success on adoption, renewal, upsell, and cross-sell campaigns that grow ARR and net retention. Run customer communications, including newsletters, webinars, emails, and events, that drive engagement and feature adoption. Measure impact on pipeline, win rates, adoption, campaign ROI, and customer satisfaction. Exceptional writing and presentation skills, including hosting webinars and training sales teams. Strong cross-functional collaboration skills in a remote environment. Hands-on experience with HubSpot, Salesforce, and Gong. PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn."
+    },
+    {
       "id": "lever:peoplegrove:c250dbe1-7e93-4042-ac17-a84a1a947ddb",
       "company": "PeopleGrove",
       "title": "Student Project Manager",
@@ -24237,6 +24376,39 @@
       "employment": "Full time",
       "contextKey": "1934d4737baba5c310160a578ae8458883a9e09726aeb5c7c32ca55ae804a8f3",
       "dutyEvidence": "Senior Manager, Certification Sales Remote | Approximately 25% Travel | 8-10 Direct Reports Pearson is the world's learning company. We combine world-class educational content and assessment, powered by services and technology, to enable more effective teaching and personalized learning at scale. We believe that wherever learning flourishes, so do people. The Senior Manager, Certification Sales is responsible for leading, developing, and inspiring a team of approximately 8-10 sales professionals focused on expanding Pearson's certification and credentialing business across Higher Education, Business & Industry, and Correctional facilities. This leader will be accountable for delivering profitable revenue growth, expanding market share, developing new business, and strengthening Pearson's relationships with institutions and organizations that are preparing learners for employment and career advancement. The Senior Manager will establish territory and account strategies, build a strong and predictable sales pipeline, coach sellers throughout the sales cycle, and ensure the team is effectively positioning Pearson's certification and credentialing solutions around customer workforce, education, and learner-outcome priorities. Success in this role requires a leader who can balance people leadership, sales execution, strategic account development, and business analytics while collaborating effectively across Pearson's Product, Marketing, Customer Success, Business Development, and enterprise sales organizations. This is a remote/home-based position with travel as needed for customers, internal meetings, and events. Relocation is not available for this position. Sales Leadership & Growth Own and deliver the team's annual revenue, growth, and market-share targets across Higher Education, Business & Industry, and Corrections. Develop and execute a comprehensive sales strategy that drives both new-logo acquisition and growth within existing accounts. Lead the team in identifying and pursuing high-value opportunities where certifications and credentials can support employability, career readiness, workforce development, upskilling, and reskilling. Maintain appropriate focus across near-term revenue opportunities and longer-term strategic partnerships. Establish clear expectations for prospecting, account development, pipeline creation, opportunity progression, forecasting, and closing. Team Leadership & Development Recruit, hire, onboard, coach, develop, and retain a high-performing team of approximately 8-10 sales professionals. Establish a culture of accountability, collaboration, continuous learning, and customer focus. Conduct regular one-on-one coaching, pipeline reviews, territory reviews, and business reviews with sellers. Coach team members on consultative and solution-selling skills, including discovery, value articulation, executive-level conversations, negotiation, and closing. Develop individual talent and career-development plans while identify"
+    },
+    {
+      "id": "oracle:pearson:26911",
+      "company": "Pearson",
+      "title": "Principal, Portfolio Management",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26911",
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "Full time",
+      "posted": "2026-12-21",
+      "closing": "2026-12-31",
+      "contextKey": "d061000bf90601ac02829808332635f9786aed57e2a8bb1759edcec38ee31f08",
+      "fingerprint": "9b1b20a1b5412e36f5cb29674ffb9382e53e9d35ccc70b5fb1531395e77709b2",
+      "requirements": [
+        "Bachelor's degree or equivalent experience.",
+        "Experience in commercial portfolio, product, or business management, including digital and platform-based products.",
+        "K12 education-market experience strongly preferred; familiarity with AP, Honors, dual enrollment, or Career and Technical Education a plus."
+      ],
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "oracle:pearson",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "Commercial Portfolio Manager - K12 AP/Honors Pearson is seeking an experienced Commercial Portfolio Manager to build and grow the K12 AP/Honors portfolio within our Career Ready business. This individual contributor role owns the commercial case for AP and Honors content: understanding the market, identifying opportunities, and working with Pearson's Higher Education business to get the right content built and into the hands of K12 teachers and students. Reporting to the leader of Content and Portfolio Management for Career Ready, the role is balanced between external market engagement and new business development (approximately 50%) and portfolio management and cross-business execution (approximately 50%). Develop a deep understanding of the K12 AP/Honors market, including districts, schools, AP coordinators, teachers, and students, through interviews, school and district visits, conferences, and field engagement with Sales. Track trends such as AP course and exam changes, Honors pathway growth, dual enrollment, OER and low-cost alternatives, and GenAI-enabled experiences, and translate them into portfolio recommendations. Own the new business agenda for AP/Honors: build and maintain a prioritized pipeline of new product, course, and market opportunities with clear revenue targets. Identify and size opportunities in new subject areas, customer segments, and models (such as bundles, pilots, and district partnerships), and recommend which to pursue. Partner with Sales on pursuit strategy, pricing and packaging, and enablement that converts opportunities into adoptions. Higher Education Liaison Serve as the primary liaison between Career Ready and Pearson's Higher Education business to ensure the content needed for AP/Honors is identified, prioritized, and built. Working with counterparts in Higher Ed, translate market opportunities into clear content requirements, including scope, course alignment, timing, and pricing and rights assumptions. Partner with product and engineering teams in Higher Ed to define and prioritize the platform capabilities needed to support K12 AP/Honors offerings Own the commercial performance of the AP/Honors portfolio, including product-level P&L, lifecycle management, and decisions to launch, pilot, or sunset offerings. Shape integrated go-to-market plans with Sales, Marketing, Product, and Content Development. AP/Honors content built on time and on scope through a productive working relationship with Higher Education. Experience in commercial portfolio, product, or business management, including digital and platform-based products. Demonstrated success in new business development or growth, including identifying, sizing, and winning new market opportunities. Experience aligning priorities across business units or partners to get content or products built. Working knowledge of digital learning technologies and emerging AI capabilities. Strong communication, influencing, and stakeholder management skills. K12 education-m"
     },
     {
       "id": "oracle:pearson:26951",
@@ -25974,14 +26146,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-Science-Assessment-Development_REQ003048",
       "posted": "2026-11-23",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "3671513b300551baca0f60d0a6e9bf8cc9b3701a590f53e0d1c851b287c567dd",
       "fit": 3,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$60,000–$100,000",
       "salaryQuote": "The hiring range for this role is $60,000–$100,000",
       "requirements": [
@@ -26051,7 +26223,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--Test-Security-and-Score-Validity_REQ003060",
       "posted": "",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "requirement": "",
       "rationale": "",
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
@@ -26085,14 +26257,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AI-Assisted-Solutions-1_REQ002932",
       "posted": "2026-10-01",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "d80d2f20f3000247b212a63fd515b4dd390d15f4dea35a87df6fb8df733289a7",
       "fit": 3,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$88,000–$135,000",
       "salaryQuote": "The hiring range for this role is $88,000 - $135,000",
       "requirements": [
@@ -26123,7 +26295,7 @@
       "location": "Remote · U.S.",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Assessment-Production_REQ003038",
       "posted": "2026-11-17",
-      "checked": "2026-12-17",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -26160,14 +26332,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Italian-Language-and-Culture--Curriculum-and-Assessment_REQ003027",
       "posted": "2026-11-13",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "930fcf0b6237053e6fe414bf4911c0aa8bb4665bad7655e35965f26ec72ddb9f",
       "fit": 5,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
@@ -26198,12 +26370,12 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-State-Experience-Funding-and-Implementation_REQ003079",
       "posted": "2026-12-15",
       "fingerprint": "4b40ea9639dfc0dec82f7573c8269810da66925d6c41da7d63891319f53b76ba",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 3,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -26294,14 +26466,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950",
       "posted": "2026-11-23",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "39b2a70e005778b6e2be02ccb2e41313b021f219f34d8c5575b3740c5fd26815",
       "fit": 3,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$88,000–$140,000",
       "salaryQuote": "The hiring range for this role is $88,000–$140,000",
       "requirements": [
@@ -26358,14 +26530,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Student-Activation-Partnerships_REQ003052",
       "posted": "2026-11-24",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f55cf2d63a398f5f666e3e8bbcb426c187e65471a632fd79e4d4f092566f73c3",
       "fit": 1,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$80,000–$130,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $130,000",
       "requirements": [
@@ -26433,14 +26605,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Talent-Enablement-Program-Manager_REQ003036",
       "posted": "2026-11-17",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "b702009f292b96350fdded8e23ff4cdd362cc8f1afc4e883042b91c06bcf61b2",
       "fit": 1,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$80,000–$135,000",
       "salaryQuote": "The hiring range for this role is $80,000 - $135,000",
       "requirements": [
@@ -26471,14 +26643,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director-I--AP-Calculus-Curriculum-and-Assessment_REQ003041",
       "posted": "2026-11-19",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "f73454a313c5d3a7f16c331c2f45ea0b41f88a954284e933b411a0ce1a8dd2c9",
       "fit": 5,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$96,000–$135,000",
       "salaryQuote": "The hiring range for this role is $96,000 - $135,000",
       "requirements": [
@@ -26508,14 +26680,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Executive-Director--AP-Curriculum---Assessment-Operations-and-Change-Management_REQ003065",
       "posted": "2026-12-04",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "e45a156030af0b518fcc05f3320c42b4c23929bdb48b53767784ca391cf6a351",
       "fit": 7,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$136,000–$195,000",
       "salaryQuote": "The hiring range for this role is $136,000–$195,000",
       "requirements": [
@@ -26545,12 +26717,12 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Curriculum-and-Assessment---AP-Spanish-and-World-Languages_REQ003076",
       "posted": "2026-12-10",
       "fingerprint": "7f136f67d1ee40cc94d94c22eb69f480c2cda7aaecafa52b5626122dd4d92685",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 5,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "pay": "$108,000–$165,000",
       "salaryQuote": "The hiring range for this role is $108,000-$165,000",
@@ -26604,14 +26776,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Manager--AP-Social-Science--Curriculum-and-Assessment_REQ003053-1",
       "posted": "2026-11-30",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "5d7df8ba1e01d6a44fecd74ebdcdf9cca7b158dc75e7ac5c252442a08e0bd720",
       "fit": 5,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$108,000–$165,000",
       "salaryQuote": "The hiring range for this role is $108,000 - $165,000",
       "requirements": [
@@ -26641,14 +26813,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Vice-President--State-and-District-Partnerships_REQ003072",
       "posted": "2026-12-08",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "1f1a1a27fbc18ef0229b9a8ee408c27895d4f08be7d4b958fd972d513b7128cd",
       "fit": 5,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$349,000–$446,000",
       "salaryQuote": "The hiring range for this role is $349,000 - $446,000",
       "requirements": [
@@ -26679,14 +26851,14 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Vice-President--Sales-Strategy-and-Operations_REQ003074-1",
       "posted": "2026-12-08",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "source": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers",
       "fingerprint": "41caef3f8a11f1eb75fcb5bd5f48dda22f0ee158686467312b8f7accbd4a55fc",
       "fit": 3,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "pay": "$209,000–$306,000",
       "salaryQuote": "The hiring range for this role is $209,000–$306,000",
       "requirements": [
@@ -26738,6 +26910,33 @@
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
       ]
+    },
+    {
+      "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Academic-Coach_R31483",
+      "company": "Strategic Education",
+      "title": "Academic Coach",
+      "location": "Remote",
+      "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Academic-Coach_R31483",
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "",
+      "posted": "",
+      "contextKey": "315ea56214f771db0d61eefd48e633196013dc1f1fc7c331bfd7085ce317a59c",
+      "fingerprint": "",
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Other",
+      "fit": 1,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": ""
     },
     {
       "id": "workday:https://strayer.wd1.myworkdayjobs.com/wday/cxs/strayer/SEI:/job/Remote/Academic-Program-Director--Bachelor-of-Social-Work_R31197",
@@ -27021,7 +27220,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---FL---Remote/High-School-Academic-Administrator_JR117109",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -27056,7 +27255,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---NC---Remote/Elementary-School-Assistant-Academic-Administrator_JR116585",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -28261,6 +28460,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations",
+      "company": "Unisys",
+      "title": "Senior Delivery Manager - Cloud and Infra Managed Services Operations",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote, PA, United States of America What success looks like in this role: Key Responsibilities What success looks like in this role: Unisys is a global information technology (IT) company. We work with many of the world's largest companies and government organizations to solve their most pressing IT and business challenges. We specialize in providing integrated, leading-edge solutions to clients in the",
+      "fit": 9,
+      "location": "USA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/bitwarden-it-operations-engineer",
       "company": "Bitwarden",
       "title": "IT Operations Engineer",
@@ -28373,19 +28585,6 @@
       "dutyEvidence": "Headquarters: Remote - US Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its memb",
       "fit": 9,
       "location": "Anywhere in the World",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/think-ahead-project-manager",
-      "company": "Think Ahead",
-      "title": "Project Manager",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Phoenix, Arizona AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower every",
-      "fit": 9,
-      "location": "USA Only",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -28534,19 +28733,6 @@
     },
     {
       "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-team-coach-project-management-sa-global-1139226",
-      "company": "sa.global",
-      "title": "Team Coach (Project Management)",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "ROLE PURPOSE The Team Coach for Project Management leads the successful delivery of HomebuilderONE client projects, sa.global's industry solution for home builders, while building high-performing, self-organising project teams. The role is accountable for delivering agreed scope on time, within budget and to quality, and for the client experience throughout the engagement. What makes this role distinct is the balance",
-      "fit": 8,
-      "location": "US Only",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
       "company": "CDW",
       "title": "Senior Product Manager - AI Services",
@@ -28568,6 +28754,19 @@
       "dutyEvidence": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life! We're looking for a self-motivated, organized, and pawsitive Commun",
       "fit": 8,
       "location": "Anywhere in the World",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote",
+      "company": "Norbeck Technologies Inc",
+      "title": "Auto Transport Dispatcher & Operations Coordinator (Remote)",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States URL: https://www.norbecktech.com Benefits: Health insurance Paid time off 401(k) Dental insurance Vision insurance Job Title: Auto Transport Dispatcher & Operations Coordinator (Remote) Company: Norbeck Auto Logistics (a division of Norbeck Technologies, Inc.) Website: norbeckauto.com Location: Remote (U.S.-based; East Coast / EST preferred) Schedule: Full-Time, Monday – Friday, 8:30 AM – ",
+      "fit": 8,
+      "location": "USA Only",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -28781,19 +28980,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote",
-      "company": "CrowdStrike",
-      "title": "Director, Corporate Development: M&A Integration & Operations (Remote)",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic i",
-      "fit": 7,
-      "location": "USA Only",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/trupanion-senior-pmo-portfolio-analyst",
       "company": "Trupanion",
       "title": "Senior PMO Portfolio Analyst",
@@ -28841,6 +29027,19 @@
       "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
       "fit": 7,
       "location": "Anywhere in the World",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote",
+      "company": "CrowdStrike",
+      "title": "Director, Corporate Development: M&A Integration & Operations (Remote)",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic i",
+      "fit": 7,
+      "location": "USA Only",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -29314,19 +29513,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-staff-product-manager-agentic-ads-buying",
-      "company": "Reddit",
-      "title": "Staff Product Manager, Agentic Ads Buying",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
-      "fit": 6,
-      "location": "USA Only",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement",
       "company": "Reddit",
       "title": "Senior Forward Deployed Engineer (AI Enablement)",
@@ -29418,19 +29604,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud",
-      "company": "Dropbox",
-      "title": "Principal Product Manager, Tigris Agent Cloud",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already used in production by AI-native companies, GPU clouds and developer platforms. Our thesis is simple: compute moves between clouds and neoclou",
-      "fit": 5,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-partner-development-manager-strategic-payment-partnerships",
       "company": "Stripe",
       "title": "Partner Development Manager, Strategic Payment Partnerships",
@@ -29496,19 +29669,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/vultr-senior-technical-program-manager-physical-security",
-      "company": "Vultr",
-      "title": "Senior Technical Program Manager, Physical Security",
-      "track": "Program operations",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and ",
-      "fit": 5,
-      "location": "USA Only",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-product-partnerships-manager-remote-within-usa-or-canada",
       "company": "DuckDuckGo",
       "title": "Senior Product Partnerships Manager (Remote within USA or Canada)",
@@ -29522,6 +29682,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/browserstack-senior-lead-strategy-operations",
+      "company": "BrowserStack",
+      "title": "Senior Lead - Strategy & Operations",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Mumbai Remote Who are we and what do we do? BrowserStack is the world’s leading cloud-based software testing platform, empowering over 50,000 customers—including Amazon, Microsoft, Meta, and Google—to deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing insta",
+      "fit": 5,
+      "location": "Asia Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/coupa-lead-program-manager-strategy-operations-11995",
       "company": "Coupa",
       "title": "Lead Program Manager - Strategy & Operations - 11995",
@@ -29530,6 +29703,19 @@
       "dutyEvidence": "Headquarters: Denver, Colorado, United States Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable",
       "fit": 5,
       "location": "USA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud",
+      "company": "Dropbox",
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - Canada: Select locations Role Description Tigris Agent Cloud is the data foundation for companies building AI applications and agents. It is built on Tigris, the globally distributed, S3-compatible object storage platform Dropbox acquired in 2026, already used in production by AI-native companies, GPU clouds and developer platforms. Our thesis is simple: compute moves between clouds and neoclou",
+      "fit": 5,
+      "location": "Anywhere in the World",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -29730,19 +29916,6 @@
     },
     {
       "name": "Remote Rocketship",
-      "url": "https://apply.ukg.com/careers/job/893399160669",
-      "company": "UKG",
-      "title": "Lead Learning Experience Designer",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Lead learning experience designer creating digital and live enablement experiences for UKG’s workforce operating platform. Building sales readiness through instructional design, Seismic, and learning analytics.",
-      "fit": 5,
-      "location": "Remote United States",
-      "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Remote Rocketship",
       "url": "https://fleetpride.wd1.myworkdayjobs.com/fleetpridecareer/job/remote-indiana/technician-instructional-designer_req26-24739",
       "company": "FleetPride",
       "title": "Senior Manager, Technician Instructional Designer",
@@ -29791,6 +29964,19 @@
       "fit": 5,
       "location": "Remote United States",
       "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
+      "company": "Buildertrend",
+      "title": "Senior Product Manager - Financials",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Compensation: $120,000-$180,000 Location: United States â Remote or Omaha, NE - Hybrid Â The job:Â As a Senior Product Manager on Buildertrendâs Financials team, youâll shape the tools that hundreds of thousands of builders use to manage costs and protect profitability. Youâll lead work from discovery through delivery, working closely with customers, designers, engineers, and cross-functional leaders.Â Weâr",
+      "fit": 4,
+      "location": "US Only",
+      "checked": "2026-12-21",
       "posted": ""
     },
     {
@@ -30172,19 +30358,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey",
-      "company": "EverAI",
-      "title": "LLM Engineer — Post-Training (Remote - Turkey)",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Training. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Turkey Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product",
-      "fit": 3,
-      "location": "EMEA Only",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/intuitsolutions-digital-project-manager-remote",
       "company": "IntuitSolutions",
       "title": "Digital Project Manager (remote)",
@@ -30219,6 +30392,19 @@
       "dutyEvidence": "Headquarters: India Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the world’s m",
       "fit": 3,
       "location": "Asia Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey",
+      "company": "EverAI",
+      "title": "LLM Engineer — Post-Training (Remote - Turkey)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Training. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Turkey Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and counting , we're not just building products — we're creating entirely new categories. Our flagship product",
+      "fit": 3,
+      "location": "EMEA Only",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -30327,6 +30513,19 @@
       "posted": ""
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/customer-education-training-manager/",
+      "company": "Rad AI",
+      "title": "Customer Education & Training Manager",
+      "track": "Other",
+      "reason": "Matched role terms: Education. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Customer Education & Training Manager Rad AI Employee, Full-Time $144k – $165k Remote United States Manager Content Development Dec 21, 2026",
+      "fit": 3,
+      "location": "$144k – $165k Remote United States Manager",
+      "checked": "2026-12-21",
+      "posted": "2026-12-21"
+    },
+    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/3948/head-of-partnerships-school-districts/",
       "company": "Air Reading",
@@ -30338,6 +30537,19 @@
       "location": "Remote (United States)",
       "checked": "2026-12-21",
       "posted": "2026-12-02"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590241/associate-director-talent-and-workforce-development/",
+      "company": "San Diego State University",
+      "title": "Associate Director, Talent & Workforce Development",
+      "track": "Workforce development",
+      "reason": "Matched role terms: Workforce. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Associate Director, Talent & Workforce Development Job No: 564836 Work Type: Management (MPP) Locations: Southern California: San Diego Cate",
+      "fit": 3,
+      "location": "San Diego",
+      "checked": "2026-12-21",
+      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -30613,17 +30825,17 @@
       "posted": ""
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/senior-elearning-developer-2/",
-      "company": "Delinea",
-      "title": "Senior eLearning Developer",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior eLearning Developer Delinea Employee, Full-Time $112k – $140k Remote United States Senior Instructional Design Dec 18, 2026",
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590219/msw-director-of-practicum-education-clinical-assistant-professor-non-tenure-track/",
+      "company": "Valparaiso University",
+      "title": "MSW Director of Practicum Education/Clinical Assistant Professor Non-Tenure Track",
+      "track": "Other",
+      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Valparaiso University invites applications for Clinical Assistant Professor/MSW Director of Practicum Education (non-tenure track).",
       "fit": 2,
-      "location": "$112k – $140k Remote United States Senior",
+      "location": "Valparaiso, Indiana",
       "checked": "2026-12-21",
-      "posted": "2026-12-18"
+      "posted": ""
     },
     {
       "name": "Work for Good",
@@ -30743,6 +30955,32 @@
       "posted": ""
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/lead-learning-experience-designer-4/",
+      "company": "UKG",
+      "title": "Lead Learning Experience Designer",
+      "track": "Other",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Lead Learning Experience Designer UKG Employee, Full-Time $94k – $134k Remote United States Senior Learning Experience Design (LXD) Dec 21, 2026",
+      "fit": 1,
+      "location": "$94k – $134k Remote United States Senior",
+      "checked": "2026-12-21",
+      "posted": "2026-12-21"
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/associate-director-immunology-training/",
+      "company": "AbbVie",
+      "title": "Associate Director, Immunology Training",
+      "track": "Other",
+      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Associate Director, Immunology Training AbbVie Employee, Full-Time $142k – $269k Remote Chicago, IL Director+ Enablement Dec 21, 2026",
+      "fit": 1,
+      "location": "$142k – $269k Remote Chicago, IL Director+",
+      "checked": "2026-12-21",
+      "posted": "2026-12-21"
+    },
+    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/1806/senior-product-manager/",
       "company": "Imagine Learning",
@@ -30754,6 +30992,19 @@
       "location": "Remote",
       "checked": "2026-12-21",
       "posted": "2026-12-01"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590240/-disabled-student-programs-and-services-dsps-counselor-rising-scholars-/",
+      "company": "Merced College",
+      "title": "*Disabled Student Programs and Services (DSPS) Counselor (Rising Scholars)",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "*Disabled Student Programs and Services (DSPS) Counselor (Rising Scholars) Salary: $73,835.00 - $99,878.00 Annually Job Type: Faculty Job Num",
+      "fit": 1,
+      "location": "Merced",
+      "checked": "2026-12-21",
+      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -30939,14 +31190,40 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3512907/future-ready-workforce-student-intern-federal-work-study/",
-      "company": "The University of North Georgia",
-      "title": "Future-Ready Workforce Student Intern - Federal Work Study",
+      "url": "https://careers.insidehighered.com/job/3590238/fitness-and-wellness-program-assistant/",
+      "company": "San Diego State University",
+      "title": "Fitness & Wellness Program Assistant",
       "track": "Other",
-      "reason": "Matched role terms: Workforce. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Future-Ready Workforce Student Intern - Federal Work Study Location: UNG - Gainesville Regular/Temporary: Temporary Full/Part Time: Part",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Fitness & Wellness Program Assistant Location: Pay: Pay Type: Employment Type: GENERAL PURPOSE: Under the direction of the Fitness an",
       "fit": 0,
-      "location": "UNG - Gainesville",
+      "location": "San Diego",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590234/director-project-rebound/",
+      "company": "San Diego State University",
+      "title": "Director, Project Rebound",
+      "track": "Other",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Director, Project Rebound Job No: 564946 Work Type: Management (MPP) Locations: Southern California: San Diego Categories: Bargaining Unit:",
+      "fit": 0,
+      "location": "San Diego",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590216/postdoctoral-scholar-goldman-school-of-public-policy/",
+      "company": "University of California, Berkeley",
+      "title": "Postdoctoral Scholar - Goldman School of Public Policy",
+      "track": "Other",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Postdoctoral Scholar - Goldman School of Public Policy Position overview Position title: PostDox Salary range: The UC po",
+      "fit": 0,
+      "location": "Berkeley",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -31123,13 +31400,12 @@
   "coverage": [
     {
       "company": "360Learning",
-      "status": "ok",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "Age of Learning",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "Allego",
@@ -31139,11 +31415,12 @@
     {
       "company": "American Institutes for Research",
       "status": "ok",
-      "count": 28
+      "count": 29
     },
     {
       "company": "American Red Cross",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 19
     },
     {
       "company": "Amira Learning",
@@ -31157,8 +31434,7 @@
     },
     {
       "company": "Articulate",
-      "status": "ok",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "ATD",
@@ -31195,8 +31471,7 @@
     },
     {
       "company": "Brookings Institution",
-      "status": "ok",
-      "count": 6
+      "status": "unavailable"
     },
     {
       "company": "Built In",
@@ -31242,7 +31517,7 @@
     {
       "company": "ClearGov",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "company": "Clever",
@@ -31257,7 +31532,7 @@
     {
       "company": "Code for America",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "Code.org",
@@ -31271,7 +31546,8 @@
     },
     {
       "company": "College Board",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 33
     },
     {
       "company": "CommonLit",
@@ -31291,12 +31567,12 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 29
+      "count": 5
     },
     {
       "company": "D2L",
       "status": "ok",
-      "count": 5
+      "count": 29
     },
     {
       "company": "DEPT",
@@ -31362,12 +31638,12 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 85
+      "count": 82
     },
     {
       "company": "FanDuel",
       "status": "ok",
-      "count": 105
+      "count": 104
     },
     {
       "company": "Figma",
@@ -31418,7 +31694,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     {
       "company": "Girls Who Code",
@@ -31428,7 +31704,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 227
+      "count": 230
     },
     {
       "company": "GoGuardian",
@@ -31448,7 +31724,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 75
+      "count": 77
     },
     {
       "company": "HigherEdJobs",
@@ -31466,7 +31742,7 @@
     {
       "company": "Hillel International",
       "status": "ok",
-      "count": 57
+      "count": 54
     },
     {
       "company": "HiringCafe",
@@ -31484,12 +31760,12 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 47
+      "count": 51
     },
     {
       "company": "Idealist",
-      "count": 19,
-      "unique": 19,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -31510,7 +31786,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 6,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31521,12 +31797,11 @@
     {
       "company": "Instructure",
       "status": "ok",
-      "count": 52
+      "count": 51
     },
     {
       "company": "Instrument",
-      "status": "ok",
-      "count": 2
+      "status": "unavailable"
     },
     {
       "company": "Intermedia",
@@ -31589,12 +31864,12 @@
     {
       "company": "M-Files",
       "status": "ok",
-      "count": 18
+      "count": 17
     },
     {
       "company": "MagicSchool",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "company": "Mark43",
@@ -31608,13 +31883,12 @@
     },
     {
       "company": "Mindtickle",
-      "status": "ok",
-      "count": 19
+      "status": "unavailable"
     },
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 22
+      "count": 21
     },
     {
       "company": "New Engen",
@@ -31649,7 +31923,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 18
+      "count": 19
     },
     {
       "company": "Pendo",
@@ -31659,7 +31933,7 @@
     {
       "company": "PeopleGrove",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
       "company": "Philanthropy News Digest",
@@ -31697,7 +31971,7 @@
     {
       "company": "Procare Solutions",
       "status": "ok",
-      "count": 14
+      "count": 13
     },
     {
       "company": "PublicInput",
@@ -31760,7 +32034,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 308
+      "count": 314
     },
     {
       "company": "Scholastic",
@@ -31806,12 +32080,13 @@
     },
     {
       "company": "Strategic Education",
-      "status": "ok",
-      "count": 37
+      "status": "partial",
+      "count": 23
     },
     {
       "company": "Stride",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 19
     },
     {
       "company": "Submittable",
@@ -31824,8 +32099,7 @@
     },
     {
       "company": "Superside",
-      "status": "ok",
-      "count": 11
+      "status": "unavailable"
     },
     {
       "company": "Teaching Lab",
@@ -31837,7 +32111,7 @@
       "count": 15,
       "unique": 14,
       "matched": 1,
-      "candidates": 2,
+      "candidates": 4,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31874,17 +32148,17 @@
     {
       "company": "Turnitin",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "company": "Udacity",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "company": "Understood",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "company": "University of Kentucky",
@@ -31898,7 +32172,7 @@
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 82
+      "count": 81
     },
     {
       "company": "Versaterm",
@@ -31918,13 +32192,13 @@
     {
       "company": "Wayground",
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     {
       "company": "We Work Remotely",
-      "count": 1946,
-      "unique": 1874,
-      "matched": 19,
+      "count": 1925,
+      "unique": 1855,
+      "matched": 18,
       "candidates": 209,
       "actionable": 1,
       "status": "ok"
