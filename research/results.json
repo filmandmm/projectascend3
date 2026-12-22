@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T08:58:50.896Z",
+  "checkedAt": "2026-12-22T16:51:22.679Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -3276,7 +3276,7 @@
         "Experience with payroll reconciliations, employee deductions, payroll adjustments, and year-end processing, including familiarity with ADP, Dayforce or other comparable payroll systems."
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 9,
@@ -3614,7 +3614,7 @@
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/brainpop/jobs/4725545006",
       "posted": "2026-12-07",
-      "fingerprint": "c32cee1ba8a0d572829d62db4c6399e264774e7e6885bff36dc1d04e982bff1d",
+      "fingerprint": "428e14f8c4ab13785a525318299b491d0e9d6c05c7211a1208e43137f2e8219e",
       "checked": "2026-12-22",
       "status": "excluded",
       "review": "unreviewed",
@@ -3736,7 +3736,7 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/brainpop/jobs/4734170006",
       "posted": "2026-12-07",
-      "fingerprint": "3da4913575e65d185402d1b0e0b6b8eeb0e311599f01a5c22d115b6ac48ed5af",
+      "fingerprint": "d4fb2b81a228ef666e263750c93f745cd6a33bd4005fdba8e7139f19f256e59d",
       "checked": "2026-12-22",
       "status": "excluded",
       "review": "unreviewed",
@@ -3780,7 +3780,7 @@
       "employment": "",
       "posted": "2026-12-21",
       "contextKey": "d9a536ee21a7fd95b95a3dd1f6b8aad83949dfe08664643b01f4bf7b3cf999f0",
-      "fingerprint": "d8b985372635f866dedfacca581cf22928675c729cf5a6e4fc7b93d987ea70c4",
+      "fingerprint": "b8afce56afee7657241a0085d85f0c25c5a94fb56efacaa6d565d9623d5e3a83",
       "requirements": [
         "8 + years of experience in product; significant leading complex edtech product opportunities from problem discovery through measurable results.",
         "Experience partnering with technical and design teams while respecting their roles in solution development."
@@ -3790,7 +3790,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 11,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:brainpop",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -3803,7 +3803,9 @@
           "name": "Built In",
           "url": "https://builtin.com/job/product-director-language-literacy/13836666"
         }
-      ]
+      ],
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:civicactions:4750915005",
@@ -6955,6 +6957,39 @@
       "dutyEvidence": "The Associate Director, Programmatic is a strategic leadership role focused on account health and craft innovation. You steer the programmatic direction for a portfolio of accounts, moving beyond the tactical to act as a senior consultant on automated buying. You are responsible for identifying how programmatic can bridge the gap between brand awareness and performance, while navigating the complexities of an evolving, privacy-first digital landscape. As a leader within the craft, you ensure our strategies are not only meeting KPIs but pushing the boundaries of what automated media can achieve. Strategic Oversight: Steer the programmatic strategy for high-profile clients, ensuring that automated media buying is integrated into their broader business and marketing goals. Data Innovation: Direct the implementation of 1st and 3rd party data strategies, helping clients navigate the cookie-less future through identity solutions and privacy-centric targeting. Senior Client Advisory: Act as a trusted advisor to senior client stakeholders, translating technical programmatic complexities into clear business value and growth opportunities. Technology Evaluation: Lead the evaluation and onboarding of new programmatic tech partners, including DSPs, SSPs, and Dynamic Creative Optimization (DCO) platforms. Total Media Synergy: Partner with Search, Social, and SEO leads to drive a \"Total Media\" approach, ensuring programmatic inventory complements other digital touchpoints. Team Leadership: Manage and mentor a team of Managers and Associates, overseeing their tactical output and providing a clear path for their professional development. 5–7 years of programmatic experience , with a proven track record of strategic planning and account leadership within an agency setting. Expertise in the Ecosystem: Deep knowledge of the programmatic landscape, including SSP dynamics, Header Bidding, Clean Rooms, and Attribution modeling. Platform Mastery: Advanced proficiency in multiple DSPs (e.g., The Trade Desk, DV360, Amazon DSP, Walmart Connect) and Ad Servers (CM360). Leadership Presence: The ability to influence cross-functional teams and build implicit trust with senior client stakeholders. Proactive Problem Solving: A \"get sh*t done\" mentality when it comes to troubleshooting technical issues or navigating industry shifts. Better Together Spirit: A passion for collaboration and a commitment to nurturing talent within the Programmatic craft. WE SUPPORT YOU BEING YOU: DEPT® is an equal opportunity employer (EOE). We believe our work is its best when our people feel safe and free to be themselves. We’re committed to an inclusive and barrier-free recruitment and selection process and workplace, regardless of anyone’s identity, background, beliefs, lifestyle or disabilities. So tell us about any accommodations you need. It’s totally confidential and only used to make sure you feel fully supported at every step. DEPT® is a Growth Invention company built to help the world’s m"
     },
     {
+      "id": "greenhouse:dept:8494920",
+      "company": "DEPT",
+      "title": "Associate Director, Delivery (Engineering) US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8494920",
+      "domain": "",
+      "sector": "",
+      "unit": "Project Management & Delivery",
+      "employment": "",
+      "posted": "2026-12-22",
+      "contextKey": "81b10374d6e0e7217bdb3ba47e0a32a08b54b36fd638c8283eb9503f9895304b",
+      "fingerprint": "8a294452d24d2e297c95dfe37185c51c96b5756e7d268660608a216fe5726132",
+      "requirements": [
+        "5+ years of project management experience delivering digital products or software in a product, technology consulting, agency, or enterprise environment.",
+        "Project financial management of budget, ETC, EAC, and profitability. Experience with project accounting and scope estimation is vital to the role.",
+        "Experience delivering in large, matrixed enterprise environments with multiple vendors and partners. Telecom experience is a plus.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 9,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "THE ROLE: As Associate Director, Project Management on client accounts, you’ll lead delivery of a pioneering technical implementation: customizing and deploying an innovative product for our client and introducing a new way of working alongside it. You’ll bring clarity and structure to a program of interrelated, complex workstreams, putting in place the plans, operating rhythm, and systems that keep the client and our teams moving together. You’ll be a key partner leaders rely on to know where key workstreams stand and what comes next, and you’ll lead and coach the project managers who make it happen. You’ll also help teams use AI where it improves how they build, test, or deliver software. This role suits someone who can thrive in ambiguity, communicates with precision, and builds client confidence through their organization and structured communication. Set up how product, design, engineering, and QA work together, from refining the backlog to deciding whether a release is ready. Implement and uphold program and project management frameworks and tools, and help teams adopt and use them consistently. Build trusted relationships with internal and external delivery and technology leaders. Give them a consistent, candid view of progress, risks, and the decisions that need their attention, so they have confidence in the program. Connect day-to-day delivery decisions to product goals and the outcomes each release is meant to support. Manage and mentor project managers. Give them regular feedback, set development goals, and coach them through difficult delivery decisions. Help the teams adopt the new way of working. Explain why it matters, set clear working norms, and track adoption so the change holds. Manage scope, budget, forecasts, and profitability across your workstreams. Partner with engineering to estimate new work and show the client how changes affect cost and timing. Minimal travel to client sites may be required. A highly organized and effective communicator, in writing and in the room, who can make a complex program easy to follow for executives and engineers alike. 5+ years of project management experience delivering digital products or software in a product, technology consulting, agency, or enterprise environment. Experience leading a pioneering or highly customized technical implementation, such as deploying and tailoring a new platform within a large enterprise, from discovery through development, testing, and launch. Experience introducing a new way of working, such as new tools, processes, or delivery models, and helping a client’s teams adopt it. Experience helping product owners, engineers, and business stakeholders reach a decision when priorities or technical constraints compete. Ability to bring team backlogs, milestones, and dependencies into a program plan that teams can use to spot blockers and sequence releases. Project financial management of budget, ETC, EAC, and profitability. Experience with project accounting and scop"
+    },
+    {
       "id": "greenhouse:dept:8494990",
       "company": "DEPT",
       "title": "Director, Delivery (Engineering) US Remote",
@@ -7092,6 +7127,103 @@
       ],
       "maxBase": 148000,
       "dutyEvidence": "Lead and develop Visual Designers across multiple pods, providing mentorship, feedback, and opportunities for growth while fostering a collaborative and high-performing team culture. Establish and uphold design standards, ensuring all work reflects a high level of craft, consistency, and attention to detail across campaigns, digital experiences, and marketing initiatives. Partner closely with Creative Directors, Art Directors, Copywriters, Motion teams, Producers, and cross-functional stakeholders to translate creative vision into high-quality execution. Conduct design reviews and provide clear, actionable feedback that elevates the quality, consistency, and effectiveness of work across the Visual Design discipline. Oversee the adoption, maintenance, and continuous improvement of design systems, templates, asset libraries, and production frameworks that support scalable creative output. Partner with production and project management teams to support staffing, capacity planning, prioritization, and successful delivery across multiple workstreams. Identify opportunities to improve workflows, reduce inefficiencies, and strengthen collaboration across creative, production, and design teams. Support the implementation of AI-assisted design workflows, automation, and emerging technologies that improve efficiency and help teams scale creative production. Build strong relationships with internal and client stakeholders, serving as a trusted design partner and advocate for quality, consistency, and operational excellence. 5+ years of experience in visual, digital, or marketing design, including experience leading design teams and scaling high-quality creative work across multiple workstreams. Bachelor’s Degree in Design, Visual Arts, or a related field, or equivalent professional experience. Mastery of Figma (including components, variants, and auto layout) and familiarity with essential collaboration tools (e.g., Google Workspace, Slack, project management platforms). Strong knowledge and experience in visual design, digital marketing, creative design systems, brand development, and scalable production workflows. Experience developing and maintaining design systems, production frameworks, templates, and operational processes that support large-scale creative output. Demonstrated ability to lead teams, develop talent, provide actionable creative feedback, and improve creative operations while maintaining a high standard of craft. Experience implementing AI-assisted design workflows, automation, and emerging creative technologies to improve efficiency, consistency, and scalability across design teams. Curiosity around AI, creative technology, and evolving ways of working, with a desire to help teams responsibly adopt new tools and processes. Excellent presentation and communication skills with the ability to clearly articulate design decisions to clients, stakeholders, and internal teams. WE SUPPORT YOU BEING YOU: DEPT® is an equal opportunity employer (EO"
+    },
+    {
+      "id": "greenhouse:dept:8506583",
+      "company": "DEPT",
+      "title": "DMUS - Director, Delivery (Creative) - Project Management & Delivery - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8506583",
+      "domain": "",
+      "sector": "",
+      "unit": "Project Management & Delivery",
+      "employment": "",
+      "posted": "2026-12-22",
+      "contextKey": "c5872ffda5f640323b981a1ff1137d71a5dbefbf7c5b5ab796cfd5e0711cfb3f",
+      "fingerprint": "00ad14d54a8f909b118d498cd276634effc48a7a3f4aae860a7f7c3e1199ee41",
+      "requirements": [
+        "10+ years of project management experience in an advertising, creative agency, production studio, or related environment",
+        "5+ years of program management experience.",
+        "7+ years experience managing an internal team and direct reports",
+        "Experience with AI-enabled creative workflows or content production tools",
+        "Experience in management and merging project artifacts into a program-scale set of artifacts used to orchestrate the larger set of initiatives and optimize delivery and minimize negative risk."
+      ],
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "The Director, Delivery (Creative) is both a people manager and client leader. This person has a disciplined approach to managing our most important clients through project and program management whether it is a single large project or multiple projects that make up a program. The successful candidate is detail-oriented but can also think of the ‘big picture’ strategy to drive our client’s business forward, while building long-lasting client relationships. Has the ability to manage various types of concurrent projects from research & strategy, design, development, and deployment of web and software products. Capable of managing complex programs with multiple projects and project management resources in dynamic client environments. Has strong client-facing and strategic leadership experience along with expert program/project management skills. Has extensive experience managing direct reports with a focus on performance, career growth, and project/program management skills. They will use their expertise to coach and grow their team. Define, manage and execute various types of creative projects for clients in order to maximize client business objectives, manage client expectations, and maintain profitability. Establish the creative operating model, communication plan and tools to be used by the program to ensure successful delivery. Directly manage creative project management team members, providing ongoing mentorship, career development, and performance guidance. Ability to coach team members on best practices and act as a partner in solving client challenges. Lead the development and implementation of standardized creative processes and tools across the Delivery team. Serve as the primary point of contact between clients and internal creative teams, ensuring clear and consistent project communication. Make creative resourcing recommendations and monitor team bandwidth and effectiveness; assess program pacing and delivery health to ensure viability. Coordinate and organize tasks that support project execution and delivery. Lead discussions with key stakeholders to communicate program progress, milestones, and overall delivery health. Manage complex creative project timelines, budgets, scope, and risks to ensure high-quality delivery outcomes. Contribute to business development efforts by helping define project scope, delivery processes, and resource estimates. Support change management by modeling tactical approaches and managing resources across shifting project needs. Minimal travel may be required to client sites. 10+ years of project management experience in an advertising, creative agency, production studio, or related environment 5+ years of program management experience. Strong understanding of creative workflows across design, video, digital, social, and integrated campaigns Strong interpersonal, written and verbal communication skills. The ideal candidate will not be hesitant to have conversations with internal and external stakeholders to "
+    },
+    {
+      "id": "greenhouse:dept:8506667",
+      "company": "DEPT",
+      "title": "DMUS - Associate Director, Delivery (Creative) - Project Management & Delivery - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8506667",
+      "domain": "",
+      "sector": "",
+      "unit": "Project Management & Delivery",
+      "employment": "",
+      "posted": "2026-12-22",
+      "contextKey": "9468ad94449081d69f0e0ae6614ec51d9a66f4c4181cc5098da40cd356700012",
+      "fingerprint": "90bca40855c0f4c6538e038dd897aeab4237cdce2a6dfb9941c3519c1f303d6e",
+      "requirements": [
+        "5-7 years of experience in creative project or program management within an agency or in-house creative team.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "We’re looking for an Associate Director, Project Management who thrives in fast-paced environments, brings structure to ambiguity, and loves being at the center of creative, operational, and client-facing work. This is a high-impact role overseeing one of our major client accounts, guiding complex creative programs from kickoff to delivery and ensuring teams stay aligned, resourced, and positioned for success. You’ll act as a key bridge between creative, production, and account teams while driving clarity, consistency, and confidence across every stage of the creative process. This role requires a strong sense of ownership, comfort with complexity, and an ability to manage multiple stakeholders across timelines, disciplines, and workflows. You are fluent in creative development, program management, production workflows, and process improvement, and are energized by building great work through structured planning, proactive problem solving, and trusted client partnership. You will act as a central liaison between internal teams and clients, advocating for both process efficiency and creative excellence. This role is based in or near the San Francisco Bay Area, with flexibility to travel for on-site client sprints, workshops, and project reviews. Experience managing localized creative work across markets is essential, as you’ll support creative production across regional markets and ensure global quality and consistency. This role requires a proven track record of best-in-class delivery, and you'll be expected to manage a variety of tasks and projects, including: Creative Project and Program Management Lead complex creative campaigns, brand content, and integrated marketing programs from scoping through execution, ensuring deliverables, timelines, and expectations are clear and aligned. Define project scope, deliverables, timelines, and resourcing plans in collaboration with creative, strategy, and account teams. Manage end-to-end execution, ensuring work is delivered on time, on brief, and within budget. Oversee and mentor project managers, supporting their growth through coaching on planning, risk management, and stakeholder engagement. Track project financials including estimates, actuals, ETC, and EAC, and support ongoing reporting and forecasting accuracy. Localized Creative Production and Workflow Management Manage creative workflows across regional and global markets, ensuring localized assets meet brand standards and cultural nuances. Partner with creative leadership and regional stakeholders to align briefs, feedback cycles, and approval processes. Partner with leadership on staffing, vendor onboarding, monthly billing, and reporting. Collaborate with finance, legal, and operations teams to ensure compliance and clarity around scope and budget governance. Lead internal syncs to ensure process adoption, transparency, and shared accountability. Maintain and optimize project management tools and systems such as Asana, Workfront, Harvest, or o"
+    },
+    {
+      "id": "greenhouse:dept:8507062",
+      "company": "DEPT",
+      "title": "DMUS - Associate Director, Delivery (Media) - Project Management & Delivery - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8507062",
+      "domain": "",
+      "sector": "",
+      "unit": "Project Management & Delivery",
+      "employment": "",
+      "posted": "2026-12-22",
+      "contextKey": "e6af81b294149cbc8c5288f5e0183eacddfb0a4e30747c22785d633f8cde1c80",
+      "fingerprint": "eea46545209c021af4177ca0c1f1d13aff2cb7a8a36381bc022921097002ade2",
+      "requirements": [
+        "5-7 years of experience in digital program management, with ownership over large engagements or multi-track global media workstreams.",
+        "Experience managing multiple projects with budgets of $1M+ from end to end.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "The Associate Director, Project Management is a critical contributor within the DEPT® Delivery team - responsible for managing the successful execution of high-value, multi-faceted digital campaigns and projects across media engagements. You’ll work cross-functionally to bring ideas to life, meet our client’s performance goals - turning strategic direction into high-quality, on-time delivery. This role requires a strong sense of ownership and accountability, comfort with complexity, and a proactive mindset, along with the ability to manage multiple stakeholders across timelines, disciplines, and workflows. You will act as a central liaison between multiple internal teams and clients, advocating for both process efficiency and operational excellence. This role requires a proven track record of best-in-class delivery, and you'll be expected to manage a variety of tasks and projects, including: Project Leadership & Management: Manage mid-sized to large-scale digital campaigns with agency budgets typically $1M+, across global digital marketing strategy and media (social, programmatic, SEA), SEO, Analytics and content planning and execution. Define project scope, deliverables, timelines, and resourcing plans in collaboration with cross-functional teams. Monitor and manage project financials including estimates, actuals, ETC (Estimate to Complete), and EAC (Estimate at Completion). Be a strong project management and delivery team champion and collaborator. Identify opportunities to streamline project workflows and reduce operational friction, both internally and with the client. Support, and contribute to, the integration of new tools or practices that improve delivery efficiency and cross-discipline collaboration. Drive consistency in documentation, QA, and high project standards. Prepare agendas, run project meetings, and ensure alignment across stakeholders. Peer Support & Knowledge Sharing: Informally mentor junior project managers by sharing knowledge, best practices, and process tips. 5-7 years of experience in digital program management, with ownership over large engagements or multi-track global media workstreams. Experience managing multiple projects with budgets of $1M+ from end to end. Deep and demonstrated understanding of performance marketing - Digital marketing strategy and media planning, SEA, Social advertising, Programmatic advertising, SEO, content & analytics Proficient in Workfront, Jira, Trello and G Suite - and comfortable adopting new tools as needed. Excellent time management and communication skills in cross-functional environments. WE SUPPORT YOU BEING YOU: DEPT® is an equal opportunity employer (EOE). We believe our work is its best when our people feel safe and free to be themselves. We’re committed to an inclusive and barrier-free recruitment and selection process and workplace, regardless of anyone’s identity, background, beliefs, lifestyle or disabilities. So tell us about any accommodations you need. It’s totally confid"
     },
     {
       "id": "greenhouse:donorschoose:8639348002",
@@ -9826,7 +9958,7 @@
       "posted": "2026-11-06",
       "fingerprint": "2ee7aefd6fc3e953d0e51b94026c3503dbcd52082d662f6481d2e15cc8f9ac7b",
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 12,
@@ -22833,19 +22965,19 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/peoplegrove/23b3f99c-dde1-4805-9c83-aefbb7ec7ad7",
       "posted": "2026-08-20",
-      "fingerprint": "c4eac26100061d5e272cdf71f4a16525fca4e9e42ee68721ee937e0a2a7fc6d3",
+      "fingerprint": "48430292b239fdf744021cd02879226746348587804ad80233b7578f0b5d07ba",
       "requirements": [
         "3+ years of experience in higher education, nonprofit, or SaaS customer success.",
         "Bachelor's degree or equivalent experience."
       ],
       "checked": "2026-12-22",
       "status": "open",
-      "review": "followup",
+      "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 11,
-      "gap": "Confirm base salary, eligibility to work from Kentucky and experience with a comparable CRM. Travel is approximately 15%.",
+      "fit": 12,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "lever:peoplegrove",
-      "rationale": "Campus operations, mentoring and educator adoption map to office hours, implementation coaching and institutional account support.",
+      "rationale": "",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
@@ -22856,7 +22988,8 @@
       "employment": "Full Time (Remote)",
       "contextKey": "ebe055f11d9555731b499e5f06bc74b7600791a377eb567d46dbe4a2945c4411",
       "maxBase": null,
-      "dutyEvidence": "The Engagement Manager works directly with campus administrators to put account strategy into action. You're the day-to-day partner for a portfolio of institutions: running office hours, suggesting new ways to use the platform, and making sure the tools your clients rely on are being utilized the way their institution needs them to be. You know the PeopleGrove products inside and out, and you use that knowledge to help clients get real value out of their investment. This position requires approximately 15% travel. Build and implement a scalable engagement strategy that fosters user adoption and engagement for your portfolio of clients. Host meetings and office hours for your portfolio of clients to inform and coach on product usage and best practices aligned with strategy set with the client strategist. Monitor product usage and proactively flag opportunities to expand or deepen adoption. Learn and maintain deep knowledge of the PeopleGrove platforms, including new features as they release. Translate platform capabilities into tactical recommendations tied to individual client goals. Educate client administrators on the features and functionality relevant to their use case. Understand each client's goals well enough to tie platform usage back to their institutional priorities. Track adoption and engagement metrics across your portfolio. Use platform usage data to identify risk early and adjust outreach accordingly. Serve as the voice of the client admin inside PeopleGrove, sharing feedback with Support and CS Leadership. Partner with your Client Strategist to execute each account's annual strategy. Participate in customer education efforts such as webinars, workshops, and the PeopleGrove Admin Community. 3+ years of experience in higher education, nonprofit, or SaaS customer success. Familiarity with the PeopleGrove platform, ideally as an admin user, is a plus. Comfortable discussing platform strategy and diving into technical detail, all with the same client. Self-starter who strives to become a platform super-user. Organized, able to manage a portfolio of clients and competing deadlines. Proficient in Microsoft Office, Salesforce, ChurnZero, or similar CRM tools. Education • Flexible PTO and hybrid/remote work options As the trusted leader in student and alumni lifecycle engagement, clinical and non-clinical experiential education and career readiness, PeopleGrove+CORE Higher Education Group helps colleges and universities drive real outcomes. With a combined focus on meaningful engagement and simplifying the complexities of clinical and non-clinical experiential learning, the company partners with institutions to prepare students for career success and beyond. Leveraging over 16 years of industry leadership and a dedicated team of over 100 professionals, PeopleGrove+CORE offers innovative software solutions to scale and optimize a wide range of programs. This includes mentorship, career readiness, competency tracking, and seamless student pla"
+      "dutyEvidence": "PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn. The Engagement Manager works directly with campus administrators to put account strategy into action. You're the day-to-day partner for a portfolio of institutions: running office hours, suggesting new ways to use the platform, and making sure the tools your clients rely on are being utilized the way their institution needs them to be. You know the PeopleGrove products inside and out, and you use that knowledge to help clients get real value out of their investment. This position requires approximately 15% travel. Build and implement a scalable engagement strategy that fosters user adoption and engagement for your portfolio of clients. Host meetings and office hours for your portfolio of clients to inform and coach on product usage and best practices aligned with strategy set with the client strategist. Monitor product usage and proactively flag opportunities to expand or deepen adoption. Learn and maintain deep knowledge of the PeopleGrove platforms, including new features as they release. Translate platform capabilities into tactical recommendations tied to individual client goals. Educate client administrators on the features and functionality relevant to their use case. Understand each client's goals well enough to tie platform usage back to their institutional priorities. Track adoption and engagement metrics across your portfolio. Use platform usage data to identify risk early and adjust outreach accordingly. Serve as the voice of the client admin inside PeopleGrove, sharing feedback with Support and CS Leadership. Partner with your Client Strategist to execute each account's annual strategy. Participate in customer education efforts such as webinars, workshops, and the PeopleGrove Admin Community. 3+ years of experience in higher education, nonprofit, or SaaS customer success. Familiarity with the PeopleGrove platform, ideally as an admin user, is a plus. Comfortable discussing platform strategy and diving into technical detail, all with the same client. Self-starter who strives to become a platform super-user. Organized, able to manage a portfolio of clients and competing deadlines. Proficient in Microsoft Office",
+      "requirement": ""
     },
     {
       "id": "lever:peoplegrove:25d3e9ac-2048-4d4f-82ca-6166ccc405a8",
@@ -22889,7 +23022,7 @@
       "location": "Remote Role",
       "url": "https://jobs.lever.co/peoplegrove/341975d6-0eef-441a-986b-776bc61bca2f",
       "posted": "2026-12-08",
-      "fingerprint": "940a33c39e81d2ceb82ea7589452c439cba10a45cdc98f71bbbec0bf5dd2ede5",
+      "fingerprint": "d2316f6783c93ae9c5111bbbfa4a7738b3a1d551c68ffd09acbdbb866d19fbd7",
       "requirements": [
         "5+ years of QA experience, including leading a team.",
         "Hands-on test automation experience with Playwright or a similar tool."
@@ -22897,8 +23030,8 @@
       "checked": "2026-12-22",
       "status": "excluded",
       "review": "unreviewed",
-      "track": "Other",
-      "fit": 5,
+      "track": "Workforce development",
+      "fit": 6,
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "lever:peoplegrove",
       "checks": [
@@ -22913,7 +23046,7 @@
       "employment": "Full Time (Remote)",
       "contextKey": "64ee828cd4fe94bcd51cfe823a8b5f5dd3b8de9020cf69f5bee7273aa00667e7",
       "maxBase": null,
-      "dutyEvidence": "PeopleGrove is a rapidly growing SaaS company delivering workflow and engagement tools to higher education institutions. We support mission-critical programs including alumni relations management and clinical experiential learning. Our teams are distributed across the United States and India, and we move quickly with high ownership and low bureaucracy. Team development: Coach and develop your team, and take in their ideas. Work with product managers and engineers to ship good releases. Higher education experience. Remote-first: Work from anywhere in India. At PeopleGrove , we don’t just accept difference, we celebrate it, we support it, and we thrive on it for the benefit of our employees, our products, and our community. PeopleGrove is proud to be an equal opportunity workplace."
+      "dutyEvidence": "PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn. Team development: Coach and develop your team, and take in their ideas. Work with product managers and engineers to ship good releases. Higher education experience. Remote-first: Work from anywhere in India. At PeopleGrove , we don’t just accept difference, we celebrate it, we support it, and we thrive on it for the benefit of our employees, our products, and our community. PeopleGrove is proud to be an equal opportunity workplace."
     },
     {
       "id": "lever:peoplegrove:72a7f777-319b-4a6f-83a1-ddeec62e1837",
@@ -22927,7 +23060,7 @@
       "employment": "Full Time (Remote)",
       "posted": "2026-12-21",
       "contextKey": "ddc047212103f86becdbbcbbe18252cfa47215e65bf06913d491479b18134388",
-      "fingerprint": "73458b9c08e9fa11022ccec7759971a3d94ffac2fb92f1df5d74d4f39ed49b25",
+      "fingerprint": "8dec0e31ad5cf423f7516bede4fa76d7573dc64e8460f3947b1fa7773c6a0a4a",
       "requirements": [
         "Bachelor's degree in marketing, business, communications, or a related field.",
         "8+ years of B2B product or customer marketing experience, ideally in SaaS or EdTech.",
@@ -22938,15 +23071,17 @@
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 13,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 14,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "lever:peoplegrove",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
       ],
       "maxBase": null,
-      "dutyEvidence": "You'll be the marketing team's expert on our products and our buyers. That means turning what career services, alumni relations, advancement, student success, and enrollment leaders need into messaging that lands. Working with Product, Sales, and Customer Success, you'll build the positioning, sales tools, customer stories, and adoption programs that drive pipeline, renewals, and expansion. You'll also use AI every day to research faster, test more ideas, and produce more than a traditional team could. Develop positioning and messaging for each product and each buyer. Lead go-to-market for launches and releases, from messaging through sales readiness. Partner with Product, Sales, and Finance on pricing and packaging. Build and maintain sales decks, demo narratives, one-pagers, FAQs, and ROI stories. Train Sales and SDRs on positioning, competitors, and buyer-specific talk tracks. Partner with Demand Generation on omnichannel campaigns that hit pipeline and bookings targets. Partner with Customer Success on adoption, renewal, upsell, and cross-sell campaigns that grow ARR and net retention. Run customer communications, including newsletters, webinars, emails, and events, that drive engagement and feature adoption. Measure impact on pipeline, win rates, adoption, campaign ROI, and customer satisfaction. Exceptional writing and presentation skills, including hosting webinars and training sales teams. Strong cross-functional collaboration skills in a remote environment. Hands-on experience with HubSpot, Salesforce, and Gong. PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn."
+      "dutyEvidence": "PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn. You'll be the marketing team's expert on our products and our buyers. That means turning what career services, alumni relations, advancement, student success, and enrollment leaders need into messaging that lands. Working with Product, Sales, and Customer Success, you'll build the positioning, sales tools, customer stories, and adoption programs that drive pipeline, renewals, and expansion. You'll also use AI every day to research faster, test more ideas, and produce more than a traditional team could. Develop positioning and messaging for each product and each buyer. Lead go-to-market for launches and releases, from messaging through sales readiness. Partner with Product, Sales, and Finance on pricing and packaging. Build and maintain sales decks, demo narratives, one-pagers, FAQs, and ROI stories. Train Sales and SDRs on positioning, competitors, and buyer-specific talk tracks. Partner with Demand Generation on omnichannel campaigns that hit pipeline and bookings targets. Partner with Customer Success on adoption, renewal, upsell, and cross-sell campaigns that grow ARR and net retention. Run customer communications, including newsletters, webinars, emails, and events, that drive engagement and feature adoption. Measure impact on pipeline, win rates, adoption, campaign ROI, and customer satisfaction. Exceptional writing and presentation skills, including hosting webinars and training sales teams. Strong cross-functional collaboration skills in a remote environment. Hands-on experience with HubSpot, Salesforce, and Gong. PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future w",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "lever:peoplegrove:c250dbe1-7e93-4042-ac17-a84a1a947ddb",
@@ -22986,7 +23121,7 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/peoplegrove/e3c26ef4-fa52-46a2-89b4-1277621352a7",
       "posted": "2025-07-23",
-      "fingerprint": "432e35d05ff2a04e029e26f9e19f7dc0b745d9ef74637c649f1f168cb37635fc",
+      "fingerprint": "795738046552d81516104f4103c8fbf5bd4b4a01f10119310c6f76845b89e5da",
       "requirements": [
         "2+ years of experience in customer success or service within B2B SaaS",
         "Experience in healthcare, tech, or higher ed (bonus!)"
@@ -23004,7 +23139,7 @@
         "Kentucky eligibility is unverified.",
         "Verify coaching, implementation or product duties and rule out queues and quotas."
       ],
-      "dutyEvidence": "Client Success Manager Location: Remote | Type: Full-Time | Team: Client Success PeopleGrove+CORE Higher Education Group is seeking a driven and dynamic Client Success Manager (CSM) to champion our higher education partners using our cutting-edge CORE product suite. If you thrive in fast-paced environments, have a passion for helping others succeed, and love turning complex challenges into meaningful outcomes, this role is for you! As a CSM, you’ll play a key role in retaining and growing client partnerships, serving as a trusted advisor and technical guide. You’ll collaborate across teams to ensure smooth implementation, ongoing training, and proactive client engagement. Your work directly supports student success across campuses nationwide. Bridge implementation to launch by configuring platforms and training users Capture insights and feedback to support product enhancements Maintain meticulous records in Salesforce and Vitally Embrace coaching and continuously deepen your product and industry knowledge Conduct regular strategic meetings and business reviews to set achievable goals, track overall performance and platform adoption Tech-savvy and quick to master new platforms Project management skills and CRM experience (extra points!) Bachelor’s degree required Flexible PTO and hybrid/remote work options As the trusted leader in student and alumni lifecycle engagement, clinical and non-clinical experiential education and career readiness, PeopleGrove+CORE Higher Education Group helps colleges and universities drive real outcomes. With a combined focus on meaningful engagement and simplifying the complexities of clinical and non-clinical experiential learning, the company partners with institutions to prepare students for career success and beyond. Leveraging over 16 years of industry leadership and a dedicated team of over 100 professionals, PeopleGrove+CORE offers innovative software solutions to scale and optimize a wide range of programs. This includes mentorship, career readiness, competency tracking, and seamless student placement and progress monitoring in clinical settings. The platform is designed to meet the demands of programs of all sizes, from those with ten students to tens of thousands. At the center of our mission is the belief that career success is built on meaningful experiences and human connection. By pairing AI-powered tools with high-touch engagement, they empower institutions to personalize, streamline, and scale their efforts. This creates lasting value for students, alumni, and the communities they serve by anchoring the student journey in the power of experience, connection, and support.",
+      "dutyEvidence": "Client Success Manager Location: Remote | Type: Full-Time | Team: Client Success PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn. As a CSM, you’ll play a key role in retaining and growing client partnerships, serving as a trusted advisor and technical guide. You’ll collaborate across teams to ensure smooth implementation, ongoing training, and proactive client engagement. Your work directly supports student success across campuses nationwide. Bridge implementation to launch by configuring platforms and training users Capture insights and feedback to support product enhancements Maintain meticulous records in Salesforce and Vitally Embrace coaching and continuously deepen your product and industry knowledge Conduct regular strategic meetings and business reviews to set achievable goals, track overall performance and platform adoption Tech-savvy and quick to master new platforms Project management skills and CRM experience (extra points!) Bachelor’s degree required Flexible PTO and hybrid/remote work options As the trusted leader in student and alumni lifecycle engagement, clinical and non-clinical experiential education and career readiness, PeopleGrove+CORE Higher Education Group helps colleges and universities drive real outcomes. With a combined focus on meaningful engagement and simplifying the complexities of clinical and non-clinical experiential learning, the company partners with institutions to prepare students for career success and beyond. Leveraging over 16 years of industry leadership and a dedicated team of over 100 professionals, PeopleGrove+CORE offers innovative software solutions to scale and optimize a wide range of programs. This includes mentorship, career readiness, competency tracking, and seamless student placement and progress monitoring in clinical settings. The platform is designed to meet the demands of programs of all sizes, from those with ten students to tens of thousands. At the center of our mission is the belief that career success is built on meaningful experiences and human connection. By pairing AI-powered tools with high-touch engagement, they empower institutions to personalize, streamline, and scale their efforts. This creates las",
       "domain": "",
       "sector": "",
       "unit": "",
@@ -23019,18 +23154,18 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/peoplegrove/e64c9460-64dc-4b1f-8a99-27e394e8cbdd",
       "posted": "2026-12-08",
-      "fingerprint": "ee04ffacf2d17d94b24f758025603b62c1b3e5186a259a0618fa3e7ceedf6931",
+      "fingerprint": "f07265b1490803ca31d19c1d19b286d79244572d3c5331d54397f5d991284848",
       "requirements": [
         "Experience in the higher education market strongly preferred."
       ],
       "checked": "2026-12-22",
       "status": "open",
-      "review": "stretch",
+      "review": "unreviewed",
       "track": "Partner enablement",
-      "fit": 12,
-      "gap": "The director leads an engagement-management team and owns a strategic institutional portfolio. Verify direct customer-success management experience.",
+      "fit": 13,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "lever:peoplegrove",
-      "rationale": "Higher-education engagement and coaching overlap with the work.",
+      "rationale": "",
       "discovery": [
         {
           "name": "Remote OK",
@@ -23047,7 +23182,8 @@
       "employment": "Full Time (Remote)",
       "contextKey": "944e94977e3747672232daee359561730e89662a9ad6f5d0ae3532504175e74e",
       "maxBase": null,
-      "dutyEvidence": "The Director of Partner Engagement leads PeopleGrove’s team of Engagement Managers and makes sure every customer gets real value from their investment. This is a player-coach role: you’ll coach and develop the Engagement Manager team, build the engagement programs and playbooks that make value repeatable at scale, and personally manage a small, bespoke portfolio of strategic institutions. You know the Hubs solutions, led by Engagement Hub and including Experience Hub and PathwayU, inside and out, and you showcase how they help campuses reach their goals through webinars, best-practice guides, case studies, and other customer-facing content. Working closely with the Associate Vice President of Customer Success and others in client success, you’ll support renewals and retention by ensuring every customer is engaged, enabled, and seeing results. This position requires approximately 20% travel. Lead, mentor, and coach a team of Engagement Managers, fostering a culture centered on customer value, adoption, and enablement. Conduct regular one-on-one meetings, performance reviews, and professional development sessions. Equip Engagement Managers with the product knowledge, playbooks, and resources needed to deliver consistent, high-impact engagement across their portfolios. Hire, onboard, and train Engagement Managers to build a high-performing, client-centered team. Manage a small, bespoke portfolio of strategic institutions, serving as a trusted advisor who aligns use of the Hubs solutions to each campus’s goals and delivers measurable outcomes. Design and refine a scalable engagement model, including office hours, progress check-ins, and get-well plans, that drives adoption and value across every portfolio. Ensure Engagement Managers translate Hubs capabilities into tactical recommendations tied to each institution’s priorities. Use data-driven insights to refine engagement strategies and inform leadership decision-making. Partner with Client Strategists to execute annual account strategies and support renewal readiness by clearly demonstrating the value customers have achieved. Collaborate cross-functionally with Product, Marketing, Implementation, Support, and Client Strategy to ensure alignment on customer priorities. 5+ years in Customer Success, Customer Engagement, Account Management, or related customer-facing roles, with at least 2–3 years in a leadership role managing a team. Proven track record of driving product adoption, customer outcomes, and measurable revenue and logo retention in a SaaS or technology-driven business. Experience in the higher education market strongly preferred. Excellent communication, organizational, and time-management skills. Proficient with customer success tools and CRM systems (ChurnZero and Salesforce preferred). PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutio"
+      "dutyEvidence": "PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn. The Director of Partner Engagement leads PeopleGrove’s team of Engagement Managers and makes sure every customer gets real value from their investment. This is a player-coach role: you’ll coach and develop the Engagement Manager team, build the engagement programs and playbooks that make value repeatable at scale, and personally manage a small, bespoke portfolio of strategic institutions. You know the Hubs solutions, led by Engagement Hub and including Experience Hub and PathwayU, inside and out, and you showcase how they help campuses reach their goals through webinars, best-practice guides, case studies, and other customer-facing content. Working closely with the Associate Vice President of Customer Success and others in client success, you’ll support renewals and retention by ensuring every customer is engaged, enabled, and seeing results. This position requires approximately 20% travel. Lead, mentor, and coach a team of Engagement Managers, fostering a culture centered on customer value, adoption, and enablement. Conduct regular one-on-one meetings, performance reviews, and professional development sessions. Equip Engagement Managers with the product knowledge, playbooks, and resources needed to deliver consistent, high-impact engagement across their portfolios. Hire, onboard, and train Engagement Managers to build a high-performing, client-centered team. Manage a small, bespoke portfolio of strategic institutions, serving as a trusted advisor who aligns use of the Hubs solutions to each campus’s goals and delivers measurable outcomes. Design and refine a scalable engagement model, including office hours, progress check-ins, and get-well plans, that drives adoption and value across every portfolio. Ensure Engagement Managers translate Hubs capabilities into tactical recommendations tied to each institution’s priorities. Use data-driven insights to refine engagement strategies and inform leadership decision-making. Partner with Client Strategists to execute annual account strategies and support renewal readiness by clearly demonstrating the value customers have achieved. Collaborate cross-functionally with Product, Ma",
+      "requirement": ""
     },
     {
       "id": "lever:peoplegrove:f77ae79a-20f6-4dc3-86dc-66177d82717c",
@@ -23056,7 +23192,7 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/peoplegrove/f77ae79a-20f6-4dc3-86dc-66177d82717c",
       "posted": "2026-12-02",
-      "fingerprint": "ae72732cb9eb1b2abb339789dde866a69933fcdd246041826a0c48714c96d347",
+      "fingerprint": "df518be668c1bb5fe24ee123b134e99ab8ad6927665b78646ba27b27ebb9b966",
       "requirements": [
         "10+ years of progressive experience in B2B SaaS customer success and post-sale operations, including at least five years leading multi-level Client Success organizations at the VP level or above, with direct accountability for customer retention and revenue performance.",
         "Bachelor's degree or equivalent practical experience.",
@@ -23075,7 +23211,7 @@
         "Kentucky eligibility is unverified.",
         "Verify coaching, implementation or product duties and rule out queues and quotas."
       ],
-      "dutyEvidence": "PeopleGrove is seeking a Senior Vice President of Client Success & Implementation to lead the full post-sale customer journey, from onboarding and implementation through adoption, renewal, and growth. Reporting directly to the CEO and serving on the executive leadership team, this leader owns gross revenue retention, renewal revenue, and annual price-increase targets across all PeopleGrove product families, with shared accountability for net revenue retention alongside Sales. This leader is responsible for identifying and qualifying expansion opportunities and partnering with Sales to convert them; Sales retains direct upsell and cross-sell bookings ownership. This is a highly visible, strategic, and hands-on role for a proven SaaS customer success executive with demonstrated experience transforming post-sale organizations and materially improving customer retention. The successful candidate will combine strong commercial instincts, operational rigor, and a deep understanding of how to drive measurable customer outcomes. This leader will be responsible for assessing and optimizing the existing organization, customer journey, operating processes, and technology to build a scalable, proactive, and performance-driven Client Success and Implementation organization. Own and deliver GRR, renewal revenue, and renewal-related price-increase targets across all product families, with shared accountability for NRR alongside Sales. Own the renewal number from start to finish, including renewal forecasting, pipeline management, contract negotiation, and on-time execution. Develop and execute a segmented pricing and renewal strategy that achieves annual price-increase targets while balancing customer value realization, price sensitivity, and retention risk. Identify and qualify expansion, upsell, and cross-sell opportunities within the existing customer base and partner with Sales and Marketing to convert them. Develop and execute proactive retention strategies that identify and address customer risk well in advance of renewal, reducing reliance on reactive save efforts. Develop, validate, and operationalize a customer health framework that combines product usage trends, customer behaviors, progress against defined success goals, institutional sponsorship, and other leading indicators of retention risk. Translate these insights into proactive, repeatable intervention strategies. Establish executive sponsor programs and business review cadences that demonstrate measurable ROI to customers. Own client success tools, processes, and KPIs, prioritizing measurable customer outcomes, value realization, product adoption, time-to-value, and team productivity, with CSAT/NPS as supporting indicators. Design and operationalize an outcome-based customer journey that defines critical milestones, Ideal Customer Behaviors (ICBs), success criteria, and proactive interventions across each stage of the customer lifecycle. Develop a standardized customer success planning framewor",
+      "dutyEvidence": "PeopleGrove empowers colleges and universities to deliver meaningful engagement and hands-on experiential learning that drives measurable outcomes for students, alumni, academic programs, and institutions. From student and alumni engagement to clinical placements and competency management, PeopleGrove helps institutions improve student and alumni outcomes. Leveraged by more than 600 institutions and 750+ academic programs, including 98% of key clinical programs in the United States, PeopleGrove is the leader in engagement and experiential learning management. Learn how PeopleGrove is shaping the future with a comprehensive ecosystem across the entire learner lifecycle, from student and alumni engagement to clinical experiential education, mentorship, and career readiness. Visit us at www.peoplegrove.com and follow us on LinkedIn. PeopleGrove is seeking a Senior Vice President of Client Success & Implementation to lead the full post-sale customer journey, from onboarding and implementation through adoption, renewal, and growth. Reporting directly to the CEO and serving on the executive leadership team, this leader owns gross revenue retention, renewal revenue, and annual price-increase targets across all PeopleGrove product families, with shared accountability for net revenue retention alongside Sales. This leader is responsible for identifying and qualifying expansion opportunities and partnering with Sales to convert them; Sales retains direct upsell and cross-sell bookings ownership. This is a highly visible, strategic, and hands-on role for a proven SaaS customer success executive with demonstrated experience transforming post-sale organizations and materially improving customer retention. The successful candidate will combine strong commercial instincts, operational rigor, and a deep understanding of how to drive measurable customer outcomes. This leader will be responsible for assessing and optimizing the existing organization, customer journey, operating processes, and technology to build a scalable, proactive, and performance-driven Client Success and Implementation organization. Own and deliver GRR, renewal revenue, and renewal-related price-increase targets across all product families, with shared accountability for NRR alongside Sales. Own the renewal number from start to finish, including renewal forecasting, pipeline management, contract negotiation, and on-time execution. Develop and execute a segmented pricing and renewal strategy that achieves annual price-increase targets while balancing customer value realization, price sensitivity, and retention risk. Identify and qualify expansion, upsell, and cross-sell opportunities within the existing customer base and partner with Sales and Marketing to convert them. Develop and execute proactive retention strategies that identify and address customer risk well in advance of renewal, reducing reliance on reactive save efforts. Develop, validate, and operationalize a customer health framewor",
       "domain": "",
       "sector": "",
       "unit": "",
@@ -23182,6 +23318,33 @@
       "contextKey": "51bd34ffa122ea7d321737f22b0346127180e59be50278d2f2284943affe531b",
       "maxBase": null,
       "dutyEvidence": "Softdocs is a leading remote enterprise Software as a Service (SaaS) company serving higher education, K-12, and state and local government. Our cloud-based platform, Etrieve, brings together document management, electronic forms, workflow automation, electronic signatures and intelligent document processing. It helps organizations replace paper, manual processes and legacy systems with simpler, more connected digital experiences. For 28 years, we've worked to promote educational and governmental equity by eliminating inefficiencies. Today, more than 1,000 education and government organizations rely on Softdocs to modernize operations and better serve their communities. Our core values of candor, collaboration, curiosity, grit and inclusivity shape how we build and how we work. AI is changing what teams can pull off, and we want someone who sees the possibilities and gets straight to work. As our AI Enablement Manager, you’ll be a force multiplier for Softdocs, partnering with every department to put AI to work securely, unlock transformative efficiencies, and deliver a better experience for our staff and clients. You’ll turn our AI strategy into results and turn “wouldn’t it be great if…” into something people can actually put to work. Redesign how work gets done. Partner with department leaders to rethink workflows with AI, including agents where they make a measurable difference. Evaluate build-versus-buy, deliver solutions yourself, and help teams build and deploy their own. Share accountability with business owners for results/ROI of key initiatives (e.g., more support questions resolved through self-service, faster RFP turnaround, shorter client implementation timelines, etc.). Run enablement programs. Lead company-wide and department-specific programs that give employees the training, resources and hands-on support they need. Build confidence and enthusiasm through campaigns, workshops, demos and coaching that show people how to use AI in their everyday work. Scale what works. Make successful solutions reusable, repeatable, and easy for other teams to adopt and build on. Develop shared skills, knowledge and resources, connect related efforts, and work with departments to keep the underlying knowledge accurate, current and appropriately accessible. Stay ahead of the curve. Keep up with emerging AI capabilities and put promising ones to the test. Recommend and implement improvements to our tools and practices , and bring practical insights to our AI strategy and governance. Support secure platform administration. Support day-to-day administration of core AI platforms, including access, configurations, connectors and troubleshooting. Build approved security, privacy and compliance requirements into every solution and training program, protecting company and client data throughout design, implementation, and ongoing use. Measure impact. Track and report on AI adoption and business impact across Softdocs. Work with business owners to set baseli"
+    },
+    {
+      "id": "lever:softdocs:e02a32f1-3d41-47a4-b21f-2e4acb5261f2",
+      "company": "Softdocs",
+      "title": "VP of Engineering",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/softdocs/e02a32f1-3d41-47a4-b21f-2e4acb5261f2",
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "Full-time",
+      "posted": "2026-12-21",
+      "contextKey": "ac75e504972f5f8395ff6a8d4ea41f0de8cdc68ba400b123d9aa9d7816480f6d",
+      "fingerprint": "03c6986769667b6ea6f5cd07d74454c20b76249c4feb5a4fc7315ed995684bcf",
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 13,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "lever:softdocs",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "Softdocs is a leading remote enterprise Software as a Service (SaaS) company serving higher education, K-12, and state and local government. Our cloud-based platform, Etrieve, brings together document management, electronic forms, workflow automation, electronic signatures, and intelligent document processing. It helps organizations replace paper, manual processes, and legacy systems with simpler, more connected digital experiences. For 28 years, we've worked to promote educational and governmental equity by eliminating inefficiencies. Today, more than 1,000 education and government organizations rely on Softdocs to modernize operations and better serve their communities. We're building the next generation of Etrieve on AWS as a single, shared platform with AI at its core. AI will read incoming documents, evaluate them against each institution's rules, and move requests through the appropriate workflows, with staff retaining oversight and approval. Over the next several years, we'll migrate our existing customers to the new platform. At the same time, we're changing how our engineering organization develops software. We're adopting AI coding agents as a primary means of writing code, with engineers responsible for architecture, design, validation, and the quality of what we ship. Reporting directly to the Chief Product and Technology Officer (CPTO), you'll have responsibility for the entire engineering organization, from technical strategy and architecture to delivery, people and cloud operations. You'll join early enough to shape the technical direction, challenge the current plan, and decide how to organize and develop the team. In your first year, you'll be expected to ship the first release of the new platform, begin migrating customers, and maintain the reliability and performance of the Etrieve platform they depend on today. This is a hands-on leadership role for someone who enjoys working through difficult technical problems as much as building and leading an engineering organization. Build and deliver the next generation of Etrieve. Partner with the CPTO and Product leadership to translate the product vision into a technical strategy, architecture and delivery plan. Lead execution from the first release through customer adoption and continued development. Establish an AI-first engineering organization. Make AI coding agents, including Claude Code, a core part of how we develop software. Establish the engineering practices, automated testing, quality controls and review processes needed to use them effectively at scale. Measure their impact on delivery speed, quality and cost. Own technical direction and architecture. Make and guide critical decisions around platform architecture, data, integrations, scalability, security and maintainability. Stay close enough to the code and the teams to understand the trade-offs behind those decisions. Lead customer migration. Develop and execute a phased migration strategy that preserves each customer's"
     },
     {
       "id": "lever:Wayground:fbf0c802-5072-4732-8909-65e869d1801a",
@@ -23934,6 +24097,40 @@
       "employment": "Full Time",
       "contextKey": "9c9f68d4ea9a7d5b41bacbd1d49412ddb1cc226f3bd017b42bd54e0fe40797f6",
       "dutyEvidence": "As the Associate Director of B2B Media Strategy, you will lead enterprise and growth-stage clients in translating complex business goals into measurable marketing outcomes. You’ll shape integrated go-to-market strategies that connect media, operations, and revenue alignment—ensuring impact from first impression to closed-won revenue. Operational consulting: Apply proven frameworks (maturity maps, resource models, digital transformation strategies) to design scalable martech, adtech, and datatech solutions. Sales and marketing alignment: Deploy tactics that accelerate impression-to-revenue velocity across revenue teams. You’ll collaborate with channel specialists, client services, and analytics teams while engaging directly with sales and marketing leaders at client organizations. This role requires executive presence, deep B2B expertise, and the ability to bridge strategic vision with hands-on execution in fast-moving, competitive markets. Designing integrated B2B go-to-market media strategies that leverage paid, owned, and earned channels to drive measurable pipeline and revenue. Leading cross-channel media efforts across Paid Search, Paid Social, Programmatic (Display, Video, OTT, Audio, DOOH), SEO, content syndication, and PR. Developing advanced audience strategies using ABM platforms (e.g., Demandbase, 6sense) and CRM/marketing automation data for precision targeting. Partnering with creative teams to align messaging to B2B buyer journeys, industry verticals, and decision-maker personas. Partnering with Client Services to develop frameworks for business reviews, leading the storytelling of cross-channel insights Providing client and industry-specific thought leadership Driving strategic ideation and innovation across your clients and within the organization, facilitating new channel exploration and new partner RFPs Operational Consulting & Design Aligning sales and marketing strategies, processes, and KPIs to optimize impression-to-revenue velocity. Designing solutions that may also require direct platform execution in CRM and marketing automation systems such as Salesforce, HubSpot, Marketo, Pardot, or Dynamics to implement process improvements, workflows, and integrations. Mentoring team members to strengthen skills in both B2B media strategy and consultative operational design. 4-6 years of hands-on experience planning, activating, and optimizing multi-channel B2B media campaigns across Paid Search, Paid Social, and Programmatic (Display, Video, OTT, Audio, DOOH). Proven ability to connect full-funnel media strategies to measurable outcomes including pipeline acceleration, sales velocity, and ROI. Tagging & tracking: Google Tag Manager (GTM) or equivalent Ad platforms: DSPs (The Trade Desk, DV360), LinkedIn Ads, Google Ads, Meta Ads, and other social ad platforms Expertise in audience segmentation, creative alignment, and measurement planning using ABM platforms (Demandbase, 6sense) and intent data sources (Bombora, G2, LinkedIn). Operati"
+    },
+    {
+      "id": "oracle:pearson:25608",
+      "company": "Pearson",
+      "title": "Specialist, Service Management",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25608",
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "Full time",
+      "posted": "2026-12-22",
+      "contextKey": "cc8dd1a0af2af1343d0c53ac418c9decb1fac8c3d4a2b5b1e5002f1176eeffd3",
+      "fingerprint": "e2ad72a0eb510026e95aae4e2b7f04cf4ed783739654c289094c9f07d9996320",
+      "requirements": [
+        "Bachelor's degree in Business, Information Systems, Analytics, Education, Technology, or related field.",
+        "2-4 years of experience in Business Analysis, Operations Analysis, Process Improvement, Product Support or a related role.",
+        "Experience collaborating with cross-functional stakeholders.",
+        "Experience working in education, virtual schools, edtech, or digital product environments.",
+        "Experience with Jira, Confluence, Microsoft Power Platform, analytics tools, or similar platforms."
+      ],
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 16,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "oracle:pearson",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "Specialist Service Management (IC20) Pearson Virtual Schools (PVS) is seeking an analytical and detail-oriented Business Analyst to support business and product decisions through data analysis, process evaluation, and stakeholder collaboration. This role serves as a key partner between business stakeholders, Product Management, School Operations, Technology, and Engineering teams. The Business Analyst contributes to discovery activities, research, business process analysis, requirements documentation, and solution validation efforts supporting students, families, educators, and school operations. The ideal candidate combines strong analytical skills with curiosity, systems thinking, problem-solving abilities, and a desire to build expertise in business analysis practices. Success in this role requires effective collaboration, ability to work effectively within defined objectives and evolving priorities, attention to detail, and the ability to translate business needs into actionable recommendations and requirements that are aligned to business objectives. This role helps identify opportunities to improve processes, enhance user experiences, and support scalable solutions aligned with organizational priorities. Conduct stakeholder interviews, process reviews, and requirements gathering sessions with support from senior team members when appropriate. Requirements Management Develop and maintain business requirements, process flows, user stories, use cases, and acceptance criteria. Support stakeholder alignment by facilitating discussions and documenting decisions. Ensure requirements support defined business objectives and success measures. Compliance Support, Application Governance & Data Governance Partner with Compliance, Product, Operations, and Data teams to support appropriate review, decision-making, and implementation. Serve as an SME on enrollment matters to support PVS teams in the areas of renewals, RFP’s, SOA, and Charter Applications. Develop insights and recommendations that support prioritization and business decision-making. Partner closely with Product Management, Engineering, Operations, Customer Success, Data & Analytics, Compliance, and School Leadership teams. Participate in workshops and cross-functional working sessions to gather information and support decision-making. Actively manage dependencies, risks, assumptions, and business impacts throughout the initiative lifecycle. Support testing, validation, and implementation activities to ensure business requirements are met. Required Qualifications Bachelor's degree in Business, Information Systems, Analytics, Education, Technology, or related field. 2-4 years of experience in Business Analysis, Operations Analysis, Process Improvement, Product Support or a related role. Experience using Salesforce or similar enterprise applications. Experience working in education, virtual schools, edtech, or digital product environments. Experience supporting product development, operational"
     },
     {
       "id": "oracle:pearson:26033",
@@ -25765,7 +25962,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4695-1",
       "posted": "2026-10-29",
-      "checked": "2026-12-17",
+      "checked": "2026-12-22",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -26232,7 +26429,7 @@
       "location": "Ohio / United States",
       "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/Ohio-USA/Learning-Designer_R2026-1373",
       "posted": "2026-11-20",
-      "checked": "2026-12-17",
+      "checked": "2026-12-22",
       "requirement": "3+ years of experience in building instructional materials, learning development, digital learning, or a related field.",
       "rationale": "Use curriculum design, multimedia and web prototypes, assessment, and iterative revisions. Adult educator mentoring is the closest link to their workforce-learning audience.",
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
@@ -27992,19 +28189,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/medtrainer-inc-credentialing-implementation-specialist",
-      "company": "MedTrainer, Inc.",
-      "title": "Credentialing Implementation Specialist",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Implementation. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States URL: http://www.medtrainer.com Company Description MedTrainer is the only all-in-one compliance platform purpose-built for healthcare organizations, by healthcare professionals. For over 13 years, we have helped healthcare teams remain audit-ready and confident in their regulatory compliance through continuous innovation and deep industry expertise. Our cloud-based platform unifies learnin",
-      "fit": 12,
-      "location": "USA Only",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/duolingo-lead-strategic-engagement-manager-mexico",
       "company": "Duolingo",
       "title": "Lead Strategic Engagement Manager, Mexico",
@@ -28182,19 +28366,6 @@
       "dutyEvidence": "Headquarters: Remote - US Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its memb",
       "fit": 11,
       "location": "Anywhere in the World",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/model-n-associate-customer-engagement-director",
-      "company": "Model N",
-      "title": "Associate Customer Engagement Director",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Engagement. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote, US Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what they build. If you are energized by helping healthcare organizations get government pricing pro",
-      "fit": 11,
-      "location": "USA Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -28733,6 +28904,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/lyra-health-design-operations-manager",
+      "company": "Lyra Health",
+      "title": "Design Operations Manager",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outco",
+      "fit": 9,
+      "location": "USA Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/chime-financial-inc-senior-manager-learning-programs-training-delivery",
       "company": "Chime Financial, Inc",
       "title": "Senior Manager, Learning Programs & Training Delivery",
@@ -28915,32 +29099,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote",
-      "company": "Norbeck Technologies Inc",
-      "title": "Auto Transport Dispatcher & Operations Coordinator (Remote)",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States URL: https://www.norbecktech.com Benefits: Health insurance Paid time off 401(k) Dental insurance Vision insurance Job Title: Auto Transport Dispatcher & Operations Coordinator (Remote) Company: Norbeck Auto Logistics (a division of Norbeck Technologies, Inc.) Website: norbeckauto.com Location: Remote (U.S.-based; East Coast / EST preferred) Schedule: Full-Time, Monday – Friday, 8:30 AM – ",
-      "fit": 8,
-      "location": "USA Only",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations",
-      "company": "Hi Rasmus",
-      "title": "Senior Product Manager, Integrations",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States - Remote About Hi Rasmus & the Role 🤝 Reports to : Rob Fox, Chief Product Officer 💼 Department : Product 📍 Location : Remote, United States ⏳ Employment : Full-time, Exempt 👥 Direct reports : None 💰 Compensation : Range of $135,000 to $150,000 annually 🕜 Working Hours: Flexible within US time zones. Because this role partners closely with our Denmark-based team, some morning overlap ",
-      "fit": 8,
-      "location": "USA Only",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
       "company": "JetBrains",
       "title": "Technical Program Manager - Business Systems",
@@ -28993,6 +29151,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote",
+      "company": "Norbeck Technologies Inc",
+      "title": "Auto Transport Dispatcher & Operations Coordinator (Remote)",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States URL: https://www.norbecktech.com Benefits: Health insurance Paid time off 401(k) Dental insurance Vision insurance Job Title: Auto Transport Dispatcher & Operations Coordinator (Remote) Company: Norbeck Auto Logistics (a division of Norbeck Technologies, Inc.) Website: norbeckauto.com Location: Remote (U.S.-based; East Coast / EST preferred) Schedule: Full-Time, Monday – Friday, 8:30 AM – ",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations",
       "company": "Coinbase",
       "title": "Manager, WFM CX Operations",
@@ -29027,6 +29198,19 @@
       "dutyEvidence": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatri",
       "fit": 8,
       "location": "Anywhere in the World",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations",
+      "company": "Hi Rasmus",
+      "title": "Senior Product Manager, Integrations",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States - Remote About Hi Rasmus & the Role 🤝 Reports to : Rob Fox, Chief Product Officer 💼 Department : Product 📍 Location : Remote, United States ⏳ Employment : Full-time, Exempt 👥 Direct reports : None 💰 Compensation : Range of $135,000 to $150,000 annually 🕜 Working Hours: Flexible within US time zones. Because this role partners closely with our Denmark-based team, some morning overlap ",
+      "fit": 8,
+      "location": "USA Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -29105,6 +29289,19 @@
       "dutyEvidence": "Headquarters: -REMOTE, BULGARIA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinki",
       "fit": 8,
       "location": "Anywhere in the World",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+      "company": "Hi Rasmus",
+      "title": "Senior Product Manager, Workforce Management & Staff Competency",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Â About Hi Rasmus & the Role ð¤ Reports to : Chief Product Officer ð¼ Department : Product ð Location : Remote in the United States â³ Employment : Full-time ð¥ Direct reports :Â None ð° Compensation : Range of $135,000 to $150,000 annually ð Working Hours : Flexible within US time zones. Because this role partners closely with our Denmark-based team, some morning overlap with European hours matters mo",
+      "fit": 7,
+      "location": "US Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -29980,6 +30177,19 @@
       "posted": ""
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/senior-instructional-designer-88/",
+      "company": "DaVita Kidney Care",
+      "title": "Senior Instructional Designer",
+      "track": "Learning & curriculum",
+      "reason": "Matched role terms: Instruction. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Senior Instructional Designer DaVita Kidney Care Employee, Full-Time $62k – $95k Remote Denver, CO Senior Instructional Design Dec 22, 2026",
+      "fit": 5,
+      "location": "$62k – $95k Remote Denver, CO Senior",
+      "checked": "2026-12-22",
+      "posted": "2026-12-22"
+    },
+    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/4326/quill.org-college-district-account-manager-implementation-renewals/",
       "company": "Quill.org",
@@ -30132,6 +30342,19 @@
       "dutyEvidence": "Compensation: $120,000-$180,000 Location: United States â Remote or Omaha, NE - Hybrid Â The job:Â As a Senior Product Manager on Buildertrendâs Financials team, youâll shape the tools that hundreds of thousands of builders use to manage costs and protect profitability. Youâll lead work from discovery through delivery, working closely with customers, designers, engineers, and cross-functional leaders.Â Weâr",
       "fit": 4,
       "location": "US Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication",
+      "company": "GitLab",
+      "title": "Staff Product Manager, Authentication",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same pri",
+      "fit": 4,
+      "location": "UK Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -30683,27 +30906,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590323/scadhome-program-coordinator/",
-      "company": "SCAD",
-      "title": "SCADhome Program Coordinator",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "As a program coordinator with SCADhome — the university’s student and family concierge service — you will coordinate and implement departmental initia",
-      "fit": 3,
-      "location": "Savannah, Georgia, United States",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590322/events-operations-manager/",
-      "company": "SCAD",
-      "title": "Events Operations Manager",
+      "url": "https://careers.insidehighered.com/job/3590481/manager-make-it-center-operations-and-guest-experience/",
+      "company": "Austin Community College",
+      "title": "Manager, Make It Center Operations & Guest Experience",
       "track": "Program operations",
-      "reason": "Matched role terms: Operations. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "As an events operations manager, you will ensure that measurable outcomes are supported by accurate data and that results are organized for the presid",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Manager, Make It Center Operations & Guest Experience Austin Community College Job Posting Closing Times: Job postings are removed from adve",
       "fit": 3,
-      "location": "Savannah, Georgia, United States",
+      "location": "Austin",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -30968,15 +31178,41 @@
       "posted": ""
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590320/academic-administrative-asstistant/",
-      "company": "SCAD",
-      "title": "Academic Administrative Asstistant",
-      "track": "Other",
-      "reason": "Matched role terms: Academic. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "As an academic administrative assistant, you will provide administrative support for various projects and initiatives to the university’s academic ser",
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/clinical-training-lead-i/",
+      "company": "AbbVie",
+      "title": "Clinical Training Lead I",
+      "track": "Learning & curriculum",
+      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Clinical Training Lead I AbbVie Employee, Full-Time $110k – $209k Remote Chicago, IL Mid-level Instructional Design Dec 22, 2026",
       "fit": 2,
-      "location": "Savannah, Georgia, United States",
+      "location": "$110k – $209k Remote Chicago, IL Mid-level",
+      "checked": "2026-12-22",
+      "posted": "2026-12-22"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590476/associate-dean-research-innovation-and-strategic-partnerships-and-assoc-full-professor/",
+      "company": "Cleveland State University",
+      "title": "Associate Dean, Research, Innovation & Strategic Partnerships and Assoc/Full Professor",
+      "track": "Other",
+      "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Cleveland State University Associate Dean, Research, Innovation & Strategic Partnerships and Assoc/Full Professor College of Health, Dean's Office ...",
+      "fit": 2,
+      "location": "Cleveland, Ohio (US)",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590284/open-rank-tenure-track-or-tenured-faculty-position-at-the-rank-of-assistant-associate-or-full-prof/",
+      "company": "Tennessee Technological University",
+      "title": "Open Rank-tenure-track or tenured faculty position at the rank of Assistant, Associate, or Full Prof",
+      "track": "Other",
+      "reason": "Matched role terms: faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Tennessee Tech University invites a tenure track or Tenured Faculty at rank of Assistant, Associate, or Full Professor with start date of Aug 1st",
+      "fit": 2,
+      "location": "Cookeville, Tennessee",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -31111,32 +31347,6 @@
       "posted": ""
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/lead-learning-experience-designer-4/",
-      "company": "UKG",
-      "title": "Lead Learning Experience Designer",
-      "track": "Other",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Lead Learning Experience Designer UKG Employee, Full-Time $94k – $134k Remote United States Senior Learning Experience Design (LXD) Dec 21, 2026",
-      "fit": 1,
-      "location": "$94k – $134k Remote United States Senior",
-      "checked": "2026-12-22",
-      "posted": "2026-12-21"
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/associate-director-immunology-training/",
-      "company": "AbbVie",
-      "title": "Associate Director, Immunology Training",
-      "track": "Other",
-      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Associate Director, Immunology Training AbbVie Employee, Full-Time $142k – $269k Remote Chicago, IL Director+ Enablement Dec 21, 2026",
-      "fit": 1,
-      "location": "$142k – $269k Remote Chicago, IL Director+",
-      "checked": "2026-12-22",
-      "posted": "2026-12-21"
-    },
-    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/1806/senior-product-manager/",
       "company": "Imagine Learning",
@@ -31148,6 +31358,19 @@
       "location": "Remote",
       "checked": "2026-12-22",
       "posted": "2026-12-01"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590485/ethnic-studies-faculty-full-time-tenure-track-/",
+      "company": "Monterey Peninsula College",
+      "title": "Ethnic Studies Faculty ( Full-time, Tenure-track)",
+      "track": "Other",
+      "reason": "Matched role terms: Faculty. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Monterey Peninsula College Ethnic Studies Faculty ( Full-time, Tenure-track) Salary: $83,098.00 - $126,970.00 Annually Job Type: Full-time",
+      "fit": 1,
+      "location": "Monterey",
+      "checked": "2026-12-22",
+      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -31358,6 +31581,32 @@
       "posted": ""
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590479/open-rank-professor-academic-program-director-data-analytics/",
+      "company": "MGH Institute of Health Professions",
+      "title": "Open Rank Professor, Academic Program Director, Data Analytics",
+      "track": "Other",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Site: The General Hospital Corporation Mass General Brigham relies on a wide range of professionals, including doctors, nurses, business people, tech",
+      "fit": 0,
+      "location": "Charlestown-MA",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590475/research-associate-school-of-social-science-36-month-appointment/",
+      "company": "Institute for Advanced Study",
+      "title": "Research Associate - School of Social Science - 36 month appointment",
+      "track": "Other",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Institute for Advanced Study (IAS) seeks an experienced qualitative researcher and ethnographer.",
+      "fit": 0,
+      "location": "Princeton, New Jersey (US)",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "Hope thru Soap, Inc.",
@@ -31528,17 +31777,16 @@
     {
       "company": "Allego",
       "status": "ok",
-      "count": 16
+      "count": 14
     },
     {
       "company": "American Institutes for Research",
       "status": "ok",
-      "count": 30
+      "count": 28
     },
     {
       "company": "American Red Cross",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Amira Learning",
@@ -31576,12 +31824,12 @@
     {
       "company": "Brainlabs",
       "status": "ok",
-      "count": 16
+      "count": 15
     },
     {
       "company": "BrainPOP",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "company": "brightwheel",
@@ -31613,12 +31861,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Cengage Group",
       "status": "partial",
-      "count": 20
+      "count": 21
     },
     {
       "company": "CivicActions",
@@ -31692,12 +31941,12 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 29
+      "count": 28
     },
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 229
+      "count": 235
     },
     {
       "company": "DonorsChoose",
@@ -31722,7 +31971,7 @@
     {
       "company": "Edmentum",
       "status": "ok",
-      "count": 33
+      "count": 31
     },
     {
       "company": "EdReports",
@@ -31758,7 +32007,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 79
+      "count": 80
     },
     {
       "company": "FanDuel",
@@ -31814,7 +32063,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 25
+      "count": 27
     },
     {
       "company": "Girls Who Code",
@@ -31824,7 +32073,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 230
+      "count": 231
     },
     {
       "company": "GoGuardian",
@@ -31844,7 +32093,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 78
+      "count": 77
     },
     {
       "company": "HigherEdJobs",
@@ -31880,12 +32129,12 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 52
+      "count": 55
     },
     {
       "company": "Idealist",
-      "count": 6,
-      "unique": 6,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -31906,7 +32155,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 3,
+      "candidates": 6,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31927,7 +32176,7 @@
     {
       "company": "Intermedia",
       "status": "ok",
-      "count": 62
+      "count": 64
     },
     {
       "company": "ISC2",
@@ -32020,7 +32269,7 @@
     {
       "company": "Newsela",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "OpenAI",
@@ -32088,7 +32337,7 @@
     {
       "company": "PrizePicks",
       "status": "ok",
-      "count": 18
+      "count": 17
     },
     {
       "company": "Procare Solutions",
@@ -32125,7 +32374,7 @@
       "count": 99,
       "unique": 96,
       "matched": 3,
-      "candidates": 16,
+      "candidates": 17,
       "actionable": 0,
       "status": "ok"
     },
@@ -32151,17 +32400,16 @@
     {
       "company": "Riot Games",
       "status": "ok",
-      "count": 190
+      "count": 189
     },
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 318
+      "count": 319
     },
     {
       "company": "Scholastic",
-      "status": "partial",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "SchooLinks",
@@ -32171,7 +32419,7 @@
     {
       "company": "Seesaw",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "company": "Skillsoft",
@@ -32194,7 +32442,7 @@
     {
       "company": "Softdocs",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "company": "Springboard",
@@ -32207,13 +32455,12 @@
     },
     {
       "company": "Stride",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Submittable",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "company": "Summit",
@@ -32232,8 +32479,8 @@
     {
       "company": "Teamed for Learning",
       "count": 15,
-      "unique": 14,
-      "matched": 1,
+      "unique": 15,
+      "matched": 0,
       "candidates": 3,
       "actionable": 0,
       "status": "ok",
@@ -32290,8 +32537,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "partial",
-      "count": 73
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -32320,8 +32566,8 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1879,
-      "unique": 1811,
+      "count": 1895,
+      "unique": 1827,
       "matched": 17,
       "candidates": 206,
       "actionable": 1,
@@ -32355,8 +32601,7 @@
     },
     {
       "company": "Western Governors University",
-      "status": "partial",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
