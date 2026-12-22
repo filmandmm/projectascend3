@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T16:51:22.679Z",
+  "checkedAt": "2026-12-22T22:01:04.421Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -2425,7 +2425,7 @@
         "Experience working with communities near large infrastructure, energy, construction, or industrial projects."
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "ready",
       "track": "Program operations",
       "fit": 12,
@@ -3790,7 +3790,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 11,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:brainpop",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -5404,7 +5404,7 @@
         "Experience delivering career coaching in an entirely remote format"
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -10540,7 +10540,7 @@
         "Familiarity with U.S. Government customers and the operational, security, and regulatory constraints that shape their environments. We also welcome candidates with relevant experience in other complex or regulated industries."
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 17,
@@ -11360,6 +11360,41 @@
       "requirement": ""
     },
     {
+      "id": "greenhouse:gitlab:8974523002",
+      "company": "GitLab",
+      "title": "Senior Automation Engineer, IT",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002",
+      "domain": "",
+      "sector": "",
+      "unit": "Corporate IT",
+      "employment": "",
+      "posted": "2026-12-22",
+      "contextKey": "49eab3ed2ca7a4b3e4dbd51619b6d87859980cc6cca4542170c2387f4c3b76e1",
+      "fingerprint": "5d1cb12c0dcb76e9463a501af339c9d8fdba4f73d348d62519f2616b39b8aafc",
+      "pay": "$104,800–$176,400",
+      "salaryQuote": "United States Salary Range $104,800 — $176,400 USD",
+      "requirements": [
+        "Experience with change control and audit practices for IT systems, including SOX or SOC 2 environments.",
+        "Experience running workloads in a major public cloud; working knowledge across all three (AWS, GCP, and Azure) is a plus.",
+        "Experience with endpoint management platforms such as Fleet, JAMF, and Intune is a plus.",
+        "Experience with workflow automation and iPaaS tooling (Okta Workflows, Workato, Serval, or similar) and with an ITSM platform; experience with a major ITSM platform is a plus.",
+        "Broad, hands-on experience with AI in IT, including AI-enabled service capabilities such as virtual agents, AI search, and agentic resolution, and a record of using them to resolve requests without human intervention."
+      ],
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 15,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 176400,
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. Staff Automation Engineer, IT is a senior, hands-on engineering role for an engineer who is comfortable automating across a broad set of platforms and has deep, practical experience applying AI to IT and other parts of the business. You'll own the systems and integrations behind the employee lifecycle, onboarding, role changes, and offboarding, and you'll build them with SRE practices behind them so they are observable and reliable. You'll be a technical partner of GitLab's ITSM platform and the AI capabilities layered on top of it, designing virtual agents, agentic workflows, and knowledge experiences that resolve requests before they ever become tickets. You'll own the engineering and administration of our collaboration stack, including Zoom (Zoom Rooms, webinars, and user management), Google Workspace, and Slack, along with our enterprise AI platforms, including Claude and ChatGPT. You'll also own shared IT infrastructure across our cloud footprint. Working with our AI-enabled ITSM and Serval, you'll replace repetitive manual work with durable automation, and you'll partner with End User Services, Security, People, and Finance to scale those solutions company-wide. You'll be measured on automation coverage of lifecycle processes, AI deflection rates, and the reliability of the systems you build. Design, build, and own end-to-end automation for the employee lifecycle - onboarding, transfers, role changes, and offboarding - so provisioning and deprovisioning across identity, Google Workspace, Slack, Zoom, and endpoint systems happen accurately and with minimal human touch. Serve as the technical owner of GitLab's ITSM platform, including service catalog design, workflow, request/incident/change processes, integrations, and platform upgrades. Design and build AI-powered automations for ITSM and IT operations using LLMs such as Claude and GPT, including agents, tool and connector integrations, and prompt and evaluation practices that keep result"
+    },
+    {
       "id": "greenhouse:gitlab:8976375002",
       "company": "GitLab",
       "title": "Community & Belonging Partner",
@@ -11652,7 +11687,7 @@
       "id": "greenhouse:gitlab:8981301002",
       "company": "GitLab",
       "title": "Counsel, Senior Compliance Specialist",
-      "location": "Remote, Netherlands",
+      "location": "Remote, Netherlands; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
       "posted": "2026-12-15",
       "fingerprint": "3d74e78c5cde092e4e7952fe167d6bb5b8e1c8f5e7b32cba6b55ce00a5e4aa18",
@@ -11661,7 +11696,7 @@
         "Helpful, not required: cross-border works council or employment law experience, team member relations or people operations experience, or proficiency in German, Dutch, or French."
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "excluded",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
@@ -11677,7 +11712,7 @@
       "sector": "",
       "unit": "Legal",
       "employment": "",
-      "contextKey": "193ac10463c668f48546c1213d5ca379c67df8386b6f0d2471fa0b5e3cf9e11c",
+      "contextKey": "7b0991e3c0c75e956f5dfbc41075ba04032fcf341d7c3a04248e6b7ab673c90f",
       "maxBase": null,
       "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. This is a remote role based in Europe. As Counsel, Senior Compliance Specialist, you will take on an important role with GitLab’s growing Litigation & Employment team, advising the business on employment law across EMEA, from performance management and leave to team member relations and employment policies. You will also support our works council advisory team, helping GitLab teams understand when local law requires them to inform, consult, or reach agreement with a council, and supporting those discussions from first proposal to final approval. You will work alongside experienced employment lawyers and works council specialists, with room to grow your general employment practice across EMEA over time. Support the VP and Assistant General Counsel, and Director, Employment Legal on European employment law matters, such as performance management, leave, and team member relations. Support engagement with GitLab's works councils in Germany, the Netherlands, and France. Discuss proposed workplace changes with council representatives and negotiate agreements where required. Work with the People team and Legal Operations to coordinate proposals, identify when local legal advice is needed, and turn that advice into clear recommendations. Ability to manage several matters at once, coordinate input from different teams, and follow each matter through to a decision or approval. Helpful, not required: cross-border works council or employment law experience, team member relations or people operations experience, or proficiency in German, Dutch, or French. You will join our Litigation & Employment team. We support GitLab throughout the employment relationship and work closely with People Business Partners, Team Member Relations, and Legal Operations. How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Growth and Development Fund Country Hiring Guidelines: GitLab hires new team members in countries around the worl"
     },
@@ -12121,7 +12156,7 @@
         "Bachelor's degree in a relevant field, such as finance or accounting"
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 15,
@@ -15190,7 +15225,7 @@
         "Experience in the Daily Fantasy Sports or gaming industry is preferred."
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -22975,7 +23010,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 12,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "lever:peoplegrove",
       "rationale": "",
       "checks": [
@@ -23072,7 +23107,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 14,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "lever:peoplegrove",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -23163,7 +23198,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 13,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "lever:peoplegrove",
       "rationale": "",
       "discovery": [
@@ -25090,7 +25125,7 @@
         "Experience working with globally distributed Product and Engineering teams."
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
@@ -25682,6 +25717,38 @@
       "contextKey": "d9d0a3103d42787b474973bb6d0a84e1ddfc683ad77c612faedd8bd9113595de",
       "maxBase": null,
       "dutyEvidence": "M-Files is the leading platform for AI-native information management. Its metadata-driven architecture, embedded workflow engine and built-in AI (including the Aino assistant) let customers find information faster, automate business processes, and strengthen security and compliance, without moving content out of the systems where it already lives. Headquartered in Finland with teams worldwide, M-Files is investing in the next phase of the platform: agentic AI, intelligent metadata and process automation, and open integration with the wider enterprise AI ecosystem. As a Sales Engineer, you help shape how customers adopt that future. Reporting to the Manager, Sales Engineering, you are the technical authority in the sales cycle: a curious, metric-driven problem solver who is equally at ease in a discovery call, a live build and a code editor. You will uncover customers' real business problems, design AI and automation solutions on the M-Files platform, and prove their value through tailored demos and proofs of concept. You will work closely with Sales, Services, Product and Engineering to turn what you learn from customers into wins and into a better product. Pre-sales and discovery Partner with Account Executives to run structured discovery, qualify opportunities and map customer pain points to measurable business outcomes. Design and demonstrate AI-powered solutions on M-Files: intelligent metadata and classification, AI assistants, document and data extraction, workflow automation and agent-driven processes. Advise customers on responsible AI adoption: data quality, security, access control, governance and regulatory compliance. Document technical requirements, integration needs and proposed solution designs with the M-Files Services and implementation teams for a smooth hand-off. Provide technical thought leadership through workshops, webinars, solution briefs and reusable demo assets. Relationships and sales support 3+ years in a pre-sales, solution consulting or technical consulting role supporting complex software sales cycles, ideally enterprise SaaS, content services, workflow or automation. Working programming knowledge: comfortable reading and writing code in languages such as Python, JavaScript/TypeScript or C#, and working with REST APIs, JSON, webhooks and SQL. Practical understanding of modern AI: large language models, retrieval-augmented generation (RAG), prompt design, AI agents and tool use, and the Model Context Protocol (MCP) or similar integration standards, plus clear views on accuracy, hallucination risk, data privacy and AI governance. Experience with automation and integration platforms and patterns (workflow engines, iPaaS or low-code tools, event-driven integrations). Metric-driven: you set goals, track results such as POC win rate, demo-to-opportunity conversion and sales cycle impact, and adjust based on evidence. Experience with document management, enterprise content management (ECM), metadata-driven or intelligent d"
+    },
+    {
+      "id": "workable:m-files:BA5B7DB1A1",
+      "company": "M-Files",
+      "title": "Marketing Project Manager (UK Based)",
+      "location": "Ireland",
+      "url": "https://apply.workable.com/j/BA5B7DB1A1",
+      "domain": "",
+      "sector": "",
+      "unit": "Marketing",
+      "employment": "",
+      "posted": "",
+      "contextKey": "abbfd88d9658d1f513373be10b308a62776179bca775f04094eb242b0d0b0adc",
+      "fingerprint": "a967d781ea60428ae6637cf11ebf1d3fe2167b88034e7b1e7bfcf03470a838e4",
+      "requirements": [
+        "Experience. 3 – 5 years in B2B technology marketing, project/program management, market research, competitive intelligence, analyst relations coordination, or related work; enterprise software or SaaS experience preferred.",
+        "Education. Bachelor’s degree in marketing, communications, business, or a related field, or equivalent practical experience.",
+        "Experience in document management, intelligent automation, content services, ERP, or CRM software categories"
+      ],
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 9,
+      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "source": "workable:m-files",
+      "checks": [
+        "Confirm base pay.",
+        "Confirm remote eligibility from Kentucky."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "M-Files is redefining how work gets done. Our context-first document management system offers purpose-built business use cases—spanning universal and industry-specific workflows—to enable secure collaboration, automate processes, and ensure governance. Unlike traditional systems, M-Files organizes content around the context of your business, connecting documents to related people, projects, and transactions. With our unique metadata-driven architecture, organizations can model content in line with their business processes, unify information across silos, and apply AI at scale. The result is greater productivity, reduced risk, and smarter, faster decisions for over 6,000 customers in 100+ countries. We are seeking an organized, curious, and analytically minded Marketing Project Manager to coordinate analyst relations (AR) engagement and turn competitive and market information into practical insights. This hands-on role keeps briefings, inquiries, analyst evaluations, research tracking, and competitive deliverables on schedule. Working with senior Product Marketing and AR leadership, the manager translates analyst and competitor signals into clear updates that help Product, Sales, and Marketing make informed decisions. This is a program execution and analysis role, not ownership of the global AR strategy or senior analyst relationships. Location: Remote, United Kingdom or Ireland. Analyst submission evaluation project management. Own project plans, milestones, evidence requests, submission trackers, version control, and internal reviews for evaluations such as Gartner Magic Quadrant, Forrester Wave, and IDC MarketScape, under the direction of senior AR leadership. Research and market monitoring. Monitor relevant analyst publications, category developments, customer buying trends, and competitive announcements; summarize implications and distribute concise, sourced updates to stakeholders. Sales and GTM enablement. Partner with Product Marketing and Sales Enablement to update battlecards, objection-handling points, analyst recognition summaries, and competitive talking points, following approvals and usage rights. Cross-functional delivery. Coordinate inputs and reviews across Product Management, Marketing, Sales, Customer Success, and executives; identify risks early, document decisions, and keep action owners accountable. Reporting and operations. Maintain dashboards for briefing and inquiry activity, evaluation milestones, research coverage, deliverable freshness, and stakeholder adoption; recommend process improvements. Partner with Customer Lifecycle Marketing and Enablement to ensure clear understanding of platform capabilities, differentiation, and value drivers. Support customer-facing teams with platform-level messaging guides, battlecards, objection handling, and training content. Competitive intelligence is current, source-linked, easy to find, and useful to Product Marketing and Sales. Experience. 3 – 5 years in B2B technology marketing,"
     },
     {
       "id": "workable:m-files:EC6D8367E4",
@@ -28787,12 +28854,12 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations",
-      "company": "Unisys",
-      "title": "Senior Delivery Manager - Cloud and Infra Managed Services Operations",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote, PA, United States of America What success looks like in this role: Key Responsibilities What success looks like in this role: Unisys is a global information technology (IT) company. We work with many of the world's largest companies and government organizations to solve their most pressing IT and business challenges. We specialize in providing integrated, leading-edge solutions to clients in the",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote",
+      "company": "CrowdStrike",
+      "title": "Digital Product Manager - Site UX (Remote)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic i",
       "fit": 9,
       "location": "USA Only",
       "checked": "2026-12-22",
@@ -28845,6 +28912,19 @@
       "track": "Partner enablement",
       "reason": "Matched role terms: Implementation. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: United States Location : Remote (USA). Travel up to 25%. Reports To: Manager, Implementation About the Role The Implementation Lead owns each client engagement from kickoff through go-live and transition to Customer Success and Technical Support. You will run the Design phase with the client's core team, build and configure the entire account in Ottimate (backend and UI), and bring in the Enablement Con",
+      "fit": 9,
+      "location": "USA Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/unisys-senior-delivery-manager-cloud-and-infra-managed-services-operations",
+      "company": "Unisys",
+      "title": "Senior Delivery Manager - Cloud and Infra Managed Services Operations",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote, PA, United States of America What success looks like in this role: Key Responsibilities What success looks like in this role: Unisys is a global information technology (IT) company. We work with many of the world's largest companies and government organizations to solve their most pressing IT and business challenges. We specialize in providing integrated, leading-edge solutions to clients in the",
       "fit": 9,
       "location": "USA Only",
       "checked": "2026-12-22",
@@ -29046,6 +29126,19 @@
       "posted": ""
     },
     {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/m-files-marketing-project-manager-ar-ci-uk-based",
+      "company": "M-Files",
+      "title": "Marketing Project Manager, AR & CI (UK Based)",
+      "track": "Program operations",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United Kingdom APPLICATION DEADLINE: This opportunity will be removed based on applicant volume; we encourage you to apply soon if interested Who We Are M-Files is redefining how work gets done. Our context-first document management system offers purpose-built business use cases—spanning universal and industry-specific workflows—to enable secure collaboration, automate processes, and ensure governance. ",
+      "fit": 9,
+      "location": "UK Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
       "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
       "company": "CrowdStrike",
@@ -29068,19 +29161,6 @@
       "dutyEvidence": "Super Dispatch is looking for a Product Manager to lead our Payments products, which move money between shippers, brokers, and carriers across the Super Dispatch ecosystem. The portfolio includes SuperPay, Instant Transfer, Expedited Pay, and new products such as payroll. SuperPay alone is approaching $1B in total payment volume and keeps growing. There is a lot of opportunity ahead: faster payouts, broader adoption ",
       "fit": 8,
       "location": "Europe",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
-      "company": "CDW",
-      "title": "Senior Product Manager - AI Services",
-      "track": "Program operations",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "The Sr. Product Manager position involves being responsible for leading the activities surrounding the business analysis, product development, product management, sales enablement and financial success of AI services, including CDW's first-party AI hyperscaler services, while maintaining a high standard of quality and team leadership. The Sr. Product Manager will lead performance reporting for their service and own t",
-      "fit": 8,
-      "location": "US Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -29172,6 +29252,19 @@
       "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
       "fit": 8,
       "location": "Anywhere in the World",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/hopper-senior-it-operations-specialist",
+      "company": "Hopper",
+      "title": "Senior IT Operations Specialist",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: India - Remote About the Role Customer advocacy is at the heart of Hopper, and customer service is an important driver of core business metrics, in particular retention and lifetime customer value. As a Senior IT Operations Specialist, you will be vital in ensuring that Hopper's customer service tools are optimized from a process, maintenance and operational perspective, so the needs of our service deli",
+      "fit": 8,
+      "location": "Asia Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -29274,19 +29367,6 @@
       "track": "Events & regulation",
       "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: Remote - India Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its m",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-technical-program-manager-remote-eligible-in-bulgaria",
-      "company": "Smartsheet",
-      "title": "Sr. Technical Program Manager (Remote Eligible in Bulgaria)",
-      "track": "Program operations",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: -REMOTE, BULGARIA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinki",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-22",
@@ -29866,19 +29946,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/premier-global-links-llc-senior-technical-product-manager",
-      "company": "Premier Global Links LLC",
-      "title": "Senior Technical Product Manager",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Denver, Colorado, United States URL: https://premierglinks.com About the Opportunity Premier Global Links LLC is seeking an experienced Senior Technical Product Manager to join an innovative AI-powered financial technology company transforming the mortgage lending industry. This is a hands-on individual contributor role for a technically strong product leader who can take products from customer discover",
-      "fit": 6,
-      "location": "USA Only",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement",
       "company": "Reddit",
       "title": "Senior Forward Deployed Engineer (AI Enablement)",
@@ -30061,19 +30128,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coupa-lead-program-manager-strategy-operations-11995",
-      "company": "Coupa",
-      "title": "Lead Program Manager - Strategy & Operations - 11995",
-      "track": "Program operations",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Denver, Colorado, United States Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable",
-      "fit": 5,
-      "location": "USA Only",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud",
       "company": "Dropbox",
       "title": "Principal Product Manager, Tigris Agent Cloud",
@@ -30201,19 +30255,6 @@
       "location": "Remote",
       "checked": "2026-12-22",
       "posted": "2026-12-18"
-    },
-    {
-      "name": "EdSurge",
-      "url": "https://jobsboard.edsurge.com/job/2817/senior-literacy-curriculum-designer-k-6/",
-      "company": "Air Reading",
-      "title": "Senior Literacy Curriculum Designer, K-6",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Curricul. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "",
-      "fit": 5,
-      "location": "Remote (United States)",
-      "checked": "2026-12-22",
-      "posted": "2026-11-30"
     },
     {
       "name": "Built In",
@@ -30433,6 +30474,19 @@
       "dutyEvidence": "Headquarters: Poland (Remote); Sliema, Malta Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto ma",
       "fit": 4,
       "location": "Anywhere in the World",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-manager-forward-deployed-engineering-operations",
+      "company": "Vultr",
+      "title": "Manager, Forward Deployed Engineering Operations",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and ",
+      "fit": 4,
+      "location": "USA Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -30906,14 +30960,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590481/manager-make-it-center-operations-and-guest-experience/",
-      "company": "Austin Community College",
-      "title": "Manager, Make It Center Operations & Guest Experience",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Manager, Make It Center Operations & Guest Experience Austin Community College Job Posting Closing Times: Job postings are removed from adve",
+      "url": "https://careers.insidehighered.com/job/3590651/sem-lecturer-dept-of-educational-studies-essped/",
+      "company": "The Ohio State University",
+      "title": "Sem Lecturer – Dept of Educational Studies/ ESSPED",
+      "track": "Other",
+      "reason": "Matched role terms: Education. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu. If you hav",
       "fit": 3,
-      "location": "Austin",
+      "location": "Remote Location",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -31045,6 +31099,19 @@
       "fit": 3,
       "location": "Remote United States",
       "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
+      "company": "AppGate Cybersecurity, Inc.",
+      "title": "Senior Product Manager, Integrations",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role As Senior Product Manager, Integrations, you ",
+      "fit": 2,
+      "location": "US Only",
+      "checked": "2026-12-22",
       "posted": ""
     },
     {
@@ -31192,27 +31259,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590476/associate-dean-research-innovation-and-strategic-partnerships-and-assoc-full-professor/",
-      "company": "Cleveland State University",
-      "title": "Associate Dean, Research, Innovation & Strategic Partnerships and Assoc/Full Professor",
-      "track": "Other",
-      "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Cleveland State University Associate Dean, Research, Innovation & Strategic Partnerships and Assoc/Full Professor College of Health, Dean's Office ...",
+      "url": "https://careers.insidehighered.com/job/3590645/financial-operations-advisor-uh/",
+      "company": "The Ohio State University",
+      "title": "Financial Operations Advisor - UH",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu. If you hav",
       "fit": 2,
-      "location": "Cleveland, Ohio (US)",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590284/open-rank-tenure-track-or-tenured-faculty-position-at-the-rank-of-assistant-associate-or-full-prof/",
-      "company": "Tennessee Technological University",
-      "title": "Open Rank-tenure-track or tenured faculty position at the rank of Assistant, Associate, or Full Prof",
-      "track": "Other",
-      "reason": "Matched role terms: faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Tennessee Tech University invites a tenure track or Tenured Faculty at rank of Assistant, Associate, or Full Professor with start date of Aug 1st",
-      "fit": 2,
-      "location": "Cookeville, Tennessee",
+      "location": "University Hospital",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -31348,6 +31402,19 @@
     },
     {
       "name": "EdSurge",
+      "url": "https://jobsboard.edsurge.com/job/4343/school-success-partner-mid-atlantic/",
+      "company": "Coursemojo",
+      "title": "School Success Partner (Mid-Atlantic)",
+      "track": "Other",
+      "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 1,
+      "location": "Remote",
+      "checked": "2026-12-22",
+      "posted": "2026-12-21"
+    },
+    {
+      "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/1806/senior-product-manager/",
       "company": "Imagine Learning",
       "title": "Senior Product Manager",
@@ -31358,19 +31425,6 @@
       "location": "Remote",
       "checked": "2026-12-22",
       "posted": "2026-12-01"
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590485/ethnic-studies-faculty-full-time-tenure-track-/",
-      "company": "Monterey Peninsula College",
-      "title": "Ethnic Studies Faculty ( Full-time, Tenure-track)",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Monterey Peninsula College Ethnic Studies Faculty ( Full-time, Tenure-track) Salary: $83,098.00 - $126,970.00 Annually Job Type: Full-time",
-      "fit": 1,
-      "location": "Monterey",
-      "checked": "2026-12-22",
-      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -31582,27 +31636,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590479/open-rank-professor-academic-program-director-data-analytics/",
-      "company": "MGH Institute of Health Professions",
-      "title": "Open Rank Professor, Academic Program Director, Data Analytics",
+      "url": "https://careers.insidehighered.com/job/3590643/food-production-associate-1/",
+      "company": "The Ohio State University",
+      "title": "Food Production Associate 1",
       "track": "Other",
-      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Site: The General Hospital Corporation Mass General Brigham relies on a wide range of professionals, including doctors, nurses, business people, tech",
+      "reason": "Matched role terms: Production. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu. If you hav",
       "fit": 0,
-      "location": "Charlestown-MA",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590475/research-associate-school-of-social-science-36-month-appointment/",
-      "company": "Institute for Advanced Study",
-      "title": "Research Associate - School of Social Science - 36 month appointment",
-      "track": "Other",
-      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "The Institute for Advanced Study (IAS) seeks an experienced qualitative researcher and ethnographer.",
-      "fit": 0,
-      "location": "Princeton, New Jersey (US)",
+      "location": "Research Stations (Ag Operations)",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -31861,13 +31902,11 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 21
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -31892,12 +31931,12 @@
     {
       "company": "Clever",
       "status": "ok",
-      "count": 5
+      "count": 7
     },
     {
       "company": "Code and Theory",
       "status": "ok",
-      "count": 50
+      "count": 51
     },
     {
       "company": "Code for America",
@@ -31912,7 +31951,7 @@
     {
       "company": "CodePath",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "company": "College Board",
@@ -31926,7 +31965,7 @@
     {
       "company": "Correlation One",
       "status": "ok",
-      "count": 22
+      "count": 21
     },
     {
       "company": "Coursera",
@@ -31946,7 +31985,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 235
+      "count": 234
     },
     {
       "company": "DonorsChoose",
@@ -32007,7 +32046,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 80
+      "count": 78
     },
     {
       "company": "FanDuel",
@@ -32063,7 +32102,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "company": "Girls Who Code",
@@ -32083,7 +32122,7 @@
     {
       "company": "Great Minds",
       "status": "ok",
-      "count": 18
+      "count": 17
     },
     {
       "company": "Guidde",
@@ -32093,7 +32132,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 77
+      "count": 78
     },
     {
       "company": "HigherEdJobs",
@@ -32133,8 +32172,8 @@
     },
     {
       "company": "Idealist",
-      "count": 3,
-      "unique": 3,
+      "count": 19,
+      "unique": 19,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32155,7 +32194,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 6,
+      "candidates": 3,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32176,7 +32215,7 @@
     {
       "company": "Intermedia",
       "status": "ok",
-      "count": 64
+      "count": 63
     },
     {
       "company": "ISC2",
@@ -32234,7 +32273,7 @@
     {
       "company": "M-Files",
       "status": "ok",
-      "count": 17
+      "count": 16
     },
     {
       "company": "MagicSchool",
@@ -32274,7 +32313,7 @@
     {
       "company": "OpenAI",
       "status": "ok",
-      "count": 13
+      "count": 12
     },
     {
       "company": "OpenSesame",
@@ -32294,7 +32333,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 19
+      "count": 18
     },
     {
       "company": "Pendo",
@@ -32337,7 +32376,7 @@
     {
       "company": "PrizePicks",
       "status": "ok",
-      "count": 17
+      "count": 16
     },
     {
       "company": "Procare Solutions",
@@ -32371,8 +32410,8 @@
     },
     {
       "company": "Remote OK",
-      "count": 99,
-      "unique": 96,
+      "count": 100,
+      "unique": 97,
       "matched": 3,
       "candidates": 17,
       "actionable": 0,
@@ -32405,7 +32444,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 319
+      "count": 315
     },
     {
       "company": "Scholastic",
@@ -32542,7 +32581,7 @@
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 81
+      "count": 80
     },
     {
       "company": "Versaterm",
@@ -32557,7 +32596,7 @@
     {
       "company": "WalkMe",
       "status": "ok",
-      "count": 36
+      "count": 37
     },
     {
       "company": "Wayground",
@@ -32566,10 +32605,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1895,
-      "unique": 1827,
-      "matched": 17,
-      "candidates": 206,
+      "count": 1871,
+      "unique": 1806,
+      "matched": 16,
+      "candidates": 207,
       "actionable": 1,
       "status": "ok"
     },
@@ -32606,7 +32645,7 @@
     {
       "company": "Wikimedia Foundation",
       "status": "ok",
-      "count": 15
+      "count": 17
     },
     {
       "company": "Work for Good",
