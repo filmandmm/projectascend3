@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T19:01:32.503Z",
+  "checkedAt": "2026-12-22T01:29:41.573Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -74,7 +74,7 @@
       "employment": "FullTime",
       "posted": "2026-12-18",
       "contextKey": "45bbf556301f7a0ffc8c50120979adfd15f1c3ba8e23864232480f1fbb15a15b",
-      "fingerprint": "ed1f25b34ca568f319cb914cf5a5bb51144bfc2f0994d8e1a406a80181d5e521",
+      "fingerprint": "506157a7f055054aa4404cc50e096ba95f2471c81473f7ccc228b831252a6280",
       "pay": "$75,000–$87,000",
       "salaryQuote": "$75K - $87K",
       "requirements": [
@@ -86,13 +86,15 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Kentucky eligibility is unverified.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "ashby:brightwheel",
       "checks": [
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 87000,
-      "dutyEvidence": "Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We are a three-time Cloud 100 company , backed by top investors including Addition, Bessemer, Emerson Collective, Lowercase Capital, Notable Capital, and Mark Cuban. Our team is passionate, talented, and customer-focused. We embody our Leadership Principles in our work and culture. We are a distributed team with remote employees across every US time zone, as well as select offices in the US and internationally. Brightwheel is seeking a highly motivated and experienced Manager of Customer Onboarding to lead a team of Onboarding Specialists in providing exceptional support to schools utilizing the brightwheel platform. This role requires strong people management, critical thinking, organizational skills, and outstanding communication abilities. As the Manager of Customer Onboarding, you will be responsible for ensuring a seamless onboarding process for customers, maintaining high levels of customer satisfaction, upholding individual performance metrics to achieve company goals, and coaching and developing your team of Onboarding Specialists. Collaboration with both the Onboarding Leadership team, your direct reports, and various departments within brightwheel will be a key component of this role. The ideal candidate will have a successful track record operating in a fast-paced onboarding or customer success environment, with a passion for customer satisfaction and team development. You should be comfortable owning metrics and goals, handling challenging customer interactions, and driving continuous improvement. Join our dynamic team and contribute to improving education through innovative solutions and remarkable customer service. Manage and empower your team of up to 12 Customer Onboarding Specialists in a remote environment Coach and train your team through regular 1:1’s, team meetings, and individual call coaching sessions Partner with Customer Onboarding Leadership to motivate, incentivize, and recognize team members to encourage top performance Identify and implement process improvements to continually elevate the customer experience and provide thoughtful, sustainable solutions to benefit the team Demonstrated track record of successfully coaching and mentoring team members to achieve outstanding results Exceptional communication, organization, time management, and emotional intelligence skills Proficiency in utilizing Salesforce to enhance team workflows and drive data-driven business decisions, leveraging reports and dashboards Experience collaborating with diverse cross-functional teams such as Sales, Success, Product, and Engineering Effective leadership skills are demonstrated through leading by example and promoting"
+      "dutyEvidence": "Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We are a three-time Cloud 100 company , backed by top investors including Addition, Bessemer, Emerson Collective, Lowercase Capital, Notable Capital, and Mark Cuban. Our team is passionate, talented, and customer-focused. We embody our Leadership Principles in our work and culture. We are a distributed team with remote employees across every US time zone, as well as select offices in the US and internationally. Brightwheel is seeking a Manager, Customer Onboarding to lead a team of Onboarding Specialists in providing exceptional support to schools utilizing the brightwheel platform. This role requires strong people management, critical thinking, organizational skills, and outstanding communication abilities. As the Manager of Customer Onboarding, you will be responsible for ensuring a seamless onboarding process for customers, maintaining high levels of customer satisfaction, upholding individual performance metrics to achieve company goals, and coaching and developing your team of Onboarding Specialists. Collaboration with both the Onboarding Leadership team, your direct reports, and various departments within brightwheel will be a key component of this role. The ideal candidate will have a successful track record operating in a fast-paced onboarding or customer success environment, with a passion for customer satisfaction and team development. You should be comfortable owning metrics and goals, handling challenging customer interactions, and driving continuous improvement. Join our dynamic team and contribute to improving education through innovative solutions and remarkable customer service. Manage and empower your team of up to 12 Customer Onboarding Specialists in a remote environment Coach and train your team through regular 1:1’s, team meetings, and individual call coaching sessions Partner with Customer Onboarding Leadership to motivate, incentivize, and recognize team members to encourage top performance Identify and implement process improvements to continually elevate the customer experience and provide thoughtful, sustainable solutions to benefit the team Partner with Sales and other teams to improve the handoff into onboarding and resolve issues that affect activation 1+ year of formal people management, or 2+ years as a team lead, trainer, or senior specialist who coached others Demonstrated track record of successfully coaching and mentoring team members to achieve outstanding results Exceptional communication, organization, time management, and emotional intelligence skills Proficiency in utilizing Salesforce to enhance team workflows and drive data-driven business decisions, leveraging reports and dashboards ",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:classdojo:60f8d84c-8cdf-4754-94a5-237337a0ae58",
@@ -290,7 +292,7 @@
       "posted": "2026-12-03",
       "fingerprint": "cc0b4a7987bcca44dd54b2af8557cdea951faf0ae015ff70ac2bd3c4e810ddf1",
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 9,
@@ -3848,7 +3850,7 @@
         "The actual salary offer will carefully consider a wide range of factors, including your skills, qualifications, experience and is based on a 40-hour work week."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
@@ -6885,6 +6887,39 @@
       "dutyEvidence": "The Associate Director, Programmatic is a strategic leadership role focused on account health and craft innovation. You steer the programmatic direction for a portfolio of accounts, moving beyond the tactical to act as a senior consultant on automated buying. You are responsible for identifying how programmatic can bridge the gap between brand awareness and performance, while navigating the complexities of an evolving, privacy-first digital landscape. As a leader within the craft, you ensure our strategies are not only meeting KPIs but pushing the boundaries of what automated media can achieve. Strategic Oversight: Steer the programmatic strategy for high-profile clients, ensuring that automated media buying is integrated into their broader business and marketing goals. Data Innovation: Direct the implementation of 1st and 3rd party data strategies, helping clients navigate the cookie-less future through identity solutions and privacy-centric targeting. Senior Client Advisory: Act as a trusted advisor to senior client stakeholders, translating technical programmatic complexities into clear business value and growth opportunities. Technology Evaluation: Lead the evaluation and onboarding of new programmatic tech partners, including DSPs, SSPs, and Dynamic Creative Optimization (DCO) platforms. Total Media Synergy: Partner with Search, Social, and SEO leads to drive a \"Total Media\" approach, ensuring programmatic inventory complements other digital touchpoints. Team Leadership: Manage and mentor a team of Managers and Associates, overseeing their tactical output and providing a clear path for their professional development. 5–7 years of programmatic experience , with a proven track record of strategic planning and account leadership within an agency setting. Expertise in the Ecosystem: Deep knowledge of the programmatic landscape, including SSP dynamics, Header Bidding, Clean Rooms, and Attribution modeling. Platform Mastery: Advanced proficiency in multiple DSPs (e.g., The Trade Desk, DV360, Amazon DSP, Walmart Connect) and Ad Servers (CM360). Leadership Presence: The ability to influence cross-functional teams and build implicit trust with senior client stakeholders. Proactive Problem Solving: A \"get sh*t done\" mentality when it comes to troubleshooting technical issues or navigating industry shifts. Better Together Spirit: A passion for collaboration and a commitment to nurturing talent within the Programmatic craft. WE SUPPORT YOU BEING YOU: DEPT® is an equal opportunity employer (EOE). We believe our work is its best when our people feel safe and free to be themselves. We’re committed to an inclusive and barrier-free recruitment and selection process and workplace, regardless of anyone’s identity, background, beliefs, lifestyle or disabilities. So tell us about any accommodations you need. It’s totally confidential and only used to make sure you feel fully supported at every step. DEPT® is a Growth Invention company built to help the world’s m"
     },
     {
+      "id": "greenhouse:dept:8494990",
+      "company": "DEPT",
+      "title": "Director, Delivery (Engineering) US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8494990",
+      "domain": "",
+      "sector": "",
+      "unit": "Project Management & Delivery",
+      "employment": "",
+      "posted": "2026-12-21",
+      "contextKey": "bcf669b3c5850d8cba9fb508ae0d582fee01feeeaeadb321f3f96c7f0bc8a2b7",
+      "fingerprint": "6d10338aa8c0954e383b0abf6edee8ccd124ab8bf39d975f1344ef7a6d0a6306",
+      "requirements": [
+        "10+ years of project and program management experience delivering digital products or software in a product, technology consulting, agency, or enterprise environment.",
+        "Project financial management of budget, ETC, EAC, and profitability. Experience with project accounting and opportunity estimation is vital to the role.",
+        "Experience delivering in large, matrixed enterprise environments with multiple vendors and partners. Telecom experience is a plus.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 8,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "THE ROLE: As Director, Project Management, you’ll lead delivery of a pioneering technical implementation: customizing and deploying an innovative product for our clients and introducing a new way of working alongside it. You’ll bring clarity and structure to a program of interrelated, complex workstreams, putting in place the plans, operating rhythm, and systems that keep our clients and our teams moving together. You’ll be the person leaders rely on to know where the program stands and what comes next, and you’ll lead and coach the project managers who make it happen. You’ll also help teams use AI where it improves how they build, test, or deliver software. This role suits someone who can thrive in ambiguity, communicates with precision, and builds client confidence through their organization and structured communication. Set up how product, design, engineering, and QA work together, from refining the backlog to deciding whether a release is ready. Set standards for the program and project management frameworks and tools, and help teams adopt and use them consistently. Build trusted relationships with internal and external delivery and technology leaders. Give them a consistent, candid view of progress, risks, and the decisions that need their attention, so they have confidence in the program. Connect day-to-day delivery decisions to product goals and the outcomes each release is meant to support. Build, manage, and mentor a team of project managers. Give them regular feedback, set development goals, and coach them through difficult delivery decisions. Help the teams adopt the new way of working. Explain why it matters, set clear working norms, and track adoption so the change holds. Own scope, budget, forecasts, and profitability. Partner with engineering to estimate new work and show how changes affect cost and timing. Minimal travel to client sites may be required. A track record of creating clarity and driving coordination across a program of interrelated, highly complex workstreams. A highly organized and effective communicator, in writing and in the room, who can make a complex program easy to follow for executives and engineers alike. 10+ years of project and program management experience delivering digital products or software in a product, technology consulting, agency, or enterprise environment. Experience leading a pioneering or highly customized technical implementation, such as deploying and tailoring a new platform within a large enterprise, from discovery through development, testing, and launch. Experience introducing a new way of working, such as new tools, processes, or delivery models, and helping a client’s teams adopt it. Experience helping product owners, engineers, and business stakeholders reach a decision when priorities or technical constraints compete. Ability to bring team backlogs, milestones, and dependencies into a program plan that teams can use to spot blockers and sequence releases. Project financial management "
+    },
+    {
       "id": "greenhouse:dept:8500581",
       "company": "DEPT",
       "title": "Director, Visual Design - Creative - US Remote",
@@ -6910,7 +6945,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "source": "greenhouse:dept",
       "checks": [
         "Kentucky eligibility is unverified."
@@ -11072,7 +11107,7 @@
       "employment": "",
       "posted": "2026-12-18",
       "contextKey": "3d5abfae9588024c8c9b9258ad7e4da9ef5a5e581bf80f07f3b82aee405e3b32",
-      "fingerprint": "ff68858cea7c5072ecc6ccf45822486c416c3c636f6ca7ebb4cf8ebae7edbc4d",
+      "fingerprint": "7b2ad97d035e5670a6ee004f92af9f605d43654e58cfb4d76d346a014b64e797",
       "requirements": [
         "Experience in diversity, inclusion, and belonging, plus experience in at least one of these areas: employee engagement, HR Business Partner, learning and development, or talent management."
       ],
@@ -11081,14 +11116,16 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:gitlab",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
       ],
       "maxBase": null,
-      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. At a fully remote company, building community and belonging takes intention. As our Regional Team Member Experience & Inclusion Partner, you'll help bring GitLab's Diversity, Inclusion, and Belonging (DIB) strategy to life for team members around the world, partnering with a portfolio of GitLab's employee resource groups (known as Team Member Resource & Advocacy Groups (TMxGs internally) to support their leads and members globally. You'll also host live Welcome to GitLab sessions in your region's time zone so new team members start with a human connection, and build programs and learning experiences that advance DIB through talent management and development. Your regional perspective will help global programs land locally, and the impact of everything you build will be measured. We're hiring one partner each in AMER, EMEA and APAC, and together you'll make GitLab feel connected wherever team members work. Partner with a global portfolio of employee resource groups (internally known as TMxGs - open to all team members) to shape strategy, build awareness and communication plans, and deliver high-impact events, while advising executive sponsors, coaching volunteer leads, and managing budgets and operations. Build and run development programs such as mentorship and sponsorship programs and partner with team members in Talent Management & Development to shape additional offerings. Own each program from design through delivery and improvement. Design and facilitate virtual and in-person workshops on topics like inclusive leadership and career development for audiences from individual contributors to senior leaders, and create toolkits that help teams build inclusive practices into daily work. Bring regional insights to the global People team and work with Legal and People colleagues to adapt programs to local culture and requirements. Define success measures up front and partner with People Analytics to set baselines and build dashboards. Use partici"
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. At a fully remote company, building community and belonging takes intention. As our Community & Belonging Partner for AMER, you'll help bring GitLab's Diversity, Inclusion, and Belonging (DIB) strategy to life for team members around the world, partnering with a portfolio of GitLab's employee resource groups (known as Team Member Resource & Advocacy Groups (TMxGs internally) to support their leads and members globally. You'll also host live Welcome to GitLab sessions in your region's time zone so new team members start with a human connection, and build programs and learning experiences that advance DIB through talent management and development. Your regional perspective will help global programs land locally, and the impact of everything you build will be measured. We're hiring one partner each in AMER, EMEA and APAC, and together you'll make GitLab feel connected wherever team members work. Partner with a global portfolio of employee resource groups (internally known as TMxGs - open to all team members) to shape strategy, build awareness and communication plans, and deliver high-impact events, while advising executive sponsors, coaching volunteer leads, and managing budgets and operations. Build and run development programs such as mentorship and sponsorship programs and partner with team members in Talent Management & Development to shape additional offerings. Own each program from design through delivery and improvement. Design and facilitate virtual and in-person workshops on topics like inclusive leadership and career development for audiences from individual contributors to senior leaders, and create toolkits that help teams build inclusive practices into daily work. Bring regional insights to the global People team and work with Legal and People colleagues to adapt programs to local culture and requirements. Define success measures up front and partner with People Analytics to set baselines and build dashboards. Use participation, feedb",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8974434002",
@@ -11102,7 +11139,7 @@
       "employment": "",
       "posted": "2026-12-18",
       "contextKey": "3d5abfae9588024c8c9b9258ad7e4da9ef5a5e581bf80f07f3b82aee405e3b32",
-      "fingerprint": "10647ff959f2d808295c59b1d3a9194aea89e07eb047571896679ea5fc74bdcc",
+      "fingerprint": "e729f44310f6506529e43a1a4a5c7d4ba9758a9a50c46ee18fb29d5ce3d0f61c",
       "requirements": [
         "Experience in diversity, inclusion, and belonging, plus experience in at least one of these areas: employee engagement, HR Business Partner, learning and development, or talent management."
       ],
@@ -11111,14 +11148,16 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:gitlab",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
       ],
       "maxBase": null,
-      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. At a fully remote company, building community and belonging takes intention. As our Regional Team Member Experience & Inclusion Partner, you'll help bring GitLab's Diversity, Inclusion, and Belonging (DIB) strategy to life for team members around the world, partnering with a portfolio of GitLab's employee resource groups (known as Team Member Resource & Advocacy Groups (TMxGs internally) to support their leads and members globally. You'll also host live Welcome to GitLab sessions in your region's time zone so new team members start with a human connection, and build programs and learning experiences that advance DIB through talent management and development. Your regional perspective will help global programs land locally, and the impact of everything you build will be measured. We're hiring one partner each in AMER, EMEA and APAC, and together you'll make GitLab feel connected wherever team members work. Partner with a global portfolio of employee resource groups (internally known as TMxGs - open to all team members) to shape strategy, build awareness and communication plans, and deliver high-impact events, while advising executive sponsors, coaching volunteer leads, and managing budgets and operations. Build and run development programs such as mentorship and sponsorship programs and partner with team members in Talent Management & Development to shape additional offerings. Own each program from design through delivery and improvement. Design and facilitate virtual and in-person workshops on topics like inclusive leadership and career development for audiences from individual contributors to senior leaders, and create toolkits that help teams build inclusive practices into daily work. Bring regional insights to the global People team and work with Legal and People colleagues to adapt programs to local culture and requirements. Define success measures up front and partner with People Analytics to set baselines and build dashboards. Use partici"
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. At a fully remote company, building community and belonging takes intention. As our Community & Belonging Partner for EMEA, you'll help bring GitLab's Diversity, Inclusion, and Belonging (DIB) strategy to life for team members around the world, partnering with a portfolio of GitLab's employee resource groups (known as Team Member Resource & Advocacy Groups (TMxGs internally) to support their leads and members globally. You'll also host live Welcome to GitLab sessions in your region's time zone so new team members start with a human connection, and build programs and learning experiences that advance DIB through talent management and development. Your regional perspective will help global programs land locally, and the impact of everything you build will be measured. We're hiring one partner each in AMER, EMEA and APAC, and together you'll make GitLab feel connected wherever team members work. Partner with a global portfolio of employee resource groups (internally known as TMxGs - open to all team members) to shape strategy, build awareness and communication plans, and deliver high-impact events, while advising executive sponsors, coaching volunteer leads, and managing budgets and operations. Build and run development programs such as mentorship and sponsorship programs and partner with team members in Talent Management & Development to shape additional offerings. Own each program from design through delivery and improvement. Design and facilitate virtual and in-person workshops on topics like inclusive leadership and career development for audiences from individual contributors to senior leaders, and create toolkits that help teams build inclusive practices into daily work. Bring regional insights to the global People team and work with Legal and People colleagues to adapt programs to local culture and requirements. Define success measures up front and partner with People Analytics to set baselines and build dashboards. Use participation, feedb",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8976375002",
@@ -11132,7 +11171,7 @@
       "employment": "",
       "posted": "2026-12-18",
       "contextKey": "3d5abfae9588024c8c9b9258ad7e4da9ef5a5e581bf80f07f3b82aee405e3b32",
-      "fingerprint": "8d86ff45bdee8ffb00161204150f16ef745c91deb388fba6e493baca9045f598",
+      "fingerprint": "13b41e592f2d2cf19a4172a31470535dd35f11884a127dde69d1dccb1d9dbde0",
       "requirements": [
         "Experience in diversity, inclusion, and belonging, plus experience in at least one of these areas: employee engagement, HR Business Partner, learning and development, or talent management."
       ],
@@ -11141,14 +11180,16 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:gitlab",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
       ],
       "maxBase": null,
-      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. At a fully remote company, building community and belonging takes intention. As our Regional Team Member Experience & Inclusion Partner, you'll help bring GitLab's Diversity, Inclusion, and Belonging (DIB) strategy to life for team members around the world, partnering with a portfolio of GitLab's employee resource groups (known as Team Member Resource & Advocacy Groups (TMxGs internally) to support their leads and members globally. You'll also host live Welcome to GitLab sessions in your region's time zone so new team members start with a human connection, and build programs and learning experiences that advance DIB through talent management and development. Your regional perspective will help global programs land locally, and the impact of everything you build will be measured. We're hiring one partner each in AMER, EMEA and APAC, and together you'll make GitLab feel connected wherever team members work. Partner with a global portfolio of employee resource groups (internally known as TMxGs - open to all team members) to shape strategy, build awareness and communication plans, and deliver high-impact events, while advising executive sponsors, coaching volunteer leads, and managing budgets and operations. Build and run development programs such as mentorship and sponsorship programs and partner with team members in Talent Management & Development to shape additional offerings. Own each program from design through delivery and improvement. Design and facilitate virtual and in-person workshops on topics like inclusive leadership and career development for audiences from individual contributors to senior leaders, and create toolkits that help teams build inclusive practices into daily work. Bring regional insights to the global People team and work with Legal and People colleagues to adapt programs to local culture and requirements. Define success measures up front and partner with People Analytics to set baselines and build dashboards. Use partici"
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. At a fully remote company, building community and belonging takes intention. As our Community & Belonging Partnerfor APJ, you'll help bring GitLab's Diversity, Inclusion, and Belonging (DIB) strategy to life for team members around the world, partnering with a portfolio of GitLab's employee resource groups (known as Team Member Resource & Advocacy Groups (TMxGs internally) to support their leads and members globally. You'll also host live Welcome to GitLab sessions in your region's time zone so new team members start with a human connection, and build programs and learning experiences that advance DIB through talent management and development. Your regional perspective will help global programs land locally, and the impact of everything you build will be measured. We're hiring one partner each in AMER, EMEA and APAC, and together you'll make GitLab feel connected wherever team members work. Partner with a global portfolio of employee resource groups (internally known as TMxGs - open to all team members) to shape strategy, build awareness and communication plans, and deliver high-impact events, while advising executive sponsors, coaching volunteer leads, and managing budgets and operations. Build and run development programs such as mentorship and sponsorship programs and partner with team members in Talent Management & Development to shape additional offerings. Own each program from design through delivery and improvement. Design and facilitate virtual and in-person workshops on topics like inclusive leadership and career development for audiences from individual contributors to senior leaders, and create toolkits that help teams build inclusive practices into daily work. Bring regional insights to the global People team and work with Legal and People colleagues to adapt programs to local culture and requirements. Define success measures up front and partner with People Analytics to set baselines and build dashboards. Use participation, feedbac",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:gitlab:8976546002",
@@ -11158,7 +11199,7 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002",
       "posted": "2026-12-08",
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "greenhouse:gitlab",
@@ -11562,7 +11603,13 @@
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 285600,
-      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. As the Staff Product Manager for GitLab Secrets Manager, you'll help more teams store, access, and rotate credentials in the same platform where they build and deploy software. Now that Secrets Manager is generally available, you'll own its 12- to 18-month growth strategy, from helping teams get started to turning trials into paid subscriptions. You'll be accountable for adoption, paid conversion, and revenue. This role is remote in the United States and reports to the Vice President of Product Management for Security. Lead programs with Sales, Marketing, Customer Success, and Solutions to convert trials and design partners into paying customers through outreach, webinars, and sales enablement. Design the self-serve path from discovery to purchase, including in-product prompts, onboarding, and trials. Define how you'll measure adoption, paid conversion, and revenue. Review results with senior leaders and use them to decide which product and go-to-market work to prioritize or stop. Simplify migration from continuous integration and delivery (CI/CD) variables and other secrets management tools. Work with senior engineering and design leaders to secure resources across teams for the work most likely to improve growth. Product management experience on developer, security, or infrastructure products, including owning growth after launch at Staff scope or equivalent. Experience owning adoption and revenue across multiple teams, with measurable results in activation, conversion, expansion, or retention. Experience building and scaling self-serve onboarding, trials, in-product prompts, or purchase flows, and leading cross-functional go-to-market programs that increased sales pipeline or revenue. Technical depth to discuss secrets management, credential rotation, CI/CD, and identity with platform, DevOps, and security engineers. Familiarity with HashiCorp Vault, cloud secrets managers, or OpenBao is helpful but not required. Experience mentoring product"
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. As the Staff Product Manager for GitLab Secrets Manager, you'll help more teams store, access, and rotate credentials in the same platform where they build and deploy software. Now that Secrets Manager is generally available, you'll own its 12- to 18-month growth strategy, from helping teams get started to turning trials into paid subscriptions. You'll be accountable for adoption, paid conversion, and revenue. This role is remote in the United States and reports to the Vice President of Product Management for Security. Lead programs with Sales, Marketing, Customer Success, and Solutions to convert trials and design partners into paying customers through outreach, webinars, and sales enablement. Design the self-serve path from discovery to purchase, including in-product prompts, onboarding, and trials. Define how you'll measure adoption, paid conversion, and revenue. Review results with senior leaders and use them to decide which product and go-to-market work to prioritize or stop. Simplify migration from continuous integration and delivery (CI/CD) variables and other secrets management tools. Work with senior engineering and design leaders to secure resources across teams for the work most likely to improve growth. Product management experience on developer, security, or infrastructure products, including owning growth after launch at Staff scope or equivalent. Experience owning adoption and revenue across multiple teams, with measurable results in activation, conversion, expansion, or retention. Experience building and scaling self-serve onboarding, trials, in-product prompts, or purchase flows, and leading cross-functional go-to-market programs that increased sales pipeline or revenue. Technical depth to discuss secrets management, credential rotation, CI/CD, and identity with platform, DevOps, and security engineers. Familiarity with HashiCorp Vault, cloud secrets managers, or OpenBao is helpful but not required. Experience mentoring product",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-secrets-manager"
+        }
+      ]
     },
     {
       "id": "greenhouse:goguardian:4728979006",
@@ -11767,7 +11814,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 17,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:greatminds",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -11800,7 +11847,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 17,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:greatminds",
       "rationale": "",
       "requirement": "",
@@ -11836,7 +11883,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 17,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:greatminds",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -11872,7 +11919,7 @@
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "fit": 15,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "greenhouse:greatminds",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -12781,7 +12828,7 @@
       "posted": "2026-01-25",
       "fingerprint": "d31eeb4926d64584a8742bcc75a76784dc76fac199dbc6b9565e362a3a3a32d5",
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 12,
@@ -13641,6 +13688,41 @@
       "employment": "",
       "contextKey": "47cb1b8dbe52c6ad018eb42efd425d9fa0ab9476e2f66f0872996c63e2d00f72",
       "dutyEvidence": "We are seeking a Senior FP&A Analyst to be a key finance partner for our GTM teams. You will own expense planning for our go-to-market and services teams, build the cost and margin model for our Core curriculum business, own forecasting and analysis for our eCommerce business, and produce insights and analysis for executive-level consumption and board reporting. You will work independently, partner closely with business leaders, and turn complex numbers into clear recommendations. This is an analytical role: expense ownership is a core part of it, and much of your time goes to digging into what drives the numbers. Own budgeting, forecasting and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Support business reviews with analysis, KPI reporting and dashboards where needed. Own budgeting, forecasting, and variance analysis for Sales, Marketing and services expenses (Customer Success, Professional Development, Support, Onboarding and Operations), including headcount, the commission model and accruals, and run the expense reviews with budget owners yourself. Build and maintain the unit cost and gross margin model for our Core curriculum business, track vendor costs against budget, and support pricing and inventory decisions. Partner with leaders on our eCommerce business, with a focus on new bookings, expansion and gross revenue retention (GRR): forecast each, explain what drives it, and flag risks early. Support business reviews with analysis, KPI reporting, and dashboards where needed. You have 4-7 years of FP&A experience, including owning expense budgets and forecasts end to end and running the reviews with budget owners yourself, preferably supporting Sales organizations in a B2B SaaS or subscription environment. Experience with unit costing is a plus. You have managed a Sales or go-to-market P&L, and you have experience with capacity or headcount modeling You have built cost or margin models, ideally for physical products, fulfillment or print (education publishing experience is a plus) You have advanced Excel skills and technical depth with Adaptive, Tableau and Salesforce; SQL is a plus. You are curious about AI and/or have used tools like Claude and Gemini to speed up analysis, commentary and everyday workflows. You are detail-oriented, a strong communicator, and able to explain finance to non-finance partners Work From Home: We are a fully remote company. We provide a monthly tech stipend"
+    },
+    {
+      "id": "greenhouse:newsela:8501236",
+      "company": "Newsela",
+      "title": "Educational Data Analyst",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/newsela/jobs/8501236",
+      "domain": "",
+      "sector": "",
+      "unit": "Schoolytics",
+      "employment": "",
+      "posted": "2026-12-21",
+      "contextKey": "5f502308af22ea5fb1cd861952f0600dae1f0f80734521e93b1d811844154dea",
+      "fingerprint": "a2efc81077b9de79ee9bffebae75a18e4ca79958ad5e2ded2ec60fff68693d43",
+      "pay": "$110,000–$120,000",
+      "salaryQuote": "Base Compensation Range $110,000 — $120,000 USD",
+      "requirements": [
+        "Experience in working with educational data and familiarity with K-12 schools.",
+        "Experience working with data visualization tools and dashboard design.",
+        "+4 years of experience as a data analyst, data engineer, or similar role.",
+        "Nice to Have: Experience with Python for data cleaning, analysis, and automation.",
+        "Nice to Have: Experience working with a K12 Student Information System such as Infinite Campus, PowerSchool, Skyward, or Aeries."
+      ],
+      "checked": "2026-12-21",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning technology",
+      "fit": 13,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:newsela",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 120000,
+      "dutyEvidence": "We are seeking a skilled Educational Data Analyst to join our dynamic team. This role involves direct interaction with school district administrators to understand their data analysis needs and challenges. The ideal candidate will be responsible for designing, implementing, and maintaining custom data dashboards while managing and updating data integrations. This role will report to the Head of Data Science. Engage with school district leaders and educators to understand their data analytics needs and to educate diverse stakeholders on how to effectively use the dashboards to interpret data. Design and develop customized metrics and dashboards. Utilize SQL for database management and queries, ensuring accurate and accessible data solutions. Provide ongoing support and maintenance for the data dashboards by troubleshooting, diagnosing, and resolving platform and data quality issues to ensure reliable reporting and effective data modeling. Collaborate with data scientists, engineers, and Product to enhance the data platform. Experience in working with educational data and familiarity with K-12 schools. Experience working with data visualization tools and dashboard design. Experience working independently on projects. Passion for education and improving educational outcomes. Work From Home: We are a fully remote company. We provide a monthly tech stipend to support your WFH needs! Supporting ALL Families: Inclusive benefits to support you and your family, including parental leave, fertility support, adoption, and more! Professional Development: Newsela offers an annual learning and development allowance to employees to attend external training sessions, classes, workshops, conferences, and educational materials to foster professional growth within their current role and career aspirations at Newsela. Make A Difference: No matter your role or department, the work you do each day helps share the future of education and improves the lives of students and teachers. Newsela is a leading education technology company dedicated to meaningful classroom learning for every student. We deliver integrated, AI-powered solutions designed to unlock student engagement, empower teachers, and drive meaningful learning outcomes. Our suite of products supports knowledge and skill development, writing practice, daily instruction, assessment, and data-informed decision-making across K–12 classrooms. Grounded in learning science research, Newsela’s solutions integrate content, assessment, and analytics to help educators track progress, understand student outcomes, and deliver high-impact instruction that supports every learner. #LI-Remote"
     },
     {
       "id": "greenhouse:opensesame:7271087",
@@ -19763,7 +19845,7 @@
         "Experience with auto-renewal, contract and entitlement data across CRM and ERP systems"
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 13,
@@ -21133,7 +21215,7 @@
         "Experience with PE/Growth Equity investors, Board reporting, financial governance and capital allocation."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -22805,7 +22887,7 @@
         "Bachelor’s degree; relevant experience may substitute."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -23659,7 +23741,7 @@
         "Experience in B2B SEO and content syndication strategy."
       ],
       "checked": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -27524,6 +27606,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-director-ecosystem-operations",
+      "company": "GitLab",
+      "title": "Director, Ecosystem Operations",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Operations. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same prin",
+      "fit": 18,
+      "location": "Anywhere in the World",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/sgs-global-digital-learning-experience-designer",
       "company": "SGS",
       "title": "Global Digital Learning Experience Designer",
@@ -28005,6 +28100,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/mark43-federal-compliance-program-manager",
+      "company": "Mark43",
+      "title": "Federal Compliance Program Manager",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Boston, Massachusetts Job Description Job Description Applicants must be authorized to work for any employer in the country in which the role is being hired. We are unable to sponsor or take over sponsorship of an employment visa at this time. Mark43's mission is to empower communities and their governments with new technologies that improve the safety and quality of life for all. We build powerful, sca",
+      "fit": 11,
+      "location": "USA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/tailscale-people-services-partner-operations-compliance",
       "company": "Tailscale",
       "title": "People Services Partner, Operations & Compliance",
@@ -28336,6 +28444,19 @@
       "track": "Partner enablement",
       "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: North Carolina The Role: The Project Manager, Business Transformation is a hands-on execution leader responsible for driving assigned cross-functional transformation initiatives from planning through implementation, stabilization, and outcome validation. Reporting to the Senior Manager, Business Transformation, this role partners with business owners, Business Systems, technical teams, and external part",
+      "fit": 10,
+      "location": "USA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-curriculum-developer",
+      "company": "Tailscale",
+      "title": "Curriculum Developer",
+      "track": "Learning & curriculum",
+      "reason": "Matched role terms: Curricul. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection effortless by de",
       "fit": 10,
       "location": "USA Only",
       "checked": "2026-12-21",
@@ -29245,7 +29366,7 @@
       "title": "Instructor of Record / School Director (Contract)",
       "track": "Events & regulation",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 5 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
+      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 6 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
       "checked": "2026-12-21",
@@ -29279,12 +29400,25 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-senior-product-manager-gracenote-sports",
-      "company": "The Nielsen Company",
-      "title": "Senior Product Manager, Gracenote Sports",
-      "track": "Program operations",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-principal-product-manager-ai-software-factory",
+      "company": "GitLab",
+      "title": "Principal Product Manager, AI Software Factory",
+      "track": "Events & regulation",
       "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: London, England, United Kingdom Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever it’s consumed. Together, we are proudly rooted in our d",
+      "dutyEvidence": "Headquarters: Remote Ireland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software fast",
+      "fit": 6,
+      "location": "EMEA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/okta-staff-product-manager",
+      "company": "Okta",
+      "title": "Staff Product Manager",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United Kingdom Remote URL: https://okta.com Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with",
       "fit": 6,
       "location": "UK Only",
       "checked": "2026-12-21",
@@ -29357,6 +29491,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/ifit-director-fp-a-product-operations",
+      "company": "iFIT",
+      "title": "Director, FP&A - Product & Operations",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - United States URL: https://ifit.com iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them on",
+      "fit": 6,
+      "location": "USA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/dispel-uk-based-operations-analyst",
       "company": "Dispel",
       "title": "UK Based Operations Analyst",
@@ -29378,6 +29525,19 @@
       "dutyEvidence": "Headquarters: Fort Washington, PA, United States Company Description M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we’ve seen remarkable growth, fueled by our mission to utilize the internet for a healthier world and more efficient healthcare systems. Our success is anchored in our trusted digit",
       "fit": 6,
       "location": "USA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-senior-product-manager-gracenote-sports",
+      "company": "The Nielsen Company",
+      "title": "Senior Product Manager, Gracenote Sports",
+      "track": "Program operations",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: London, England, United Kingdom Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever it’s consumed. Together, we are proudly rooted in our d",
+      "fit": 6,
+      "location": "UK Only",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -29869,7 +30029,7 @@
       "title": "Senior Product Manager, Data & Analytics",
       "track": "Partner enablement",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 6 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
+      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 7 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
       "fit": 5,
       "location": "Remote United States Senior level Senior level",
       "checked": "2026-12-21",
@@ -29882,7 +30042,7 @@
       "title": "Learning Architect",
       "track": "Other",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "CodePath.org Learning Architect 11 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
+      "dutyEvidence": "CodePath.org Learning Architect 12 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
       "fit": 5,
       "location": "Easy Apply Remote United States Easy Apply",
       "checked": "2026-12-21",
@@ -29964,6 +30124,19 @@
       "fit": 5,
       "location": "Remote United States",
       "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+      "company": "Oportun",
+      "title": "Sr. Machine Learning Scientist (R14403)",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Learning. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion",
+      "fit": 4,
+      "location": "Asia",
+      "checked": "2026-12-21",
       "posted": ""
     },
     {
@@ -30527,6 +30700,19 @@
     },
     {
       "name": "EdSurge",
+      "url": "https://jobsboard.edsurge.com/job/4341/operations-and-finance-manager/",
+      "company": "Acuarela Biliteracy Works",
+      "title": "Operations and Finance Manager",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 3,
+      "location": "Remote",
+      "checked": "2026-12-21",
+      "posted": "2026-12-21"
+    },
+    {
+      "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/3948/head-of-partnerships-school-districts/",
       "company": "Air Reading",
       "title": "Head of Partnerships, School Districts",
@@ -30537,19 +30723,6 @@
       "location": "Remote (United States)",
       "checked": "2026-12-21",
       "posted": "2026-12-02"
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590241/associate-director-talent-and-workforce-development/",
-      "company": "San Diego State University",
-      "title": "Associate Director, Talent & Workforce Development",
-      "track": "Workforce development",
-      "reason": "Matched role terms: Workforce. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Associate Director, Talent & Workforce Development Job No: 564836 Work Type: Management (MPP) Locations: Southern California: San Diego Cate",
-      "fit": 3,
-      "location": "San Diego",
-      "checked": "2026-12-21",
-      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -30709,6 +30882,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/applied-information-inc-product-manager-of-remote-communications-video",
+      "company": "APPLIED INFORMATION INC.",
+      "title": "Product Manager of Remote Communications & Video",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Alpharetta, Georgia Job Description Job Description Opening available for Product Manager of Remote Communications & Video responsible for performing the design, re-design, development, testing and implementation of camera streaming, video wall capabilities, and centralized video access in Glance utilizing Teamcity CI/CD, Low Power loT, VPNs, IP devices, Python, Figma, NTCIP and C. Applicants must posse",
+      "fit": 2,
+      "location": "USA Only",
+      "checked": "2026-12-21",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/genscript-technical-solution-manager-academic-segment",
       "company": "GenScript",
       "title": "Technical Solution Manager, Academic Segment",
@@ -30826,14 +31012,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590219/msw-director-of-practicum-education-clinical-assistant-professor-non-tenure-track/",
-      "company": "Valparaiso University",
-      "title": "MSW Director of Practicum Education/Clinical Assistant Professor Non-Tenure Track",
+      "url": "https://careers.insidehighered.com/job/3590271/provost-and-vice-chancellor-for-academic-affairs/",
+      "company": "University of Missouri-Saint Louis",
+      "title": "Provost and Vice Chancellor for Academic Affairs",
       "track": "Other",
-      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Valparaiso University invites applications for Clinical Assistant Professor/MSW Director of Practicum Education (non-tenure track).",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Provost and Vice Chancellor for Academic Affairs University of Missouri - St. Louis Job Description The University of Missouri–St. Louis (UMSL) see...",
       "fit": 2,
-      "location": "Valparaiso, Indiana",
+      "location": "Saint Louis, Missouri",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -30994,19 +31180,6 @@
       "posted": "2026-12-01"
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590240/-disabled-student-programs-and-services-dsps-counselor-rising-scholars-/",
-      "company": "Merced College",
-      "title": "*Disabled Student Programs and Services (DSPS) Counselor (Rising Scholars)",
-      "track": "Other",
-      "reason": "Matched role terms: Program. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "*Disabled Student Programs and Services (DSPS) Counselor (Rising Scholars) Salary: $73,835.00 - $99,878.00 Annually Job Type: Faculty Job Num",
-      "fit": 1,
-      "location": "Merced",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38571/",
       "company": "Coforma",
@@ -31026,7 +31199,7 @@
       "title": "Senior Product Manager",
       "track": "Other",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 2 days ago",
+      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 3 days ago",
       "fit": 1,
       "location": "Remote (US)",
       "checked": "2026-12-21",
@@ -31190,40 +31363,27 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590238/fitness-and-wellness-program-assistant/",
-      "company": "San Diego State University",
-      "title": "Fitness & Wellness Program Assistant",
+      "url": "https://careers.insidehighered.com/job/3590282/academic-advisor/",
+      "company": "The University of Nebraska–Lincoln",
+      "title": "Academic Advisor",
       "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Fitness & Wellness Program Assistant Location: Pay: Pay Type: Employment Type: GENERAL PURPOSE: Under the direction of the Fitness an",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Join the dynamic team in the Exploratory and Pre-Professional Advising Center (Explore Center) to provide comprehensive academic advising services ...",
       "fit": 0,
-      "location": "San Diego",
+      "location": "Lincoln, Nebraska",
       "checked": "2026-12-21",
       "posted": ""
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590234/director-project-rebound/",
-      "company": "San Diego State University",
-      "title": "Director, Project Rebound",
-      "track": "Other",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Director, Project Rebound Job No: 564946 Work Type: Management (MPP) Locations: Southern California: San Diego Categories: Bargaining Unit:",
-      "fit": 0,
-      "location": "San Diego",
-      "checked": "2026-12-21",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590216/postdoctoral-scholar-goldman-school-of-public-policy/",
-      "company": "University of California, Berkeley",
-      "title": "Postdoctoral Scholar - Goldman School of Public Policy",
+      "url": "https://careers.insidehighered.com/job/3590267/dean-school-of-architecture-and-planning/",
+      "company": "Massachusetts Institute of Technology",
+      "title": "Dean, School of Architecture and Planning",
       "track": "Other",
       "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Postdoctoral Scholar - Goldman School of Public Policy Position overview Position title: PostDox Salary range: The UC po",
+      "dutyEvidence": "MIT seeks a visionary Dean of Architecture and Planning to advance interdisciplinary innovation, academic excellence, and global impact.",
       "fit": 0,
-      "location": "Berkeley",
+      "location": "Cambridge, Massachusetts",
       "checked": "2026-12-21",
       "posted": ""
     },
@@ -31400,7 +31560,8 @@
   "coverage": [
     {
       "company": "360Learning",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 39
     },
     {
       "company": "Age of Learning",
@@ -31415,12 +31576,11 @@
     {
       "company": "American Institutes for Research",
       "status": "ok",
-      "count": 29
+      "count": 30
     },
     {
       "company": "American Red Cross",
-      "status": "partial",
-      "count": 19
+      "status": "unavailable"
     },
     {
       "company": "Amira Learning",
@@ -31434,7 +31594,8 @@
     },
     {
       "company": "Articulate",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 1
     },
     {
       "company": "ATD",
@@ -31462,7 +31623,7 @@
     {
       "company": "BrainPOP",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "company": "brightwheel",
@@ -31471,13 +31632,14 @@
     },
     {
       "company": "Brookings Institution",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 6
     },
     {
       "company": "Built In",
       "count": 10,
-      "unique": 9,
-      "matched": 1,
+      "unique": 10,
+      "matched": 0,
       "candidates": 3,
       "actionable": 0,
       "status": "ok",
@@ -31507,7 +31669,7 @@
     {
       "company": "CivicPlus",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "company": "ClassDojo",
@@ -31546,8 +31708,7 @@
     },
     {
       "company": "College Board",
-      "status": "partial",
-      "count": 33
+      "status": "unavailable"
     },
     {
       "company": "CommonLit",
@@ -31577,7 +31738,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 227
+      "count": 230
     },
     {
       "company": "DonorsChoose",
@@ -31614,7 +31775,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 5,
+      "candidates": 6,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31638,12 +31799,12 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 82
+      "count": 79
     },
     {
       "company": "FanDuel",
       "status": "ok",
-      "count": 104
+      "count": 103
     },
     {
       "company": "Figma",
@@ -31694,7 +31855,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 27
+      "count": 26
     },
     {
       "company": "Girls Who Code",
@@ -31714,7 +31875,7 @@
     {
       "company": "Great Minds",
       "status": "ok",
-      "count": 16
+      "count": 18
     },
     {
       "company": "Guidde",
@@ -31724,7 +31885,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 77
+      "count": 78
     },
     {
       "company": "HigherEdJobs",
@@ -31742,7 +31903,7 @@
     {
       "company": "Hillel International",
       "status": "ok",
-      "count": 54
+      "count": 50
     },
     {
       "company": "HiringCafe",
@@ -31760,12 +31921,12 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 51
+      "count": 52
     },
     {
       "company": "Idealist",
-      "count": 3,
-      "unique": 3,
+      "count": 19,
+      "unique": 19,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -31786,7 +31947,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 6,
+      "candidates": 3,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -31801,7 +31962,8 @@
     },
     {
       "company": "Instrument",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 2
     },
     {
       "company": "Intermedia",
@@ -31820,7 +31982,7 @@
     {
       "company": "IXL Learning",
       "status": "ok",
-      "count": 109
+      "count": 108
     },
     {
       "company": "Khan Academy",
@@ -31874,7 +32036,7 @@
     {
       "company": "Mark43",
       "status": "ok",
-      "count": 38
+      "count": 36
     },
     {
       "company": "Merit America",
@@ -31883,7 +32045,8 @@
     },
     {
       "company": "Mindtickle",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 18
     },
     {
       "company": "Nava PBC",
@@ -31898,7 +32061,7 @@
     {
       "company": "Newsela",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "company": "OpenAI",
@@ -31923,7 +32086,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 19
+      "count": 20
     },
     {
       "company": "Pendo",
@@ -31933,7 +32096,7 @@
     {
       "company": "PeopleGrove",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "company": "Philanthropy News Digest",
@@ -32003,7 +32166,7 @@
       "count": 99,
       "unique": 97,
       "matched": 2,
-      "candidates": 14,
+      "candidates": 15,
       "actionable": 0,
       "status": "ok"
     },
@@ -32034,7 +32197,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 314
+      "count": 317
     },
     {
       "company": "Scholastic",
@@ -32053,7 +32216,7 @@
     {
       "company": "Skillsoft",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "company": "Skip",
@@ -32080,13 +32243,11 @@
     },
     {
       "company": "Strategic Education",
-      "status": "partial",
-      "count": 23
+      "status": "unavailable"
     },
     {
       "company": "Stride",
-      "status": "partial",
-      "count": 19
+      "status": "unavailable"
     },
     {
       "company": "Submittable",
@@ -32099,7 +32260,8 @@
     },
     {
       "company": "Superside",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 11
     },
     {
       "company": "Teaching Lab",
@@ -32196,10 +32358,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1925,
-      "unique": 1855,
-      "matched": 18,
-      "candidates": 209,
+      "count": 1945,
+      "unique": 1876,
+      "matched": 17,
+      "candidates": 216,
       "actionable": 1,
       "status": "ok"
     },
@@ -32236,7 +32398,7 @@
     {
       "company": "Wikimedia Foundation",
       "status": "ok",
-      "count": 14
+      "count": 15
     },
     {
       "company": "Work for Good",
@@ -32255,7 +32417,7 @@
     {
       "company": "Wpromote",
       "status": "ok",
-      "count": 45
+      "count": 44
     }
   ]
 }
