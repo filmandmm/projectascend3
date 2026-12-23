@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T22:01:04.421Z",
+  "checkedAt": "2026-12-23T02:26:24.161Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -41,9 +41,9 @@
       "employment": "FullTime",
       "posted": "2026-12-18",
       "contextKey": "6acfb076099087c00eb07a4052a074fc8918515ed582468abe2de71a3335cbe4",
-      "fingerprint": "be825661ec764d73b153eab2ca028520ca339d801c56b1d7fede095742dcb28d",
-      "pay": "$85,000–$100,000",
-      "salaryQuote": "$85K - $100K",
+      "fingerprint": "f8ac5bd38f804a1eec8de8e67b54934dcc77871a10e46690002c60f443b32441",
+      "pay": "",
+      "salaryQuote": "",
       "requirements": [
         "4+ years of proven experience in managing and developing strategic customer accounts",
         "Bachelor's degree in Business, Sales, Marketing, or a related field. An advanced degree would be a plus.",
@@ -53,14 +53,17 @@
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified.",
+      "fit": 4,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "ashby:brightwheel",
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
       ],
-      "maxBase": 100000,
-      "dutyEvidence": "Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We are a three-time Cloud 100 company , backed by top investors including Addition, Bessemer, Emerson Collective, Lowercase Capital, Notable Capital, and Mark Cuban. Our team is passionate, talented, and customer-focused. We embody our Leadership Principles in our work and culture. We are a distributed team with remote employees across every US time zone, as well as select offices in the US and internationally. Brightwheel is seeking an experienced Account Manager to join our Government Education Team. In this role, you will manage relationships with our key Education customers (primarily school districts), ensuring their objectives and expectations are met and exceeded. Become a key resource on brightwheel’s Experience Curriculum, Experience Assessment, Professional Development, and original child care management solution, training and guiding Education customers to use our solution effectively, providing insights and troubleshooting complex issues. Map the value of the brightwheel’s product suite to customers’ objectives, track impact on customer goals, and communicate such findings in order to sustain partnerships and renew contracts. Set and manage expectations with both customers and internal stakeholders, maintaining a clear and consistent line of communication. Provide strategic insights to our Product and Engineering teams, leveraging customer feedback and your understanding of Government Education contracts to enhance our platform. 4+ years of proven experience in managing and developing strategic customer accounts Deep understanding of a consultative account management and sales process, with a focus on complex organizations A proactive problem solver with excellent troubleshooting skills Bachelor's degree in Business, Sales, Marketing, or a related field. An advanced degree would be a plus. Experience working with school districts would be a plus. Skills: a builder mentality, exceptional account management fundamentals, learning agility, and a demonstrated ability to navigate complexity"
+      "maxBase": null,
+      "dutyEvidence": "Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We are a three-time Cloud 100 company , backed by top investors including Addition, Bessemer, Emerson Collective, Lowercase Capital, Notable Capital, and Mark Cuban. Our team is passionate, talented, and customer-focused. We embody our Leadership Principles in our work and culture. We are a distributed team with remote employees across every US time zone, as well as select offices in the US and internationally. Brightwheel is seeking an experienced Account Manager to join our Government Education Team. In this role, you will manage relationships with our key Education customers (primarily school districts), ensuring their objectives and expectations are met and exceeded. Become a key resource on brightwheel’s Experience Curriculum, Experience Assessment, Professional Development, and original child care management solution, training and guiding Education customers to use our solution effectively, providing insights and troubleshooting complex issues. Map the value of the brightwheel’s product suite to customers’ objectives, track impact on customer goals, and communicate such findings in order to sustain partnerships and renew contracts. Set and manage expectations with both customers and internal stakeholders, maintaining a clear and consistent line of communication. Provide strategic insights to our Product and Engineering teams, leveraging customer feedback and your understanding of Government Education contracts to enhance our platform. 4+ years of proven experience in managing and developing strategic customer accounts Deep understanding of a consultative account management and sales process, with a focus on complex organizations A proactive problem solver with excellent troubleshooting skills Bachelor's degree in Business, Sales, Marketing, or a related field. An advanced degree would be a plus. Experience working with school districts would be a plus. Skills: a builder mentality, exceptional account management fundamentals, learning agility, and a demonstrated ability to navigate complexity",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "ashby:brightwheel:a63521e6-183f-4a08-8cc3-5627c4e729ae",
@@ -562,7 +565,7 @@
         "Experience in the localization or audio production industry"
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "followup",
       "track": "Program operations",
       "fit": 7,
@@ -631,7 +634,7 @@
         "Strong hands-on experience with VPNs, firewalls, and secure network environments, including modern practices such as Zero Trust networking."
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 10,
@@ -14222,7 +14225,7 @@
       "posted": "2026-10-19",
       "fingerprint": "85e53a783988770e4d4fd24a58412e97d262f823032a82238f87f8a0d23e1a92",
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
@@ -23980,7 +23983,7 @@
         "Deep hands-on experience across media platforms, with the ability to bridge in-platform execution and holistic media strategy"
       ],
       "checked": "2026-12-22",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -24145,7 +24148,7 @@
       "employment": "Full time",
       "posted": "2026-12-22",
       "contextKey": "cc8dd1a0af2af1343d0c53ac418c9decb1fac8c3d4a2b5b1e5002f1176eeffd3",
-      "fingerprint": "e2ad72a0eb510026e95aae4e2b7f04cf4ed783739654c289094c9f07d9996320",
+      "fingerprint": "063805af7eab32192f59fa733efc76130311cdfb0e0dd65100e00ecb025383d7",
       "requirements": [
         "Bachelor's degree in Business, Information Systems, Analytics, Education, Technology, or related field.",
         "2-4 years of experience in Business Analysis, Operations Analysis, Process Improvement, Product Support or a related role.",
@@ -24158,14 +24161,16 @@
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 16,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "oracle:pearson",
       "checks": [
         "Kentucky eligibility is unverified.",
         "Confirm base pay."
       ],
       "maxBase": null,
-      "dutyEvidence": "Specialist Service Management (IC20) Pearson Virtual Schools (PVS) is seeking an analytical and detail-oriented Business Analyst to support business and product decisions through data analysis, process evaluation, and stakeholder collaboration. This role serves as a key partner between business stakeholders, Product Management, School Operations, Technology, and Engineering teams. The Business Analyst contributes to discovery activities, research, business process analysis, requirements documentation, and solution validation efforts supporting students, families, educators, and school operations. The ideal candidate combines strong analytical skills with curiosity, systems thinking, problem-solving abilities, and a desire to build expertise in business analysis practices. Success in this role requires effective collaboration, ability to work effectively within defined objectives and evolving priorities, attention to detail, and the ability to translate business needs into actionable recommendations and requirements that are aligned to business objectives. This role helps identify opportunities to improve processes, enhance user experiences, and support scalable solutions aligned with organizational priorities. Conduct stakeholder interviews, process reviews, and requirements gathering sessions with support from senior team members when appropriate. Requirements Management Develop and maintain business requirements, process flows, user stories, use cases, and acceptance criteria. Support stakeholder alignment by facilitating discussions and documenting decisions. Ensure requirements support defined business objectives and success measures. Compliance Support, Application Governance & Data Governance Partner with Compliance, Product, Operations, and Data teams to support appropriate review, decision-making, and implementation. Serve as an SME on enrollment matters to support PVS teams in the areas of renewals, RFP’s, SOA, and Charter Applications. Develop insights and recommendations that support prioritization and business decision-making. Partner closely with Product Management, Engineering, Operations, Customer Success, Data & Analytics, Compliance, and School Leadership teams. Participate in workshops and cross-functional working sessions to gather information and support decision-making. Actively manage dependencies, risks, assumptions, and business impacts throughout the initiative lifecycle. Support testing, validation, and implementation activities to ensure business requirements are met. Required Qualifications Bachelor's degree in Business, Information Systems, Analytics, Education, Technology, or related field. 2-4 years of experience in Business Analysis, Operations Analysis, Process Improvement, Product Support or a related role. Experience using Salesforce or similar enterprise applications. Experience working in education, virtual schools, edtech, or digital product environments. Experience supporting product development, operational"
+      "dutyEvidence": "Specialist Service Management (IC20) Pearson Virtual Schools (PVS) is seeking an analytical and detail-oriented Business Analyst to support business and product decisions through data analysis, process evaluation, and stakeholder collaboration. This role serves as a key partner between business stakeholders, Product Management, School Operations, Technology, and Engineering teams. The Business Analyst contributes to discovery activities, research, business process analysis, requirements documentation, and solution validation efforts supporting students, families, educators, and school operations. The ideal candidate combines strong analytical skills with curiosity, systems thinking, problem-solving abilities, and a desire to build expertise in business analysis practices. Success in this role requires effective collaboration, ability to work effectively within defined objectives and evolving priorities, attention to detail, and the ability to translate business needs into actionable recommendations and requirements that are aligned to business objectives. This role helps identify opportunities to improve processes, enhance user experiences, and support scalable solutions aligned with organizational priorities. Conduct stakeholder interviews, process reviews, and requirements gathering sessions with support from senior team members when appropriate. Requirements Management Develop and maintain business requirements, process flows, user stories, use cases, and acceptance criteria. Support stakeholder alignment by facilitating discussions and documenting decisions. Ensure requirements support defined business objectives and success measures. Compliance Support, Application Governance & Data Governance Partner with Compliance, Product, Operations, and Data teams to support appropriate review, decision-making, and implementation. Serve as an SME on enrollment matters to support PVS teams in the areas of renewals, RFP’s, SOA, and Charter Applications. Develop insights and recommendations that support prioritization and business decision-making. Partner closely with Product Management, Engineering, Operations, Customer Success, Data & Analytics, Compliance, and School Leadership teams. Participate in workshops and cross-functional working sessions to gather information and support decision-making. Actively manage dependencies, risks, assumptions, and business impacts throughout the initiative lifecycle. Support testing, validation, and implementation activities to ensure business requirements are met. Required Qualifications Bachelor's degree in Business, Information Systems, Analytics, Education, Technology, or related field. 2-4 years of experience in Business Analysis, Operations Analysis, Process Improvement, Product Support or a related role. Experience using Salesforce or similar enterprise applications. Experience working in education, virtual schools, edtech, or digital product environments. Experience supporting product development, operational",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "oracle:pearson:26033",
@@ -26102,7 +26107,7 @@
       "requirements": [
         "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
       ],
-      "checked": "2026-12-18",
+      "checked": "2026-12-22",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -26560,6 +26565,33 @@
       "requirement": ""
     },
     {
+      "id": "workday:https://cengage.wd5.myworkdayjobs.com/wday/cxs/cengage/CengageNorthAmericaCareers:/job/United-States/Sr-Manager-of-Curriculum-and-Instruction_R2026-1119",
+      "company": "Cengage Group",
+      "title": "Manager of Curriculum and Instruction (Remote)",
+      "location": "United States",
+      "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/United-States/Sr-Manager-of-Curriculum-and-Instruction_R2026-1119",
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "",
+      "posted": "",
+      "contextKey": "f3479cb2896e034fce071e63dba7199eac4436d4a6e7a0c0480bf831fbca88cb",
+      "fingerprint": "",
+      "checked": "2026-12-22",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning & curriculum",
+      "fit": 4,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "workday:https://cengage.wd5.myworkdayjobs.com/wday/cxs/cengage/CengageNorthAmericaCareers",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": ""
+    },
+    {
       "id": "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers:/job/Remote---USA/Associate-Director--AP-Science-Assessment-Development_REQ003048",
       "company": "College Board",
       "title": "Associate Director, AP Science Assessment Development",
@@ -26604,7 +26636,7 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-State-Experience-Operations_REQ003078",
       "posted": "2026-12-14",
       "fingerprint": "3856de03b4c2609abcc38c54d3bed36ea5a78d5a4cd9096d86c2167311eca54b",
-      "checked": "2026-12-17",
+      "checked": "2026-12-22",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -27344,7 +27376,7 @@
       "posted": "",
       "contextKey": "315ea56214f771db0d61eefd48e633196013dc1f1fc7c331bfd7085ce317a59c",
       "fingerprint": "",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -27366,7 +27398,7 @@
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Academic-Program-Director--Bachelor-of-Social-Work_R31197",
       "posted": "2026-12-14",
       "fingerprint": "574959aa09081400709c789198f5faac264471607547f107e7fcf48a1bc5e118",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -27432,7 +27464,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Enrollment-and-Financial-Operations-Manager-1_R31646",
       "posted": "2026-12-04",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -27505,7 +27537,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Part-Time-Faculty--Doctoral-Mentor---Applied-Behavior-Analysis--GuidedPath_R31244",
       "posted": "",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -27534,7 +27566,7 @@
       "location": "Remote",
       "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Practice-Education-Specialist_R31689",
       "posted": "2026-12-07",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -27640,7 +27672,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---FL---Remote/High-School-Academic-Administrator_JR117109",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -27675,7 +27707,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US---NC---Remote/Elementary-School-Assistant-Academic-Administrator_JR116585",
       "posted": "",
       "fingerprint": "",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -28126,6 +28158,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii",
+      "company": "Priority Tax Relief",
+      "title": "Product Manager II",
+      "track": "Program operations",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: URL: https://www.prioritytaxrelief.com Product Manager II $95,000 - $125,000 Role Details: Work Location: Remote Job Type: Full-time Reports To: Senior Vice President of Product Experience: 2 to 5 years of progressive product management, product ownership, project management, business analysis, or related experience supporting software product delivery in a complex, client / user-centered, regulated, or",
+      "fit": 13,
+      "location": "USA Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/qualio-data-ai-operations-director",
       "company": "Qualio",
       "title": "Data & AI Operations Director",
@@ -28256,6 +28301,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-vp-revenue-strategy-operations",
+      "company": "Hi Rasmus",
+      "title": "VP, Revenue Strategy & Operations",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States - Remote About Hi Rasmus & the Role 🤝 Reports to: Chief Commercial Officer 💼 Department: Commercial 📍 Location: Remote in the United States ⏳ Employment: Full time 👥 Direct reports: Small commercial systems and reporting team 💰 Compensation: Base salary range of $225,000 to $245,000 annually, plus an annual performance bonus with a target of 35% of base salary 🕜 Working Hours: Welcom",
+      "fit": 12,
+      "location": "USA Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/duolingo-lead-strategic-engagement-manager-mexico",
       "company": "Duolingo",
       "title": "Lead Strategic Engagement Manager, Mexico",
@@ -28379,19 +28437,6 @@
       "track": "Events & regulation",
       "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, our agents work together to drive smarter, faster, human-led decision-making. Hotline and training data rolls up into fully customizable, boar",
-      "fit": 11,
-      "location": "US Only",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-      "company": "AppGate Cybersecurity, Inc.",
-      "title": "Director of AI Operations",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com.Â About the Role The Director of AI Operations is responsible ",
       "fit": 11,
       "location": "US Only",
       "checked": "2026-12-22",
@@ -28615,32 +28660,6 @@
       "dutyEvidence": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About IT The IT team enables Affirmers to work securely and efficiently. We manage internal devices, networks, and systems, ensuring employees can collaborate and perform at their best. Our team supports onboarding, t",
       "fit": 11,
       "location": "Anywhere in the World",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
-      "company": "Intermedia",
-      "title": "Project Manager - Business Strategy (CONTRACT)",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Project Manager - ALSO Intermedia Remote, United StatesÂ Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE ? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER ? Then Intermedia is the place for y",
-      "fit": 10,
-      "location": "US Only",
-      "checked": "2026-12-22",
-      "posted": ""
-    },
-    {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "company": "Tilt",
-      "title": "Senior Manager, AI-Enabled Operations",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products â we're creating a new credit system that backs the working, whatev",
-      "fit": 10,
-      "location": "US Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -29135,6 +29154,19 @@
       "dutyEvidence": "Headquarters: United Kingdom APPLICATION DEADLINE: This opportunity will be removed based on applicant volume; we encourage you to apply soon if interested Who We Are M-Files is redefining how work gets done. Our context-first document management system offers purpose-built business use cases—spanning universal and industry-specific workflows—to enable secure collaboration, automate processes, and ensure governance. ",
       "fit": 9,
       "location": "UK Only",
+      "checked": "2026-12-22",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "company": "Reveleer",
+      "title": "Senior Product Manager, Clinical Quality",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Product Manager. Confirm base pay.",
+      "dutyEvidence": "Senior Product Manager, Clinical Quality US Remote About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into on",
+      "fit": 8,
+      "location": "US Only",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -29665,7 +29697,7 @@
       "title": "Instructor of Record / School Director (Contract)",
       "track": "Events & regulation",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 6 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
+      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 7 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
       "checked": "2026-12-22",
@@ -30263,7 +30295,7 @@
       "title": "Senior Product Manager, Data & Analytics",
       "track": "Partner enablement",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 7 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
+      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 8 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
       "fit": 5,
       "location": "Remote United States Senior level Senior level",
       "checked": "2026-12-22",
@@ -30276,7 +30308,7 @@
       "title": "Learning Architect",
       "track": "Other",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "CodePath.org Learning Architect 12 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
+      "dutyEvidence": "CodePath.org Learning Architect 13 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
       "fit": 5,
       "location": "Easy Apply Remote United States Easy Apply",
       "checked": "2026-12-22",
@@ -30960,14 +30992,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590651/sem-lecturer-dept-of-educational-studies-essped/",
-      "company": "The Ohio State University",
-      "title": "Sem Lecturer – Dept of Educational Studies/ ESSPED",
-      "track": "Other",
-      "reason": "Matched role terms: Education. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu. If you hav",
+      "url": "https://careers.insidehighered.com/job/3590683/supervisor-of-dining-operations-student-center-kennesaw/",
+      "company": "Kennesaw State University",
+      "title": "Supervisor of Dining Operations - Student Center, Kennesaw",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job Title: Supervisor of Dining Operations - Student Center, Kennesaw Location: Kennesaw, Georgia Regular/Temporary: Regular Full/Part Time: Full-T",
       "fit": 3,
-      "location": "Remote Location",
+      "location": "Kennesaw, Georgia",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -31259,14 +31291,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590645/financial-operations-advisor-uh/",
-      "company": "The Ohio State University",
-      "title": "Financial Operations Advisor - UH",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu. If you hav",
+      "url": "https://careers.insidehighered.com/job/3565760/administrative-coordinator-academic-affairs/",
+      "company": "Valdosta State University",
+      "title": "Administrative Coordinator - Academic Affairs",
+      "track": "Other",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job Title: Administrative Coordinator - Academic Affairs Location: Valdosta State University Regular/Temporary: Regular Full/Part Time: Full-Time",
       "fit": 2,
-      "location": "University Hospital",
+      "location": "Valdosta State University",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -31446,7 +31478,7 @@
       "title": "Senior Product Manager",
       "track": "Other",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 3 days ago",
+      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 4 days ago",
       "fit": 1,
       "location": "Remote (US)",
       "checked": "2026-12-22",
@@ -31636,14 +31668,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590643/food-production-associate-1/",
-      "company": "The Ohio State University",
-      "title": "Food Production Associate 1",
+      "url": "https://careers.insidehighered.com/job/3388946/academic-coach-tutor/",
+      "company": "University of South Carolina",
+      "title": "Academic Coach/Tutor",
       "track": "Other",
-      "reason": "Matched role terms: Production. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Screen reader users may encounter difficulty with this site. For assistance with applying, please contact hr-accessibleapplication@osu.edu. If you hav",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Logo:Posting Number:TMP02131PO25Job Code Title:Student Services Program Coordinator IAdvertised Title:Academic Coach/TutorCampus:ColumbiaCollege/Divis",
       "fit": 0,
-      "location": "Research Stations (Ag Operations)",
+      "location": "Columbia",
       "checked": "2026-12-22",
       "posted": ""
     },
@@ -31827,7 +31859,8 @@
     },
     {
       "company": "American Red Cross",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 19
     },
     {
       "company": "Amira Learning",
@@ -31884,8 +31917,8 @@
     },
     {
       "company": "Built In",
-      "count": 10,
-      "unique": 9,
+      "count": 11,
+      "unique": 10,
       "matched": 1,
       "candidates": 3,
       "actionable": 0,
@@ -31902,11 +31935,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 37
     },
     {
       "company": "CivicActions",
@@ -31931,12 +31966,12 @@
     {
       "company": "Clever",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "company": "Code and Theory",
       "status": "ok",
-      "count": 51
+      "count": 50
     },
     {
       "company": "Code for America",
@@ -31955,7 +31990,8 @@
     },
     {
       "company": "College Board",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "CommonLit",
@@ -31980,7 +32016,7 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     {
       "company": "DEPT",
@@ -32000,7 +32036,7 @@
     {
       "company": "EAB",
       "status": "ok",
-      "count": 36
+      "count": 38
     },
     {
       "company": "EdConnective",
@@ -32046,7 +32082,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 78
+      "count": 75
     },
     {
       "company": "FanDuel",
@@ -32102,7 +32138,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     {
       "company": "Girls Who Code",
@@ -32132,7 +32168,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 78
+      "count": 79
     },
     {
       "company": "HigherEdJobs",
@@ -32172,8 +32208,8 @@
     },
     {
       "company": "Idealist",
-      "count": 19,
-      "unique": 19,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32209,8 +32245,7 @@
     },
     {
       "company": "Instrument",
-      "status": "ok",
-      "count": 2
+      "status": "unavailable"
     },
     {
       "company": "Intermedia",
@@ -32308,7 +32343,7 @@
     {
       "company": "Newsela",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "company": "OpenAI",
@@ -32318,7 +32353,7 @@
     {
       "company": "OpenSesame",
       "status": "ok",
-      "count": 27
+      "count": 26
     },
     {
       "company": "Outschool",
@@ -32381,7 +32416,7 @@
     {
       "company": "Procare Solutions",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "company": "PublicInput",
@@ -32411,9 +32446,9 @@
     {
       "company": "Remote OK",
       "count": 100,
-      "unique": 97,
-      "matched": 3,
-      "candidates": 17,
+      "unique": 98,
+      "matched": 2,
+      "candidates": 15,
       "actionable": 0,
       "status": "ok"
     },
@@ -32444,11 +32479,12 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 315
+      "count": 314
     },
     {
       "company": "Scholastic",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 40
     },
     {
       "company": "SchooLinks",
@@ -32490,11 +32526,13 @@
     },
     {
       "company": "Strategic Education",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 20
     },
     {
       "company": "Stride",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 19
     },
     {
       "company": "Submittable",
@@ -32576,7 +32614,8 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 20
     },
     {
       "company": "VaynerMedia",
@@ -32586,7 +32625,7 @@
     {
       "company": "Versaterm",
       "status": "ok",
-      "count": 39
+      "count": 37
     },
     {
       "company": "Vox Media",
@@ -32600,15 +32639,14 @@
     },
     {
       "company": "Wayground",
-      "status": "ok",
-      "count": 8
+      "status": "unavailable"
     },
     {
       "company": "We Work Remotely",
-      "count": 1871,
-      "unique": 1806,
+      "count": 1879,
+      "unique": 1814,
       "matched": 16,
-      "candidates": 207,
+      "candidates": 209,
       "actionable": 1,
       "status": "ok"
     },
@@ -32640,7 +32678,8 @@
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 40
     },
     {
       "company": "Wikimedia Foundation",
@@ -32664,7 +32703,7 @@
     {
       "company": "Wpromote",
       "status": "ok",
-      "count": 44
+      "count": 42
     }
   ]
 }
