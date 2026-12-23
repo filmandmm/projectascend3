@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T10:09:14.710Z",
+  "checkedAt": "2026-12-23T17:22:49.179Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -3891,8 +3891,8 @@
         "5–8 years of engineering experience in platform engineering, infrastructure, or cloud operations with a track record of owning production systems end-to-end.",
         "The actual salary offer will carefully consider a wide range of factors, including your skills, qualifications, experience and is based on a 40-hour work week."
       ],
-      "checked": "2026-12-21",
-      "status": "closed",
+      "checked": "2026-12-23",
+      "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
@@ -3949,7 +3949,7 @@
       "posted": "2026-12-02",
       "fingerprint": "d7ea47ac0ca39c7e3643ca45a1f64e770a61904d118639ef8796802f300a0c78",
       "checked": "2026-12-23",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -4901,6 +4901,39 @@
       "dutyEvidence": "Our employees build and transform government and community tools and services, making them so good they inspire change. We merge the best parts of technology, nonprofit, and government to help support the people who need it most. With a focus on transparency and fairness, and deep empathy for partners in government and community organizations and the people that our partners serve, we’re building a movement of motivated change agents driven by meaningful results and lasting impact. At Code for America, you contribute to exciting work while learning and developing in a supportive and flexible environment. Our compensation and benefits are holistic and thoughtfully curated to represent our employees and our mission. Help us drive real generational change that lasts. Code for America is looking for a talented Principal Product Manager who will set product direction and strategy for large-scale initiatives at Code for America. You'll lead cross-functional teams to deliver products and solutions that show government what's possible and deliver human-centered experiences. You'll partner with government agencies to help them deliver mission-critical software, and to build their capacity and establish sustainable practices for product development. We're seeking a versatile Principal Product Manager who can work in both product advisory and product development roles. This role will: Partner with government agencies to help them deliver mission-critical software Build their capacity and establish sustainable practices for product development. This role will report to the Director, Product Management and is expected to travel no more than 10% of the time. Code for America is based in California and can employ those who reside full-time within the United States. This is a remote position. Connect each initiative's strategy to Code for America's organizational and delivery area strategy, making clear tradeoffs about where to invest and where to say no. Serve as a recognized product expert in your domain, with internal teams and government partners.Actively support others with your domain and strategy expertise Stakeholder and Government Partner Alignment Communicate product vision and strategy to cross-functional teams, leadership, and government partners, adapting for technical and non-technical audiences Partner with the senior program leaders to define the overall strategy for your projects Work through misalignment across the cross-functional team and with partners, helping stakeholders reach shared understanding and move forward Collaborate with discipline leads to develop and evolve team processes that enable us to focus on the right things and execute efficiently New Project Development and Scoping Represent the product discipline in new project development with Strategic Partnerships and Philanthropy, including communicating about the approach, the work, and the outcomes of our projects Partner with the cultivation team to help create the vision for n"
     },
     {
+      "id": "greenhouse:codeforamerica:8413080",
+      "company": "Code for America",
+      "title": "Staff Data Scientist",
+      "location": "Remote (in the U.S.)",
+      "url": "https://job-boards.greenhouse.io/codeforamerica/jobs/8413080",
+      "domain": "",
+      "sector": "",
+      "unit": "Data Science",
+      "employment": "",
+      "posted": "2026-12-10",
+      "contextKey": "2840a4edba4e2d1c380d334b1480f2bf0c16f88b4de2537597c841624fc52eeb",
+      "fingerprint": "1ec83a7216e64771a3ebca24c46ab335a7719fa9e2c5e480c82483ad2262a671",
+      "requirements": [
+        "The ideal candidate will have a strong background in data science and analytics, generative AI, and experience leading projects in cross-functional, mission-driven environments.",
+        "Hands-on experience building with and adapting large language models through their APIs, from parameter tuning to rigorous evaluation of model outputs.",
+        "Personal experience with the justice system, social safety net, workforce training, or other mission-relevant government services.",
+        "Experience with Postgres and cloud-based data warehousing (e.g. BigQuery, Snowflake)"
+      ],
+      "checked": "2026-12-23",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 11,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:codeforamerica",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "Our employees build and transform government and community tools and services, making them so good they inspire change. We merge the best parts of technology, nonprofit, and government to help support the people who need it most. With a focus on transparency and fairness, and deep empathy for partners in government and community organizations and the people that our partners serve, we’re building a movement of motivated change agents driven by meaningful results and lasting impact. At Code for America, you contribute to exciting work while learning and developing in a supportive and flexible environment. Our compensation and benefits are holistic and thoughtfully curated to represent our employees and our mission. Help us drive real generational change that lasts. Code for America is looking for a talented Staff Data Scientist who will rigorously measure the impact of the products and projects they support, contribute to the standards for how those teams use data and evaluate AI, and answer complex quantitative questions clearly for internal and external audiences. Code for America’s Data Scientists bring analytic and modeling expertise to drive meaningful improvements in outcomes across all of Code for America’s delivery areas. In this role, you will lead complex, impactful projects from end to end - applying rigorous data analysis, developing predictive models, and collaborating with cross-functional teams to drive data-informed decisions. To do so, you will work closely with qualitative researchers, designers, software engineers, product managers, program managers, and client success staff, ensuring that insights translate into actionable improvements. You will play an important part in shaping how we use data to design people-centered, effective government services that meet people where they are. The ideal candidate will have a strong background in data science and analytics, generative AI, and experience leading projects in cross-functional, mission-driven environments. This role will report to a Data Science Manager and is expected to travel no more than 10 % of the time. Code for America is based in California and can employ those who reside full-time within the United States. This is a remote position. Conduct descriptive data analysis using case, survey, and event data to identify and size problems. Collaborate with cross-functional partners to identify potential improvements Develop and implement key metrics to measure the effectiveness and impact of our products and services Build and maintain evaluation pipelines to monitor AI system performance and turn results into prompt, model, and design improvements Make use of past findings internally, from agencies, and from outside researchers to help strategically guide projects. Work with program, product, engineering, and design to identify where our analytics and AI capacity will be most impactful. Technical Leadership & Enablement Lead and deliver on medium- to large-sized projects Crea"
+    },
+    {
       "id": "greenhouse:codeorg:4691128005",
       "company": "Code.org",
       "title": "Senior Product Manager",
@@ -5685,7 +5718,7 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/correlationone/jobs/6240949004",
       "posted": "2026-11-02",
-      "fingerprint": "a43b1f79fb9cc8c70aee14a6357e125931e14983f8408f855fbec4e0052babcc",
+      "fingerprint": "5d9a4ca46a689ef8a7eceb70d6a3099f2c9154c816b930bd11eae294b1b763a2",
       "requirements": [
         "A Data Analytics professional with 3+ years of experience in data analytics, business intelligence, or a related role.",
         "Working experience with, and the ability to explain:",
@@ -5915,6 +5948,36 @@
       "contextKey": "9ca87a93121236470b92fddc1485fabfcbf1bb099acade0fcc38bcdf97d9fa4b",
       "maxBase": null,
       "dutyEvidence": "Correlation One is the largest provider of AI and data workforce development programs globally, having trained over 500,000 professionals across 11 countries. As the largest training provider for Amazon Career Choice, and a growing partner to governments and international development organizations, Correlation One sits at the intersection of employer talent needs and scalable workforce training. We work with Fortune 500 enterprises, government agencies, and leading employers to close skills gaps in AI, data analytics, cybersecurity, and operations leadership. Our programs produce job-ready graduates who are prepared to contribute from day one. About the program We are proactively hiring Teaching Assistants (TAs) for the Foundational Digital Skills track of a new, fully virtual training-to-jobs program for young people in Somalia. The program gives learners, many of whom have little or no prior computer experience, the core digital skills they need for further training and for entry-level remote and online work, such as data entry, virtual assistance, customer support and administrative roles. Schedule and cohort size: We are finalizing the program dates, live session days and times, and cohort size, and will share them with shortlisted candidates before any commitment is made. Live sessions will be scheduled during East Africa Time (EAT) hours, so please tell us your general availability when you apply. Shortlisted candidates will also be asked to lead a short teaching demonstration as part of the selection process. TAs give learners close, personal support so no one falls behind. Many learners will be using a computer, online tools or a virtual classroom for the first time. You will help a small group of learners build confidence, practice new skills, and develop the habits remote employers look for, and you will step in early when a learner's attendance or progress starts to slip. Onboarding (pre-program) Attend and actively take part in the mandatory pre-program TA onboarding, where we walk through the program, set you up on our platforms, and share all training materials. Monitor the program's Pumble or Slack channels and answer learner questions promptly. Hold individual office hours each week so learners can ask questions and get extra support. A degree in Information Technology, Computer Science, Computer Engineering or a related field, or equivalent practical experience. Recent graduates and alumni of digital skills programs are welcome. 1+ years of experience in IT support, digital skills training or tutoring, or a role that relies heavily on digital tools. Digital job readiness: building online profiles and using job and freelancing platforms such as LinkedIn and Upwork Practical troubleshooting skills, including fixing common devices, software, account and connection problems. Experience working in a fully virtual environment, and comfortable with Zoom, Pumble or Slack and online learning platforms. Prior teaching, tutoring, or mentori"
+    },
+    {
+      "id": "greenhouse:correlationone:6305614004",
+      "company": "Correlation One",
+      "title": "Data Center Content Advisor, Japan",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/correlationone/jobs/6305614004",
+      "domain": "",
+      "sector": "",
+      "unit": "Join our Expert Network - Select a part time, contract program opportunity:",
+      "employment": "",
+      "posted": "2026-12-23",
+      "contextKey": "5aefec9e25a07f1f0e72363765a179f7a16da8f554a11be4c8b2df67a54ca624",
+      "fingerprint": "df330388cf5cffd470f23db04e44d79f085af77dc61003a326f6c032c158eaef",
+      "requirements": [
+        "Experience with Codio or a similar learning platform (training provided)"
+      ],
+      "checked": "2026-12-23",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:correlationone",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "Correlation One is the largest provider of AI and data workforce development programs globally, having trained over 500,000 professionals across 11 countries. As the largest training provider for Amazon Career Choice, and a growing partner to state governments building registered apprenticeship programs, Correlation One sits at the intersection of employer talent needs and scalable workforce training. We work with Fortune 500 enterprises, federal and state government agencies, and leading employers to close skills gaps in AI, data analytics, cybersecurity, and operations leadership. Our programs produce job-ready graduates who are prepared to contribute from day one Data Center Content Advisor, Japan (DCTN) : a part-time, remote consulting role. You are the technical and Japan-market reviewer for a data center technician program delivered in Japanese. Correlation One is an education technology company that builds workforce training programs. The cohort AMZN-DCTN-014 runs from February 15 to July 28, 2027. It prepares Amazon employees in Japan for data center roles and is aligned to the EPI Certified Data Centre Associate (CDCA®) certification. You confirm that lessons and assessments are technically accurate and reflect Japanese standards, regulations and industry practice. You work with Correlation One’s Learning Experience Design (LXD) team while content is being developed. Review lessons, quizzes, labs, projects and the mock exam for technical accuracy Answer content developers’ technical questions while lessons are being written Optional: make direct fixes to existing content in Codio, our learning platform Required Hands-on data center operations or facilities experience, or equivalent academic or industry expertise Experience with Codio or a similar learning platform (training provided) Hours: an estimated 15-20 hours per week; flexible, varying with the content development schedule Location: remote Pay: hourly rate, benchmarked by People Ops based on role type, scope and location Correlation One is proud to be an Equal Opportunity Employer and is committed to providing equal opportunity for all employees and applicants. Correlation One provides a work environment free of discrimination and harassment. Employment decisions at Correlation One are based solely on business needs, job requirements and individual qualifications, without regard to race, color, religion or belief, national, social or ethnic origin, sex (including pregnancy), age, sexual orientation, gender identity and/or expression, marital, civil union or domestic partnership status, past or present military service, or any other status protected by the laws or regulations in the locations where we operate. We encourage applicants to bring their unique skills, experiences, and outlook to our work environment."
     },
     {
       "id": "greenhouse:coursera:6223104004",
@@ -11868,7 +11931,7 @@
         "Experience with performance metrics, incentive programs, and pipeline management. You’re comfortable using dashboards and reports to communicate results and progress."
       ],
       "checked": "2026-12-23",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 12,
@@ -13975,13 +14038,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/7271087?gh_jid=7271087",
       "posted": "2025-09-23",
-      "fingerprint": "bbd4124d7a665178d096b67aee0754ad2b273e218a0b4b1e55ab4a328c9e91ef",
+      "fingerprint": "962dc3f53c07fcba04e850835550a4b0d9421bcb92dd8263e26b9b1ddc91bc42",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -13993,7 +14056,9 @@
       "employment": "",
       "contextKey": "fb737c2ab5f59915f9e4e6537924d8644c1cf57bd7b69e27f845f73e5858fedc",
       "maxBase": null,
-      "dutyEvidence": "OpenSesame is the trusted partner for Workforce Reinvention in the age of AI. OpenSesame delivers integrated software, curated and customizable content, and expert services – embedded into existing learning, HR, and work systems – to help organizations expand their human+AI potential and thrive through change. At OpenSesame, the Information Systems team empowers employees with the tools and systems to deliver exceptional customer service. We maintain Salesforce and key business platforms, streamline operations through automation, and enhance the employee experience through cross-functional collaboration. We’re seeking a motivated and detail-oriented Associate Business Systems Administrator to support our Salesforce platform and other core business systems. This is a great opportunity for someone eager to grow their technical skills, collaborate cross-functionally, and build a career within the Salesforce ecosystem. As a key member of the Information Systems team, you’ll contribute to system administration, user support, process automation, and data management—helping ensure our systems run efficiently and our users are set up for success. Gain a general understanding of OpenSesame’s Salesforce environment and business systems. Complete onboarding, familiarize yourself with existing automation, and support user management requests, such as role and profile adjustments. Collaborate with other Salesforce administrators to identify process inefficiencies and recommend solutions. Assist in resolving user-reported Salesforce issues, ensuring at least 95% of business requests are implemented within agreed-upon timelines. Develop a standardized set of training materials and best practice guidelines for end users. Conduct at least one training session to improve adoption and efficiency. Attend at least two training sessions or webinars per quarter to stay updated with the latest Salesforce releases and best practices. Work toward Salesforce Administrator certification, demonstrating a commitment to professional development. Salesforce Location : This is a remote-first role, but candidates must be located in regions that allow for significant overlap with U.S. time zones."
+      "dutyEvidence": "OpenSesame is the trusted partner for Workforce Reinvention in the age of AI. OpenSesame delivers integrated software, curated and customizable content, and expert services – embedded into existing learning, HR, and work systems – to help organizations expand their human+AI potential and thrive through change. At OpenSesame, the Information Systems team empowers employees with the tools and systems to deliver exceptional customer service. We maintain Salesforce and key business platforms, streamline operations through automation, and enhance the employee experience through cross-functional collaboration. We’re seeking a motivated and detail-oriented Associate Business Systems Administrator to support our Salesforce platform and other core business systems. This is a great opportunity for someone eager to grow their technical skills, collaborate cross-functionally, and build a career within the Salesforce ecosystem. As a key member of the Information Systems team, you’ll contribute to system administration, user support, process automation, and data management—helping ensure our systems run efficiently and our users are set up for success. Gain a general understanding of OpenSesame’s Salesforce environment and business systems. Complete onboarding, familiarize yourself with existing automation, and support user management requests, such as role and profile adjustments. Collaborate with other Salesforce administrators to identify process inefficiencies and recommend solutions. Assist in resolving user-reported Salesforce issues, ensuring at least 95% of business requests are implemented within agreed-upon timelines. Develop a standardized set of training materials and best practice guidelines for end users. Conduct at least one training session to improve adoption and efficiency. Attend at least two training sessions or webinars per quarter to stay updated with the latest Salesforce releases and best practices. Work toward Salesforce Administrator certification, demonstrating a commitment to professional development. Salesforce Location : This is a remote-first role, but candidates must be located in regions that allow for significant overlap with U.S. time zones.",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8128670",
@@ -14023,13 +14088,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8130792?gh_jid=8130792",
       "posted": "2026-08-17",
-      "fingerprint": "69cb138822c34bea89e93afd824ea18d4d7de0abd860f55f29cd8fac8cbd3459",
+      "fingerprint": "fb60475697f998b744c2b5fa4d46ddb5553ca69dda36a8dbe3fdea10a62ea34b",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Workforce development",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14041,7 +14106,9 @@
       "employment": "",
       "contextKey": "c45f0c77456fe149ced20951b2f1396fea76236af92086d69c6fa6517659100a",
       "maxBase": null,
-      "dutyEvidence": "Product Manager, Strategy & Growth OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning pathways. We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced capabilities like skills-based curation and multilingual content creation. More than 2,000 companies, including 150+ of the Global 2000, rely on OpenSesame to develop the world's most productive and admired workforces. AI, new workforce models, and changing approaches to talent development are reshaping how organizations develop their people. These shifts create opportunities for OpenSesame that extend beyond individual product features to new products, markets, partnerships, business models, and roles we can play in the learning and workforce ecosystem. As Product Manager, Strategy & Growth, you will identify and validate where OpenSesame can create new customer and business value. You will combine customer insight, market intelligence, emerging technology, and commercial thinking to shape product strategy and drive new growth. This is a hands-on, AI-forward role. You will use AI extensively to accelerate research, analysis, prototyping, and experimentation—but your focus will be broader than AI products. Your job is to anticipate where the future of work and learning is heading, test where OpenSesame has the right to win, and turn the strongest opportunities into products and businesses. Complete 15+ customer and stakeholder interviews focused on unmet needs, changing buying behaviors, and the future of enterprise learning. Deliver a market and competitive assessment covering major shifts in AI, workforce development, skills, learning technology, and adjacent markets. Present a prioritized opportunity map identifying 3–5 areas for further validation, supported by customer, market, and business evidence. Test pricing, packaging, partnership, or distribution hypotheses for opportunities with commercial potential. Deliver a roadmap with specific experiments and investments across 3 developing areas where OpenSesame could create significant new customer and business value. Deliver positioning, pricing, packaging, partnership, and GTM recommendations for initiatives approaching market validation. Launch or pilot at least one new product, offering, partnership, or business model with customers. Deliver measurable evidence of adoption, willingness to pay, revenue potential, retention impact, or strategic differentiation. We’re looking for proven examples from your career that show you can do this job — that you’ve built systems, driven alignment, and created impact at scale. When you look back a year from now, you’ll know you’ve made OpenSesame better, faster, and stronger because of your leadership. Performance Driven : We’re looking for self-starters with a track record of follow-through, curiosity, and results. We don’t hire based on a checklist, we hi"
+      "dutyEvidence": "Product Manager, Strategy & Growth OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning pathways. We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced capabilities like skills-based curation and multilingual content creation. More than 2,000 companies, including 150+ of the Global 2000, rely on OpenSesame to develop the world's most productive and admired workforces. AI, new workforce models, and changing approaches to talent development are reshaping how organizations develop their people. These shifts create opportunities for OpenSesame that extend beyond individual product features to new products, markets, partnerships, business models, and roles we can play in the learning and workforce ecosystem. As Product Manager, Strategy & Growth, you will identify and validate where OpenSesame can create new customer and business value. You will combine customer insight, market intelligence, emerging technology, and commercial thinking to shape product strategy and drive new growth. This is a hands-on, AI-forward role. You will use AI extensively to accelerate research, analysis, prototyping, and experimentation—but your focus will be broader than AI products. Your job is to anticipate where the future of work and learning is heading, test where OpenSesame has the right to win, and turn the strongest opportunities into products and businesses. Complete 15+ customer and stakeholder interviews focused on unmet needs, changing buying behaviors, and the future of enterprise learning. Deliver a market and competitive assessment covering major shifts in AI, workforce development, skills, learning technology, and adjacent markets. Present a prioritized opportunity map identifying 3–5 areas for further validation, supported by customer, market, and business evidence. Test pricing, packaging, partnership, or distribution hypotheses for opportunities with commercial potential. Deliver a roadmap with specific experiments and investments across 3 developing areas where OpenSesame could create significant new customer and business value. Deliver positioning, pricing, packaging, partnership, and GTM recommendations for initiatives approaching market validation. Launch or pilot at least one new product, offering, partnership, or business model with customers. Deliver measurable evidence of adoption, willingness to pay, revenue potential, retention impact, or strategic differentiation. We’re looking for proven examples from your career that show you can do this job — that you’ve built systems, driven alignment, and created impact at scale. When you look back a year from now, you’ll know you’ve made OpenSesame better, faster, and stronger because of your leadership. Performance Driven : We’re looking for self-starters with a track record of follow-through, curiosity, and results. We don’t hire based on a checklist, we hi",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8152723",
@@ -14050,13 +14117,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8152723?gh_jid=8152723",
       "posted": "2026-08-24",
-      "fingerprint": "f9c6001a4e852304e688f0f3022901e062c71ed6fe489044fb1208bf89a2d452",
+      "fingerprint": "1e681a9b49b12c3b5872697884187b3b7cb563a8dc30fdc5f21e941520155df5",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14079,13 +14146,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8161912?gh_jid=8161912",
       "posted": "2026-08-27",
-      "fingerprint": "bd7773a1b990d1b8f8a5409298166f6a5f879dd733debc2b22a2608db96d2208",
+      "fingerprint": "ffcfdd47fea6132a1697e1e3f31a61f5e8aed2cc956c316f6965ad30efcea8b5",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14097,7 +14164,9 @@
       "employment": "",
       "contextKey": "c617670509b4a4b6943edda0032d4c40efd8c77c14ad78618da64a95c2e7754c",
       "maxBase": null,
-      "dutyEvidence": "OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning pathways. We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced capabilities like skills-based curation and multilingual content creation. More than 2,000 companies, including 150+ of the Global 2000, rely on OpenSesame to develop the world's most productive and admired workforces. The Partner Marketing Manager leads the strategy and execution of integrated marketing programs that grow OpenSesame’s indirect business. This role activates priority partners’ installed bases and prospects, creates demand through partner-specific and vertical campaigns, and helps convert that demand into sales-accepted leads, qualified pipeline, and bookings. The role collaborates closely with the Partners team, Sales, Product Marketing, Content, Field and Account-Based Marketing, and GTM Operations to connect partner priorities to scalable go-to-market programs and measurable business outcomes. While you are strategically capable, you love to roll up your sleeves and manage the details required to bring programs to life. You translate joint priorities into clear audiences, messages, campaigns, conversion paths, and measurable outcomes, actively driving the work from planning through execution and optimization. You build trust with internal stakeholders and external partners, bring structure to a complex partner ecosystem, and maintain the judgment to prioritize high-impact work. You can set thoughtful boundaries around ad hoc requests and reshape activities that do not support shared business goals. Success is measured by marketing-attributable indirect bookings generated through partner campaigns. Beyond delivering results, you will be seen as a critical collaborator across the Partners and Marketing teams, known for making priorities clearer, execution easier, and joint programs more effective. Indirect Funnel and Pipeline Generation: Plan, execute, and optimize marketing programs in alignment with partner overall annual and quarterly plans that generate partner-sourced and partner-influenced pipeline and bookings. Activate priority partners’ installed bases and prospects through co-marketing, account-based programs, vertical campaigns, email, webinars, events, marketplace motions, landing pages, and other channels. Manage applicable marketing development funds, including plans, utilization, compliance, and performance reporting. Partner-Rep Activation and Marketing-in-a-Box: Equip Strategic Partner Managers (SPMs) and partner field teams with scalable campaigns, better-together messaging, campaign kits, events, target-account plays, engagement flows, product and launch communications, and clear referral pathways. Make it easy for partner representatives to identify opportunities, engage their audiences, and take the next action. Bring the Partner Story to Life: Ens"
+      "dutyEvidence": "OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning pathways. We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced capabilities like skills-based curation and multilingual content creation. More than 2,000 companies, including 150+ of the Global 2000, rely on OpenSesame to develop the world's most productive and admired workforces. The Partner Marketing Manager leads the strategy and execution of integrated marketing programs that grow OpenSesame’s indirect business. This role activates priority partners’ installed bases and prospects, creates demand through partner-specific and vertical campaigns, and helps convert that demand into sales-accepted leads, qualified pipeline, and bookings. The role collaborates closely with the Partners team, Sales, Product Marketing, Content, Field and Account-Based Marketing, and GTM Operations to connect partner priorities to scalable go-to-market programs and measurable business outcomes. While you are strategically capable, you love to roll up your sleeves and manage the details required to bring programs to life. You translate joint priorities into clear audiences, messages, campaigns, conversion paths, and measurable outcomes, actively driving the work from planning through execution and optimization. You build trust with internal stakeholders and external partners, bring structure to a complex partner ecosystem, and maintain the judgment to prioritize high-impact work. You can set thoughtful boundaries around ad hoc requests and reshape activities that do not support shared business goals. Success is measured by marketing-attributable indirect bookings generated through partner campaigns. Beyond delivering results, you will be seen as a critical collaborator across the Partners and Marketing teams, known for making priorities clearer, execution easier, and joint programs more effective. Indirect Funnel and Pipeline Generation: Plan, execute, and optimize marketing programs in alignment with partner overall annual and quarterly plans that generate partner-sourced and partner-influenced pipeline and bookings. Activate priority partners’ installed bases and prospects through co-marketing, account-based programs, vertical campaigns, email, webinars, events, marketplace motions, landing pages, and other channels. Manage applicable marketing development funds, including plans, utilization, compliance, and performance reporting. Partner-Rep Activation and Marketing-in-a-Box: Equip Strategic Partner Managers (SPMs) and partner field teams with scalable campaigns, better-together messaging, campaign kits, events, target-account plays, engagement flows, product and launch communications, and clear referral pathways. Make it easy for partner representatives to identify opportunities, engage their audiences, and take the next action. Bring the Partner Story to Life: Ens",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8163531",
@@ -14106,13 +14175,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8163531?gh_jid=8163531",
       "posted": "2026-08-27",
-      "fingerprint": "bd7773a1b990d1b8f8a5409298166f6a5f879dd733debc2b22a2608db96d2208",
+      "fingerprint": "ffcfdd47fea6132a1697e1e3f31a61f5e8aed2cc956c316f6965ad30efcea8b5",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 9,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14124,7 +14193,9 @@
       "employment": "",
       "contextKey": "c27b471ba499aef01615bb5c29ebf8f0b984ca84ac0a9fe026f0a4f531ac5136",
       "maxBase": null,
-      "dutyEvidence": "OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning pathways. We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced capabilities like skills-based curation and multilingual content creation. More than 2,000 companies, including 150+ of the Global 2000, rely on OpenSesame to develop the world's most productive and admired workforces. The Partner Marketing Manager leads the strategy and execution of integrated marketing programs that grow OpenSesame’s indirect business. This role activates priority partners’ installed bases and prospects, creates demand through partner-specific and vertical campaigns, and helps convert that demand into sales-accepted leads, qualified pipeline, and bookings. The role collaborates closely with the Partners team, Sales, Product Marketing, Content, Field and Account-Based Marketing, and GTM Operations to connect partner priorities to scalable go-to-market programs and measurable business outcomes. While you are strategically capable, you love to roll up your sleeves and manage the details required to bring programs to life. You translate joint priorities into clear audiences, messages, campaigns, conversion paths, and measurable outcomes, actively driving the work from planning through execution and optimization. You build trust with internal stakeholders and external partners, bring structure to a complex partner ecosystem, and maintain the judgment to prioritize high-impact work. You can set thoughtful boundaries around ad hoc requests and reshape activities that do not support shared business goals. Success is measured by marketing-attributable indirect bookings generated through partner campaigns. Beyond delivering results, you will be seen as a critical collaborator across the Partners and Marketing teams, known for making priorities clearer, execution easier, and joint programs more effective. Indirect Funnel and Pipeline Generation: Plan, execute, and optimize marketing programs in alignment with partner overall annual and quarterly plans that generate partner-sourced and partner-influenced pipeline and bookings. Activate priority partners’ installed bases and prospects through co-marketing, account-based programs, vertical campaigns, email, webinars, events, marketplace motions, landing pages, and other channels. Manage applicable marketing development funds, including plans, utilization, compliance, and performance reporting. Partner-Rep Activation and Marketing-in-a-Box: Equip Strategic Partner Managers (SPMs) and partner field teams with scalable campaigns, better-together messaging, campaign kits, events, target-account plays, engagement flows, product and launch communications, and clear referral pathways. Make it easy for partner representatives to identify opportunities, engage their audiences, and take the next action. Bring the Partner Story to Life: Ens"
+      "dutyEvidence": "OpenSesame is transforming workforce development with an AI-powered marketplace of skill-building courses and learning pathways. We help organizations build skills and stay compliant through a high-quality content catalog, seamless LMS/LXP integrations, and advanced capabilities like skills-based curation and multilingual content creation. More than 2,000 companies, including 150+ of the Global 2000, rely on OpenSesame to develop the world's most productive and admired workforces. The Partner Marketing Manager leads the strategy and execution of integrated marketing programs that grow OpenSesame’s indirect business. This role activates priority partners’ installed bases and prospects, creates demand through partner-specific and vertical campaigns, and helps convert that demand into sales-accepted leads, qualified pipeline, and bookings. The role collaborates closely with the Partners team, Sales, Product Marketing, Content, Field and Account-Based Marketing, and GTM Operations to connect partner priorities to scalable go-to-market programs and measurable business outcomes. While you are strategically capable, you love to roll up your sleeves and manage the details required to bring programs to life. You translate joint priorities into clear audiences, messages, campaigns, conversion paths, and measurable outcomes, actively driving the work from planning through execution and optimization. You build trust with internal stakeholders and external partners, bring structure to a complex partner ecosystem, and maintain the judgment to prioritize high-impact work. You can set thoughtful boundaries around ad hoc requests and reshape activities that do not support shared business goals. Success is measured by marketing-attributable indirect bookings generated through partner campaigns. Beyond delivering results, you will be seen as a critical collaborator across the Partners and Marketing teams, known for making priorities clearer, execution easier, and joint programs more effective. Indirect Funnel and Pipeline Generation: Plan, execute, and optimize marketing programs in alignment with partner overall annual and quarterly plans that generate partner-sourced and partner-influenced pipeline and bookings. Activate priority partners’ installed bases and prospects through co-marketing, account-based programs, vertical campaigns, email, webinars, events, marketplace motions, landing pages, and other channels. Manage applicable marketing development funds, including plans, utilization, compliance, and performance reporting. Partner-Rep Activation and Marketing-in-a-Box: Equip Strategic Partner Managers (SPMs) and partner field teams with scalable campaigns, better-together messaging, campaign kits, events, target-account plays, engagement flows, product and launch communications, and clear referral pathways. Make it easy for partner representatives to identify opportunities, engage their audiences, and take the next action. Bring the Partner Story to Life: Ens",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8163544",
@@ -14193,7 +14264,7 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8188645?gh_jid=8188645",
       "posted": "2026-09-09",
-      "fingerprint": "d75af11910ff282131765a9783efb954b29d7757571d7e20617c3fd71c550b2e",
+      "fingerprint": "aa631c2abdde31bb6ee5f37fd27db836f95dda943aa0a47dd3a3da0ff1cbcf99",
       "pay": "$80,000–$88,000",
       "salaryQuote": "Compensation: The base salary for this position typically ranges from $80,000 to $88,000, depending on experience",
       "checked": "2026-12-23",
@@ -14250,13 +14321,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8383569?gh_jid=8383569",
       "posted": "2026-11-12",
-      "fingerprint": "08e20ab3eecf4f2b4da639a4e54663c8e8d26b8d8ab745ca89a6cbdfd4cf61ac",
+      "fingerprint": "891b0a38d43e4402da33d42c834180fe8d0b26adec6a6e0ccf5124a1c37c7306",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14268,7 +14339,9 @@
       "employment": "",
       "contextKey": "0f400a2c76b6c483193dd419471a7f89c3b1ab0726dd8cc3dba4ab4a4ad73524",
       "maxBase": null,
-      "dutyEvidence": "OpenSesame is the trusted partner for Workforce Reinvention in the age of AI. OpenSesame delivers integrated software, curated and customizable content, and expert services – embedded into existing learning, HR, and work systems – to help organizations expand their human+AI potential and thrive through change. About the Revenue Operations Team The Revenue Operations team is the operational backbone and growth catalyst of OpenSesame. While others may see sales mechanics, we focus on something more fundamental: creating the clarity, discipline, and systems that allow revenue to scale responsibly and predictably. We design, operate and automate the processes, systems, and insights that connect strategy to execution — from first customer conversation through renewal. Our work ensures revenue flows efficiently, governance is strong, and customer experience remains consistent as the business grows. We partner closely with Sales, Marketing, Customer Success, Partner, Finance, Legal, Enablement, and Business Systems to remove friction, enforce smart standards, and help teams move faster without cutting corners. The Deal Desk Analyst is a critical partner to Sales and Go-To-Market teams, responsible for accelerating deal velocity while protecting margin, ensuring policy compliance, and improving forecast accuracy. This role exists to remove friction from selling. You’ll support deals across the quote-to-cash lifecycle, helping sellers close complex opportunities faster while maintaining pricing discipline and clean execution. Success in this role is defined by faster approvals, cleaner deals, fewer escalations, and higher seller confidence — not volume of activity. Become fully operational and independently support standard new business, expansion, and renewal deals. Validate pricing, discounts, approvals, and required documentation within defined SLAs. Build strong working relationships with Sales, Partners, Finance, and Customer Success. Partner cross-functionally to structure deals that protect margin and accelerate close. Proactively identify top issues causing friction in the sales process and present proposed solutions that will drive efficiency and speed to close. Support adoption of new workflows, tools, and AI automation enhancements. Maintain high data accuracy to support billing, forecasting, and audits. Build process documentation to outline existing process and train Sellers on best practices; includes continued enablement regarding policy changes and new tools or automation enhancements Sellers trust Deal Desk as a partner that helps them win — not a blocker. Manual effort decreases over time as automation and standard workflows are adopted. Leadership has clear visibility into deal health, approval friction, and margin risk. We’re looking for proven examples from your career that show you can do this job — that you’ve built systems, driven alignment, and created impact at scale. When you look back a year from now, you’ll know you’ve made Op"
+      "dutyEvidence": "OpenSesame is the trusted partner for Workforce Reinvention in the age of AI. OpenSesame delivers integrated software, curated and customizable content, and expert services – embedded into existing learning, HR, and work systems – to help organizations expand their human+AI potential and thrive through change. About the Revenue Operations Team The Revenue Operations team is the operational backbone and growth catalyst of OpenSesame. While others may see sales mechanics, we focus on something more fundamental: creating the clarity, discipline, and systems that allow revenue to scale responsibly and predictably. We design, operate and automate the processes, systems, and insights that connect strategy to execution — from first customer conversation through renewal. Our work ensures revenue flows efficiently, governance is strong, and customer experience remains consistent as the business grows. We partner closely with Sales, Marketing, Customer Success, Partner, Finance, Legal, Enablement, and Business Systems to remove friction, enforce smart standards, and help teams move faster without cutting corners. The Deal Desk Analyst is a critical partner to Sales and Go-To-Market teams, responsible for accelerating deal velocity while protecting margin, ensuring policy compliance, and improving forecast accuracy. This role exists to remove friction from selling. You’ll support deals across the quote-to-cash lifecycle, helping sellers close complex opportunities faster while maintaining pricing discipline and clean execution. Success in this role is defined by faster approvals, cleaner deals, fewer escalations, and higher seller confidence — not volume of activity. Become fully operational and independently support standard new business, expansion, and renewal deals. Validate pricing, discounts, approvals, and required documentation within defined SLAs. Build strong working relationships with Sales, Partners, Finance, and Customer Success. Partner cross-functionally to structure deals that protect margin and accelerate close. Proactively identify top issues causing friction in the sales process and present proposed solutions that will drive efficiency and speed to close. Support adoption of new workflows, tools, and AI automation enhancements. Maintain high data accuracy to support billing, forecasting, and audits. Build process documentation to outline existing process and train Sellers on best practices; includes continued enablement regarding policy changes and new tools or automation enhancements Sellers trust Deal Desk as a partner that helps them win — not a blocker. Manual effort decreases over time as automation and standard workflows are adopted. Leadership has clear visibility into deal health, approval friction, and margin risk. We’re looking for proven examples from your career that show you can do this job — that you’ve built systems, driven alignment, and created impact at scale. When you look back a year from now, you’ll know you’ve made Op",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:opensesame:8417908",
@@ -14366,13 +14439,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659",
       "posted": "2026-12-01",
-      "fingerprint": "90edddeb436c56d7e6a60543059be38f2808f2ce4aa6a3381fe25a754237c921",
+      "fingerprint": "cc325fd1cefb800b879c682d5088f178bc000439728c6482ea419c23df82bf11",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14395,13 +14468,13 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728",
       "posted": "2026-12-01",
-      "fingerprint": "e679798124af1a9827085197a7a4fda9f7dd1c2ab3739939f02d66161bda8fb3",
+      "fingerprint": "06d68ad326ad7e76d2fc503b5574915d1be0ca647b067b1b7dc87e21f7c8e2da",
       "checked": "2026-12-23",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 8,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:opensesame",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -14424,7 +14497,7 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/opensesame/jobs/8465124?gh_jid=8465124",
       "posted": "2026-12-08",
-      "fingerprint": "94879097cb23fa030b538e18d1c420458e80fa4137ae83ba2aaa86c8b5fda81f",
+      "fingerprint": "b858d371e5138ea62ef42d74fd6eac14b1c973b85c2117ccffbb2e38ca4290a7",
       "checked": "2026-12-23",
       "status": "excluded",
       "review": "unreviewed",
@@ -14977,7 +15050,7 @@
       "location": "Atlanta, GA preferred, Remote",
       "url": "https://prizepicks.com/position?gh_jid=8036123003",
       "posted": "2026-10-20",
-      "fingerprint": "0ed0e762c24cdd52d8eb2d3e23fc31aed02962c0ece88cb3ae3ca1c699b84ea0",
+      "fingerprint": "e29e31763c17499f080b5e4e5a8f108bce88e3c6f6f2cc600a28a9484764bb6a",
       "pay": "$215,000–$235,000",
       "salaryQuote": "The typical salary range for this position is $215,000 to $235,000",
       "requirements": [
@@ -14987,12 +15060,12 @@
         "Experience with orchestration tools (Airflow, Argo, etc.)",
         "Experience with streaming technologies (Kafka, Flink, Spark Streaming)"
       ],
-      "checked": "2026-12-21",
-      "status": "closed",
+      "checked": "2026-12-23",
+      "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
-      "gap": "Kentucky eligibility is unverified.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:prizepicks",
       "checks": [
         "Kentucky eligibility is unverified."
@@ -15003,7 +15076,9 @@
       "unit": "Engineering",
       "employment": "",
       "contextKey": "9f463461282d5bb63aba476751fe1f02cfef7b5aae11e368b26f667d4b859b6f",
-      "dutyEvidence": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together? We are looking for a Data and Analytics Engineering Manager to lead a team responsible for building and operating scalable, reliable, and high-quality data engineering pipelines producing analytical data products. This role blends people leadership, technical stewardship, and cross-functional collaboration to ensure data is trusted, accessible, and delivered in support of analytics, AI, and business decision-making. You will manage a team of data engineers, set technical direction, and partner closely with Product, Analytics, Infrastructure, and Business stakeholders to deliver high-impact data solutions. People & Team Leadership Lead, mentor, and develop a team of Data Engineers through regular 1:1s, coaching, and performance feedback Own hiring, onboarding, career development, and performance management for the team Own the design, development, and operation of data ingestion, transformation, storage pipelines (batch and streaming), and analytical model(s) Review and guide technical designs, architecture decisions, and code quality Partner with platform and infrastructure teams on tooling, security, and scalability Partner with Product, Analytics Engineering, Data Science, and Business teams to deliver trusted datasets and metrics Communicate progress, risks, and tradeoffs clearly to stakeholders and leadership Support data governance, data contracts, and schema management 3+ years leading engineers (hiring, coaching, delivery accountability). Proficiency with SQL and at least one programming language (Python, Java, or Scala) Builds and grows teams: mentors, raises the bar, and develops talent. Quality-first: designs for operability, correctness, and reliability from day one. While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote The typical salary range for this position is $215,000 to $235,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your recruiter will be happy to chat more about the specific pay range for your location and how we arrived at it during the hiring process. In addition to your great compensation package, full-time employees will be eligibl"
+      "dutyEvidence": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together? We are looking for a Data and Analytics Engineering Manager to lead a team responsible for building and operating scalable, reliable, and high-quality data engineering pipelines producing analytical data products. This role blends people leadership, technical stewardship, and cross-functional collaboration to ensure data is trusted, accessible, and delivered in support of analytics, AI, and business decision-making. You will manage a team of data engineers, set technical direction, and partner closely with Product, Analytics, Infrastructure, and Business stakeholders to deliver high-impact data solutions. People & Team Leadership Lead, mentor, and develop a team of Data Engineers through regular 1:1s, coaching, and performance feedback Own hiring, onboarding, career development, and performance management for the team Own the design, development, and operation of data ingestion, transformation, storage pipelines (batch and streaming), and analytical model(s) Review and guide technical designs, architecture decisions, and code quality Partner with platform and infrastructure teams on tooling, security, and scalability Partner with Product, Analytics Engineering, Data Science, and Business teams to deliver trusted datasets and metrics Communicate progress, risks, and tradeoffs clearly to stakeholders and leadership Support data governance, data contracts, and schema management 3+ years leading engineers (hiring, coaching, delivery accountability). Proficiency with SQL and at least one programming language (Python, Java, or Scala) Builds and grows teams: mentors, raises the bar, and develops talent. Quality-first: designs for operability, correctness, and reliability from day one. While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote The typical salary range for this position is $215,000 to $235,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your recruiter will be happy to chat more about the specific pay range for your location and how we arrived at it during the hiring process. In addition to your great compensation package, full-time employees will be eligibl",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:prizepicks:8043046003",
@@ -15708,6 +15783,37 @@
         "Kentucky eligibility is unverified."
       ],
       "maxBase": 150525
+    },
+    {
+      "id": "greenhouse:rga:8469535",
+      "company": "R/GA",
+      "title": "Associate Director, Program Management",
+      "location": "Buenos Aires, Remote",
+      "url": "https://www.rga.com/careers/8469535?gh_jid=8469535",
+      "domain": "",
+      "sector": "",
+      "unit": "Client Engagement",
+      "employment": "",
+      "posted": "2026-12-23",
+      "contextKey": "ab915a5be674acc6ed96e87dbbe10c59e93ab620718d187c288c4f4dc13e9618",
+      "fingerprint": "b6dc3067ae74e477a8d1d1a7800c08737f47996325de01cacd597061b8491a61",
+      "requirements": [
+        "6–10 years of experience as a Technical Project Manager, Product Manager, or Business Analyst leading digital products, interactive experiences, or design systems across design and engineering teams (advertising/agency experience is a plus, not a requirement)",
+        "Product experience with preferable exposure to big tech; either working in-house or supporting a big tech client"
+      ],
+      "checked": "2026-12-23",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:rga",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "Associate Director, Technical Project Management In our 40-year history, we’ve changed a lot—from a culture-defining film title studio (Superman, Alien, Ghostbusters); to an interactive advertising agency; to an award-winning product and marketing agency with design, technology, communications, ventures and IP practices. We like change, and like to navigate our clients through it too. Our approach to work is always human first. This unwavering focus helps us create meaningful and memorable experiences that live across digital platforms and often blur the line between the digital and real worlds. We believe disruptive thinking happens when you collide experts in design, technology and culture. As an Associate Director, Technical Project Management at R/GA, you’ll take hands-on ownership of complex, fast-moving digital product and interactive experience programs supporting a leading global technology brand. You’ll lead multidisciplinary teams delivering unified, omnichannel ecosystems, bridging web, mobile apps, and in-store experiences through comprehensive design system consolidation and cohesive customer journeys. This role blends technical project management, business analysis, and operational rigor. Working in a fast-paced Agile environment (2-week sprints), you’ll partner closely with clients, designers, and engineers to translate ambiguous or evolving inputs into clear product requirements, component designs, and actionable sprint plans. You’ll manage project plans, budgets, tooling, and end-to-end testing cycles while driving momentum toward firm deadlines, balancing speed, quality, profitability, and team health. Here’s what you should know if you want to be an Associate Director, Technical Project Management at R/GA: Manage mid- to large-size multidisciplinary teams executing complex, simultaneous digital product, interactive experience, and design system consolidation workstreams across web, app, and physical touchpoints Apply business analyst skills to partner with clients and internal leads, defining project scope, clarifying ambiguous requirements, and translating high-level feedback into detailed technical briefs, user stories, and sprint tickets Track and report weekly on project financial health including Estimates at Completion (EAC), surfacing risks early and resolving overburns through budget reallocation, PCNs, and rescoping Build strong client partnerships by deeply learning the client’s product ecosystem and business objectives, consistently delivering high-quality work Collaborate with Finance, Talent Management, and Craft leads to manage OOP costs, cast the right specialists for product and design-system work, and forecast resourcing needs Identify organic growth opportunities by assessing emerging client needs and helping craft strategic proposals alongside account leadership Understands how to drive successful digital product and design-system delivery by balancing client needs, technical constraints, and tight timelines "
     },
     {
       "id": "greenhouse:samsara:7266397",
@@ -20525,13 +20631,13 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/teachinglab/jobs/4464996009",
       "posted": "2026-10-26",
-      "fingerprint": "eac9337d4d8282a8deea2aa469b4f548cc5de2fe64b311bf5a8e7c5fb5f90890",
-      "checked": "2026-12-14",
-      "status": "closed",
+      "fingerprint": "a6b63d54085279a34e3903d0d671c21f9afd2b64d667438811757d301e404044",
+      "checked": "2026-12-23",
+      "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
-      "fit": 14,
-      "gap": "Confirm remote eligibility from Kentucky.",
+      "fit": 20,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:teachinglab",
       "pay": "$125,000–$189,074",
       "salaryQuote": "The full salary range for this position is $125,000 - $189,074 annually",
@@ -20541,7 +20647,19 @@
         "Deep knowledge and experience with College- and Career-Ready math content and practice standards",
         "Five to eight years of combined experience leading or coaching the implementation of Math HQIM",
         "Prior experience serving in a senior leadership capacity, with responsibility for setting direction, making strategic tradeoffs, and leading through organizational or programmatic complexity with a track record of effective people management"
-      ]
+      ],
+      "domain": "",
+      "sector": "",
+      "unit": "Professional Education",
+      "employment": "",
+      "contextKey": "78fb90a9698a107e75f3657bd50cd3b2f4bfcdecc9174b1516d3861f9da6cbd4",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 189074,
+      "dutyEvidence": "Teaching Lab is a nonprofit organization with a mission to fundamentally shift the paradigm of teacher professional learning. We envision a world where teachers and students thrive together in communities that enable life-long learning and meaningful lives. In partnership with teachers, we transform professional learning from the ground up to dramatically improve student outcomes. We also work with school, district, and state leaders to create the instructional systems necessary to support these changes. To learn more about Teaching Lab, explore our website at www.teachinglab.org . Teaching Lab seeks to fundamentally shift the paradigm of teacher professional learning in pursuit of excellent educational outcomes for every child. Teaching Lab’s ultimate goals are: Educators learn more than they would without us Educators we serve say they love our approach, and they want to keep doing it to advance educational equity All employees are expected to embrace Teaching Lab’s Values to help us achieve our ultimate goals. Research & Learning With Humility Read more about Teaching Lab’s Values here . Location: NE US: While this is a remote position, we strongly prefer candidates who reside in the Northeastern United States (NY, NJ, PA, MA, CT, VT, ME, RI) due to the regional focus of this role. Applicants from other locations are still encouraged to apply. Department: Program Reports To: Chief Professional Education Officer Supervises: Often supervises Director(s), Program, Senior Manager(s), Program, and/or other Senior Director(s), Program. Dependent on the project, the Senior Director, Program is often a Project Leader with project team supervision responsibilities Travel: Remote with frequent travel Areas of Expertise: Programmatic Leadership Strategy: Helping set and advance programmatic goals and strategy, including identifying partnership challenges and innovating solutions to improve teaching and learning at scale. Math Content Expertise: Serving as a content-area expert in math curriculum and instruction, applying deep knowledge of College- and Career-Ready math standards to shape programmatic decisions and build team members' content expertise. Project and Team Leadership: Leading complex, cross-project and cross-departmental initiatives, managing programmatic projects and team members across content development, state/district implementation, and coaching/facilitation. The Professional Education department’s primary purpose is to design, deliver, and continuously improve teacher professional learning programs that strengthen instructional practice and drive student achievement. The team’s main functions include managing and implementing scopes of work with partners, providing coaching and professional learning for teachers and leaders, and creating research-based content and learning assets tailored to partner needs. The Professional Education department contributes to Teaching Lab’s mission by ensuring that every partnership drives measurable i",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:therithmproject:4540268009",
@@ -21550,7 +21668,7 @@
         "Experience in a fast-growing environment such as start-up / scale-up, which requires agility and responsiveness"
       ],
       "checked": "2026-12-23",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -23572,7 +23690,7 @@
         "Experience with creating paid search customer acquisition campaigns for a diverse range of clients and verticals (multi-location and lead gen preferred)"
       ],
       "checked": "2026-12-23",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 12,
@@ -25690,6 +25808,43 @@
       "contextKey": "a5abc03ecc661f3c805218c8f58aea4f6572b88cefb4d5555c17c95f9109d8e2",
       "maxBase": null,
       "dutyEvidence": "M-Files is redefining how work gets done. Our AI-native document management system offers purpose-built business use cases, spanning universal and industry-specific workflows, to enable secure collaboration, automate processes, and ensure governance. Unlike traditional systems, M-Files organizes content around the context of your business — connecting documents to related people, projects, and transactions. With our unique metadata-driven architecture, organizations can model content in line with their business processes, unify information across silos, and apply AI at scale. The result is greater productivity, reduced risk, and smarter, faster decisions for over 6,000 customers in 100+ countries. 3. Love Customers – We put customers and partners at the heart of everything, delivering value with respect, fairness, and speed. The Senior Product Marketing Manager owns end-to-end Product Marketing for the assigned portfolio, from market understanding and positioning through launch, sales enablement, adoption, and performance optimization. This role translates M-Files capabilities into credible, industry-specific value for executive, technical, operational, and compliance buyers while aligning Product, Sales, Customer Success, Demand Generation, Partnerships, Analyst Relations, and regional teams around one market narrative and GTM plan. This is a senior, hands-on role. The PMM sets strategy and priorities, builds core deliverables, validates claims, and drives execution through a tiered support model. Full GTM investment is reserved for strategic solutions with distinct audiences and sustained market motions; targeted and templated support is used for capabilities and use cases that belong beneath a parent proposition. Portfolio: Government and public sector; FedRAMP; aerospace; oil and gas; leadership-approved regulated industries; procurement; audit readiness; data sovereignty; security, compliance, and trust value. Primary Focus: Own regulated-market activation and convert validated cloud, platform, security, compliance, and information-governance capabilities into credible propositions for public-sector and highly regulated buyers. · Lead a full GTM motion for Government and public sector, including personas, requirements, trust narrative, campaign, web, proof, field readiness, and adoption. · Build targeted programs for FedRAMP, aerospace, oil and gas, and other leadership-approved regulated industries supported by evidence and market readiness. · Keep minor control updates, technical details, and unprioritized regulated-market requests within platform, cloud, documentation, or parent proof rather than launching standalone programs. · Develop audience narratives for public-sector CIOs, agency IT leaders, procurement teams, security leaders, records officers, compliance teams, aerospace program stakeholders, energy operations leaders, and document-control professionals. · Translate validated security and compliance evidence into customer value w"
+    },
+    {
+      "id": "workable:m-files:77066DC9D7",
+      "company": "M-Files",
+      "title": "AI Solutions Engineer - US",
+      "location": "Boston, United States",
+      "url": "https://apply.workable.com/j/77066DC9D7",
+      "domain": "",
+      "sector": "",
+      "unit": "Business Technology",
+      "employment": "",
+      "posted": "",
+      "contextKey": "39bc0892fcfe4554642556f9dc841fcb9b714588bf138886ee01d19618cae145",
+      "fingerprint": "1915f15c5f05fa0c35d8b146cb526d16f7de8dc65092074ad42cd3893e995a69",
+      "requirements": [
+        "Experience or strong interest in AI-assisted development as part of daily engineering practice.",
+        "Experience modernizing processes with a Lean or operational-improvement mindset and designing systems that align with how teams actually work."
+      ],
+      "checked": "2026-12-23",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 14,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "workable:m-files",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "M-Files is redefining how work gets done. Our context-first document management system offers purpose-built business use cases—spanning universal and industry-specific workflows—to enable secure collaboration, automate processes, and ensure governance. Unlike traditional systems, M-Files organizes content around the context of your business, connecting documents to related people, projects, and transactions. With our unique metadata-driven architecture, organizations can model content in line with their business processes, unify information across silos, and apply AI at scale. The result is greater productivity, reduced risk, and smarter, faster decisions for over 6,000 customers in 100+ countries. As an AI Solutions Engineer in our Internal AI Solution Development team , you'll be a hands-on builder, partnering with business leaders across Sales, Marketing, Revenue Operations, Customer Success, and other business functions to identify high-value workflows that can be accelerated with AI, reshape the underlying processes where needed, and build, deploy, and operate AI-enabled solutions end-to-end. Instead, it is an execution-oriented AI engineering role embedded in the business. You’ll move quickly from problem definition to production, building intelligent agents and workflow automations while applying the appropriate security, governance, risk controls, and compliance expectations required for internal systems at scale. You will leverage AI-assisted development tools as part of your daily workflow to accelerate delivery while maintaining quality, reliability, and long-term maintainability. Success in this role comes from understanding how people work, redesigning processes where appropriate, and building AI-powered solutions that teams genuinely adopt, not simply delivering technical prototypes. Partner with functional leaders across Sales, Marketing, Revenue Operations, Customer Success, and other business functions to identify workflows where AI can remove friction, reduce cycle time, improve accuracy, or strengthen compliance. Map the current-state process, identify bottlenecks and failure modes, and redesign the process to be automation-ready by clarifying inputs, outputs, decision points, data sources, controls, and ownership. Define success metrics such as time saved, error reduction, throughput, adoption, and auditability, and translate business goals into a clear build plan. Design and implement internal agents and agentic workflows using modern LLM patterns, including tool use/function calling, retrieval-augmented generation where needed, structured outputs, orchestration, and human-in-the-loop checkpoints. Build whole-product solutions including lightweight UX, service/API layers, integrations, data access, automation triggers, and connections into business systems such as CRM, marketing automation, customer success platforms, and other internal applications as appropriate to the use case. Use AI-assisted development techniques to spe",
+      "discovery": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us"
+        }
+      ]
     },
     {
       "id": "workable:m-files:9185A89733",
@@ -28249,19 +28404,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer",
-      "company": "The Copper River Family of Companies",
-      "title": "RICE Object Developer/Oracle Database Administrator (System Programmer)",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Dayton, Ohio Job Description Job Description Coho Technology Solutions is seeking a highly skilled RICE Object Developer / Oracle Database Administrator (DBA ) to support the maintenance, sustainment, enhancement, and database administration of the Commercial Asset Visibility Air Force (CAV AF) system. This position combines Oracle application development and database administration responsibilities, su",
-      "fit": 12,
-      "location": "USA Only",
-      "checked": "2026-12-23",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-vp-revenue-strategy-operations",
       "company": "Hi Rasmus",
       "title": "VP, Revenue Strategy & Operations",
@@ -28309,6 +28451,19 @@
       "dutyEvidence": "Headquarters: UK - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our intelligent, cloud iden",
       "fit": 12,
       "location": "Anywhere in the World",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer",
+      "company": "The Copper River Family of Companies",
+      "title": "RICE Object Developer/Oracle Database Administrator (System Programmer)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Dayton, Ohio Job Description Job Description Coho Technology Solutions is seeking a highly skilled RICE Object Developer / Oracle Database Administrator (DBA ) to support the maintenance, sustainment, enhancement, and database administration of the Commercial Asset Visibility Air Force (CAV AF) system. This position combines Oracle application development and database administration responsibilities, su",
+      "fit": 12,
+      "location": "USA Only",
       "checked": "2026-12-23",
       "posted": ""
     },
@@ -28608,6 +28763,19 @@
       "dutyEvidence": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About IT The IT team enables Affirmers to work securely and efficiently. We manage internal devices, networks, and systems, ensuring employees can collaborate and perform at their best. Our team supports onboarding, t",
       "fit": 11,
       "location": "Anywhere in the World",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-think-ahead-1139415",
+      "company": "Think Ahead",
+      "title": "Senior Project Manager",
+      "track": "Program operations",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to speak up, make chang",
+      "fit": 10,
+      "location": "US Only",
       "checked": "2026-12-23",
       "posted": ""
     },
@@ -29154,6 +29322,19 @@
       "dutyEvidence": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life! We're looking for a self-motivated, organized, and pawsitive Commun",
       "fit": 8,
       "location": "Anywhere in the World",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance",
+      "company": "ClickHouse",
+      "title": "Staff Product Manager, Compliance",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States We’re on a mission to transform how companies use data. Come be a part of our journey! This role sits at the intersection of product management, security engineering, compliance, legal, and cloud infrastructure. You will drive hands-on execution and technical delivery for regulated cloud offerings, certifications, sovereign cloud deployments, and specialized regional offerings that enable ",
+      "fit": 8,
+      "location": "USA Only",
       "checked": "2026-12-23",
       "posted": ""
     },
@@ -31199,17 +31380,30 @@
       "posted": ""
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/clinical-training-lead-i/",
-      "company": "AbbVie",
-      "title": "Clinical Training Lead I",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Clinical Training Lead I AbbVie Employee, Full-Time $110k – $209k Remote Chicago, IL Mid-level Instructional Design Dec 22, 2026",
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590921/digital-health-and-agetech-program-manager-5219-job-90314-citris-the-center-for-information-t/",
+      "company": "University of California, Berkeley",
+      "title": "Digital Health and AgeTech Program Manager (5219) Job #90314 - (CITRIS) The Center for Information T",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Digital Health and AgeTech Program Manager (5219) Job #90314 - (CITRIS) The Center for Information T About Berkeley At the University of Californ",
       "fit": 2,
-      "location": "$110k – $209k Remote Chicago, IL Mid-level",
+      "location": "Berkeley",
       "checked": "2026-12-23",
-      "posted": "2026-12-22"
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3590915/provost-and-vice-president-for-academic-affairs/",
+      "company": "East Stroudsburg University",
+      "title": "Provost and Vice President for Academic Affairs",
+      "track": "Other",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "East Stroudsburg University (ESU)—a student-centered, innovative, and inclusive public institution within Pennsylvania’s State System of Higher Edu...",
+      "fit": 2,
+      "location": "East Stroudsburg, Pennsylvania",
+      "checked": "2026-12-23",
+      "posted": ""
     },
     {
       "name": "Work for Good",
@@ -31342,6 +31536,19 @@
       "posted": ""
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/learning-experience-designer-78/",
+      "company": "Dana-Farber Cancer Institute",
+      "title": "Learning Experience Designer",
+      "track": "Other",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Learning Experience Designer Dana-Farber Cancer Institute Employee, Full-Time $88k – $102k Remote Brookline, MA Senior Learning Experience Design (LXD) Dec 23, 2026",
+      "fit": 1,
+      "location": "$88k – $102k Remote Brookline, MA Senior",
+      "checked": "2026-12-23",
+      "posted": "2026-12-23"
+    },
+    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/4343/school-success-partner-mid-atlantic/",
       "company": "Coursemojo",
@@ -31369,6 +31576,19 @@
     },
     {
       "name": "Tech Jobs for Good",
+      "url": "https://techjobsforgood.com/jobs/38806/",
+      "company": "Harmony Labs",
+      "title": "Senior Product Manager",
+      "track": "Other",
+      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 4 days ago",
+      "fit": 1,
+      "location": "Remote (US)",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38571/",
       "company": "Coforma",
       "title": "Senior Product Manager, Innovation Lab",
@@ -31381,15 +31601,28 @@
       "posted": ""
     },
     {
-      "name": "Tech Jobs for Good",
-      "url": "https://techjobsforgood.com/jobs/38806/",
-      "company": "Harmony Labs",
-      "title": "Senior Product Manager",
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/nonprofit-job/9cf11215d5c04c8098945ed605719b97-head-of-communications-engagement-chordoma-foundation-durham",
+      "company": "Chordoma Foundation",
+      "title": "Head of Communications & Engagement",
       "track": "Other",
-      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 4 days ago",
+      "reason": "Matched role terms: Engagement. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Head of Communications & Engagement Chordoma Foundation Remote United States Full Time USD $120,000 - $160,000 / year Posted 14 days ago",
       "fit": 1,
-      "location": "Remote (US)",
+      "location": "Remote United States",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/nonprofit-job/aa14ed4a91a149008f8239e4d95c96be-community-organizer-the-praxis-project-san-francisco",
+      "company": "The Praxis Project",
+      "title": "Community Organizer",
+      "track": "Other",
+      "reason": "Matched role terms: Community. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Community Organizer The Praxis Project Remote Virginia, US Part Time USD $23.07 - $25.48 / hour Posted 7 days ago",
+      "fit": 1,
+      "location": "Remote Virginia, US",
       "checked": "2026-12-23",
       "posted": ""
     },
@@ -31551,27 +31784,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590846/donor-stewardship-and-alumni-engagement-strategist/",
-      "company": "University of South Carolina",
-      "title": "Donor Stewardship & Alumni Engagement Strategist",
+      "url": "https://careers.insidehighered.com/job/3590929/academic-coordinator-school-of-optometry/",
+      "company": "University of California, Berkeley",
+      "title": "Academic Coordinator - School of Optometry",
       "track": "Other",
-      "reason": "Matched role terms: Engagement. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Logo: Posting Number:STA00940PO26Job Family:Alumni Relations and DevelopmentJob Function:Alumni RelationsUSC Market Title:Alumni Affairs CoordinatorLi",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Academic Coordinator - School of Optometry Position overview Position title: Academic Coordinator I Salary range: The U",
       "fit": 0,
-      "location": "Columbia",
-      "checked": "2026-12-23",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590840/open-rank-faculty-of-instruction-construction-management/",
-      "company": "Texas State University",
-      "title": "Open Rank Faculty of Instruction - Construction Management",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Position Title:Open Rank Faculty of Instruction - Construction ManagementJob Posting Number:2027080APFJob Location:San Marcos, Other - RemoteCollege/D",
-      "fit": 0,
-      "location": "San Marcos",
+      "location": "Berkeley",
       "checked": "2026-12-23",
       "posted": ""
     },
@@ -31749,7 +31969,7 @@
     {
       "company": "360Learning",
       "status": "ok",
-      "count": 39
+      "count": 37
     },
     {
       "company": "Age of Learning",
@@ -31847,8 +32067,7 @@
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -31883,7 +32102,7 @@
     {
       "company": "Code for America",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "company": "Code.org",
@@ -31907,7 +32126,7 @@
     {
       "company": "Correlation One",
       "status": "ok",
-      "count": 21
+      "count": 22
     },
     {
       "company": "Coursera",
@@ -31917,17 +32136,17 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 5
+      "count": 27
     },
     {
       "company": "D2L",
       "status": "ok",
-      "count": 27
+      "count": 5
     },
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 233
+      "count": 230
     },
     {
       "company": "DonorsChoose",
@@ -31942,7 +32161,7 @@
     {
       "company": "EAB",
       "status": "ok",
-      "count": 38
+      "count": 36
     },
     {
       "company": "EdConnective",
@@ -31952,7 +32171,7 @@
     {
       "company": "Edmentum",
       "status": "ok",
-      "count": 31
+      "count": 30
     },
     {
       "company": "EdReports",
@@ -31993,7 +32212,7 @@
     {
       "company": "FanDuel",
       "status": "ok",
-      "count": 103
+      "count": 102
     },
     {
       "company": "Figma",
@@ -32044,7 +32263,7 @@
     {
       "company": "Genius Sports",
       "status": "ok",
-      "count": 28
+      "count": 30
     },
     {
       "company": "Girls Who Code",
@@ -32054,12 +32273,12 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 232
+      "count": 235
     },
     {
       "company": "GoGuardian",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "company": "Great Minds",
@@ -32110,14 +32329,14 @@
     {
       "company": "Hudl",
       "status": "ok",
-      "count": 55
+      "count": 56
     },
     {
       "company": "Idealist",
-      "count": 3,
-      "unique": 3,
+      "count": 20,
+      "unique": 20,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32136,7 +32355,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 3,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32171,7 +32390,7 @@
     {
       "company": "IXL Learning",
       "status": "ok",
-      "count": 108
+      "count": 111
     },
     {
       "company": "Khan Academy",
@@ -32215,7 +32434,7 @@
     {
       "company": "M-Files",
       "status": "ok",
-      "count": 16
+      "count": 17
     },
     {
       "company": "MagicSchool",
@@ -32225,7 +32444,7 @@
     {
       "company": "Mark43",
       "status": "ok",
-      "count": 37
+      "count": 36
     },
     {
       "company": "Merit America",
@@ -32260,7 +32479,7 @@
     {
       "company": "OpenSesame",
       "status": "ok",
-      "count": 26
+      "count": 25
     },
     {
       "company": "Outschool",
@@ -32318,7 +32537,7 @@
     {
       "company": "PrizePicks",
       "status": "ok",
-      "count": 16
+      "count": 17
     },
     {
       "company": "Procare Solutions",
@@ -32338,7 +32557,7 @@
     {
       "company": "R/GA",
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     {
       "company": "Raptor Technologies",
@@ -32355,7 +32574,7 @@
       "count": 100,
       "unique": 98,
       "matched": 2,
-      "candidates": 16,
+      "candidates": 17,
       "actionable": 0,
       "status": "ok"
     },
@@ -32386,7 +32605,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 312
+      "count": 308
     },
     {
       "company": "Scholastic",
@@ -32455,7 +32674,7 @@
     {
       "company": "Teaching Lab",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "company": "Teamed for Learning",
@@ -32523,7 +32742,7 @@
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 80
+      "count": 79
     },
     {
       "company": "Versaterm",
@@ -32538,7 +32757,7 @@
     {
       "company": "WalkMe",
       "status": "ok",
-      "count": 37
+      "count": 38
     },
     {
       "company": "Wayground",
@@ -32547,10 +32766,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1813,
-      "unique": 1753,
+      "count": 1830,
+      "unique": 1770,
       "matched": 16,
-      "candidates": 202,
+      "candidates": 203,
       "actionable": 1,
       "status": "ok"
     },
@@ -32582,8 +32801,7 @@
     },
     {
       "company": "Western Governors University",
-      "status": "partial",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
@@ -32607,7 +32825,7 @@
     {
       "company": "Wpromote",
       "status": "ok",
-      "count": 41
+      "count": 40
     }
   ]
 }
