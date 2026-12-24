@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T11:32:15.863Z",
+  "checkedAt": "2026-12-24T18:47:43.917Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -720,7 +720,7 @@
         "Experience leading government sales teams, with a record of hiring and developing both individual contributors and managers."
       ],
       "checked": "2026-12-24",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 10,
@@ -9721,7 +9721,7 @@
         "Experience working in a B2B company working with motions and metrics, including Consumption, CRR, ARR, and Churn & Contraction"
       ],
       "checked": "2026-12-24",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 12,
@@ -11952,6 +11952,101 @@
       ]
     },
     {
+      "id": "greenhouse:gitlab:8995480002",
+      "company": "GitLab",
+      "title": "Solutions Architect - Financial Services",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995480002",
+      "domain": "",
+      "sector": "",
+      "unit": "SA",
+      "employment": "",
+      "posted": "2026-12-24",
+      "contextKey": "ae56aa50484f509587d5e3eda0703ac1eb094df277750b0fd087b14f3c6872e2",
+      "fingerprint": "8b27eadd6365db98abc8b971f82185c95652b608ec969dbdf8404603254c2a15",
+      "pay": "$113,000–$159,000",
+      "salaryQuote": "United States Salary Range $113,000 — $159,000 USD",
+      "requirements": [
+        "- Deep experience with consumption-based, cloud, AI, platform or usage-metered products.",
+        "- Familiarity with the needs of regulated financial services organizations, such as regulatory compliance, audit evidence, separation of duties, data residency and governed AI adoption. Experience in banking, insurance, capital markets or fintech is a plus."
+      ],
+      "checked": "2026-12-24",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 20,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 159000,
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. - Lead complex consumption-based sales cycles across technical, executive and economic stakeholders. - Shape usage forecasts, adoption plans, POV success criteria and expansion paths. - Partner with AEs on qualification, value messaging and consumption risks. - Consumption experience: Leading complex consumption motions through discovery, POV, production adoption and value realization, including engaging executives and budget owners and managing trade-offs when usage changes. - Technical experience: Proven hands-on depth across the DevSecOps lifecycle, including CI/CD at scale, Kubernetes, application security testing and infrastructure as code, and the ability to design, size and troubleshoot self-managed and on-premises deployments alongside cloud and hybrid architectures. - Deep experience with consumption-based, cloud, AI, platform or usage-metered products. - A solid understanding of adoption curves, usage forecasting, economic buyers and procurement friction. - Familiarity with the needs of regulated financial services organizations, such as regulatory compliance, audit evidence, separation of duties, data residency and governed AI adoption. Experience in banking, insurance, capital markets or fintech is a plus. - Motivation from long-term customer value, adoption and expansion. The Solutions Architecture team sits within GitLab Sales and partners with Account Executives, Customer Success and Product to help customers adopt GitLab and grow their usage over time. We act as technical advisors across the full software delivery lifecycle: DevOps, CI/CD, cloud-native platforms, security and software supply chain, and AI-native development. GitLab sells in a consumption-based model, so our work does not end at the proof of value. We map how customers will use GitLab, prove value with evidence, and stay close through production adoption and expansion. We share what we learn, coach each other, and care about measurable customer outcomes. FINS is "
+    },
+    {
+      "id": "greenhouse:gitlab:8997893002",
+      "company": "GitLab",
+      "title": "Senior Solutions Architect (West)",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997893002",
+      "domain": "",
+      "sector": "",
+      "unit": "SA",
+      "employment": "",
+      "posted": "2026-12-24",
+      "contextKey": "53c9fc60f5eca8887e8ffe01afa55bb46fd988a2bb41f9f61ea130f46378e527",
+      "fingerprint": "31476ca76d0801eea176f9d2a1c296090fd9a34f91a7732f894a07673fdf669c",
+      "pay": "$137,000–$192,000",
+      "salaryQuote": "United States Salary Range $137,000 — $192,000 USD",
+      "requirements": [
+        "Experience engaging with customers in technical pre-sales, consulting, or similar roles, guiding them through solution design and evaluation.",
+        "Hands-on experience with GitLab or comparable source control, continuous integration and continuous deployment, and collaboration platforms, and the ability to map platform capabilities to customer use cases."
+      ],
+      "checked": "2026-12-24",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Learning technology",
+      "fit": 16,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 192000,
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. As a Senior Solutions Architect on GitLab’s AMER West Enterprise team, you’ll be a trusted advisor to large, complex organizations in the region. You’ll show how GitLab’s AI-powered DevSecOps platform meets both technical requirements and business objectives across the software development lifecycle, from planning through monitoring. You’ll guide enterprises through their digital transformation journeys, bringing deep technical expertise, strong customer empathy, and the credibility to engage everyone from practitioners to executives. Reporting to a regional Solutions Architect Manager and partnering closely with Account Executives and cross-functional teams, you'll own technical evaluations, including proofs of value and workshops, shape solution architectures, and serve as the voice of the customer back to Product Management. You'll focus on driving successful platform adoption, influencing revenue growth through solution selling, and building long-term, trust-based relationships that showcase GitLab's differentiated position in an AI-driven DevSecOps landscape. Own the technical strategy for your assigned enterprise accounts, from discovery through adoption, and solve customer issues of broad scope and high complexity. Drive the technical evaluation process as the directly responsible individual, including solution design, proof of concept or proof of value ownership, workshop design, and the technical components of tenders, audits, and value stream assessments. Partner with Account Executives and regional sales teams across AMER West Enterprise to shape and execute account strategies. Contribute technical insight to account and territory planning, and coach sales colleagues on deal qualification. Advise customers on modern software development, CI/CD, security, and cloud practices, challenging existing approaches to improve return on investment. Serve as the voice of the customer with Product Management, Engineering, Sales, and Marketing by"
+    },
+    {
+      "id": "greenhouse:gitlab:8997945002",
+      "company": "GitLab",
+      "title": "Solutions Architect (SMB)",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997945002",
+      "domain": "",
+      "sector": "",
+      "unit": "SA",
+      "employment": "",
+      "posted": "2026-12-24",
+      "contextKey": "79b55ff024714867749c3bc61eae4a92bb7cc741dc4fec42666aceee4d21a1c3",
+      "fingerprint": "90832edfca30f559ca034ac9c7a36eb3a1e926f2f5f45f97dadd9f6d64a9f838",
+      "pay": "$113,000–$159,000",
+      "salaryQuote": "United States Salary Range $113,000 — $159,000 USD",
+      "requirements": [
+        "Technical experience: Hands-on experience with Git, CI/CD pipelines and containers, and working knowledge of both cloud and on-premises or self-managed environments, including installation, configuration, upgrades and integration with existing enterprise tooling."
+      ],
+      "checked": "2026-12-24",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 15,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 159000,
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. Trusted technical advisor to small and mid-sized customers, and directly responsible individual (DRI) for assigned consumption-led opportunities. You balance direct customer work with building assets that let the team support many more customers than it could one at a time. Build an initial consumption hypothesis and define measurable adoption outcomes. Partner with the AE on commercial discovery, procurement and budget conversations. Own solution design, usage-led discovery, POV evidence and adoption hypotheses for standard opportunities. Guide technical next steps toward deployment and production adoption. Independently connect multiple technical domains to solution design, POV success criteria and adoption plans. Consumption experience: Independently owning a straightforward consumption-led technical motion with the AE, from usage-led discovery and technical POV through an adoption hypothesis and clear next steps toward production. Technical experience: Hands-on experience with Git, CI/CD pipelines and containers, and working knowledge of both cloud and on-premises or self-managed environments, including installation, configuration, upgrades and integration with existing enterprise tooling. Working knowledge of usage-based, cloud, AI or platform sales motions. An understanding of how adoption, workload growth and usage variability affect customer value. The ability to use evidence from a POV to recommend adoption and next steps. The ability to manage a high volume of opportunities and prioritise your own time. How GitLab will support you Be nefits to support your health, finances, and well-being Growth and Development Fund Home office support The base salary range for this role’s listed level is currently for residents of the United States only. This range is intended to reflect the role's base salary rate in locations throughout the US. Grade level and salary ranges are determined through interviews and a review of education, experience, kn"
+    },
+    {
       "id": "greenhouse:gitlab:8998998002",
       "company": "GitLab",
       "title": "Engineering & Product Enablement Partner",
@@ -11981,6 +12076,38 @@
       ],
       "maxBase": 235200,
       "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. GitLab's R&D teams build the intelligent orchestration platform for DevSecOps, and how software gets built is changing fast. As the Engineering & Product Enablement Lead, you'll have the opportunity to build how engineers, product managers and their leaders learn and grow here. You'll partner with the Chief Technology Officer, Chief Product Officer, and their leadership teams to shape the strategy and programs that help them ramp faster, deepen their expertise and stay current, from onboarding through career progression. Assess learning needs with R&D leaders and turn what you learn into a multi-year enablement roadmap organized by role and level. Design onboarding tracks for different roles and teams, covering GitLab’s architecture, codebase, tools, and workflows so new hires can make their first meaningful contribution sooner. Partner with the AI Enablement Lead, Enterprise AI, and the teams that own tool training to help engineers and product managers use AI agents for development, code review, testing, and deployment. Facilitate live and virtual learning sessions, coach internal experts to teach, and build a network of champions and forums where engineers and product managers share what works. Partner on annual R&D Summit learning objectives and the live and virtual activations that keep learning going year-round. Adapt and shape company-wide career development and leadership training for the Engineering and Product leader audience. Define measures with People Analytics and R&D leaders. For example, track how quickly new hires make their first contribution, whether teams adopt new tools and workflows, and whether managers say team members are ready to apply what they learned. Use those measures and learner feedback to set priorities and report what’s working. Manage incoming requests, release schedules, and program documentation. Create playbooks and automate recurring tasks to keep programs consistent as R&D grows. Experience running enabl"
+    },
+    {
+      "id": "greenhouse:gitlab:8999384002",
+      "company": "GitLab",
+      "title": "Senior Revenue Analytics Analyst",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
+      "domain": "",
+      "sector": "",
+      "unit": "Field Operations",
+      "employment": "",
+      "posted": "2026-12-24",
+      "contextKey": "cac3b9b60fd82cc2f39fc404e91acdc0ccc9ca1ec4829db16fd3adabcff8fe51",
+      "fingerprint": "40471ead9c8fe5efa728e8c28c1dcbfca056c57f92fd8182e5937e44cdeac087",
+      "pay": "$132,000–$198,000",
+      "salaryQuote": "United States Salary Range $132,000 — $198,000 USD",
+      "requirements": [
+        "5+ years of experience in GTM analytics, analytics engineering, or data engineering, with at least some of it supporting a sales organization",
+        "Extensive, demonstrated experience with Claude Code and building Claude-based agents or agentic workflows, including tool use, context design, and evaluation"
+      ],
+      "checked": "2026-12-24",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 12,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:gitlab",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 198000,
+      "dutyEvidence": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. You'd be the technical builder behind GitLab's GTM data and AI capabilities: a hands-on data and AI engineer who knows the sales funnel and ships production-grade data models, agents, and apps that GTM teams use every day. You'd own the path from Salesforce and pipeline data through dbt and Snowflake to Claude-powered agents and Streamlit tools, and you'd work directly with Sales, RevOps, Finance, and Customer Success leadership to decide what gets built and why. Design, build, and maintain dbt models in Snowflake that turn Salesforce and other GTM sources into trusted datasets for pipeline, bookings, attainment, and forecast metrics Develop internal tools (including artifacts and apps) that put data and AI directly in the hands of stakeholders Partner with Sales, RevOps, Finance, and Customer Success to scope problems, prioritize the roadmap, and measure the impact of what you ship Work with central data and engineering teams to keep GTM data consistent across Snowflake, dbt, Salesforce, and downstream systems Set patterns for how the GTM org builds with AI, including prompt and agent design, evaluation, guardrails, and documentation others can reuse Platform-agnostic mandate: a dbt model, an agent, a Streamlit app, or a quick analysis, whichever is the right tool for the job High visibility with Sales, Finance, RevOps, and CS leadership, who depend on what you build Room to define how a large GTM organization adopts agentic workflows, and to set the standard others follow 5+ years of experience in GTM analytics, analytics engineering, or data engineering, with at least some of it supporting a sales organization Hands-on GTM analytics experience: pipeline generation and health, bookings and quota attainment, forecasting, and a working understanding of how the sales funnel runs Deep fluency with Salesforce data (opportunities, leads, accounts, campaigns, and their history) and the quirks of modeling it Extensive, demonstrated experience with Cl"
     },
     {
       "id": "greenhouse:goguardian:4728979006",
@@ -28511,19 +28638,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/fivetran-manager-technical-enablement",
-      "company": "Fivetran",
-      "title": "Manager, Technical Enablement",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Enablement. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote, New York, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data",
-      "fit": 14,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-24",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/qualio-data-ai-operations-director",
       "company": "Qualio",
       "title": "Data & AI Operations Director",
@@ -28753,6 +28867,19 @@
       "dutyEvidence": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Be",
       "fit": 12,
       "location": "Anywhere in the World",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "company": "Hugging Face",
+      "title": "Trust & Safety Legal Operations Specialist - US Remote",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "At Hugging Face, we're on a journey to democratize good AI. We are building the fastest growing platform for AI builders with over 20 million users who collectively shared over 3 million models, 1 million datasets & 1.5 million apps. Our open-source libraries have more than 750,000 stars on GitHub. About the Role Hugging Face is the open platform where the ML community hosts and collaborates on models, datasets, and ",
+      "fit": 11,
+      "location": "US Only",
       "checked": "2026-12-24",
       "posted": ""
     },
@@ -29824,19 +29951,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-sales-executive-partnerships-alliances-small-law",
-      "company": "Thomson Reuters",
-      "title": "Sales Executive, Partnerships & Alliances - Small Law",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States of America, Eagan, Minnesota Job Description As a Partnership & Alliances Sales Executive, you will be responsible for driving revenue growth through the sale of current and future partnership products to small law firms (SLF) of 1-10 attorneys. This quota-carrying role requires a proactive seller who can both source new opportunities and collaborate with territory owners to close partners",
-      "fit": 7,
-      "location": "USA Only",
-      "checked": "2026-12-24",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/coinbase-group-technical-program-manager-cx-product-experience",
       "company": "Coinbase",
       "title": "Group Technical Program Manager, CX Product Experience",
@@ -30006,19 +30120,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-product-manager-care-delivery",
-      "company": "Maven Clinic",
-      "title": "Product Manager, Care Delivery",
-      "track": "Program operations",
-      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: San Francisco, CA; Remote, US Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and ",
-      "fit": 7,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-24",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/cagents-director-of-client-engagement-building-commissioning",
       "company": "CAgents",
       "title": "Director of Client Engagement - Building Commissioning",
@@ -30066,19 +30167,6 @@
       "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 8 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
-      "checked": "2026-12-24",
-      "posted": ""
-    },
-    {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293",
-      "company": "Zoom",
-      "title": "Global Business Process Outsourcing (BPO) Program Manager",
-      "track": "Program operations",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Role Overview The Global Business Process Outsourcing (BPO) Program Manager is the owner of Zoomâs BPO Partner Program Globally and sits within the Global Partner Program team. They will own and oversee the end-to-end performance, governance, and strategic enhancements of our Serviceâs Program globally.Â You wonât be acting alone though; youâll work with a cross functional team responsible for business develo",
-      "fit": 6,
-      "location": "US Only",
       "checked": "2026-12-24",
       "posted": ""
     },
@@ -30482,19 +30570,6 @@
       "dutyEvidence": "Headquarters: USA (Remote) Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on Mac , Windows , iOS , and Android , our search engine , and the DuckDuckGo subscription . We also offer private, useful",
       "fit": 5,
       "location": "USA Only",
-      "checked": "2026-12-24",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/browserstack-senior-lead-strategy-operations",
-      "company": "BrowserStack",
-      "title": "Senior Lead - Strategy & Operations",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Mumbai Remote Who are we and what do we do? BrowserStack is the world’s leading cloud-based software testing platform, empowering over 50,000 customers—including Amazon, Microsoft, Meta, and Google—to deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing insta",
-      "fit": 5,
-      "location": "Asia Only",
       "checked": "2026-12-24",
       "posted": ""
     },
@@ -31124,6 +31199,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud",
+      "company": "NVIDIA",
+      "title": "Senior Production Engineer, Object Store - DGX Cloud",
+      "track": "Program operations",
+      "reason": "Matched role terms: Production. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can",
+      "fit": 3,
+      "location": "USA Only",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/intuitsolutions-digital-project-manager-remote",
       "company": "IntuitSolutions",
       "title": "Digital Project Manager (remote)",
@@ -31277,32 +31365,6 @@
       "location": "USA Only",
       "checked": "2026-12-24",
       "posted": ""
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/qualified-university-enablement-lead/",
-      "company": "Salesforce",
-      "title": "Qualified University & Enablement Lead",
-      "track": "Other",
-      "reason": "Matched role terms: Enablement. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Qualified University & Enablement Lead Salesforce Employee, Full-Time $124k – $203k Remote San Francisco, CA Mid-level Content Development Dec 23, 2026",
-      "fit": 3,
-      "location": "$124k – $203k Remote San Francisco, CA Mid-level",
-      "checked": "2026-12-24",
-      "posted": "2026-12-23"
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/learning-design-manager-w27/",
-      "company": "National Education Opportunity Network (NEON)",
-      "title": "Learning Design Manager (W27)",
-      "track": "Other",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Learning Design Manager (W27) National Education Opportunity Network (NEON) Employee, Full-Time $84k – $114k Remote United States Manager Course Design Dec 23, 2026",
-      "fit": 3,
-      "location": "$84k – $114k Remote United States Manager",
-      "checked": "2026-12-24",
-      "posted": "2026-12-23"
     },
     {
       "name": "EdSurge",
@@ -31591,6 +31653,32 @@
       "posted": ""
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/learning-architect-i/",
+      "company": "DailyPay",
+      "title": "Learning Architect I",
+      "track": "Learning & curriculum",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Learning Architect I DailyPay Employee, Full-Time $56k – $86k Remote United States Entry Instructional Design Dec 24, 2026",
+      "fit": 2,
+      "location": "$56k – $86k Remote United States Entry",
+      "checked": "2026-12-24",
+      "posted": "2026-12-24"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591325/lecturer-of-art-education/",
+      "company": "Kennesaw State University",
+      "title": "Lecturer of Art Education",
+      "track": "Other",
+      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job Title: Lecturer of Art Education Location: Kennesaw, Georgia Regular/Temporary: Regular Full/Part Time: Full-Time Job ID: 307171 About Us For",
+      "fit": 2,
+      "location": "Kennesaw, Georgia",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "The Flagstone Initiative, Inc.",
@@ -31722,42 +31810,29 @@
     },
     {
       "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/sales-training-specialist-ii/",
-      "company": "Thermo Fisher Scientific",
-      "title": "Sales Training Specialist II",
+      "url": "https://www.teamedforlearning.com/job-v2/training-manager-21/",
+      "company": "SupplyHouse",
+      "title": "Training Manager",
       "track": "Other",
       "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Sales Training Specialist II Thermo Fisher Scientific Employee, Full-Time Remote Italy + more Mid-level Content Development Dec 23, 2026",
+      "dutyEvidence": "Training Manager SupplyHouse Employee, Full-Time $108k – $161k Remote United States Manager Learning Strategy & Performance Dec 24, 2026",
       "fit": 1,
-      "location": "Remote Italy + more Mid-level Content Development",
+      "location": "$108k – $161k Remote United States Manager",
       "checked": "2026-12-24",
-      "posted": "2026-12-23"
+      "posted": "2026-12-24"
     },
     {
       "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/director-voluntary-benefits-learning-and-development/",
-      "company": "Trustmark",
-      "title": "Director, Voluntary Benefits Learning and Development",
+      "url": "https://www.teamedforlearning.com/job-v2/sales-training-manager/",
+      "company": "Heartflow",
+      "title": "Sales Training Manager",
       "track": "Other",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Director, Voluntary Benefits Learning and Development Trustmark Employee, Full-Time $93k – $134k Remote United States + more Director+ Learning Strategy & Performance Dec 23, 2026",
+      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Sales Training Manager Heartflow Employee, Full-Time $125k – $200k Remote United States Manager Enablement Dec 24, 2026",
       "fit": 1,
-      "location": "$93k – $134k Remote United States + more Director+",
+      "location": "$125k – $200k Remote United States Manager",
       "checked": "2026-12-24",
-      "posted": "2026-12-23"
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/learning-experience-designer-78/",
-      "company": "Dana-Farber Cancer Institute",
-      "title": "Learning Experience Designer",
-      "track": "Other",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Learning Experience Designer Dana-Farber Cancer Institute Employee, Full-Time $88k – $102k Remote Brookline, MA Senior Learning Experience Design (LXD) Dec 23, 2026",
-      "fit": 1,
-      "location": "$88k – $102k Remote Brookline, MA Senior",
-      "checked": "2026-12-24",
-      "posted": "2026-12-23"
+      "posted": "2026-12-24"
     },
     {
       "name": "EdSurge",
@@ -31929,15 +32004,28 @@
       "posted": ""
     },
     {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/transperfect-plumeria-voice-message-collection-project-india",
-      "company": "TransPerfect",
-      "title": "Plumeria - Voice Message Collection Project - India",
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591327/academic-advisor-coles-college-of-business/",
+      "company": "Kennesaw State University",
+      "title": "Academic Advisor, Coles College of Business",
       "track": "Other",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: India URL: https://community.transperfect.com DataForce by TransPerfect is looking for people living in India to share existing WhatsApp voice messages for a short, remote project. If you use voice messages to chat in Hindi, Tamil, Telugu, Kannada, Gujarati, Marathi, Bengali, or Urdu, this could be a good fit for you. You don’t need to record anything new! Who is this for? You may qualify if you’re a na",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job Title: Academic Advisor, Coles College of Business Location: Kennesaw, Georgia Regular/Temporary: Regular Full/Part Time: Full-Time Job ID: 30",
       "fit": 0,
-      "location": "Asia Only",
+      "location": "Kennesaw, Georgia",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591320/theatre-production-technician/",
+      "company": "Albany State University",
+      "title": "Theatre Production Technician",
+      "track": "Other",
+      "reason": "Matched role terms: Production. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job Title: Theatre Production Technician Location: Albany State Rec. Location Regular/Temporary: Regular Full/Part Time: Full-Time Job ID: 307215",
+      "fit": 0,
+      "location": "Albany State Rec. Location",
       "checked": "2026-12-24",
       "posted": ""
     },
@@ -31956,19 +32044,6 @@
     },
     {
       "name": "Foundation List",
-      "url": "https://www.foundationlist.org/job-details/vice-president-senior-vice-president-government-relations-and-external-engagement/",
-      "company": "Israel Policy Forum",
-      "title": "Vice President/Senior Vice President, Government Relations and External Engagement",
-      "track": "Other",
-      "reason": "Matched role terms: Engagement. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "",
-      "fit": 0,
-      "location": "Washington, District of Columbia",
-      "checked": "2026-12-24",
-      "posted": ""
-    },
-    {
-      "name": "Foundation List",
       "url": "https://www.foundationlist.org/job-details/director-stage-center-partnerships-and-strategy/",
       "company": "Univ of Chicago, Pritzker School of Molecular Engineering",
       "title": "Director, STAGE Center Partnerships and Strategy",
@@ -31977,6 +32052,19 @@
       "dutyEvidence": "",
       "fit": 0,
       "location": "Chicago, Illinois",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
+      "name": "Foundation List",
+      "url": "https://www.foundationlist.org/job-details/vice-president-senior-vice-president-government-relations-and-external-engagement/",
+      "company": "Israel Policy Forum",
+      "title": "Vice President/Senior Vice President, Government Relations and External Engagement",
+      "track": "Other",
+      "reason": "Matched role terms: Engagement. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "",
+      "fit": 0,
+      "location": "Washington, District of Columbia",
       "checked": "2026-12-24",
       "posted": ""
     },
@@ -32177,7 +32265,7 @@
     {
       "company": "BrainPOP",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "company": "brightwheel",
@@ -32291,7 +32379,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 231
+      "count": 232
     },
     {
       "company": "DonorsChoose",
@@ -32352,7 +32440,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 70
+      "count": 69
     },
     {
       "company": "FanDuel",
@@ -32418,7 +32506,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 245
+      "count": 246
     },
     {
       "company": "GoGuardian",
@@ -32456,7 +32544,7 @@
     {
       "company": "Hillel International",
       "status": "ok",
-      "count": 53
+      "count": 52
     },
     {
       "company": "HiringCafe",
@@ -32500,7 +32588,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 3,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32589,7 +32677,7 @@
     {
       "company": "Mark43",
       "status": "ok",
-      "count": 36
+      "count": 35
     },
     {
       "company": "Merit America",
@@ -32702,7 +32790,7 @@
     {
       "company": "R/GA",
       "status": "ok",
-      "count": 14
+      "count": 15
     },
     {
       "company": "Raptor Technologies",
@@ -32717,8 +32805,8 @@
     {
       "company": "Remote OK",
       "count": 100,
-      "unique": 98,
-      "matched": 2,
+      "unique": 99,
+      "matched": 1,
       "candidates": 13,
       "actionable": 0,
       "status": "ok"
@@ -32750,7 +32838,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 316
+      "count": 308
     },
     {
       "company": "Scholastic",
@@ -32826,7 +32914,7 @@
       "count": 15,
       "unique": 15,
       "matched": 0,
-      "candidates": 6,
+      "candidates": 4,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32868,7 +32956,7 @@
     {
       "company": "Udacity",
       "status": "ok",
-      "count": 14
+      "count": 13
     },
     {
       "company": "Understood",
@@ -32911,10 +32999,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1773,
-      "unique": 1713,
-      "matched": 17,
-      "candidates": 203,
+      "count": 1741,
+      "unique": 1685,
+      "matched": 16,
+      "candidates": 199,
       "actionable": 1,
       "status": "ok"
     },
