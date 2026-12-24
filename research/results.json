@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T23:01:13.302Z",
+  "checkedAt": "2026-12-24T03:20:09.671Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -2252,7 +2252,7 @@
         "Experience with enterprise workforce learning or customer education in a fast-moving technology environment."
       ],
       "checked": "2026-12-23",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 6,
@@ -19396,6 +19396,40 @@
       "stateQuote": "Remote - FL; Remote - GA; Remote - PA"
     },
     {
+      "id": "greenhouse:samsara:8393895",
+      "company": "Samsara",
+      "title": "Sr. Automation Engineer",
+      "location": "Remote - CA; San Francisco - SF9",
+      "url": "https://www.samsara.com/company/careers/roles/8393895?gh_jid=8393895",
+      "domain": "",
+      "sector": "",
+      "unit": "Hardware Engineering",
+      "employment": "",
+      "posted": "2026-12-23",
+      "contextKey": "2f9cc4ef6d271267a7dcbd29093656be6fa6b18b80179742b14be354e453b86d",
+      "fingerprint": "188ec6a774e58b8514c6ff490ae9240ad3f9773daabefbf64ef75c1d0edeaee5",
+      "pay": "$130,900–$260,000",
+      "salaryQuote": "Annual Base Salary $130,900 — $260,000 USD",
+      "requirements": [
+        "Five years of experience developing software, bonus points for emphasis on testing/software tools for product development and validation.",
+        "Experience in building agentic systems that create measurable value in product test, quality or release speed.",
+        "Experience with test instrumentation , including the use of power supplies, power analyzers, battery simulators, call boxes, and GPS simulators.",
+        "Experience creating and implementing hardware-in-the-loop test and simulation."
+      ],
+      "checked": "2026-12-23",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Partner enablement",
+      "fit": 10,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "greenhouse:samsara",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 260000,
+      "dutyEvidence": "Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. This position may be Hybrid in SF (3 days per week in our San Francisco office), Remote-US, or Remote-CA. If remote, occasional travel may be required on a quarterly basis. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we’re all racing toward our connected operations vision, and we intend to win – together. Build the agentic testing platform for firmware. Design and run the system that lets AI agents read a firmware change, work out what to test, write the tests and run them on real hardware. That covers orchestration, the agent runtime, and the tools and skills agents use to reserve devices, update firmware, run tests and collect logs. Connect the platform end to end: Run agentic tests on PRs, nightlies, longevity and release testing, scaling all related tools to keep up. Build the feedback loop that gets failing results to the people who can fix them, tightening our response times and creating high confidence in shipping quickly. Own Automation as a Product: Define and drive high-impact, end-to-end automation solutions. You don’t just facilitate testing; you architect the bridge between hardware development and rapid software delivery across the entire product lifecycle. Identify & Build Opportunities: Proactively partner with Firmware and QE to uncover bottlenecks in the developer e"
+    },
+    {
       "id": "greenhouse:samsara:8396821",
       "company": "Samsara",
       "title": "Sales Operation Manager",
@@ -23720,7 +23754,7 @@
         "Prior agency experience in an AOR-style model or with integrated, cross-functional client teams"
       ],
       "checked": "2026-12-23",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 12,
@@ -26465,7 +26499,7 @@
       "requirements": [
         "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
       ],
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -29529,19 +29563,6 @@
       "posted": ""
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266",
-      "company": "Super Dispatch",
-      "title": "Product Manager",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Super Dispatch is looking for a Product Manager to lead our Payments products, which move money between shippers, brokers, and carriers across the Super Dispatch ecosystem. The portfolio includes SuperPay, Instant Transfer, Expedited Pay, and new products such as payroll. SuperPay alone is approaching $1B in total payment volume and keeps growing. There is a lot of opportunity ahead: faster payouts, broader adoption ",
-      "fit": 8,
-      "location": "Europe",
-      "checked": "2026-12-23",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote",
       "company": "Meowtel",
@@ -29666,6 +29687,19 @@
       "track": "Partner enablement",
       "reason": "Matched role terms: Onboarding. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: Texas - Remote You were going to look at it for five minutes. Now you have a test environment, a packet capture, and an unreasonable amount of interest in why it works on one laptop but not the other. Portnox is hiring an Onboarding Engineer to lead customer deployments of our cloud-native network access control solutions. You’ll learn the product deeply, understand each customer’s environment, and take",
+      "fit": 8,
+      "location": "USA Only",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zoom-renewal-operations-manager",
+      "company": "Zoom",
+      "title": "Renewal Operations Manager",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote (US) What You Can Expect This role is the operational backbone of Zoom’s Renewals function, responsible for transforming how the business forecasts, interprets, and acts on renewal and churn performance across a global, multi-geo post-sales organization. You will partner directly with Data Science, Analytics, Finance, Customer Success, and Renewals leadership to refine and scale an existing forec",
       "fit": 8,
       "location": "USA Only",
       "checked": "2026-12-23",
@@ -30042,7 +30076,7 @@
       "title": "Instructor of Record / School Director (Contract)",
       "track": "Events & regulation",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 7 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
+      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 8 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revie",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
       "checked": "2026-12-23",
@@ -30588,7 +30622,7 @@
       "title": "Senior Product Manager, Data & Analytics",
       "track": "Partner enablement",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 8 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
+      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 9 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics ex",
       "fit": 5,
       "location": "Remote United States Senior level Senior level",
       "checked": "2026-12-23",
@@ -30601,7 +30635,7 @@
       "title": "Learning Architect",
       "track": "Other",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "CodePath.org Learning Architect 13 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
+      "dutyEvidence": "CodePath.org Learning Architect 14 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
       "fit": 5,
       "location": "Easy Apply Remote United States Easy Apply",
       "checked": "2026-12-23",
@@ -31336,19 +31370,6 @@
       "posted": "2026-12-02"
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590967/chief-operations-officer-and-senior-director-of-finance/",
-      "company": "Jack M. Barrack Hebrew Academy and Perelman Jewish Day School",
-      "title": "Chief Operations Officer & Senior Director of Finance",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Jack M. Barrack Hebrew Academy and Perelman Jewish Day School seek two critical positions: Chief Operations Officer and Senior Director of Finance",
-      "fit": 3,
-      "location": "Bryn Mawr, Pennsylvania",
-      "checked": "2026-12-23",
-      "posted": ""
-    },
-    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38570/",
       "company": "Stand for Children Leadership Center",
@@ -31596,6 +31617,45 @@
       "posted": ""
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591121/academic-technology-emphasis-in-rsi-and-accessibility-instructor-part-time-adjunct-pool/",
+      "company": "Kern Community College District",
+      "title": "Academic Technology - Emphasis in RSI and Accessibility Instructor - Part-time Adjunct Pool",
+      "track": "Other",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Academic Technology - Emphasis in RSI and Accessibility Instructor - Part-time Adjunct Pool Kern Community College District Salary: $67.00",
+      "fit": 2,
+      "location": "Bakersfield",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591116/program-coordinator-temporary-classified-short-term/",
+      "company": "Kern Community College District",
+      "title": "Program Coordinator - Temporary, Classified Short Term",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Program Coordinator - Temporary, Classified Short Term Kern Community College District Salary: $4,781.57 - $6,756.23 Monthly42.5 Job Typ",
+      "fit": 2,
+      "location": "Bakersfield",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591115/executive-secretary-instruction-temporary-classified-short-term/",
+      "company": "Kern Community College District",
+      "title": "Executive Secretary, Instruction - Temporary, Classified Short Term",
+      "track": "Other",
+      "reason": "Matched role terms: Instruction. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Executive Secretary, Instruction - Temporary, Classified Short Term Kern Community College District Salary: $4,221.68 - $5,965.12 Monthly39",
+      "fit": 2,
+      "location": "Bakersfield",
+      "checked": "2026-12-23",
+      "posted": ""
+    },
+    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "The Flagstone Initiative, Inc.",
@@ -31797,35 +31857,9 @@
       "title": "Senior Product Manager",
       "track": "Other",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 4 days ago",
+      "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 5 days ago",
       "fit": 1,
       "location": "Remote (US)",
-      "checked": "2026-12-23",
-      "posted": ""
-    },
-    {
-      "name": "Tech Jobs for Good",
-      "url": "https://techjobsforgood.com/jobs/38571/",
-      "company": "Coforma",
-      "title": "Senior Product Manager, Innovation Lab",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Product Manager, Innovation Lab Coforma Remote - US (select states) - $150K - $169K Product Partners & Advocates Public Service & Civic Engagement Human Rights & Equality Coforma designs creative solutions and builds technology products that elevate human needs. We’re dedicated to reshaping the way communities access and utilize technology products. Together. Posted 2 weeks ago | Application deadline: December",
-      "fit": 1,
-      "location": "Remote - US (select states)",
-      "checked": "2026-12-23",
-      "posted": ""
-    },
-    {
-      "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/526b181da4d2425bb2b73a06fa8db45a-senior-associate-coalition-engagement-pro-human-ai-coalition-new-york",
-      "company": "Pro-Human AI Coalition",
-      "title": "Senior Associate, Coalition Engagement",
-      "track": "Other",
-      "reason": "Matched role terms: Engagement. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Associate, Coalition Engagement Pro-Human AI Coalition Remote New York, NY Full Time USD $100,000 - $115,000 / year Posted in 1 hour",
-      "fit": 1,
-      "location": "Remote New York, NY",
       "checked": "2026-12-23",
       "posted": ""
     },
@@ -31987,27 +32021,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590955/open-rank-faculty-position-in-community-engaged-scholarship-with-children-and-families/",
-      "company": "University of Maryland, Baltimore County (UMBC)",
-      "title": "Open-Rank Faculty Position in Community-Engaged Scholarship with Children and Families",
+      "url": "https://careers.insidehighered.com/job/3591130/assistant-director-campus-and-community-engagement-term-/",
+      "company": "University of Toronto",
+      "title": "Assistant Director, Campus & Community Engagement (Term)",
       "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "The Psychology Department at UMBC invites applications for an Open-Rank Faculty Position in Community-Engaged Scholarship with Children and Families.",
+      "reason": "Matched role terms: Community. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Assistant Director, Campus & Community Engagement (Term) Date Posted: 12/22/2026 Req ID: 51460 Faculty/Division: UofT Mississauga Department: UTM:Ctr",
       "fit": 0,
-      "location": "Baltimore, Maryland (US)",
-      "checked": "2026-12-23",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3590968/senior-vice-provost-for-academic-affairs-and-student-success/",
-      "company": "The Ohio State University",
-      "title": "Senior Vice Provost for Academic Affairs and Student Success",
-      "track": "Other",
-      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "The Senior Vice Provost for Academic Affairs and Student Success will serve as a strategic advisor to the Executive Vice President and Provost of t...",
-      "fit": 0,
-      "location": "Columbus, Ohio",
+      "location": "University of Toronto Mississauga (UTM)",
       "checked": "2026-12-23",
       "posted": ""
     },
@@ -32261,8 +32282,8 @@
     },
     {
       "company": "Built In",
-      "count": 11,
-      "unique": 10,
+      "count": 10,
+      "unique": 9,
       "matched": 1,
       "candidates": 3,
       "actionable": 0,
@@ -32422,7 +32443,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 72
+      "count": 70
     },
     {
       "company": "FanDuel",
@@ -32548,10 +32569,10 @@
     },
     {
       "company": "Idealist",
-      "count": 19,
-      "unique": 19,
+      "count": 16,
+      "unique": 16,
       "matched": 0,
-      "candidates": 1,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32570,7 +32591,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 3,
+      "candidates": 4,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32581,11 +32602,12 @@
     {
       "company": "Instructure",
       "status": "ok",
-      "count": 49
+      "count": 45
     },
     {
       "company": "Instrument",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 2
     },
     {
       "company": "Intermedia",
@@ -32688,7 +32710,7 @@
     {
       "company": "OpenAI",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "company": "OpenSesame",
@@ -32708,7 +32730,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 18
+      "count": 16
     },
     {
       "company": "Pendo",
@@ -32788,7 +32810,7 @@
       "count": 100,
       "unique": 98,
       "matched": 2,
-      "candidates": 15,
+      "candidates": 14,
       "actionable": 0,
       "status": "ok"
     },
@@ -32855,7 +32877,8 @@
     },
     {
       "company": "Softdocs",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 6
     },
     {
       "company": "Springboard",
@@ -32907,7 +32930,7 @@
       "count": 30,
       "unique": 30,
       "matched": 0,
-      "candidates": 3,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32926,7 +32949,8 @@
     },
     {
       "company": "Time4Learning",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Turnitin",
@@ -32955,7 +32979,7 @@
     {
       "company": "VaynerMedia",
       "status": "ok",
-      "count": 78
+      "count": 79
     },
     {
       "company": "Versaterm",
@@ -32979,10 +33003,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1813,
-      "unique": 1752,
+      "count": 1819,
+      "unique": 1758,
       "matched": 17,
-      "candidates": 204,
+      "candidates": 205,
       "actionable": 1,
       "status": "ok"
     },
@@ -33038,7 +33062,7 @@
     {
       "company": "Wpromote",
       "status": "ok",
-      "count": 39
+      "count": 38
     }
   ]
 }
