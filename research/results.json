@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T18:47:43.917Z",
+  "checkedAt": "2026-12-24T23:29:45.168Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -13325,7 +13325,7 @@
       "location": "Remote",
       "url": "https://mark43.com/list-job/6435054?gh_jid=6435054",
       "posted": "2024-11-26",
-      "fingerprint": "3236241a8abdc6c39edbc6fcadc21e2a54ecb2c488cb20bfc5eadd364383d00f",
+      "fingerprint": "322ac48205679fce9ec8afd6385afc40887ae5795476763cf886d8a1c4eb5adf",
       "requirements": [
         "You have 2–5 years of experience as a product or implementation consultant, or as a public safety employee such as a records supervisor, officer, detective, crime analyst, or agency RMS/CAD administrator.",
         "You're comfortable with technical detail. Experience with SQL, basic scripting, data mapping, or system integrations is required.",
@@ -13337,7 +13337,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 7,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:mark43",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -13349,7 +13349,9 @@
       "employment": "",
       "contextKey": "c02eadcf87e8f77e3220599ffd1bfd9d5c02b7c350a5ff1ad60d2c8ed2e904d6",
       "maxBase": null,
-      "dutyEvidence": "We're looking for an RMS Configuration Consultant to join our Customer Success team. You'll work with our RMS Delivery Leads and Delivery Manager to turn each public safety agency's real-world processes into a working Mark43 RMS setup. In this hands-on, customer-facing role, you'll analyze how an agency works today and then configure our software to match: report forms, case management workflows, evidence handling, and warrants. You'll build and test those configurations, train agencies on best practices, and guide them through adopting the new system. This position requires at least 50% travel. Translate agency business processes into Mark43 RMS configurations, including report and form layouts, required fields and validation rules, approval and review chains, case assignment and routing, and user roles and permissions. Advise, train, and drive adoption Guide change management so users are comfortable with the product and keep getting value from it. Work with the Training team to update training materials and deliver an outstanding training experience. Work with Training and Marketing to make sure new features are deployed and understood. Gather product feedback from the field and work with the Product team to shape development priorities. Share key team metrics and project risks with Mark43 project managers to support staffing, budgeting, and planning. You have 2–5 years of experience as a product or implementation consultant, or as a public safety employee such as a records supervisor, officer, detective, crime analyst, or agency RMS/CAD administrator. You've configured or administered enterprise software: setting up forms, fields, rules, user permissions, or workflows in an RMS, CAD, case management, or similar system. You're comfortable with technical detail. Experience with SQL, basic scripting, data mapping, or system integrations is required. You have experience developing, communicating, and training on workflows and best practices. You're a skilled communicator who can create buy-in across diverse user groups and lead change management. You have experience with Agile and Waterfall project management methods. Mark43 is approved to hire in Canada, the UK, and 36 U.S. states, including Alabama, Arizona, California (excluding San Francisco), Colorado, Connecticut, Washington D.C., Florida, Georgia, Iowa, Idaho, Illinois, Indiana, Kansas, Massachusetts, Maryland, Maine, Michigan, Minnesota, Missouri, North Carolina, Nebraska, New Hampshire, New Jersey, New Mexico, New York, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia, Vermont, Washington, Wisconsin, and West Virginia. Before applying to a remote role, please ensure that you are able to perform the position in one of the states listed above. State locations and specifics are subject to change as our hiring requirements shift."
+      "dutyEvidence": "We're looking for an RMS Configuration Consultant to join our Customer Success team. You'll work with our RMS Delivery Leads and Delivery Manager to turn each public safety agency's real-world processes into a working Mark43 RMS setup. In this hands-on, customer-facing role, you'll analyze how an agency works today and then configure our software to match: report forms, case management workflows, evidence handling, and warrants. You'll build and test those configurations, train agencies on best practices, and guide them through adopting the new system. This position requires at least 50% travel. Translate agency business processes into Mark43 RMS configurations, including report and form layouts, required fields and validation rules, approval and review chains, case assignment and routing, and user roles and permissions. Advise, train, and drive adoption Guide change management so users are comfortable with the product and keep getting value from it. Work with the Training team to update training materials and deliver an outstanding training experience. Work with Training and Marketing to make sure new features are deployed and understood. Gather product feedback from the field and work with the Product team to shape development priorities. Share key team metrics and project risks with Mark43 project managers to support staffing, budgeting, and planning. You have 2–5 years of experience as a product or implementation consultant, or as a public safety employee such as a records supervisor, officer, detective, crime analyst, or agency RMS/CAD administrator. You've configured or administered enterprise software: setting up forms, fields, rules, user permissions, or workflows in an RMS, CAD, case management, or similar system. You're comfortable with technical detail. Experience with SQL, basic scripting, data mapping, or system integrations is required. You have experience developing, communicating, and training on workflows and best practices. You're a skilled communicator who can create buy-in across diverse user groups and lead change management. You have experience with Agile and Waterfall project management methods. We feel passionately about equal pay for equal work, and transparency in compensation is one vehicle to achieve that. Total compensation for this role is market competitive, including a target base annual salary range of $90,000-$120,000, plus bonus opportunity, company stock options, and a full benefits package, including health insurance, paid time off, and a 401k plan . Please note that the higher end of this range will be reserved for candidates with appropriate experience who reside in high cost of l abor markets. Mark43 is approved to hire in Canada, the UK, and 36 U.S. states, including Alabama, Arizona, California (excluding San Francisco), Colorado, Connecticut, Washington D.C., Florida, Georgia, Iowa, Idaho, Illinois, Indiana, Kansas, Massachusetts, Maryland, Maine, Michigan, Minnesota, Missouri, North Carolina, Nebraska, ",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:mark43:7551555",
@@ -13398,7 +13400,7 @@
       "location": "Remote Office",
       "url": "https://mark43.com/list-job/7967637?gh_jid=7967637",
       "posted": "2026-06-04",
-      "fingerprint": "ea4377d3fb756ea558b24acf4512da22c4e08a6a015c6102a695d86836ba429e",
+      "fingerprint": "6314b2eeb4c1dc98be5b6b83f6f2826d1d22b687585c50a30cfb07f2346620fb",
       "requirements": [
         "We’re looking for a product leader with 7+ years of product management experience, including experience owning and shipping mobile software products. You’ve led complex initiatives, can set a direction for a product area, and are comfortable working through the details with customers and cross-functional teams.",
         "Experience partnering closely with design and engineering to deliver usable, reliable products across mobile and backend systems",
@@ -13410,7 +13412,7 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "source": "greenhouse:mark43",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -13422,7 +13424,9 @@
       "employment": "",
       "contextKey": "45b164fca69c165bf941afa8a626928f3d839802d5b9195ebb86b22d20b913a5",
       "maxBase": null,
-      "dutyEvidence": "We’re looking for a Senior Product Manager to lead the evolution of our customers' Real Time Operations, focusing foremost on the mobile experiences for our Computer-Aided Dispatch (CAD) and Records Management (RMS) platforms. You’ll shape how dispatchers, first responders, investigators, and other public safety leaders use CAD and RMS across mobile devices and tablets, with a particular focus on workflows that help field personnel access and act upon critical information. This role calls for a product leader who can set direction for a complex product area and stay close to the details needed to deliver it. You’ll work with customers and internal teams to understand how information is used in the field, then guide the product strategy, roadmap, and execution for mobile capabilities. You’ll consider the realities of mobile use, including time-sensitive tasks, varied environments, connectivity constraints, and the need for clear, dependable experiences. You’ll partner closely with engineering, design, and other product teams to evolve the mobile experience and its connections to the broader platform. You’ll also explore how data, analytics, technology partners, and AI capabilities can support field workflows—grounding those opportunities in real user needs and sound product judgment. Led discovery and delivery for complex product initiatives, bringing ambiguous opportunities from problem definition through launch, adoption, and iteration Partnered with design and engineering to create intuitive mobile experiences that account for device constraints, varied field conditions, connectivity, and the needs of users working under time pressure Made thoughtful decisions about how mobile workflows should connect with desktop applications, backend services, data sources, and partner capabilities Evaluated opportunities to bring sensor, video, analytics, partner, or AI capabilities into mobile when they improve field users’ access to relevant information and support better decisions Aligned engineering, design, sales, implementation, customer success, and partner teams around priorities, delivery plans, launches, and adoption Kept the team focused through clear requirements and priorities, timely decisions, and a well-managed backlog—while balancing new capabilities with usability, reliability, performance, and scalability We’re looking for a product leader with 7+ years of product management experience, including experience owning and shipping mobile software products. You’ve led complex initiatives, can set a direction for a product area, and are comfortable working through the details with customers and cross-functional teams. Experience partnering closely with design and engineering to deliver usable, reliable products across mobile and backend systems Technical fluency with mobile platforms, APIs, integrations, data flows, or other technically complex product areas Strong communication and leadership skills, including the ability to build alignment acr"
+      "dutyEvidence": "We’re looking for a Senior Product Manager to lead the evolution of our customers' Real Time Operations, focusing foremost on the mobile experiences for our Computer-Aided Dispatch (CAD) and Records Management (RMS) platforms. You’ll shape how dispatchers, first responders, investigators, and other public safety leaders use CAD and RMS across mobile devices and tablets, with a particular focus on workflows that help field personnel access and act upon critical information. This role calls for a product leader who can set direction for a complex product area and stay close to the details needed to deliver it. You’ll work with customers and internal teams to understand how information is used in the field, then guide the product strategy, roadmap, and execution for mobile capabilities. You’ll consider the realities of mobile use, including time-sensitive tasks, varied environments, connectivity constraints, and the need for clear, dependable experiences. You’ll partner closely with engineering, design, and other product teams to evolve the mobile experience and its connections to the broader platform. You’ll also explore how data, analytics, technology partners, and AI capabilities can support field workflows—grounding those opportunities in real user needs and sound product judgment. Led discovery and delivery for complex product initiatives, bringing ambiguous opportunities from problem definition through launch, adoption, and iteration Partnered with design and engineering to create intuitive mobile experiences that account for device constraints, varied field conditions, connectivity, and the needs of users working under time pressure Made thoughtful decisions about how mobile workflows should connect with desktop applications, backend services, data sources, and partner capabilities Evaluated opportunities to bring sensor, video, analytics, partner, or AI capabilities into mobile when they improve field users’ access to relevant information and support better decisions Aligned engineering, design, sales, implementation, customer success, and partner teams around priorities, delivery plans, launches, and adoption Kept the team focused through clear requirements and priorities, timely decisions, and a well-managed backlog—while balancing new capabilities with usability, reliability, performance, and scalability We’re looking for a product leader with 7+ years of product management experience, including experience owning and shipping mobile software products. You’ve led complex initiatives, can set a direction for a product area, and are comfortable working through the details with customers and cross-functional teams. Experience partnering closely with design and engineering to deliver usable, reliable products across mobile and backend systems Technical fluency with mobile platforms, APIs, integrations, data flows, or other technically complex product areas Strong communication and leadership skills, including the ability to build alignment acr",
+      "rationale": "",
+      "requirement": ""
     },
     {
       "id": "greenhouse:meritamerica:6218309004",
@@ -26553,7 +26557,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4695-1",
       "posted": "2026-10-29",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -27155,7 +27159,7 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-State-Experience-Operations_REQ003078",
       "posted": "2026-12-14",
       "fingerprint": "3856de03b4c2609abcc38c54d3bed36ea5a78d5a4cd9096d86c2167311eca54b",
-      "checked": "2026-12-22",
+      "checked": "2026-12-24",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -30496,19 +30500,6 @@
       "posted": ""
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305",
-      "company": "NVIDIA",
-      "title": "Senior Technical Project Manager, Datacenter",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Do you want to join a team of highly motivated and experienced project managers who drive the successful introduction of NVIDIA's next generation GPU/CPU based products? We work closely with internal leaders to ensure the DCEO team collaborate with SME to deliver datacenter capacity to provide the environment for Nvidia product team to achieve Time-To-Market. As part of the team, your knowledge of datacenter construc",
-      "fit": 5,
-      "location": "US Only",
-      "checked": "2026-12-24",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-partner-development-manager-strategic-payment-partnerships",
       "company": "Stripe",
@@ -30766,6 +30757,19 @@
       "fit": 5,
       "location": "Remote United States",
       "checked": "2026-12-17",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
+      "company": "BrowserStack",
+      "title": "Associate Technical Program Manager",
+      "track": "Program operations",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant access to 35,000+ r",
+      "fit": 4,
+      "location": "Asia",
+      "checked": "2026-12-24",
       "posted": ""
     },
     {
@@ -31393,6 +31397,19 @@
       "posted": "2026-12-02"
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591343/medical-training-program-manager-school-of-medicine-psychiatry-and-behavioral-sciences-/",
+      "company": "Johns Hopkins University",
+      "title": "Medical Training Program Manager (School of Medicine-Psychiatry & Behavioral Sciences)",
+      "track": "Program operations",
+      "reason": "Matched role terms: Training. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Department of Psychiatry and Behavioral Sciences Office of Education is seeking a Medical Training Program Manager to manage the operations of it",
+      "fit": 3,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38570/",
       "company": "Stand for Children Leadership Center",
@@ -31667,14 +31684,14 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591325/lecturer-of-art-education/",
-      "company": "Kennesaw State University",
-      "title": "Lecturer of Art Education",
+      "url": "https://careers.insidehighered.com/job/3591352/academic-program-specialist-cuny-institute-of-mexican-studies/",
+      "company": "Lehman College",
+      "title": "Academic Program Specialist - CUNY Institute of Mexican Studies",
       "track": "Other",
-      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Lecturer of Art Education Location: Kennesaw, Georgia Regular/Temporary: Regular Full/Part Time: Full-Time Job ID: 307171 About Us For",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Academic Program Specialist - CUNY Institute of Mexican Studies **POSITION DETAILS** Lehman College, of The City University of New York, ranks among t",
       "fit": 2,
-      "location": "Kennesaw, Georgia",
+      "location": "LEHMAN COLLEGE",
       "checked": "2026-12-24",
       "posted": ""
     },
@@ -31848,17 +31865,17 @@
       "posted": "2026-12-21"
     },
     {
-      "name": "EdSurge",
-      "url": "https://jobsboard.edsurge.com/job/1806/senior-product-manager/",
-      "company": "Imagine Learning",
-      "title": "Senior Product Manager",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "",
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591347/research-project-coordinator-school-of-nursing-research-administration-/",
+      "company": "Johns Hopkins University",
+      "title": "Research Project Coordinator (School of Nursing-Research Administration)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "We are seeking a Research Project Coordinator who will administratively coordinate research protocol implementation, typically for a single study. Wi",
       "fit": 1,
-      "location": "Remote",
+      "location": "Johns Hopkins University",
       "checked": "2026-12-24",
-      "posted": "2026-12-01"
+      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -32005,27 +32022,53 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591327/academic-advisor-coles-college-of-business/",
-      "company": "Kennesaw State University",
-      "title": "Academic Advisor, Coles College of Business",
+      "url": "https://careers.insidehighered.com/job/3591346/research-project-manager-school-of-medicine-genetic-medicine-/",
+      "company": "Johns Hopkins University",
+      "title": "Research Project Manager (School of Medicine-Genetic Medicine)",
       "track": "Other",
-      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Academic Advisor, Coles College of Business Location: Kennesaw, Georgia Regular/Temporary: Regular Full/Part Time: Full-Time Job ID: 30",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Department of Genetic Medicine is seeking a Research Project Manager works under the general supervision of a PI(s) to manage the administrative",
       "fit": 0,
-      "location": "Kennesaw, Georgia",
+      "location": "Johns Hopkins University",
       "checked": "2026-12-24",
       "posted": ""
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591320/theatre-production-technician/",
-      "company": "Albany State University",
-      "title": "Theatre Production Technician",
+      "url": "https://careers.insidehighered.com/job/3591344/research-technologist-school-of-public-health-international-health-/",
+      "company": "Johns Hopkins University",
+      "title": "Research Technologist (School of Public Health-International Health)",
       "track": "Other",
-      "reason": "Matched role terms: Production. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Theatre Production Technician Location: Albany State Rec. Location Regular/Temporary: Regular Full/Part Time: Full-Time Job ID: 307215",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Department of International Health at the Johns Hopkins Bloomberg School of Public Health is seeking a Research Technologist. The Research Techno",
       "fit": 0,
-      "location": "Albany State Rec. Location",
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591341/sr-development-research-analyst-international-programs/",
+      "company": "Johns Hopkins University",
+      "title": "Sr. Development Research Analyst, International Programs",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Senior Development Research Analyst, International Programs, partners with fundraising offices to identify, research, and risk assess Major and P",
+      "fit": 0,
+      "location": "Johns Hopkins University",
+      "checked": "2026-12-24",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591340/sr-development-coordinator-krieger-school-of-arts-and-sciences-dar-divisions-/",
+      "company": "Johns Hopkins University",
+      "title": "Sr. Development Coordinator, Krieger School of Arts & Sciences (DAR-DIVISIONS)",
+      "track": "Other",
+      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Reporting to the Senior Administrative Manager, this position serves as the chief representative and point of contact for the Senior Director of Deve",
+      "fit": 0,
+      "location": "Johns Hopkins University",
       "checked": "2026-12-24",
       "posted": ""
     },
@@ -32297,7 +32340,8 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Cengage Group",
@@ -32350,7 +32394,8 @@
     },
     {
       "company": "College Board",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "CommonLit",
@@ -32416,7 +32461,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 6,
+      "candidates": 5,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32440,7 +32485,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 69
+      "count": 68
     },
     {
       "company": "FanDuel",
@@ -32544,7 +32589,7 @@
     {
       "company": "Hillel International",
       "status": "ok",
-      "count": 52
+      "count": 51
     },
     {
       "company": "HiringCafe",
@@ -32566,8 +32611,8 @@
     },
     {
       "company": "Idealist",
-      "count": 18,
-      "unique": 18,
+      "count": 19,
+      "unique": 19,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32588,7 +32633,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 3,
+      "candidates": 7,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32677,7 +32722,7 @@
     {
       "company": "Mark43",
       "status": "ok",
-      "count": 35
+      "count": 34
     },
     {
       "company": "Merit America",
@@ -32980,7 +33025,7 @@
     {
       "company": "Versaterm",
       "status": "ok",
-      "count": 36
+      "count": 40
     },
     {
       "company": "Vox Media",
