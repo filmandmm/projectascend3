@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T06:07:38.772Z",
+  "checkedAt": "2026-12-25T13:53:25.836Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -470,7 +470,7 @@
         "15+ years’ experience in public and private sector (in-house, firm) roles, with a track record of building relationships with government that led to commercial or technology-adoption outcomes — not solely policy or regulatory roles."
       ],
       "checked": "2026-12-25",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 14,
@@ -22734,7 +22734,7 @@
         "Production experience with Claude Managed Agents or multiagent orchestration.",
         "Experience in global, distributed delivery models."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Events & regulation",
@@ -22792,7 +22792,7 @@
       "requirements": [
         "Experience collaborating with solution architects and global delivery teams on proposals, pricing, statements of work, and complex technology engagements."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -22850,7 +22850,7 @@
         "Experience collaborating with technology partners and strategic alliances to develop client solutions and expand business opportunities.",
         "Bachelor's degree or equivalent professional consulting experience."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -22881,7 +22881,7 @@
         "The right person brings hands-on experience owning next-best-action or real-time personalization use cases on an enterprise platform. Familiarity with Pega adaptive modeling and Adobe’s AI capabilities is strongly preferred; Pega experience overall is a strong plus but not required.",
         "✓ Bachelor’s degree in Business, Marketing, Statistics, Computer Science or a related field, or equivalent experience."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -22914,7 +22914,7 @@
       "url": "https://jobs.lever.co/bounteous/49f00dae-52b5-4a7f-a229-203ae4ef867b",
       "posted": "2026-12-04",
       "fingerprint": "e95f036ffff1e6e400ec43319c84b2bf239ed0ca9d3eb699ce8b89754c1ba9d2",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -22954,7 +22954,7 @@
         "Experience collaborating with delivery, engineering, and solutioning teams to successfully execute complex client engagements.",
         "BA/BS degree or equivalent relevant professional experience preferred."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -22988,7 +22988,7 @@
         "8+ years of hands-on experience with Adobe Analytics and Adobe Customer Journey Analytics",
         "8+ years in an agency or client-facing consulting environment, with prior experience in a senior or lead consulting role"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -23049,7 +23049,7 @@
         "Experience in Digital Marketing, CRM, CDP, Data Platforms, or Customer Experience technologies.",
         "Bachelor's Degree in Computer Science, Information Technology, Engineering, or related field."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -23084,7 +23084,7 @@
         "Experience with analytics tools like Google Analytics or Customer Journey Analytics is a plus",
         "Experience with data visualization tools such as Tableau, PowerBI, etc. is a plus"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -23114,7 +23114,7 @@
       "requirements": [
         "5+ years of experience working in an agency environment"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -23146,7 +23146,7 @@
         "• Experience with cloud data warehouse/ lakehouse platforms such as Snowflake and Databricks; ability to work across both during platform transitions is a plus.",
         "• Experience with a BI/visualization tool (e.g., Tableau, Looker, Power BI), used as one tool among several rather than the primary skill set"
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -23176,7 +23176,7 @@
       "requirements": [
         "✓ Bachelor’s degree in Business, Marketing, Computer Science, Statistics or a related field, or equivalent experience. An advanced degree is a plus."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -23209,7 +23209,7 @@
         "Deep experience with Adobe Experience Cloud, including platforms such as Adobe Experience Platform, Journey Optimizer, Marketo Engage, Customer Journey Analytics, and related tools.",
         "Bachelor’s or Master’s degree in Computer Science, Marketing, or a related field, or equivalent experience."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning technology",
@@ -23262,7 +23262,7 @@
         "Production experience with Claude Managed Agents or multiagent orchestration.",
         "Experience in global, distributed delivery models."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Events & regulation",
@@ -23295,7 +23295,7 @@
         "● Core Tech Stack: Strong hands-on experience with JavaScript, DOM manipulation, asynchronous JS, HTML5, and CSS3.",
         "● Testing Tools: Solid experience building and launching experiments in Adobe Target (Standard/Premium, at.js, or Web SDK / Alloy.js)."
       ],
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -26557,7 +26557,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4695-1",
       "posted": "2026-10-29",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -26630,7 +26630,7 @@
       "requirements": [
         "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -26658,7 +26658,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
       "posted": "",
-      "checked": "2026-12-20",
+      "checked": "2026-12-25",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -26720,14 +26720,14 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
       "posted": "2026-09-23",
-      "checked": "2026-12-20",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "70ebbbcc606baefba8d9ba28899581dccdc8d5d07bc0e50054ec4e69fc4f3b14",
       "fit": 1,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Bachelor’s Degree in technology, engineering, business, or related discipline.",
         "7+ years of technical product management experience, with at least 3+ years specifically leading data science initiatives using machine learning or deeply algorithmic data products."
@@ -26754,12 +26754,12 @@
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
       "posted": "2026-12-16",
       "fingerprint": "6ce70d5abb165a78c086c4368f0c3eda8fb46663d6d496ecb28684436da0b91e",
-      "checked": "2026-12-20",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
       "fit": 1,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "checks": [
         "Kentucky eligibility is unverified.",
@@ -26787,14 +26787,14 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
       "posted": "2026-10-05",
-      "checked": "2026-12-20",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "7ff4d6c5ca2823745639236b377cee0516d6ea406deb627a30df9079c76fb720",
       "fit": 1,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Education : Bachelor’s degree in computer science, Engineering, Information Systems, or a related technology-focused discipline.",
         "Experience : Minimum 7+ years of experience in technical project management (or Master's degree with 5+ years), including:",
@@ -26851,14 +26851,14 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Technical-Project-Manager-II_REQ-4735",
       "posted": "2026-12-01",
-      "checked": "2026-12-20",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/camb",
       "fingerprint": "f7f23d98b63e9a9b71f4364c1ea2dfaa47cafbf8dd21921b63f0fdaf85ef4dfe",
       "fit": 1,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Bachelor's degree in Computer Science, Information Technology, Software Engineering, Business Information Systems, or a related field with 3+ years of relevant experience; or a Master's degree in a related field with 2+ years of relevant experience."
       ],
@@ -27100,7 +27100,7 @@
       "posted": "",
       "contextKey": "f3479cb2896e034fce071e63dba7199eac4436d4a6e7a0c0480bf831fbca88cb",
       "fingerprint": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-25",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -29643,6 +29643,19 @@
     },
     {
       "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+      "company": "NVIDIA",
+      "title": "CUDA Python Technical Product Manager",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, validate, and adopt! A",
+      "fit": 8,
+      "location": "US Only",
+      "checked": "2026-12-25",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
       "company": "CrowdStrike",
       "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
@@ -29677,6 +29690,19 @@
       "dutyEvidence": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life! We're looking for a self-motivated, organized, and pawsitive Commun",
       "fit": 8,
       "location": "Anywhere in the World",
+      "checked": "2026-12-25",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer",
+      "company": "Reddit",
+      "title": "Machine Learning Platform Engineer",
+      "track": "Learning technology",
+      "reason": "Matched role terms: Learning. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
+      "fit": 8,
+      "location": "USA Only",
       "checked": "2026-12-25",
       "posted": ""
     },
@@ -29864,19 +29890,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-professional-trading-tools-experience",
-      "company": "OKX",
-      "title": "Principal Product Manager - Professional Trading Tools & Experience",
-      "track": "Program operations",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote Roles - EMEA; Sliema, Malta Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypt",
-      "fit": 8,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/pinterest-senior-technical-program-manager-infrastructure",
       "company": "Pinterest",
       "title": "Senior Technical Program Manager, Infrastructure",
@@ -29890,14 +29903,14 @@
     },
     {
       "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
-      "company": "Hi Rasmus",
-      "title": "Senior Product Manager, Workforce Management & Staff Competency",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Â About Hi Rasmus & the Role ð¤ Reports to : Chief Product Officer ð¼ Department : Product ð Location : Remote in the United States â³ Employment : Full-time ð¥ Direct reports :Â None ð° Compensation : Range of $135,000 to $150,000 annually ð Working Hours : Flexible within US time zones. Because this role partners closely with our Denmark-based team, some morning overlap with European hours matters mo",
+      "url": "https://remoteOK.com/remote-jobs/remote-program-manager-shop-builder-xsolla-1139509",
+      "company": "Xsolla",
+      "title": "Program Manager, Shop Builder",
+      "track": "Program operations",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Weâre hiring a Program Manager to own delivery planning and cross-team coordination across Shop Builder and every team that depends on it. Shop Builder is Xsollaâs platform for building web shops and pages, and every product at Xsolla builds with it. The team is senior and spread across a 16-hour timezone range, and it will carry several large cross-team initiatives at once. You will keep the plan, the dependenci",
       "fit": 7,
-      "location": "US Only",
+      "location": "UK Only",
       "checked": "2026-12-25",
       "posted": ""
     },
@@ -29911,6 +29924,19 @@
       "dutyEvidence": "Headquarters: Remote URL: https://flagtheory.com/ Job Responsibilities Own the post-sale customer journey for company incorporation services across multiple jurisdictions. Guide clients through KYC and jurisdiction-specific documentation requirements with clarity and care. Maintain prompt, clear communication via email and phone; resolve issues and unblock clients quickly. Coordinate with external vendors to ensure t",
       "fit": 7,
       "location": "Anywhere in the World",
+      "checked": "2026-12-25",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Platform Engineer",
+      "track": "Learning technology",
+      "reason": "Matched role terms: Learning. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
+      "fit": 7,
+      "location": "USA Only",
       "checked": "2026-12-25",
       "posted": ""
     },
@@ -31423,19 +31449,6 @@
       "posted": ""
     },
     {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5270288-implementation-engineer",
-      "company": "Boredm",
-      "title": "Implementation Engineer",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Implementation. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "",
-      "fit": 3,
-      "location": "Full-time $80k – $130k Remote • United States 2 weeks ago",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
       "name": "ATD",
       "url": "https://jobs.td.org/job/2027-future-talent-program-3dt-operations-co-op/87523663/",
       "company": "Merck",
@@ -31670,19 +31683,6 @@
       "posted": "2026-12-24"
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3459204/part-time-faculty-social-foundation-and-leadership-education/",
-      "company": "The University of North Georgia",
-      "title": "Part Time Faculty Social Foundation and Leadership Education",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part Time Faculty Social Foundation and Leadership Education Location: University of North Georgia Regular/Temporary: Regular Full/Part",
-      "fit": 2,
-      "location": "University of North Georgia",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "The Flagstone Initiative, Inc.",
@@ -31886,20 +31886,33 @@
       "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $220k – $280k Remote • United States 5 days ago",
+      "location": "Full-time $220k – $280k Remote • United States 6 days ago",
       "checked": "2026-12-25",
       "posted": ""
     },
     {
       "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5389478-events-project-manager",
-      "company": "Standard Bots",
-      "title": "Events Project Manager",
+      "url": "https://wellfound.com/jobs/5390486-senior-product-manager-retention-5m-to-50m-users",
+      "company": "Jerry.ai",
+      "title": "Senior Product Manager, Retention (5M to 50M users)",
       "track": "Other",
-      "reason": "Matched role terms: Project. Kentucky eligibility is unverified. Confirm base pay.",
+      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $95k – $120k Remote • United States today",
+      "location": "Full-time $160k – $210k Remote only • United States today",
+      "checked": "2026-12-25",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5390472-product-manager-ii-core-product",
+      "company": "Jerry.ai",
+      "title": "Product Manager II, Core Product",
+      "track": "Other",
+      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 1,
+      "location": "Full-time $140k – $180k Remote • Palo Alto today",
       "checked": "2026-12-25",
       "posted": ""
     },
@@ -31995,71 +32008,6 @@
       "posted": ""
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3459203/part-time-faculty-agriculture/",
-      "company": "The University of North Georgia",
-      "title": "Part-time Faculty Agriculture",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part-time Faculty Agriculture Location: UNG - Gainesville Regular/Temporary: Regular Full/Part Time: Part-Time Job ID: 294364 About Us",
-      "fit": 0,
-      "location": "UNG - Gainesville",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3443684/part-time-faculty-economics/",
-      "company": "The University of North Georgia",
-      "title": "Part-Time Faculty Economics",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part-Time Faculty Economics Location: UNG - Cumming/Forsyth Regular/Temporary: Regular Full/Part Time: Part-Time Job ID: 293249 About",
-      "fit": 0,
-      "location": "UNG - Cumming/Forsyth",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3423047/part-time-faculty-in-management/",
-      "company": "The University of North Georgia",
-      "title": "Part-Time Faculty in Management",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part-Time Faculty in Management Location: UNG - Multi Campus Regular/Temporary: Regular Full/Part Time: Part-Time Job ID: 291881 About",
-      "fit": 0,
-      "location": "UNG - Multi Campus",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3423046/part-time-faculty-in-marketing/",
-      "company": "The University of North Georgia",
-      "title": "Part-time Faculty in Marketing",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part-time Faculty in Marketing Location: UNG - Multi Campus Regular/Temporary: Regular Full/Part Time: Part-Time Job ID: 291889 About",
-      "fit": 0,
-      "location": "UNG - Multi Campus",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3399232/part-time-instructor-evergreen-learning-gainesville-/",
-      "company": "The University of North Georgia",
-      "title": "Part Time Instructor, Evergreen Learning (Gainesville)",
-      "track": "Other",
-      "reason": "Matched role terms: Learning. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part Time Instructor, Evergreen Learning (Gainesville) Location: UNG - Gainesville Regular/Temporary: Regular Full/Part Time: Part-Time",
-      "fit": 0,
-      "location": "UNG - Gainesville",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "Hope thru Soap, Inc.",
@@ -32095,19 +32043,6 @@
       "dutyEvidence": "",
       "fit": 0,
       "location": "Washington, District of Columbia",
-      "checked": "2026-12-25",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/4735283-senior-product-manager-platform",
-      "company": "Bitwarden",
-      "title": "Senior Product Manager - Platform",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "",
-      "fit": 0,
-      "location": "Full-time $200k – $200k 6 days ago",
       "checked": "2026-12-25",
       "posted": ""
     },
@@ -32284,7 +32219,8 @@
     },
     {
       "company": "Bounteous",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 39
     },
     {
       "company": "Brainlabs",
@@ -32326,11 +32262,13 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 41
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 36
     },
     {
       "company": "CivicActions",
@@ -32398,17 +32336,17 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 27
+      "count": 5
     },
     {
       "company": "D2L",
       "status": "ok",
-      "count": 5
+      "count": 27
     },
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 232
+      "count": 229
     },
     {
       "company": "DonorsChoose",
@@ -32469,7 +32407,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 68
+      "count": 66
     },
     {
       "company": "FanDuel",
@@ -32529,7 +32467,8 @@
     },
     {
       "company": "Girls Who Code",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 1
     },
     {
       "company": "GitLab",
@@ -32594,8 +32533,8 @@
     },
     {
       "company": "Idealist",
-      "count": 19,
-      "unique": 19,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32614,9 +32553,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 19,
+      "unique": 20,
       "matched": 0,
-      "candidates": 6,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32835,7 +32774,7 @@
       "count": 100,
       "unique": 100,
       "matched": 0,
-      "candidates": 13,
+      "candidates": 14,
       "actionable": 0,
       "status": "ok"
     },
@@ -32866,11 +32805,12 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 308
+      "count": 309
     },
     {
       "company": "Scholastic",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 48
     },
     {
       "company": "SchooLinks",
@@ -32974,7 +32914,8 @@
     },
     {
       "company": "Time4Learning",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 2
     },
     {
       "company": "Turnitin",
@@ -33027,10 +32968,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1740,
-      "unique": 1684,
+      "count": 1718,
+      "unique": 1663,
       "matched": 16,
-      "candidates": 199,
+      "candidates": 200,
       "actionable": 1,
       "status": "ok"
     },
@@ -33050,9 +32991,9 @@
     {
       "company": "Wellfound",
       "count": 54,
-      "unique": 53,
+      "unique": 52,
       "matched": 0,
-      "candidates": 8,
+      "candidates": 7,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -33062,7 +33003,8 @@
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 54
     },
     {
       "company": "Wikimedia Foundation",
