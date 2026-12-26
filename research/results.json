@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T13:11:41.261Z",
+  "checkedAt": "2026-12-26T18:08:52.161Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -26664,7 +26664,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Implementation-Security-Engineer_REQ-4721",
       "posted": "",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -26726,7 +26726,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Product-Manager--Sr-TPM---Learning-Intelligence_REQ-4596",
       "posted": "2026-09-23",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -26760,7 +26760,7 @@
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager_REQ-4756-1",
       "posted": "2026-12-16",
       "fingerprint": "6ce70d5abb165a78c086c4368f0c3eda8fb46663d6d496ecb28684436da0b91e",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -26793,7 +26793,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Senior-Technical-Project-Manager--ITS---Authoring-Systems-_REQ-4565",
       "posted": "2026-10-05",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -26857,7 +26857,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Technical-Project-Manager-II_REQ-4735",
       "posted": "2026-12-01",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -29467,32 +29467,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/dun-bradstreet-pursuit-channel-operations-manager-r-20201",
-      "company": "Dun & Bradstreet",
-      "title": "Pursuit & Channel Operations Manager (R-20201)",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Vienna - Virginia - United States Shape the Future with Dun & Bradstreet At Dun & Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. Since 1841, businesses have trusted us to turn uncertainty into opportunity. We’re a diverse, global team that values creativity,",
-      "fit": 9,
-      "location": "USA Only",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager",
-      "company": "Foodsmart",
-      "title": "Food Operations Manager",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote (US) About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member health outcomes while lowering healthcare costs. Our platform is designed to foster healthier ",
-      "fit": 9,
-      "location": "USA Only",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/launchdarkly-global-partner-program-director",
       "company": "LaunchDarkly",
       "title": "Global Partner Program Director",
@@ -31625,16 +31599,29 @@
     },
     {
       "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/learning-architect-i/",
-      "company": "DailyPay",
-      "title": "Learning Architect I",
+      "url": "https://www.teamedforlearning.com/job-v2/learning-leadership-development-specialist/",
+      "company": "Redwood Software",
+      "title": "Learning & Leadership Development Specialist",
       "track": "Learning & curriculum",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Learning Architect I DailyPay Employee, Full-Time $56k – $86k Remote United States Entry Instructional Design Dec 24, 2026",
+      "dutyEvidence": "Learning & Leadership Development Specialist Redwood Software Employee, Full-Time Remote United States Mid-level Instructional Design Dec 26, 2026",
       "fit": 2,
-      "location": "$56k – $86k Remote United States Entry",
+      "location": "Remote United States Mid-level Instructional Design",
       "checked": "2026-12-26",
-      "posted": "2026-12-24"
+      "posted": "2026-12-26"
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/training-manager-asset-inspection-site-security/",
+      "company": "Skydio",
+      "title": "Training Manager, Asset Inspection & Site Security",
+      "track": "Program operations",
+      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Training Manager, Asset Inspection & Site Security Skydio Employee, Full-Time $130k – $145k Remote United States Manager Project & Program Management Dec 26, 2026",
+      "fit": 2,
+      "location": "$130k – $145k Remote United States Manager",
+      "checked": "2026-12-26",
+      "posted": "2026-12-26"
     },
     {
       "name": "Inside Higher Ed",
@@ -31807,29 +31794,16 @@
     },
     {
       "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/training-manager-21/",
-      "company": "SupplyHouse",
-      "title": "Training Manager",
+      "url": "https://www.teamedforlearning.com/job-v2/senior-director-global-learning-services-sales-and-delivery-gls-training/",
+      "company": "Red Hat",
+      "title": "Senior Director, Global Learning Services Sales and Delivery (GLS, Training)",
       "track": "Other",
-      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Training Manager SupplyHouse Employee, Full-Time $108k – $161k Remote United States Manager Learning Strategy & Performance Dec 24, 2026",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Senior Director, Global Learning Services Sales and Delivery (GLS, Training) Red Hat Employee, Full-Time $368k – $625k Remote United States Director+ Learning Strategy & Performance Dec 26, 2026",
       "fit": 1,
-      "location": "$108k – $161k Remote United States Manager",
+      "location": "$368k – $625k Remote United States Director+",
       "checked": "2026-12-26",
-      "posted": "2026-12-24"
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/sales-training-manager/",
-      "company": "Heartflow",
-      "title": "Sales Training Manager",
-      "track": "Other",
-      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Sales Training Manager Heartflow Employee, Full-Time $125k – $200k Remote United States Manager Enablement Dec 24, 2026",
-      "fit": 1,
-      "location": "$125k – $200k Remote United States Manager",
-      "checked": "2026-12-26",
-      "posted": "2026-12-24"
+      "posted": "2026-12-26"
     },
     {
       "name": "EdSurge",
@@ -31854,32 +31828,6 @@
       "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 1 week ago",
       "fit": 1,
       "location": "Remote (US)",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/8215ce0dee0342a289320c60b483eb10-military-engagement-organizer-common-defense-san-antonio",
-      "company": "Common Defense",
-      "title": "Military Engagement Organizer",
-      "track": "Other",
-      "reason": "Matched role terms: Engagement. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Military Engagement Organizer Common Defense Remote San Antonio, TX Full Time USD $55,000 - $65,000 / year Posted 4 days ago",
-      "fit": 1,
-      "location": "Remote San Antonio, TX",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "Idealist",
-      "url": "https://www.idealist.org/en/nonprofit-job/da2c8f83993142edba1426825594b410-program-manager-online-full-time-armed-services-arts-partnership-asap-san-antonio",
-      "company": "Armed Services Arts Partnership (ASAP)",
-      "title": "Program Manager, Online (Full-Time)",
-      "track": "Other",
-      "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Program Manager, Online (Full-Time) Armed Services Arts Partnership (ASAP) Remote San Antonio, TX Full Time USD $60,000 - $65,000 / year Posted 5 days ago",
-      "fit": 1,
-      "location": "Remote San Antonio, TX",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -32246,7 +32194,7 @@
     {
       "company": "American Red Cross",
       "status": "partial",
-      "count": 1
+      "count": 19
     },
     {
       "company": "Amira Learning",
@@ -32322,7 +32270,7 @@
     {
       "company": "Cambium Learning Group",
       "status": "partial",
-      "count": 1
+      "count": 23
     },
     {
       "company": "Cengage Group",
@@ -32376,7 +32324,7 @@
     {
       "company": "College Board",
       "status": "partial",
-      "count": 1
+      "count": 23
     },
     {
       "company": "CommonLit",
@@ -32592,10 +32540,10 @@
     },
     {
       "company": "Idealist",
-      "count": 20,
-      "unique": 20,
+      "count": 6,
+      "unique": 6,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 0,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32910,12 +32858,13 @@
     },
     {
       "company": "Strategic Education",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 20
     },
     {
       "company": "Stride",
       "status": "partial",
-      "count": 1
+      "count": 39
     },
     {
       "company": "Submittable",
@@ -32997,7 +32946,8 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 95
     },
     {
       "company": "VaynerMedia",
@@ -33026,10 +32976,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1682,
-      "unique": 1631,
+      "count": 1674,
+      "unique": 1623,
       "matched": 15,
-      "candidates": 196,
+      "candidates": 194,
       "actionable": 1,
       "status": "ok"
     },
