@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T05:58:20.320Z",
+  "checkedAt": "2026-12-26T13:11:41.261Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -26460,7 +26460,7 @@
       "url": "https://americanredcross.wd1.myworkdayjobs.com/American_Red_Cross_Careers/job/Lexington-KY/Community-Disaster-Program-Manager_RC92720",
       "posted": "2026-11-25",
       "fingerprint": "9568a413bfb3249d66585e4f7c4983192690ebf7ce613b1754efc8ab9c902121",
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "followup",
       "track": "Program operations",
@@ -26498,7 +26498,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-I_REQ-4702",
       "posted": "2026-10-29",
-      "checked": "2026-12-20",
+      "checked": "2026-12-26",
       "requirement": "Bachelor’s degree in Education or a related field + 0-3 years’ experience",
       "rationale": "An education degree and original curriculum assessments meet the broad entry requirement. Use a short sample showing how a passage, question, and scoring guide fit together.",
       "gap": "Entry-level item writing. Use an original reading and scoring example. Travel is one to six weeks annually. Ask at first contact whether annual base pay reaches $72,000.",
@@ -27276,7 +27276,7 @@
       "location": "Remote · U.S.",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Assessment-Production_REQ003038",
       "posted": "2026-11-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -28267,7 +28267,7 @@
       "url": "https://strideinc.wd1.myworkdayjobs.com/SK/job/US-Nationwide---Remote/Extra-Curricular-Manager_JR117207",
       "posted": "2026-12-11",
       "fingerprint": "fb789732b3cd503f9f9c678020151347494a92742f71d47b4ac82b5b7df19a32",
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "followup",
       "track": "Learning & curriculum",
@@ -28609,19 +28609,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/justworks-project-manager-financial-benefits",
-      "company": "Justworks",
-      "title": "Project Manager, Financial Benefits",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - U.S.A. Who We Are At Justworks, you’ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our most prized asset - our people. We’re helping businesses get off the ground by enabling them to focus on running their business. We solve HR",
-      "fit": 14,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-manager-partner-programs",
       "company": "Ping Identity",
       "title": "Senior Manager, Partner Programs",
@@ -28713,32 +28700,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/6sense-head-of-technology-data-partnerships",
-      "company": "6sense",
-      "title": "Head of Technology & Data Partnerships",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Partnership. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Be",
-      "fit": 13,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer",
-      "company": "The Copper River Family of Companies",
-      "title": "RICE Object Developer/Oracle Database Administrator (System Programmer)",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Dayton, Ohio Job Description Job Description Coho Technology Solutions is seeking a highly skilled RICE Object Developer / Oracle Database Administrator (DBA ) to support the maintenance, sustainment, enhancement, and database administration of the Commercial Asset Visibility Air Force (CAV AF) system. This position combines Oracle application development and database administration responsibilities, su",
-      "fit": 12,
-      "location": "USA Only",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-vp-revenue-strategy-operations",
       "company": "Hi Rasmus",
       "title": "VP, Revenue Strategy & Operations",
@@ -28786,6 +28747,19 @@
       "dutyEvidence": "Headquarters: UK - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it. Our intelligent, cloud iden",
       "fit": 12,
       "location": "Anywhere in the World",
+      "checked": "2026-12-26",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer",
+      "company": "The Copper River Family of Companies",
+      "title": "RICE Object Developer/Oracle Database Administrator (System Programmer)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Dayton, Ohio Job Description Job Description Coho Technology Solutions is seeking a highly skilled RICE Object Developer / Oracle Database Administrator (DBA ) to support the maintenance, sustainment, enhancement, and database administration of the Commercial Asset Visibility Air Force (CAV AF) system. This position combines Oracle application development and database administration responsibilities, su",
+      "fit": 12,
+      "location": "USA Only",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -29974,19 +29948,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/brillio-project-manager-r01573664",
-      "company": "Brillio",
-      "title": "Project Manager - R01573664",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: San Ramon, California, United States Project Manager Primary Skills Revenue Forecasting, SOW creation and scope tracking, P&L Management, Program Management, People Management, Project Analytics, Escalation Management Specialization Delivery Management: Project Manager Job requirements Experience Range: With at least 10 to 12 years of experience, including substantial expertise in AI and Agentic AI impl",
-      "fit": 7,
-      "location": "USA Only",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations",
       "company": "TRM Labs",
       "title": "Senior Product Manager, Data Product & Integrations",
@@ -30190,6 +30151,19 @@
       "dutyEvidence": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance (DeFi), blockchain technology, and market analysis. We are looking for a DeFi Market Mentor to guide, support, and help onboard newcomers and junior analysts in m",
       "fit": 6,
       "location": "Anywhere in the World",
+      "checked": "2026-12-26",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/aldridge-pite-llp-operations-specialist-ii-1",
+      "company": "Aldridge Pite LLP",
+      "title": "Operations Specialist II",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Plano, Texas Job Description Job Description Remote Work from Home! Purpose: Clear Recon Corp is seeking a Foreclosure Operations Specialist II. The Operations Specialist II is responsible for data entry, accurately drafting documents and performing in depth quality control measures. Knowledge of foreclosure, loan servicing or real property title is preferred. The ideal candidate will be a self-starter ",
+      "fit": 6,
+      "location": "USA Only",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -30515,6 +30489,19 @@
       "dutyEvidence": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate with top engineering teams and engage with groundbreaking technology driving the future of computing. I",
       "fit": 5,
       "location": "US Only",
+      "checked": "2026-12-26",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/aldridge-pite-llp-operations-specialist-iii",
+      "company": "Aldridge Pite LLP",
+      "title": "Operations Specialist III",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Rockville, Maryland Job Description Job Description Job Posting Title Processor III Remote Work from Home! Job Description Aldridge Pite, LLP is a multi-state law firm that focuses heavily on the utilization of technology to create work flow synergies with its clients and business partners. Aldridge Pite is a full-service provider of legal services to depository and non-depository financial institutions",
+      "fit": 5,
+      "location": "USA Only",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -31918,7 +31905,7 @@
       "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $220k – $280k Remote • United States 6 days ago",
+      "location": "Full-time $220k – $280k Remote • United States 7 days ago",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -31931,7 +31918,7 @@
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $160k – $210k Remote only • United States today",
+      "location": "Full-time $160k – $210k Remote only • United States yesterday",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -31944,7 +31931,7 @@
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $140k – $180k Remote • Palo Alto today",
+      "location": "Full-time $140k – $180k Remote • Palo Alto yesterday",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -32041,6 +32028,19 @@
     },
     {
       "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591538/wdce-program-manager-ii-youth-programs-/",
+      "company": "Montgomery College",
+      "title": "WDCE Program Manager II (Youth Programs)",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job Description Montgomery College, Rockville Campus, seeks candidates for a Full-time WDCE Program Manager II (Youth Programs) in the K-12 Pathways a",
+      "fit": 0,
+      "location": "Maryland - Montgomery County",
+      "checked": "2026-12-26",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
       "url": "https://careers.insidehighered.com/job/3591525/medical-training-coordinator-school-of-medicine-urology-/",
       "company": "Johns Hopkins University",
       "title": "Medical Training Coordinator (School of Medicine-Urology)",
@@ -32073,32 +32073,6 @@
       "track": "Other",
       "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "The Department of Academic Affairs at the Johns Hopkins Bloomberg School of Public Health is seeking a DSIP Program Assistant. The DSIP Program Assis",
-      "fit": 0,
-      "location": "Johns Hopkins University",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591518/custodian-school-of-public-health-facilities-management-/",
-      "company": "Johns Hopkins University",
-      "title": "Custodian (School of Public Health-Facilities Management)",
-      "track": "Other",
-      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "BSPH Facilities Management Department is seeking a Custodian. The qualified candidate cleans office buildings, laboratories, classrooms, and/or outsi",
-      "fit": 0,
-      "location": "Johns Hopkins University",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591517/research-assistant-school-of-public-health-mental-health-/",
-      "company": "Johns Hopkins University",
-      "title": "Research Assistant (School of Public Health-Mental Health)",
-      "track": "Other",
-      "reason": "Matched role terms: School. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "We are seeking a Research Assistant who will oversee data collection, data organization, and/or data management or similar functions/tasks for resear",
       "fit": 0,
       "location": "Johns Hopkins University",
       "checked": "2026-12-26",
@@ -32140,19 +32114,6 @@
       "dutyEvidence": "",
       "fit": 0,
       "location": "Washington, District of Columbia",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5319761-senior-strategic-partnership-executive",
-      "company": "Alloy",
-      "title": "Senior Strategic Partnership Executive",
-      "track": "Other",
-      "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "",
-      "fit": 0,
-      "location": "Full-time $135k – $175k 1 week ago",
       "checked": "2026-12-26",
       "posted": ""
     },
@@ -32284,8 +32245,8 @@
     },
     {
       "company": "American Red Cross",
-      "status": "ok",
-      "count": 39
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Amira Learning",
@@ -32360,7 +32321,8 @@
     },
     {
       "company": "Cambium Learning Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Cengage Group",
@@ -32414,7 +32376,7 @@
     {
       "company": "College Board",
       "status": "partial",
-      "count": 23
+      "count": 1
     },
     {
       "company": "CommonLit",
@@ -32652,7 +32614,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 8,
+      "candidates": 7,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32948,13 +32910,12 @@
     },
     {
       "company": "Strategic Education",
-      "status": "partial",
-      "count": 34
+      "status": "unavailable"
     },
     {
       "company": "Stride",
       "status": "partial",
-      "count": 39
+      "count": 1
     },
     {
       "company": "Submittable",
@@ -33003,8 +32964,7 @@
     },
     {
       "company": "The Ohio State University",
-      "status": "ok",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "The Rithm Project",
@@ -33037,8 +32997,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "partial",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -33067,10 +33026,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1675,
-      "unique": 1622,
+      "count": 1682,
+      "unique": 1631,
       "matched": 15,
-      "candidates": 197,
+      "candidates": 196,
       "actionable": 1,
       "status": "ok"
     },
@@ -33089,10 +33048,10 @@
     },
     {
       "company": "Wellfound",
-      "count": 54,
-      "unique": 52,
+      "count": 52,
+      "unique": 48,
       "matched": 0,
-      "candidates": 7,
+      "candidates": 6,
       "actionable": 0,
       "status": "ok",
       "http": [
