@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T18:08:52.161Z",
+  "checkedAt": "2026-12-26T21:54:51.038Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -26636,7 +26636,7 @@
       "requirements": [
         "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -26889,7 +26889,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Customer-Success-Manager_REQ-1918",
       "posted": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-26",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -26925,7 +26925,7 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/K-12-Education-Sales-Representative_REQ-1924",
       "posted": "",
-      "checked": "2026-12-17",
+      "checked": "2026-12-26",
       "status": "excluded",
       "review": "unreviewed",
       "track": "Other",
@@ -26953,15 +26953,26 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Professional-Learning-Facilitator_REQ-1925",
       "posted": "2022-06-02",
-      "checked": "2026-12-17",
-      "status": "excluded",
+      "checked": "2026-12-26",
+      "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "71b3301fe0c6464ebec370fc6a34c61f3238f7d12294b375ab0f02afd8fc8e32",
-      "fit": 6,
-      "gap": "Confirm base pay. Confirm whether the location is a travel territory or a residency requirement.",
-      "excludedAfterReview": true
+      "fit": 5,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "excludedAfterReview": false,
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "",
+      "contextKey": "db1a90236972946e416bda449072a6e491e7458cc880ff595e4e71443b1b23a3",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": ""
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities:/job/Remote/Program-Manager_REQ-1926",
@@ -26970,21 +26981,32 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Program-Manager_REQ-1926",
       "posted": "2022-06-02",
-      "checked": "2026-12-17",
-      "status": "excluded",
+      "checked": "2026-12-26",
+      "status": "open",
       "review": "unreviewed",
-      "track": "Program operations",
+      "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "f0022a6f218b927406729261d3af23e7beb6021abb789af3e9a548b350679b44",
-      "fit": 4,
-      "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "fit": 1,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
       "requirements": [
         "Bachelor’s degree required, M.B.A., M.A. in relevant field, or the equivalent preferred",
         "Experience working directly with senior-level clients",
         "Must have experience working in large-scale assessment",
         "Experience working with on-line, secure delivery systems a plus"
       ],
-      "excludedAfterReview": true
+      "excludedAfterReview": false,
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "",
+      "contextKey": "a966fb5dce0430cdbc8402250bce1f0af9be2e58e5f595a8bf5bfc43eb9b09f2",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": ""
     },
     {
       "id": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities:/job/Remote/Technical-Project-Manager--SQL_REQ-1928",
@@ -26993,14 +27015,14 @@
       "location": "Remote",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/Opportunities/job/Remote/Technical-Project-Manager--SQL_REQ-1928",
       "posted": "2022-06-02",
-      "checked": "2026-12-17",
-      "status": "excluded",
+      "checked": "2026-12-26",
+      "status": "open",
       "review": "unreviewed",
-      "track": "Partner enablement",
+      "track": "Other",
       "source": "workday:https://cambiumlearning.wd1.myworkdayjobs.com/wday/cxs/cambiumlearning/Opportunities",
       "fingerprint": "98b8e42b8d2886cc3dbb8e3f19f9594cecb223fdac202c66f52d0e4f8bf3ed15",
-      "fit": 5,
-      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "fit": 1,
+      "gap": "The employer changed the posting. Review the updated requirements.",
       "requirements": [
         "Bachelor’s degree in a related field to the position and 2+ years of experience or Master’s degree in a related field to the position or 1+ years of experience",
         "Experience in applying best practices in software development lifecycle, including waterfall and Agile software methodologies, web-based infrastructure, and data-driven systems."
@@ -27014,10 +27036,10 @@
       "domain": "",
       "sector": "",
       "unit": "",
-      "employment": "Full time",
-      "contextKey": "61448b9d569004a7ee18232b1d6ae58d14e4dfa2a2cf67692374f3b5c75b3868",
+      "employment": "",
+      "contextKey": "1b85b2472bda5242d06e7ab7d1f9a65a9c67bfd4c86c96c1aab946b8de9f5d6b",
       "maxBase": null,
-      "dutyEvidence": "Thank you for sharing your interests! Here at Cambium, we are always looking for passionate, talented people to join the team. If you have searched our current openings and haven’t been able to find a position that fits, we’d still love to hear from you! Please take a look at the below and fill out an application here. As soon as we have a similar opening that fits your skill set, we will reach out. We look forward to learning your interests! The Technical Project Manager will be primarily responsible for the following: Manage SDLC projects from inception through implementation. Comfortable working on multiple projects simultaneously, with an inherent ability to work well under tight timelines and have strong problem-solving capabilities. Develop requirements, budgets, and schedules for the software development projects. Facilitate requirements meetings, including the peer review sessions, and status meetings with clients and project team. Establish milestones, anticipates issues, and monitors adherence to project scope, requirements and design documents, schedules, and to the software development process. Assume day-to-day responsibility for ensuring that the project is completed on time and within budget, and that all deliverables are of the highest quality. Work closely with the Technical Project Management team to share best practices, help resolve project issues, and ensure that staff is properly allocated to tasks by considering staff’s skills and interests, and the project’s needs. Manage and increase the effectiveness and efficiency of our teams through proper troubleshooting and prioritization methods as well as coordination and communication between the clients and the internal team. Experience in applying best practices in software development lifecycle, including waterfall and Agile software methodologies, web-based infrastructure, and data-driven systems."
+      "dutyEvidence": ""
     },
     {
       "id": "workday:https://cengage.wd5.myworkdayjobs.com/wday/cxs/cengage/CengageNorthAmericaCareers:/job/Ohio-USA/Learning-Designer_R2026-1373",
@@ -30415,19 +30437,6 @@
       "posted": ""
     },
     {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-demand-generation-program-manager-emea",
-      "company": "Coder Technologies Inc.",
-      "title": "Demand Generation Program Manager (EMEA)",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United Kingdom Coder is the leading platform for AI development infrastructure, and we’re growing fast in EMEA. We’re looking for a demand generation marketer to help us build predictable, repeatable pipeline growth in the region. You’ll own day-to-day execution of the EMEA programs that create, capture, and convert demand, across media sponsorships, paid campaigns, vendor channels, and in-region nurtur",
-      "fit": 6,
-      "location": "UK Only",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
       "name": "Remote Rocketship",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---remote/curriculum-developer--remote-_r31224",
       "company": "CrowdStrike",
@@ -30825,19 +30834,6 @@
       "track": "Other",
       "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: United States - Remote, EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions ",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/okx-community-manager",
-      "company": "OKX",
-      "title": "Community Manager",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Community. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Poland (Remote); Sliema, Malta Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto ma",
       "fit": 4,
       "location": "Anywhere in the World",
       "checked": "2026-12-26",
@@ -32014,19 +32010,6 @@
       "posted": ""
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591519/dsip-program-assistant-school-of-public-health-academic-affairs-/",
-      "company": "Johns Hopkins University",
-      "title": "DSIP Program Assistant (School of Public Health-Academic Affairs)",
-      "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "The Department of Academic Affairs at the Johns Hopkins Bloomberg School of Public Health is seeking a DSIP Program Assistant. The DSIP Program Assis",
-      "fit": 0,
-      "location": "Johns Hopkins University",
-      "checked": "2026-12-26",
-      "posted": ""
-    },
-    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "Hope thru Soap, Inc.",
@@ -32194,7 +32177,7 @@
     {
       "company": "American Red Cross",
       "status": "partial",
-      "count": 19
+      "count": 1
     },
     {
       "company": "Amira Learning",
@@ -32270,7 +32253,7 @@
     {
       "company": "Cambium Learning Group",
       "status": "partial",
-      "count": 23
+      "count": 1
     },
     {
       "company": "Cengage Group",
@@ -32323,8 +32306,7 @@
     },
     {
       "company": "College Board",
-      "status": "partial",
-      "count": 23
+      "status": "unavailable"
     },
     {
       "company": "CommonLit",
@@ -32540,8 +32522,8 @@
     },
     {
       "company": "Idealist",
-      "count": 6,
-      "unique": 6,
+      "count": 3,
+      "unique": 3,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32560,9 +32542,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 20,
+      "unique": 19,
       "matched": 0,
-      "candidates": 7,
+      "candidates": 6,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32626,7 +32608,8 @@
     },
     {
       "company": "Lexia Learning",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 13
     },
     {
       "company": "Litmos",
@@ -32666,7 +32649,7 @@
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 21
+      "count": 20
     },
     {
       "company": "New Engen",
@@ -32812,7 +32795,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 311
+      "count": 313
     },
     {
       "company": "Scholastic",
@@ -32858,13 +32841,11 @@
     },
     {
       "company": "Strategic Education",
-      "status": "partial",
-      "count": 20
+      "status": "unavailable"
     },
     {
       "company": "Stride",
-      "status": "partial",
-      "count": 39
+      "status": "unavailable"
     },
     {
       "company": "Submittable",
@@ -32946,8 +32927,7 @@
     },
     {
       "company": "University of Maryland Global Campus",
-      "status": "ok",
-      "count": 95
+      "status": "unavailable"
     },
     {
       "company": "VaynerMedia",
@@ -32976,10 +32956,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1674,
-      "unique": 1623,
+      "count": 1646,
+      "unique": 1595,
       "matched": 15,
-      "candidates": 194,
+      "candidates": 192,
       "actionable": 1,
       "status": "ok"
     },
