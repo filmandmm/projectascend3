@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T16:15:19.947Z",
+  "checkedAt": "2026-12-27T20:44:27.153Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -27052,7 +27052,7 @@
       "location": "Ohio / United States",
       "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/Ohio-USA/Learning-Designer_R2026-1373",
       "posted": "2026-11-20",
-      "checked": "2026-12-22",
+      "checked": "2026-12-27",
       "requirement": "3+ years of experience in building instructional materials, learning development, digital learning, or a related field.",
       "rationale": "Use curriculum design, multimedia and web prototypes, assessment, and iterative revisions. Adult educator mentoring is the closest link to their workforce-learning audience.",
       "gap": "Confirm base pay. Confirm remote eligibility from Kentucky.",
@@ -30763,19 +30763,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-staff-product-manager-core-ux",
-      "company": "MetaMask",
-      "title": "Staff Product Manager, Core UX",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States - Remote, EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions ",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-27",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/vultr-manager-forward-deployed-engineering-operations",
       "company": "Vultr",
       "title": "Manager, Forward Deployed Engineering Operations",
@@ -32112,7 +32099,8 @@
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "CivicActions",
@@ -32601,7 +32589,7 @@
     {
       "company": "R/GA",
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     {
       "company": "Raptor Technologies",
@@ -32649,7 +32637,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 319
+      "count": 321
     },
     {
       "company": "Scholastic",
@@ -32810,10 +32798,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1596,
-      "unique": 1546,
-      "matched": 15,
-      "candidates": 184,
+      "count": 1562,
+      "unique": 1517,
+      "matched": 13,
+      "candidates": 183,
       "actionable": 1,
       "status": "ok"
     },
