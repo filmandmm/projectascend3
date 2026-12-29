@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T19:06:50.589Z",
+  "checkedAt": "2026-12-29T02:27:31.132Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -3300,7 +3300,7 @@
       "url": "https://job-boards.greenhouse.io/amiralearning/jobs/4474982009",
       "posted": "2026-10-30",
       "checked": "2026-12-28",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Partner enablement",
       "source": "greenhouse:amiralearning",
@@ -7219,7 +7219,7 @@
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
-      "gap": "The employer changed the posting. Review the updated requirements.",
+      "gap": "Kentucky eligibility is unverified.",
       "source": "greenhouse:dept",
       "checks": [
         "Kentucky eligibility is unverified."
@@ -15169,7 +15169,7 @@
         "Experience & Expertise: 5+ years of experience in policy, government, and/or campaign roles with a strong grasp of politics, media and comms, the legislative process and familiarity with tech, consumer apps, and gaming issues."
       ],
       "checked": "2026-12-28",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Events & regulation",
       "fit": 12,
@@ -22848,7 +22848,7 @@
         "Experience collaborating with solution architects and global delivery teams on proposals, pricing, statements of work, and complex technology engagements."
       ],
       "checked": "2026-12-28",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -22906,7 +22906,7 @@
         "Bachelor's degree or equivalent professional consulting experience."
       ],
       "checked": "2026-12-28",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 8,
@@ -29985,7 +29985,7 @@
       "title": "Instructor of Record / School Director (Contract)",
       "track": "Events & regulation",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 12 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revi",
+      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 13 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revi",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
       "checked": "2026-12-28",
@@ -30014,6 +30014,19 @@
       "dutyEvidence": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance (DeFi), blockchain technology, and market analysis. We are looking for a DeFi Market Mentor to guide, support, and help onboard newcomers and junior analysts in m",
       "fit": 6,
       "location": "Anywhere in the World",
+      "checked": "2026-12-28",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/think-ahead-client-operations-specialist",
+      "company": "Think Ahead",
+      "title": "Client Operations Specialist",
+      "track": "Program operations",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone",
+      "fit": 6,
+      "location": "USA Only",
       "checked": "2026-12-28",
       "posted": ""
     },
@@ -30479,7 +30492,7 @@
       "title": "Senior Product Manager, Data & Analytics",
       "track": "Partner enablement",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 13 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics e",
+      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 14 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics e",
       "fit": 5,
       "location": "Remote United States Senior level Senior level",
       "checked": "2026-12-28",
@@ -30492,7 +30505,7 @@
       "title": "Learning Architect",
       "track": "Other",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "CodePath.org Learning Architect 18 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
+      "dutyEvidence": "CodePath.org Learning Architect 19 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
       "fit": 5,
       "location": "Easy Apply Remote United States Easy Apply",
       "checked": "2026-12-28",
@@ -31097,19 +31110,6 @@
       "posted": "2026-12-02"
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591704/assistant-or-associate-professor-agricultural-technology-integration-and-adoption/",
-      "company": "University of Florida",
-      "title": "Assistant or Associate Professor - Agricultural Technology Integration and Adoption",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Adoption. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Assistant or Associate Professor - Agricultural Technology Integration and Adoption Job No: 542406 Work Type: Full Time Location: Gadsden Ca",
-      "fit": 3,
-      "location": "Gainesville",
-      "checked": "2026-12-28",
-      "posted": ""
-    },
-    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38570/",
       "company": "Stand for Children Leadership Center",
@@ -31319,14 +31319,27 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591696/dean-of-graduate-online-and-continuing-education/",
-      "company": "Maine Maritime Academy",
-      "title": "Dean of Graduate, Online, and Continuing Education",
+      "url": "https://careers.insidehighered.com/job/3545475/administrative-secretary-academic-affairs-/",
+      "company": "San Jose/Evergreen Community College District",
+      "title": "ADMINISTRATIVE SECRETARY (ACADEMIC AFFAIRS)",
       "track": "Other",
-      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Provides strategic leadership &administrative oversight for MMA’s graduate programs, online education initiatives, and continuing education offerings.",
+      "reason": "Matched role terms: ACADEMIC. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "ADMINISTRATIVE SECRETARY (ACADEMIC AFFAIRS) San Jose/Evergreen Community College District Close/First Review Date: 09/13/2026 Work Location",
       "fit": 2,
-      "location": "Castine, Maine",
+      "location": "San Jose",
+      "checked": "2026-12-28",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3545474/program-assistant-career-transfer-center-/",
+      "company": "San Jose/Evergreen Community College District",
+      "title": "PROGRAM ASSISTANT, (CAREER/TRANSFER CENTER)",
+      "track": "Other",
+      "reason": "Matched role terms: PROGRAM. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "PROGRAM ASSISTANT, (CAREER/TRANSFER CENTER) San Jose/Evergreen Community College District Close/First Review Date: 09/13/2026 Work Location",
+      "fit": 2,
+      "location": "San Jose",
       "checked": "2026-12-28",
       "posted": ""
     },
@@ -31617,19 +31630,6 @@
       "posted": ""
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591702/academic-program-spec-iii/",
-      "company": "University of Florida",
-      "title": "Academic Program Spec III",
-      "track": "Other",
-      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Academic Program Spec III Job No: 542388 Work Type: Full Time Location: Main Campus (Gainesville, FL) Categories: Office/Administrative/Fisc",
-      "fit": 0,
-      "location": "Gainesville",
-      "checked": "2026-12-28",
-      "posted": ""
-    },
-    {
       "name": "Foundation List",
       "url": "https://www.foundationlist.org/job-details/director-stage-center-partnerships-and-strategy/",
       "company": "Univ of Chicago, Pritzker School of Molecular Engineering",
@@ -31788,7 +31788,7 @@
     {
       "company": "Amira Learning",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "company": "Anaplan",
@@ -31816,7 +31816,7 @@
     {
       "company": "Bounteous",
       "status": "ok",
-      "count": 39
+      "count": 35
     },
     {
       "company": "Brainlabs",
@@ -32001,7 +32001,7 @@
     {
       "company": "ElevenLabs",
       "status": "ok",
-      "count": 63
+      "count": 65
     },
     {
       "company": "FanDuel",
@@ -32087,7 +32087,7 @@
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 81
+      "count": 80
     },
     {
       "company": "HigherEdJobs",
@@ -32127,8 +32127,8 @@
     },
     {
       "company": "Idealist",
-      "count": 3,
-      "unique": 3,
+      "count": 17,
+      "unique": 17,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32147,9 +32147,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 19,
+      "unique": 20,
       "matched": 0,
-      "candidates": 3,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32160,7 +32160,7 @@
     {
       "company": "Instructure",
       "status": "ok",
-      "count": 43
+      "count": 42
     },
     {
       "company": "Instrument",
@@ -32184,7 +32184,7 @@
     {
       "company": "IXL Learning",
       "status": "ok",
-      "count": 110
+      "count": 108
     },
     {
       "company": "Khan Academy",
@@ -32253,7 +32253,7 @@
     {
       "company": "Nava PBC",
       "status": "ok",
-      "count": 20
+      "count": 21
     },
     {
       "company": "New Engen",
@@ -32288,7 +32288,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 17
+      "count": 18
     },
     {
       "company": "Pendo",
@@ -32399,7 +32399,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 320
+      "count": 318
     },
     {
       "company": "Scholastic",
@@ -32507,8 +32507,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "partial",
-      "count": 2
+      "status": "unavailable"
     },
     {
       "company": "Turnitin",
@@ -32561,10 +32560,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1412,
-      "unique": 1370,
+      "count": 1415,
+      "unique": 1373,
       "matched": 13,
-      "candidates": 165,
+      "candidates": 166,
       "actionable": 1,
       "status": "ok"
     },
