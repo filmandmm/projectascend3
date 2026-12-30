@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T18:52:55.025Z",
+  "checkedAt": "2026-12-30T00:43:04.589Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -1756,10 +1756,10 @@
       "id": "ashby:instructure:8e24c793-9269-4c36-9921-89a4a3e4aab2",
       "company": "Instructure",
       "title": "Builder, Instructure Foundry",
-      "location": "United States",
+      "location": "San Francisco, CA",
       "url": "https://jobs.ashbyhq.com/instructure/8e24c793-9269-4c36-9921-89a4a3e4aab2",
       "posted": "2026-11-23",
-      "fingerprint": "40cd82a4d6fea935107310a3e0e528aef31c6ccea116f9f0ce48b8ab799f4885",
+      "fingerprint": "9bf334f10a6077b3f1804cb23be22e1647fbafb645b45099ed14e38c6df2290b",
       "pay": "$150,000–$230,000",
       "salaryQuote": "$150K - $230K",
       "checked": "2026-12-29",
@@ -1767,10 +1767,10 @@
       "review": "unreviewed",
       "track": "Partner enablement",
       "fit": 9,
-      "gap": "Kentucky eligibility is unverified.",
+      "gap": "Confirm remote eligibility from Kentucky.",
       "source": "ashby:instructure",
       "checks": [
-        "Kentucky eligibility is unverified."
+        "Confirm remote eligibility from Kentucky."
       ],
       "maxBase": 230000,
       "rationale": "",
@@ -1779,7 +1779,7 @@
       "sector": "",
       "unit": "Research & Development",
       "employment": "FullTime",
-      "contextKey": "8bd19ffdc9e364f5cf4831c5414f4122d5bafa3f296059017b6a47e466b73de5",
+      "contextKey": "7fa124997ee6377be52bcb92ad3b20d7c092c1dc0c394287613a963ee2221409",
       "dutyEvidence": "At Instructure , we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and careers. Foundry is a standalone division inside Instructure (makers of Canvas LMS), built to generate new revenue with AI-built products. As the Builder in a two-person pod, you’re the other half of a small company: the Founder owns the bet, and you own whether what gets built actually holds up. In an era where AI generates most of the code, you’re the person who makes sure it’s fast enough for a pilot and sound enough to scale. You’ll build hands-on every day with a token budget, partner closely with a non-technical Pod Founder, and rely on a shared platform and operating team so you stay focused on the product. The pace is fast and transparent, and we measure ourselves on revenue, not activity. An enormous problem to solve. Currently higher ed academic technology is researched, vetted, procured, deployed, and re-evaluated in fragmented, manual processes that waste time and money, slow innovation, and leave institutions with legal and technical risk. We're building a platform with customizable agents that makes buying academic technology faster and safer for everyone involved. An experienced partner. The Founder in your pod, Jacob Klein, is an edtech product leader and entrepreneur with two successful exits. The work is already funded. Our parent company Instructure has funded the Foundry program, so we can focus on customers and the product. Talented thought partners, shared tools and resources. There are nine other education businesses being built in the Foundry program. We have shared tools, an operating team, and other Founders and Builders to learn from, in addition to the vast expertise in Instructure’s core businesses. Build hands-on in Git with AI development tooling, moving at pilot pace early and hardening the product as it heads toward general availability. Ability to explain technical tradeoffs to a non-technical partner. Helpful, but not required Experience building enterprise software, especially for higher education or procurement. Experience automating sales, RevOps or customer success processes. Competitive compensation, plus all full-time employees participate in our ownership program - because everyone should have a stake in our success. Flexible work culture. Our remote, hybrid and in-office collaboration spaces vary by role, team and location. Comprehensive wellness programs and mental health support Learning and development resources, including professional development tools and tuition reimbursement, to support your growth Motivosity employee recognition program A culture rooted in inclusivity, support, and meaningful connection All employees must pass a background check as part of the hiring process. To help protect our team"
     },
     {
@@ -23075,7 +23075,7 @@
         "BA/BS degree or equivalent relevant professional experience preferred."
       ],
       "checked": "2026-12-29",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 7,
@@ -28731,6 +28731,32 @@
       "posted": ""
     },
     {
+      "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+      "company": "Red Hat",
+      "title": "Specialist Adoption Architect",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Adoption. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Specialist Adoption Architect works independently to resolve complex adoption challenges through creative solutioning, ensuring successful product deployment and consumption growth. This role assesses technical and organizational barriers, designs tailored enablement strategies, and collaborates with Account Solution Architects (ASAs) and Customer Success Executives (CSEs) to define success plans. The Specialist ",
+      "fit": 13,
+      "location": "US Only",
+      "checked": "2026-12-29",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-implementation-consultant-eastern-or-central-time-zone-usa-remote",
+      "company": "Turnitin, LLC",
+      "title": "Implementation Consultant - Eastern or Central Time Zone (USA Remote)",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Implementation. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Atlanta, GA, United States Company Description When you join Turnitin, you'll be welcomed into a company that is a recognized innovator in global education. For over 25 years, Turnitin has partnered with educators and institutions to develop learning integrity solutions that recognize the enduring value of critical thinking in a rapidly changing world. Over 16,000 academic institutions, publishers, and ",
+      "fit": 13,
+      "location": "USA Only",
+      "checked": "2026-12-29",
+      "posted": ""
+    },
+    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/talkspace-consultant-engagement-manager",
       "company": "Talkspace",
@@ -28953,6 +28979,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/warrcloud-deployment-project-manager",
+      "company": "WarrCloud",
+      "title": "Deployment Project Manager",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States URL: https://jobs.workable.com/company/gHmUCemdBX6fLqthmcB6xc/jobs-at-warrcloud About WarrCloud WarrCloud is the industry's first automated platform delivering unparalleled warranty claim results for automotive dealerships and OEMs. We are a fast-growing tech company revolutionizing the automotive space through innovative AI and machine learning technology. As we continue our rapid expansi",
+      "fit": 11,
+      "location": "USA Only",
+      "checked": "2026-12-29",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager",
       "company": "Coinbase",
       "title": "Operations Manager",
@@ -29089,19 +29128,6 @@
       "track": "Partner enablement",
       "reason": "Matched role terms: Onboarding. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: Denver, Colorado, United States URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f73c2257-c8a2-4cc5-a4cd-fe8b9295134d&ccId=9201623385330_3 Location: Remote - U.S. Only Overview The Onboarding Consultant serves as a trusted advisor to new GovWorx customers, guiding Emergency Communications Centers (ECCs) through the successful deployment and everyday use of the CommsC",
-      "fit": 10,
-      "location": "USA Only",
-      "checked": "2026-12-29",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
-      "company": "Turner & Townsend",
-      "title": "Project Administrative Office Engineer",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: USA wide, , United States Company Description Turner & Townsend is a global professional services company with over 22,000 people in more than 60 countries. Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve people’s lives. Working in partnership makes it possible to deliver the world’s most impactful projects",
       "fit": 10,
       "location": "USA Only",
       "checked": "2026-12-29",
@@ -29551,19 +29577,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-project-geologist",
-      "company": "J.S. Held LLC",
-      "title": "Project Geologist",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Project. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Dallas, TX, United States Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm providing technical, scientific, and financial expertise across all assets and value at risk. Our professionals serve as trusted advisors to organizations facing high-stakes eve",
-      "fit": 8,
-      "location": "USA Only",
-      "checked": "2026-12-29",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote",
       "company": "Norbeck Technologies Inc",
       "title": "Auto Transport Dispatcher & Operations Coordinator (Remote)",
@@ -29663,6 +29676,19 @@
       "dutyEvidence": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving te",
       "fit": 8,
       "location": "Anywhere in the World",
+      "checked": "2026-12-29",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592000/seasonal-conference-and-event-operations-manager/",
+      "company": "University of Denver",
+      "title": "Seasonal Conference and Event Operations Manager",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Seasonal Conference and Event Operations Manager University of Denver Department Summary Conference & Event Services (CES) delivers excepti",
+      "fit": 8,
+      "location": "Denver",
       "checked": "2026-12-29",
       "posted": ""
     },
@@ -29933,7 +29959,7 @@
       "title": "Instructor of Record / School Director (Contract)",
       "track": "Events & regulation",
       "reason": "Matched role terms: School. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 13 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revi",
+      "dutyEvidence": "Aceable Instructor of Record / School Director (Contract) 14 Days Ago Saved Easy Apply Remote or Hybrid USA Easy Apply 4K-4K Annually Entry level 4K-4K Annually Entry level eCommerce • Edtech • Insurance • Mobile • Real Estate • Software Serve as the licensed New Jersey Instructor of Record and School Director for online real estate prelicensing courses. Responsibilities include overseeing regulatory compliance, revi",
       "fit": 7,
       "location": "Easy Apply Remote or Hybrid USA Easy Apply",
       "checked": "2026-12-29",
@@ -30014,6 +30040,19 @@
       "dutyEvidence": "Headquarters: Remote - Argentina Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a pl",
       "fit": 6,
       "location": "Anywhere in the World",
+      "checked": "2026-12-29",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-project-manager-empo",
+      "company": "Vultr",
+      "title": "Project Manager, EMPO",
+      "track": "Program operations",
+      "reason": "Matched role terms: Project. Confirm base pay.",
+      "dutyEvidence": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and ",
+      "fit": 6,
+      "location": "USA Only",
       "checked": "2026-12-29",
       "posted": ""
     },
@@ -30388,7 +30427,7 @@
       "title": "Senior Product Manager, Data & Analytics",
       "track": "Partner enablement",
       "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 14 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics e",
+      "dutyEvidence": "ClassWallet Senior Product Manager, Data & Analytics 15 Days Ago Saved Remote United States Senior level Senior level Edtech • Fintech • Payments • Social Impact • Financial Services • Big Data Analytics Own the roadmap and growth of ClassWallet’s data, analytics, reporting, embedded BI, and AI-assisted products. Define trusted metrics, semantic layers, governance, privacy guardrails, and natural-language analytics e",
       "fit": 5,
       "location": "Remote United States Senior level Senior level",
       "checked": "2026-12-29",
@@ -30401,7 +30440,7 @@
       "title": "Learning Architect",
       "track": "Other",
       "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "CodePath.org Learning Architect 19 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
+      "dutyEvidence": "CodePath.org Learning Architect 20 Days Ago Saved Easy Apply Remote United States Easy Apply 185K-265K Annually Entry level 185K-265K Annually Entry level Edtech • Social Impact Build and validate AI-centered learning programs, skills frameworks, assessments, personalized learning models, and instructor certification systems. Prototype learning experiences, test them with learners, and transition successful designs t",
       "fit": 5,
       "location": "Easy Apply Remote United States Easy Apply",
       "checked": "2026-12-29",
@@ -30851,19 +30890,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
-      "company": "Anovia",
-      "title": "Project Coordinator",
-      "track": "Program operations",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: India Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the world’s m",
-      "fit": 3,
-      "location": "Asia Only",
-      "checked": "2026-12-29",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud",
       "company": "NVIDIA",
       "title": "Senior Production Engineer, Object Store - DGX Cloud",
@@ -30872,6 +30898,19 @@
       "dutyEvidence": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can",
       "fit": 3,
       "location": "USA Only",
+      "checked": "2026-12-29",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
+      "company": "Anovia",
+      "title": "Project Coordinator",
+      "track": "Program operations",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: India Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the world’s m",
+      "fit": 3,
+      "location": "Asia Only",
       "checked": "2026-12-29",
       "posted": ""
     },
@@ -30991,6 +31030,19 @@
       "location": "Remote (United States)",
       "checked": "2026-12-29",
       "posted": "2026-12-02"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591989/driver-s-education-instructor/",
+      "company": "Johnson County Community College",
+      "title": "Driver's Education instructor",
+      "track": "Workforce development",
+      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Johnson County Community College Position: Driver's Education instructor Department: Workforce Development & Continuing Education Type of Posi",
+      "fit": 3,
+      "location": "Overland Park",
+      "checked": "2026-12-29",
+      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -31199,6 +31251,19 @@
       "location": "$72k – $117k Remote Long Beach, CA Mid-level",
       "checked": "2026-12-29",
       "posted": "2026-12-29"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3591988/counselor-perkins-business-education-full-time-categorically-funded-fresno-city-college/",
+      "company": "State Center Community College District",
+      "title": "Counselor, Perkins - Business Education (Full-Time, Categorically Funded) Fresno City College",
+      "track": "Other",
+      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Counselor, Perkins - Business Education (Full-Time, Categorically Funded) Fresno City College State Center Community College District Closin",
+      "fit": 2,
+      "location": "Reedley",
+      "checked": "2026-12-29",
+      "posted": ""
     },
     {
       "name": "Work for Good",
@@ -31462,53 +31527,27 @@
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591965/english-as-a-second-language-instructional-support-assistant-part-time-restricted-funds-/",
-      "company": "Mt. San Antonio College",
-      "title": "English as a Second Language Instructional Support Assistant (part-time) (Restricted Funds)",
+      "url": "https://careers.insidehighered.com/job/3592006/adjunct-faculty-allied-health-sciences/",
+      "company": "Austin Community College",
+      "title": "Adjunct Faculty, Allied Health Sciences",
       "track": "Other",
-      "reason": "Matched role terms: Instruction. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "English as a Second Language Instructional Support Assistant (part-time) (Restricted Funds) Position Number: CM-POST-000049 Division: School o",
+      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Adjunct Faculty, Allied Health Sciences Austin Community College Job Posting Closing Times: Job postings are removed from advertising at 12:",
       "fit": 0,
-      "location": "Walnut",
+      "location": "Austin",
       "checked": "2026-12-29",
       "posted": ""
     },
     {
       "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591948/associate-professor-crna-program/",
-      "company": "Texas Tech University Health Sciences Center",
-      "title": "Associate Professor - CRNA Program",
+      "url": "https://careers.insidehighered.com/job/3592005/automotive-adjunct-faculty/",
+      "company": "Austin Community College",
+      "title": "Automotive Adjunct Faculty",
       "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Introduction TTUHSC provides so much more than just a job! Enjoy excellent benefits, including paid leave, retirement plans, wellness programs, health",
+      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Automotive Adjunct Faculty Austin Community College Job Posting Closing Times: Job postings are removed from advertising at 12:00 A.M. on th",
       "fit": 0,
-      "location": "Lubbock",
-      "checked": "2026-12-29",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591947/associate-professor-dnp-core-program/",
-      "company": "Texas Tech University Health Sciences Center",
-      "title": "Associate Professor - DNP Core Program",
-      "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Introduction TTUHSC provides so much more than just a job! Enjoy excellent benefits, including paid leave, retirement plans, wellness programs, health",
-      "fit": 0,
-      "location": "Lubbock",
-      "checked": "2026-12-29",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3591946/associate-professor-crna-program-assistant-director/",
-      "company": "Texas Tech University Health Sciences Center",
-      "title": "Associate Professor - CRNA Program Assistant Director",
-      "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Introduction TTUHSC provides so much more than just a job! Enjoy excellent benefits, including paid leave, retirement plans, wellness programs, health",
-      "fit": 0,
-      "location": "Lubbock",
+      "location": "Austin",
       "checked": "2026-12-29",
       "posted": ""
     },
@@ -31699,7 +31738,7 @@
     {
       "company": "Bounteous",
       "status": "ok",
-      "count": 35
+      "count": 34
     },
     {
       "company": "Brainlabs",
@@ -31755,7 +31794,7 @@
     {
       "company": "CivicPlus",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "company": "ClassDojo",
@@ -31794,8 +31833,7 @@
     },
     {
       "company": "College Board",
-      "status": "partial",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "CommonLit",
@@ -31824,7 +31862,7 @@
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 225
+      "count": 226
     },
     {
       "company": "DonorsChoose",
@@ -31890,7 +31928,7 @@
     {
       "company": "FanDuel",
       "status": "ok",
-      "count": 101
+      "count": 97
     },
     {
       "company": "Figma",
@@ -32011,8 +32049,8 @@
     },
     {
       "company": "Idealist",
-      "count": 16,
-      "unique": 16,
+      "count": 17,
+      "unique": 17,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32033,7 +32071,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 4,
+      "candidates": 5,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32177,7 +32215,7 @@
     {
       "company": "Pendo",
       "status": "ok",
-      "count": 20
+      "count": 19
     },
     {
       "company": "PeopleGrove",
@@ -32252,7 +32290,7 @@
       "count": 100,
       "unique": 99,
       "matched": 1,
-      "candidates": 13,
+      "candidates": 14,
       "actionable": 0,
       "status": "ok"
     },
@@ -32283,7 +32321,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 315
+      "count": 314
     },
     {
       "company": "Scholastic",
@@ -32370,7 +32408,7 @@
     {
       "company": "Tech Jobs for Good",
       "count": 30,
-      "unique": 30,
+      "unique": 29,
       "matched": 0,
       "candidates": 2,
       "actionable": 0,
@@ -32444,10 +32482,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1358,
-      "unique": 1321,
+      "count": 1357,
+      "unique": 1320,
       "matched": 11,
-      "candidates": 152,
+      "candidates": 153,
       "actionable": 1,
       "status": "ok"
     },
