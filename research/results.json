@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T07:57:29.762Z",
+  "checkedAt": "2026-12-30T16:10:34.206Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -7338,6 +7338,38 @@
       "unit": "Project Management & Delivery",
       "employment": "",
       "posted": "2026-12-22",
+      "contextKey": "e6af81b294149cbc8c5288f5e0183eacddfb0a4e30747c22785d633f8cde1c80",
+      "fingerprint": "eea46545209c021af4177ca0c1f1d13aff2cb7a8a36381bc022921097002ade2",
+      "requirements": [
+        "5-7 years of experience in digital program management, with ownership over large engagements or multi-track global media workstreams.",
+        "Experience managing multiple projects with budgets of $1M+ from end to end.",
+        "Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine."
+      ],
+      "checked": "2026-12-30",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Program operations",
+      "fit": 5,
+      "gap": "Kentucky eligibility is unverified. Confirm base pay.",
+      "source": "greenhouse:dept",
+      "checks": [
+        "Kentucky eligibility is unverified.",
+        "Confirm base pay."
+      ],
+      "maxBase": null,
+      "dutyEvidence": "The Associate Director, Project Management is a critical contributor within the DEPT® Delivery team - responsible for managing the successful execution of high-value, multi-faceted digital campaigns and projects across media engagements. You’ll work cross-functionally to bring ideas to life, meet our client’s performance goals - turning strategic direction into high-quality, on-time delivery. This role requires a strong sense of ownership and accountability, comfort with complexity, and a proactive mindset, along with the ability to manage multiple stakeholders across timelines, disciplines, and workflows. You will act as a central liaison between multiple internal teams and clients, advocating for both process efficiency and operational excellence. This role requires a proven track record of best-in-class delivery, and you'll be expected to manage a variety of tasks and projects, including: Project Leadership & Management: Manage mid-sized to large-scale digital campaigns with agency budgets typically $1M+, across global digital marketing strategy and media (social, programmatic, SEA), SEO, Analytics and content planning and execution. Define project scope, deliverables, timelines, and resourcing plans in collaboration with cross-functional teams. Monitor and manage project financials including estimates, actuals, ETC (Estimate to Complete), and EAC (Estimate at Completion). Be a strong project management and delivery team champion and collaborator. Identify opportunities to streamline project workflows and reduce operational friction, both internally and with the client. Support, and contribute to, the integration of new tools or practices that improve delivery efficiency and cross-discipline collaboration. Drive consistency in documentation, QA, and high project standards. Prepare agendas, run project meetings, and ensure alignment across stakeholders. Peer Support & Knowledge Sharing: Informally mentor junior project managers by sharing knowledge, best practices, and process tips. 5-7 years of experience in digital program management, with ownership over large engagements or multi-track global media workstreams. Experience managing multiple projects with budgets of $1M+ from end to end. Deep and demonstrated understanding of performance marketing - Digital marketing strategy and media planning, SEA, Social advertising, Programmatic advertising, SEO, content & analytics Proficient in Workfront, Jira, Trello and G Suite - and comfortable adopting new tools as needed. Excellent time management and communication skills in cross-functional environments. WE SUPPORT YOU BEING YOU: DEPT® is an equal opportunity employer (EOE). We believe our work is its best when our people feel safe and free to be themselves. We’re committed to an inclusive and barrier-free recruitment and selection process and workplace, regardless of anyone’s identity, background, beliefs, lifestyle or disabilities. So tell us about any accommodations you need. It’s totally confid"
+    },
+    {
+      "id": "greenhouse:dept:8522200",
+      "company": "DEPT",
+      "title": "DMUS - Associate Director, Delivery (Media) - Project Management & Delivery - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8522200",
+      "domain": "",
+      "sector": "",
+      "unit": "Project Management & Delivery",
+      "employment": "",
+      "posted": "2026-12-30",
       "contextKey": "e6af81b294149cbc8c5288f5e0183eacddfb0a4e30747c22785d633f8cde1c80",
       "fingerprint": "eea46545209c021af4177ca0c1f1d13aff2cb7a8a36381bc022921097002ade2",
       "requirements": [
@@ -25372,6 +25404,39 @@
       "dutyEvidence": "Commercial Portfolio Manager - K12 AP/Honors Pearson is seeking an experienced Commercial Portfolio Manager to build and grow the K12 AP/Honors portfolio within our Career Ready business. This individual contributor role owns the commercial case for AP and Honors content: understanding the market, identifying opportunities, and working with Pearson's Higher Education business to get the right content built and into the hands of K12 teachers and students. Reporting to the leader of Content and Portfolio Management for Career Ready, the role is balanced between external market engagement and new business development (approximately 50%) and portfolio management and cross-business execution (approximately 50%). Develop a deep understanding of the K12 AP/Honors market, including districts, schools, AP coordinators, teachers, and students, through interviews, school and district visits, conferences, and field engagement with Sales. Track trends such as AP course and exam changes, Honors pathway growth, dual enrollment, OER and low-cost alternatives, and GenAI-enabled experiences, and translate them into portfolio recommendations. Own the new business agenda for AP/Honors: build and maintain a prioritized pipeline of new product, course, and market opportunities with clear revenue targets. Identify and size opportunities in new subject areas, customer segments, and models (such as bundles, pilots, and district partnerships), and recommend which to pursue. Partner with Sales on pursuit strategy, pricing and packaging, and enablement that converts opportunities into adoptions. Higher Education Liaison Serve as the primary liaison between Career Ready and Pearson's Higher Education business to ensure the content needed for AP/Honors is identified, prioritized, and built. Working with counterparts in Higher Ed, translate market opportunities into clear content requirements, including scope, course alignment, timing, and pricing and rights assumptions. Partner with product and engineering teams in Higher Ed to define and prioritize the platform capabilities needed to support K12 AP/Honors offerings Own the commercial performance of the AP/Honors portfolio, including product-level P&L, lifecycle management, and decisions to launch, pilot, or sunset offerings. Shape integrated go-to-market plans with Sales, Marketing, Product, and Content Development. AP/Honors content built on time and on scope through a productive working relationship with Higher Education. Experience in commercial portfolio, product, or business management, including digital and platform-based products. Demonstrated success in new business development or growth, including identifying, sizing, and winning new market opportunities. Experience aligning priorities across business units or partners to get content or products built. Working knowledge of digital learning technologies and emerging AI capabilities. Strong communication, influencing, and stakeholder management skills. K12 education-m"
     },
     {
+      "id": "oracle:pearson:26922",
+      "company": "Pearson",
+      "title": "Senior Manager, Data Engineering",
+      "location": "Remote · United States",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26922",
+      "domain": "",
+      "sector": "",
+      "unit": "",
+      "employment": "Full time",
+      "posted": "2026-12-30",
+      "contextKey": "802938875ed6991e0cbe1754e38960fd853530a71db25d5e6da2780482b0d9b0",
+      "fingerprint": "9fa9502101ebb221e7bb1c5337bdf2414e1812c8a5116b859036ce202fc6aa59",
+      "pay": "$135,000–$165,000",
+      "salaryQuote": "The full-time salary range for this role is between $135,000 - $165,000",
+      "requirements": [
+        "Experience with FERPA or other regulated or sensitive data.",
+        "Experience with a semantic layer (Looker or similar) or a move to one.",
+        "Experience with AI-assisted analytics or natural-language insight tools."
+      ],
+      "checked": "2026-12-30",
+      "status": "open",
+      "review": "unreviewed",
+      "track": "Events & regulation",
+      "fit": 12,
+      "gap": "Kentucky eligibility is unverified.",
+      "source": "oracle:pearson",
+      "checks": [
+        "Kentucky eligibility is unverified."
+      ],
+      "maxBase": 165000,
+      "dutyEvidence": "This role aligns to industry-level titles such as Business Intelligence Manager, Reporting & Analytics Manager or Manager, Data & Insights. At Pearson, we are the world's digital learning company with more than 24,000 employees operating in 70 countries. We lead the education technology industry in design, service, and innovation. We are committed to bringing life to a lifetime of learning and to our talented team who make it all possible. Pearson Virtual Schools (PVS) runs online K-12 programs, including Connections Academy and Pearson Online Academy, for students and families across the country. Our Reporting & Analytics team builds the reports and dashboards that school leaders, educators, product teams and executives use every day to understand how students and schools are doing. You will lead the Reporting & Analytics team: own its roadmap, its standards and its relationships with the schools, product and business leaders it serves. You will lead a small, established team directly, with a Data Engineering Manager running day-to-day delivery alongside you, and you will stay close enough to the work to review it, coach and occasionally build. Own the roadmap. Turn PVS's data strategy into a 12–18 month reporting roadmap and deliver it. Run intake and prioritization with schools, product and leadership; recommend what to build, defer or decline, and explain why. Lead and develop the team. Manage, coach and grow the team, including the Data Engineering Manager who runs daily delivery. Set the standard for quality and ownership. Review work, unblock problems and build when it helps. Set the standards for the reporting platform. Define how reports are designed, governed, secured and administered in Power BI so the platform scales and stays trustworthy. Own tenant and workspace administration practices. Partner with Data Engineering. Represent reporting needs as the warehouse and Looker semantic layer take shape. Help design the data products your team relies on; Data Engineering owns them. Grow adoption. Build data literacy and self-service through user communities, training and clear documentation. Communicate. Build trusted relationships with school, product and business leaders. Tell the story behind the numbers, and present to senior leadership when asked. Your team's portfolio includes school operations and academic performance reporting, compliance and state reporting support, product and business performance reporting, and enterprise Power BI administration. Experience leading change: introducing new tools, standards or ways of working and getting people to adopt them. K-12 or education data: student information systems, assessment data, state reporting. Compensation at Pearson is influenced by a wide array of factors including but not limited to skill set, level of experience, and specific location. As required by the California, Colorado, Hawaii, Illinois, Maryland, Minnesota, New Jersey, New York State, New York City, Vermont, Washington"
+    },
+    {
       "id": "oracle:pearson:26951",
       "company": "Pearson",
       "title": "Cloud Engineer III",
@@ -26612,7 +26677,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-I_REQ-4702",
       "posted": "2026-10-29",
-      "checked": "2026-12-28",
+      "checked": "2026-12-30",
       "requirement": "Bachelor’s degree in Education or a related field + 0-3 years’ experience",
       "rationale": "An education degree and original curriculum assessments meet the broad entry requirement. Use a short sample showing how a passage, question, and scoring guide fit together.",
       "gap": "Entry-level item writing. Use an original reading and scoring example. Travel is one to six weeks annually. Ask at first contact whether annual base pay reaches $72,000.",
@@ -26646,7 +26711,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Item-Writer-II-ELA-Test-Development_REQ-4719",
       "posted": "2026-11-19",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "requirement": "2-3 years of relevant professional experience in education, curriculum development, assessment development, content creation, or a related field.",
       "rationale": "Highlight original source readings, assessment items, and criteria-based review. Connect Social Studies education and literacy-oriented curriculum work to the related-degree provision.",
       "gap": "The employer allows a related discipline. Show literacy work from social studies and a sample of your original passages and assessments. Ask at first contact whether annual base pay reaches $72,000.",
@@ -26677,7 +26742,7 @@
       "location": "Remote · U.S.",
       "url": "https://cambiumlearning.wd1.myworkdayjobs.com/camb/job/Remote/Project-Coordinator_REQ-4695-1",
       "posted": "2026-10-29",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "status": "open",
       "review": "ready",
       "track": "Program operations",
@@ -29122,6 +29187,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq",
+      "company": "Thomson Reuters",
+      "title": "Implementation Consultant, HighQ",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Implementation. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: United States of America, New York, New York Job Description As an Implementation Consultant, you’ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You’ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to und",
+      "fit": 10,
+      "location": "USA Only",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-people-project-manager-change-management-and-enablement",
       "company": "Stripe",
       "title": "People Project Manager - Change Management and Enablement",
@@ -29504,7 +29582,7 @@
       "title": "Community Specialist (Support & Social Media) - Remote",
       "track": "Program operations",
       "reason": "Matched role terms: Community. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life! We're looking for a self-motivated, organized, and pawsitive Commun",
+      "dutyEvidence": "Headquarters: Dover, DE URL: https://meowtel.com This position is now closed. Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life! We're looking for a self-motivated, or",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-30",
@@ -29551,12 +29629,12 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
-      "company": "JetBrains",
-      "title": "Technical Program Manager - Business Systems",
-      "track": "Program operations",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Berlin, Germany; Limassol, Cyprus; Madrid, Spain; Munich, Germany; Paphos, Cyprus; Prague, Czech Republic; Remote, Germany; Warsaw, Poland; Yerevan, Armenia About JetBrains We create intelligent software development tools for developers and teams. More than 15 million users, over 300,000 companies, and 88 of the Fortune Global Top 100 rely on our products to solve real, complex problems. Our mission is ",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
+      "company": "Coinbase",
+      "title": "Analyst II, Treasury Operations",
+      "track": "Events & regulation",
+      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-30",
@@ -29564,12 +29642,12 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
-      "company": "Coinbase",
-      "title": "Analyst II, Treasury Operations",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
+      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+      "company": "JetBrains",
+      "title": "Technical Program Manager - Business Systems",
+      "track": "Program operations",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Berlin, Germany; Limassol, Cyprus; Madrid, Spain; Munich, Germany; Paphos, Cyprus; Prague, Czech Republic; Remote, Germany; Warsaw, Poland; Yerevan, Armenia About JetBrains We create intelligent software development tools for developers and teams. More than 15 million users, over 300,000 companies, and 88 of the Fortune Global Top 100 rely on our products to solve real, complex problems. Our mission is ",
       "fit": 8,
       "location": "Anywhere in the World",
       "checked": "2026-12-30",
@@ -29720,19 +29798,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
-      "company": "Reddit",
-      "title": "Senior Machine Learning Platform Engineer",
-      "track": "Learning technology",
-      "reason": "Matched role terms: Learning. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
-      "fit": 7,
-      "location": "USA Only",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/trupanion-senior-pmo-portfolio-analyst",
       "company": "Trupanion",
       "title": "Senior PMO Portfolio Analyst",
@@ -29767,6 +29832,19 @@
       "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
       "fit": 7,
       "location": "Anywhere in the World",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Platform Engineer",
+      "track": "Learning technology",
+      "reason": "Matched role terms: Learning. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
+      "fit": 7,
+      "location": "USA Only",
       "checked": "2026-12-30",
       "posted": ""
     },
@@ -30863,19 +30941,6 @@
       "posted": ""
     },
     {
-      "name": "Remote OK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
-      "company": "Reddit",
-      "title": "Senior Product Manager, Ads Ranking",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internetâs largest sources of information. For more ",
-      "fit": 3,
-      "location": "US Only",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
       "company": "Anovia",
@@ -31267,6 +31332,58 @@
     },
     {
       "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592071/dual-enrollment-program-manager/",
+      "company": "Empire State University",
+      "title": "Dual Enrollment Program Manager",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Dual Enrollment Program Manager Empire State University is seeking a Dual Enrollment Program Manager to support the development, coordination,",
+      "fit": 2,
+      "location": "Saratoga Springs",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592070/assistant-director-of-nyc-early-college-engagement/",
+      "company": "Empire State University",
+      "title": "Assistant Director of NYC Early College Engagement",
+      "track": "Other",
+      "reason": "Matched role terms: Engagement. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Assistant Director of NYC Early College Engagement Empire State University is seeking an Assistant Director of NYC Early College Engagement an",
+      "fit": 2,
+      "location": "Saratoga Springs",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592063/education-and-social-work-administrative-assistant/",
+      "company": "Brigham Young University Hawaii",
+      "title": "Education & Social Work Administrative Assistant",
+      "track": "Other",
+      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job SummaryProvides comprehensive administrative, academic, and operational support for the Teacher Education and Social Work programs. This position",
+      "fit": 2,
+      "location": "BYU–Hawaii",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592056/adjunct-academic-specialist-in-music-performance/",
+      "company": "New York University Abu Dhabi",
+      "title": "Adjunct Academic Specialist in Music Performance",
+      "track": "Other",
+      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "The Division of Arts and Humanities at New York University Abu Dhabi (NYUAD) invites applications for Adjunct Academic Specialist ...",
+      "fit": 2,
+      "location": "Abu Dhabi, United Arab Emirates",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
       "url": "https://careers.insidehighered.com/job/3592054/scheduling-coordinator-and-promotions-specialist-educational-affairs-student-affairs/",
       "company": "University of Florida",
       "title": "Scheduling Coordinator & Promotions Specialist - Educational Affairs - Student Affairs",
@@ -31381,6 +31498,19 @@
       "location": "USA Only",
       "checked": "2026-12-30",
       "posted": ""
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/training-specialist-28/",
+      "company": "Sunbelt Rentals",
+      "title": "Training Specialist",
+      "track": "Other",
+      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Training Specialist Sunbelt Rentals Employee, Full-Time $65k – $90k Remote SC Mid-level Training & Facilitation Dec 30, 2026",
+      "fit": 1,
+      "location": "$65k – $90k Remote SC Mid-level",
+      "checked": "2026-12-30",
+      "posted": "2026-12-30"
     },
     {
       "name": "EdSurge",
@@ -31552,6 +31682,32 @@
       "posted": ""
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592065/financial-aid-program-advisor/",
+      "company": "Brigham Young University Hawaii",
+      "title": "Financial Aid Program Advisor",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job SummaryThe Financial Aid Program Advisor is responsible for independently administering assigned financial aid and scholarship programs for a dive",
+      "fit": 0,
+      "location": "BYU–Hawaii",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592064/visiting-assistant-associate-professor-faculty-position-in-entrepreneurship/",
+      "company": "Brigham Young University Hawaii",
+      "title": "Visiting Assistant/Associate Professor Faculty Position in Entrepreneurship",
+      "track": "Other",
+      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Position: Visiting Assistant/Associate Professor Faculty Position in EntrepreneurshipFaculty Unit: Faculty of Business and GovernmentProgram: Entrepre",
+      "fit": 0,
+      "location": "BYU–Hawaii",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
       "name": "Foundation List",
       "url": "https://www.foundationlist.org/job-details/vice-president-senior-vice-president-government-relations-and-external-engagement/",
       "company": "Israel Policy Forum",
@@ -31719,8 +31875,7 @@
     },
     {
       "company": "Articulate",
-      "status": "ok",
-      "count": 1
+      "status": "unavailable"
     },
     {
       "company": "ATD",
@@ -31852,17 +32007,17 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 5
+      "count": 27
     },
     {
       "company": "D2L",
       "status": "ok",
-      "count": 27
+      "count": 5
     },
     {
       "company": "DEPT",
       "status": "ok",
-      "count": 226
+      "count": 227
     },
     {
       "company": "DonorsChoose",
@@ -32049,8 +32204,8 @@
     },
     {
       "company": "Idealist",
-      "count": 4,
-      "unique": 4,
+      "count": 20,
+      "unique": 20,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32071,7 +32226,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 8,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32106,7 +32261,7 @@
     {
       "company": "IXL Learning",
       "status": "ok",
-      "count": 108
+      "count": 107
     },
     {
       "company": "Khan Academy",
@@ -32140,7 +32295,7 @@
     {
       "company": "Litmos",
       "status": "ok",
-      "count": 13
+      "count": 14
     },
     {
       "company": "LTC Language Solutions",
@@ -32210,7 +32365,7 @@
     {
       "company": "Pearson",
       "status": "ok",
-      "count": 18
+      "count": 19
     },
     {
       "company": "Pendo",
@@ -32247,8 +32402,7 @@
     },
     {
       "company": "PointClickCare",
-      "status": "ok",
-      "count": 0
+      "status": "unavailable"
     },
     {
       "company": "PrizePicks",
@@ -32290,7 +32444,7 @@
       "count": 100,
       "unique": 99,
       "matched": 1,
-      "candidates": 16,
+      "candidates": 15,
       "actionable": 0,
       "status": "ok"
     },
@@ -32321,7 +32475,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 315
+      "count": 313
     },
     {
       "company": "Scholastic",
@@ -32357,8 +32511,7 @@
     },
     {
       "company": "Softdocs",
-      "status": "ok",
-      "count": 6
+      "status": "unavailable"
     },
     {
       "company": "Springboard",
@@ -32397,7 +32550,7 @@
       "count": 15,
       "unique": 14,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 3,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32430,7 +32583,7 @@
     {
       "company": "Time4Learning",
       "status": "partial",
-      "count": 1
+      "count": 4
     },
     {
       "company": "Turnitin",
@@ -32483,10 +32636,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1319,
-      "unique": 1283,
+      "count": 1330,
+      "unique": 1294,
       "matched": 11,
-      "candidates": 153,
+      "candidates": 154,
       "actionable": 1,
       "status": "ok"
     },
