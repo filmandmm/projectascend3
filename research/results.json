@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T16:10:34.206Z",
+  "checkedAt": "2026-12-30T22:09:28.197Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -3650,7 +3650,7 @@
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/brainpop/jobs/4725545006",
       "posted": "2026-12-07",
-      "fingerprint": "428e14f8c4ab13785a525318299b491d0e9d6c05c7211a1208e43137f2e8219e",
+      "fingerprint": "c5b3deccc659a7634ffd50cf9abd8da030542ffc0068b5d8d258af8e047d8a65",
       "checked": "2026-12-30",
       "status": "excluded",
       "review": "unreviewed",
@@ -20991,7 +20991,7 @@
         "We believe our approach streamlines the hiring process and respects your time by ensuring that every conversation is substantive and focused on your unique qualifications. We appreciate your cooperation and look forward to learning more about you."
       ],
       "checked": "2026-12-30",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 15,
@@ -21361,7 +21361,7 @@
       "posted": "2026-11-13",
       "fingerprint": "9b88e22d0b1a2635af5a4115ceb1a8e804973686601217f51d2e6609b5badb91",
       "checked": "2026-12-30",
-      "status": "open",
+      "status": "closed",
       "review": "unreviewed",
       "track": "Program operations",
       "fit": 11,
@@ -29018,19 +29018,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
-      "company": "Coinbase",
-      "title": "Internal Audit Senior Associate, Operations & Compliance",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
-      "fit": 11,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/warrcloud-deployment-project-manager",
       "company": "WarrCloud",
       "title": "Deployment Project Manager",
@@ -29234,19 +29221,6 @@
       "dutyEvidence": "Headquarters: Bulgaria About The Opportunity Netrix Global is looking for a Project Manager to join our Services Transition Team within Netrix Managed Services. The Managed Services Project Manager (MS PM) is responsible for managing the onboard or startup of Netrix managed services to new and existing clients in accordance with Statements of Work. Onboard scenarios range from multiple-service tower onboards for new ",
       "fit": 10,
       "location": "Europe Only",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/apryse-project-manager-business-transformation",
-      "company": "Apryse",
-      "title": "Project Manager, Business Transformation",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: North Carolina The Role: The Project Manager, Business Transformation is a hands-on execution leader responsible for driving assigned cross-functional transformation initiatives from planning through implementation, stabilization, and outcome validation. Reporting to the Senior Manager, Business Transformation, this role partners with business owners, Business Systems, technical teams, and external part",
-      "fit": 10,
-      "location": "USA Only",
       "checked": "2026-12-30",
       "posted": ""
     },
@@ -29798,6 +29772,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
+      "company": "Reddit",
+      "title": "Senior Machine Learning Platform Engineer",
+      "track": "Learning technology",
+      "reason": "Matched role terms: Learning. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
+      "fit": 7,
+      "location": "USA Only",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/trupanion-senior-pmo-portfolio-analyst",
       "company": "Trupanion",
       "title": "Senior PMO Portfolio Analyst",
@@ -29832,19 +29819,6 @@
       "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
       "fit": 7,
       "location": "Anywhere in the World",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
-      "company": "Reddit",
-      "title": "Senior Machine Learning Platform Engineer",
-      "track": "Learning technology",
-      "reason": "Matched role terms: Learning. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
-      "fit": 7,
-      "location": "USA Only",
       "checked": "2026-12-30",
       "posted": ""
     },
@@ -30032,6 +30006,19 @@
     },
     {
       "name": "Remote OK",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+      "company": "CDW",
+      "title": "Principal Enterprise Strategist - Services Engagement",
+      "track": "Learning technology",
+      "reason": "Matched role terms: Engagement. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "As a Principal Enterprise Strategist, you serve as the foremost authority in Pre-Sales - Services Engagement, defining strategic vision and advising senior leadership. This role engages executive clients to deliver high-impact solutions, while driving innovation and thought leadership across CDWâs technology portfolio. What you will do â¢ Act as a segment-wide evangelist for transformational technologies (cloud-na",
+      "fit": 6,
+      "location": "US Only",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "Remote OK",
       "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
       "company": "Juniper Square",
       "title": "Order Operations Analyst",
@@ -30142,6 +30129,19 @@
       "track": "Program operations",
       "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: United States URL: https://www.datavant.com Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life sciences companies. From fulfilling a single patient’s reques",
+      "fit": 6,
+      "location": "USA Only",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/zact-inc-account-manager-banking-partnerships",
+      "company": "Zact Inc.",
+      "title": "Account Manager – Banking Partnerships",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Sunnyvale, CA About the Role Zact helps banks offer commercial cards, expense management and integrated payables to their business clients under the bank’s own brand. As an Account Manager on our Sales team, you’ll be the main point of contact for a portfolio of banks after they sign with Zact. Your first priority is to stay close to each bank, spot concerns early and bring the right people together to ",
       "fit": 6,
       "location": "USA Only",
       "checked": "2026-12-30",
@@ -30695,19 +30695,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party",
-      "company": "EVERSANA",
-      "title": "Email Marketing Operations Assistant - Salesforce Marketing Cloud experience REQUIRED - No 3rd party candidates",
-      "track": "Program operations",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote, OR, United States Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. We’re fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is committed to creating and delivering next-generation commercialization services to the life sciences industry. We are grounded in our cultural beliefs and serve more than 650 clie",
-      "fit": 4,
-      "location": "USA Only",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/dragos-manager-threat-intelligence-enablement",
       "company": "Dragos",
       "title": "Manager, Threat Intelligence Enablement",
@@ -30818,19 +30805,6 @@
       "track": "Workforce development",
       "reason": "Matched role terms: Learning. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation fo",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases",
-      "company": "Fivetran",
-      "title": "Staff Product Manager, Databases",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote, Any, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driv",
       "fit": 4,
       "location": "Anywhere in the World",
       "checked": "2026-12-30",
@@ -31039,19 +31013,6 @@
       "track": "Partner enablement",
       "reason": "Matched role terms: Learning. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: US, CA, Santa Clara The NVIDIA developer marketing group is looking for a developer advocate who is passionate about working with innovative technology, building well-documented inspirational demos, and sharing that code with the AI community. Our team is deeply committed to championing the developer ecosystem that builds applications on NVIDIA’s platform. We need a candidate who understands developers ",
-      "fit": 3,
-      "location": "USA Only",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/matillion-director-partner-marketing-programs",
-      "company": "Matillion",
-      "title": "Director, Partner Marketing Programs",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Program. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States Are you ready to shape the future of data? Matillion is the company behind Maia , the AI Data Automation platform. In the AI economy, demand for data is exploding. Manual data engineering can’t keep up. Maia fixes that by combining 15 years of data expertise with agentic AI to eliminate the manual work that slows data teams down. Organisations like Cisco, DocuSign, and Slack are already us",
       "fit": 3,
       "location": "USA Only",
       "checked": "2026-12-30",
@@ -31305,19 +31266,6 @@
       "posted": ""
     },
     {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/m3usa-global-partnerships-manager-media-sales",
-      "company": "M3USA",
-      "title": "Global Partnerships Manager & Media Sales",
-      "track": "Other",
-      "reason": "Matched role terms: Partnership. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Abingdon, England, United Kingdom Company Description About the business division: This role sits within Doctors.net.uk, a subsidiary of M3 Inc. Doctors.net.uk is the UK's largest professional network of doctors; a closed community used by over 50,000 doctors daily and with a total membership of over 245,000. Products range from a trusted email communications platform to robust news and educational web ",
-      "fit": 2,
-      "location": "UK Only",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
       "name": "Teamed for Learning",
       "url": "https://www.teamedforlearning.com/job-v2/learning-management-system-administrator-18/",
       "company": "Stars Behavioral Health Group",
@@ -31329,6 +31277,19 @@
       "location": "$72k – $117k Remote Long Beach, CA Mid-level",
       "checked": "2026-12-30",
       "posted": "2026-12-29"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592075/open-rank-open-tenure-theriogenology-faculty-pcvm/",
+      "company": "Clemson University",
+      "title": "Open Rank/Open Tenure - Theriogenology Faculty, PCVM",
+      "track": "Other",
+      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Open Rank/Open Tenure - Theriogenology Faculty, PCVM Clemson University: Harvey S. Peeler Jr. College of Veterinary Medicine Location: COLLEGE",
+      "fit": 2,
+      "location": "Clemson University",
+      "checked": "2026-12-30",
+      "posted": ""
     },
     {
       "name": "Inside Higher Ed",
@@ -31353,58 +31314,6 @@
       "dutyEvidence": "Assistant Director of NYC Early College Engagement Empire State University is seeking an Assistant Director of NYC Early College Engagement an",
       "fit": 2,
       "location": "Saratoga Springs",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3592063/education-and-social-work-administrative-assistant/",
-      "company": "Brigham Young University Hawaii",
-      "title": "Education & Social Work Administrative Assistant",
-      "track": "Other",
-      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job SummaryProvides comprehensive administrative, academic, and operational support for the Teacher Education and Social Work programs. This position",
-      "fit": 2,
-      "location": "BYU–Hawaii",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3592056/adjunct-academic-specialist-in-music-performance/",
-      "company": "New York University Abu Dhabi",
-      "title": "Adjunct Academic Specialist in Music Performance",
-      "track": "Other",
-      "reason": "Matched role terms: Academic. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "The Division of Arts and Humanities at New York University Abu Dhabi (NYUAD) invites applications for Adjunct Academic Specialist ...",
-      "fit": 2,
-      "location": "Abu Dhabi, United Arab Emirates",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3592054/scheduling-coordinator-and-promotions-specialist-educational-affairs-student-affairs/",
-      "company": "University of Florida",
-      "title": "Scheduling Coordinator & Promotions Specialist - Educational Affairs - Student Affairs",
-      "track": "Other",
-      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Scheduling Coordinator & Promotions Specialist - Educational Affairs - Student Affairs Job No: 542255 Work Type: Full Time Location: Main Cam",
-      "fit": 2,
-      "location": "Gainesville",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3592052/associate-director-of-inclusive-excellence-education-and-development-charlotte/",
-      "company": "Elon University",
-      "title": "Associate Director of Inclusive Excellence Education and Development - Charlotte",
-      "track": "Other",
-      "reason": "Matched role terms: Education. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Associate Director of Inclusive Excellence Education and Development - Charlotte Location: Queens Campus - Charlotte Title: Associate Direc",
-      "fit": 2,
-      "location": "Elon",
       "checked": "2026-12-30",
       "posted": ""
     },
@@ -31535,6 +31444,19 @@
       "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 2 weeks ago",
       "fit": 1,
       "location": "Remote (US)",
+      "checked": "2026-12-30",
+      "posted": ""
+    },
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/nonprofit-job/ccc11554d5f64412a81d6131f1b13e26-community-partnership-manager-alliance-for-the-great-lakes-chicago",
+      "company": "Alliance for the Great Lakes",
+      "title": "Community Partnership Manager",
+      "track": "Other",
+      "reason": "Matched role terms: Community. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Community Partnership Manager Alliance for the Great Lakes Remote Illinois, US Full Time USD $70,000 / year Posted 8 days ago",
+      "fit": 1,
+      "location": "Remote Illinois, US",
       "checked": "2026-12-30",
       "posted": ""
     },
@@ -31679,32 +31601,6 @@
       "fit": 1,
       "location": "Remote United States",
       "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3592065/financial-aid-program-advisor/",
-      "company": "Brigham Young University Hawaii",
-      "title": "Financial Aid Program Advisor",
-      "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job SummaryThe Financial Aid Program Advisor is responsible for independently administering assigned financial aid and scholarship programs for a dive",
-      "fit": 0,
-      "location": "BYU–Hawaii",
-      "checked": "2026-12-30",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3592064/visiting-assistant-associate-professor-faculty-position-in-entrepreneurship/",
-      "company": "Brigham Young University Hawaii",
-      "title": "Visiting Assistant/Associate Professor Faculty Position in Entrepreneurship",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Position: Visiting Assistant/Associate Professor Faculty Position in EntrepreneurshipFaculty Unit: Faculty of Business and GovernmentProgram: Entrepre",
-      "fit": 0,
-      "location": "BYU–Hawaii",
-      "checked": "2026-12-30",
       "posted": ""
     },
     {
@@ -31875,7 +31771,8 @@
     },
     {
       "company": "Articulate",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 1
     },
     {
       "company": "ATD",
@@ -31903,7 +31800,7 @@
     {
       "company": "BrainPOP",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "company": "brightwheel",
@@ -31918,8 +31815,8 @@
     {
       "company": "Built In",
       "count": 10,
-      "unique": 9,
-      "matched": 1,
+      "unique": 10,
+      "matched": 0,
       "candidates": 3,
       "actionable": 0,
       "status": "ok",
@@ -32007,12 +31904,12 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 27
+      "count": 5
     },
     {
       "company": "D2L",
       "status": "ok",
-      "count": 5
+      "count": 27
     },
     {
       "company": "DEPT",
@@ -32144,7 +32041,7 @@
     {
       "company": "GitLab",
       "status": "ok",
-      "count": 244
+      "count": 243
     },
     {
       "company": "GoGuardian",
@@ -32159,12 +32056,12 @@
     {
       "company": "Guidde",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "company": "Handshake",
       "status": "ok",
-      "count": 80
+      "count": 82
     },
     {
       "company": "HigherEdJobs",
@@ -32204,10 +32101,10 @@
     },
     {
       "company": "Idealist",
-      "count": 20,
-      "unique": 20,
+      "count": 18,
+      "unique": 18,
       "matched": 0,
-      "candidates": 0,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32226,7 +32123,7 @@
       "count": 20,
       "unique": 20,
       "matched": 0,
-      "candidates": 8,
+      "candidates": 3,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32402,12 +32299,13 @@
     },
     {
       "company": "PointClickCare",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 0
     },
     {
       "company": "PrizePicks",
       "status": "ok",
-      "count": 17
+      "count": 16
     },
     {
       "company": "Procare Solutions",
@@ -32444,7 +32342,7 @@
       "count": 100,
       "unique": 99,
       "matched": 1,
-      "candidates": 15,
+      "candidates": 16,
       "actionable": 0,
       "status": "ok"
     },
@@ -32465,7 +32363,7 @@
     {
       "company": "Renaissance Learning North America",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "company": "Riot Games",
@@ -32475,7 +32373,7 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 313
+      "count": 307
     },
     {
       "company": "Scholastic",
@@ -32511,7 +32409,8 @@
     },
     {
       "company": "Softdocs",
-      "status": "unavailable"
+      "status": "ok",
+      "count": 6
     },
     {
       "company": "Springboard",
@@ -32582,8 +32481,7 @@
     },
     {
       "company": "Time4Learning",
-      "status": "partial",
-      "count": 4
+      "status": "unavailable"
     },
     {
       "company": "Turnitin",
@@ -32617,7 +32515,7 @@
     {
       "company": "Versaterm",
       "status": "ok",
-      "count": 37
+      "count": 33
     },
     {
       "company": "Vox Media",
@@ -32636,10 +32534,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1330,
-      "unique": 1294,
+      "count": 1293,
+      "unique": 1258,
       "matched": 11,
-      "candidates": 154,
+      "candidates": 149,
       "actionable": 1,
       "status": "ok"
     },
