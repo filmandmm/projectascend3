@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T17:29:19.305Z",
+  "checkedAt": "2027-01-01T23:43:22.653Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -12765,6 +12765,10 @@
         {
           "name": "Teamed for Learning",
           "url": "https://www.teamedforlearning.com/job-v2/associate-director-senior-manager-of-talent-development/"
+        },
+        {
+          "name": "Skip",
+          "url": "https://job-boards.greenhouse.io/hillel/jobs/4766951005"
         }
       ]
     },
@@ -28785,19 +28789,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-machine-learning-data-enablement",
-      "company": "Upstart",
-      "title": "Senior Engineering Manager - Machine Learning Data Enablement",
-      "track": "Learning technology",
-      "reason": "Matched role terms: Learning. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unio",
-      "fit": 16,
-      "location": "Anywhere in the World",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
       "company": "Justworks",
       "title": "HR Operations Manager & Austria Trade Law Representative",
@@ -29344,19 +29335,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem",
-      "company": "Reddit",
-      "title": "Product Manager, Developer Ecosystem",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Product Manager. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest ",
-      "fit": 10,
-      "location": "Anywhere in the World",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-technology-program-manager",
       "company": "Stripe",
       "title": "Marketing Technology Program Manager",
@@ -29638,19 +29616,6 @@
       "dutyEvidence": "Headquarters: United States URL: https://www.norbecktech.com Benefits: Health insurance Paid time off 401(k) Dental insurance Vision insurance Job Title: Auto Transport Dispatcher & Operations Coordinator (Remote) Company: Norbeck Auto Logistics (a division of Norbeck Technologies, Inc.) Website: norbeckauto.com Location: Remote (U.S.-based; East Coast / EST preferred) Schedule: Full-Time, Monday – Friday, 8:30 AM – ",
       "fit": 8,
       "location": "USA Only",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations",
-      "company": "Coinbase",
-      "title": "Manager, WFM CX Operations",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Operations. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
-      "fit": 8,
-      "location": "Anywhere in the World",
       "checked": "2027-01-01",
       "posted": ""
     },
@@ -29963,19 +29928,6 @@
       "dutyEvidence": "Headquarters: United States CAI Overview: Are You Ready? CAI is a professional services company established in 1996 that has grown year over year to nearly 800 people worldwide. For Mission Critical and regulated industries that need to deliver critical solutions in high-stakes environments, we provide accelerated operational readiness and unparalleled performance at the highest standard through our rigorous approach",
       "fit": 7,
       "location": "USA Only",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "Skip",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d33f3f31-743f-48fe-bcc9-d83c20f00331&ccId=19000101_000001&lang=en_US&source=CC2&selectedMenuKey=CurrentOpenings&jobId=601926",
-      "company": "Teach+",
-      "title": "Program and Operations Associate - OCEO",
-      "track": "Program operations",
-      "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Teach Plus is hiring a Program and Operations Associate with 2+ years experience in operations or nonprofit administration. The Associate will provide administrative and operations support, including project management, executive communications, and event planning. $68k",
-      "fit": 7,
-      "location": "Remote",
       "checked": "2027-01-01",
       "posted": ""
     },
@@ -30631,6 +30583,19 @@
     },
     {
       "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/spectrum-staffing-services-project-assistant",
+      "company": "Spectrum Staffing Services",
+      "title": "Project Assistant",
+      "track": "Program operations",
+      "reason": "Matched role terms: Project. Confirm base pay.",
+      "dutyEvidence": "Headquarters: Parsippany, New Jersey Job Description Job Description SUMMARY An established healthcare organization is seeking a detail-oriented individual to provide day-to-day support to internal and external customers. This role involves resolving client inquiries, maintaining accurate patient records, supporting CRM-related activities, and coordinating with internal teams to ensure timely and effective service de",
+      "fit": 4,
+      "location": "USA Only",
+      "checked": "2027-01-01",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout",
       "company": "Affirm",
       "title": "Manager, Machine Learning Engineering, Checkout",
@@ -30793,19 +30758,6 @@
       "track": "Program operations",
       "reason": "Matched role terms: Product Manager. Confirm base pay. Confirm remote eligibility from Kentucky.",
       "dutyEvidence": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to",
-      "fit": 4,
-      "location": "Anywhere in the World",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-manager-machine-learning-engineering-applied-research",
-      "company": "Pinterest",
-      "title": "Sr. Manager, Machine Learning Engineering-Applied Research",
-      "track": "Workforce development",
-      "reason": "Matched role terms: Learning. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation fo",
       "fit": 4,
       "location": "Anywhere in the World",
       "checked": "2027-01-01",
@@ -31029,6 +30981,19 @@
       "dutyEvidence": "Headquarters: US, CA, Santa Clara The NVIDIA developer marketing group is looking for a developer advocate who is passionate about working with innovative technology, building well-documented inspirational demos, and sharing that code with the AI community. Our team is deeply committed to championing the developer ecosystem that builds applications on NVIDIA’s platform. We need a candidate who understands developers ",
       "fit": 3,
       "location": "USA Only",
+      "checked": "2027-01-01",
+      "posted": ""
+    },
+    {
+      "name": "Skip",
+      "url": "https://drive.google.com/file/d/1HAAf6bPjOVHokxDxwFxtG4l2E8QgGHch/view",
+      "company": "CATCH Global Foundation",
+      "title": "Virginia Program Lead",
+      "track": "Other",
+      "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "CATCH Global Foundation is hiring a Virginia Program Lead with experience working with schools, health departments, Community Service Boards or other youth wellness groups. The Lead will recruit districts and Community Service Boards, coordinate educator training, and support delivery of vaping and substance misuse prevention programs in this grant-funded role. $60k",
+      "fit": 3,
+      "location": "Remote",
       "checked": "2027-01-01",
       "posted": ""
     },
@@ -31371,6 +31336,19 @@
       "posted": ""
     },
     {
+      "name": "Skip",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1fe0e453-9a80-4eae-864d-0931047636a9&jobId=972687",
+      "company": "Stafford Consulting Company",
+      "title": "Senior Instructional Systems Designer",
+      "track": "Other",
+      "reason": "Matched role terms: Instruction. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Stafford Consulting Company is hiring a Senior Instructional Systems Designer with 5+ years experience applying adult learning theory, plus course design and eLearning authoring skills. The Designer will build and evaluate instructor-led, virtual and self-paced training for the Government Accountability Office and guide junior designers, in a role contingent on contract award. $55-65/hour",
+      "fit": 1,
+      "location": "Remote",
+      "checked": "2027-01-01",
+      "posted": ""
+    },
+    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/4343/school-success-partner-mid-atlantic/",
       "company": "Coursemojo",
@@ -31550,19 +31528,6 @@
       "fit": 1,
       "location": "Remote United States",
       "checked": "2026-12-17",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3523883/part-time-faculty-information-systems/",
-      "company": "The University of North Georgia",
-      "title": "Part-Time Faculty, Information Systems",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part-Time Faculty, Information Systems Location: UNG - Multi Campus Regular/Temporary: Regular Full/Part Time: Part-Time Job ID: 299793",
-      "fit": 0,
-      "location": "UNG - Multi Campus",
-      "checked": "2027-01-01",
       "posted": ""
     },
     {
@@ -31798,8 +31763,7 @@
     },
     {
       "company": "Cengage Group",
-      "status": "partial",
-      "count": 36
+      "status": "unavailable"
     },
     {
       "company": "CivicActions",
@@ -31848,8 +31812,7 @@
     },
     {
       "company": "College Board",
-      "status": "partial",
-      "count": 25
+      "status": "unavailable"
     },
     {
       "company": "CommonLit",
@@ -32065,8 +32028,8 @@
     },
     {
       "company": "Idealist",
-      "count": 4,
-      "unique": 4,
+      "count": 16,
+      "unique": 16,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32087,7 +32050,7 @@
       "count": 20,
       "unique": 19,
       "matched": 0,
-      "candidates": 2,
+      "candidates": 1,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32337,12 +32300,11 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 306
+      "count": 310
     },
     {
       "company": "Scholastic",
-      "status": "partial",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "SchooLinks",
@@ -32364,7 +32326,7 @@
       "count": 4,
       "unique": 3,
       "matched": 1,
-      "candidates": 1,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32374,8 +32336,7 @@
     },
     {
       "company": "Softdocs",
-      "status": "ok",
-      "count": 6
+      "status": "unavailable"
     },
     {
       "company": "Springboard",
@@ -32499,10 +32460,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1186,
-      "unique": 1153,
+      "count": 1151,
+      "unique": 1119,
       "matched": 11,
-      "candidates": 142,
+      "candidates": 139,
       "actionable": 1,
       "status": "ok"
     },
@@ -32534,8 +32495,7 @@
     },
     {
       "company": "Western Governors University",
-      "status": "partial",
-      "count": 40
+      "status": "unavailable"
     },
     {
       "company": "Wikimedia Foundation",
