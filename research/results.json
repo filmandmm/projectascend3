@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T08:26:27.640Z",
+  "checkedAt": "2027-01-01T17:29:19.305Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -27386,7 +27386,7 @@
       "posted": "",
       "contextKey": "f3479cb2896e034fce071e63dba7199eac4436d4a6e7a0c0480bf831fbca88cb",
       "fingerprint": "",
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -27407,7 +27407,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--AP-Science-Assessment-Development_REQ003048",
       "posted": "2026-11-23",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -27484,7 +27484,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Associate-Director--Test-Security-and-Score-Validity_REQ003060",
       "posted": "",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "requirement": "",
       "rationale": "",
       "gap": "Kentucky eligibility is unverified. Confirm base pay.",
@@ -27518,7 +27518,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AI-Assisted-Solutions-1_REQ002932",
       "posted": "2026-10-01",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Other",
@@ -27593,7 +27593,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-Italian-Language-and-Culture--Curriculum-and-Assessment_REQ003027",
       "posted": "2026-11-13",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -27631,7 +27631,7 @@
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--AP-State-Experience-Funding-and-Implementation_REQ003079",
       "posted": "2026-12-15",
       "fingerprint": "4b40ea9639dfc0dec82f7573c8269810da66925d6c41da7d63891319f53b76ba",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -27727,7 +27727,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Director--Optimization-Analyst_REQ002950",
       "posted": "2026-11-23",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -28037,7 +28037,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Director--Manager--AP-Social-Science--Curriculum-and-Assessment_REQ003053-1",
       "posted": "2026-11-30",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Learning & curriculum",
@@ -28074,7 +28074,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Senior-Vice-President--State-and-District-Partnerships_REQ003072",
       "posted": "2026-12-08",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Partner enablement",
@@ -28112,7 +28112,7 @@
       "location": "Remote - USA",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Vice-President--Sales-Strategy-and-Operations_REQ003074-1",
       "posted": "2026-12-08",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "status": "open",
       "review": "unreviewed",
       "track": "Program operations",
@@ -28770,19 +28770,6 @@
     }
   ],
   "discoveryLeads": [
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/8am-enablement-program-manager-learning-strategy-design-effectiveness",
-      "company": "8am",
-      "title": "Enablement Program Manager - Learning Strategy, Design & Effectiveness",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Enablement. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: United States URL: https://www.8am.com It's a new day with a new opportunity at 8am! About the role: The Enablement Program Manager leads the strategy, design, and development of learning programs that help sales teams build skills, improve performance, and drive business results. Working closely with Sales Leadership, Sales Operations, and cross-functional partners, this role translates business priori",
-      "fit": 22,
-      "location": "USA Only",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
     {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/affirm-operations-enablement-lead",
@@ -29443,19 +29430,6 @@
       "dutyEvidence": "Headquarters: Remote US Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an ",
       "fit": 9,
       "location": "Anywhere in the World",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/zact-inc-project-manager-software-development-fintech",
-      "company": "Zact Inc.",
-      "title": "Project Manager - Software Development (Fintech)",
-      "track": "Events & regulation",
-      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Bengaluru, IN Project Manager - Software Development (Fintech) About Us Zact is a Fintech innovator dedicated to a singular idea : Organizations need simpler expense and payment management systems that align the spending employee with finance and accounting while providing inherent guardrails and continuous reconciliation with financial systems. Zact enables all parts of the company to Pay by the Rules.",
-      "fit": 9,
-      "location": "Asia Only",
       "checked": "2027-01-01",
       "posted": ""
     },
@@ -30500,6 +30474,19 @@
       "posted": ""
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/senior-learning-technology-architect-cornerstone/",
+      "company": "CVS Health",
+      "title": "Senior Learning Technology Architect – Cornerstone",
+      "track": "Learning technology",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Senior Learning Technology Architect – Cornerstone CVS Health Employee, Full-Time $107k – $285k Remote, Hybrid Scottsdale, AZ + more Senior Learning Technology Administration Jan 1, 2027",
+      "fit": 5,
+      "location": "$107k – $285k Remote, Hybrid Scottsdale, AZ + more Senior",
+      "checked": "2027-01-01",
+      "posted": "2027-01-01"
+    },
+    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/4326/quill.org-college-district-account-manager-implementation-renewals/",
       "company": "Quill.org",
@@ -30825,17 +30812,30 @@
       "posted": ""
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/learning-technologies-specialist/",
-      "company": "Ballard Spahr LLP",
-      "title": "Learning Technologies Specialist",
-      "track": "Learning technology",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Learning Technologies Specialist Ballard Spahr LLP Employee, Full-Time $95k – $110k Remote Philadelphia, PA + more Senior eLearning Development Dec 31, 2026",
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/holiday-inn-club-vacations-project-manager-performance-marketing-operations",
+      "company": "Holiday Inn Club Vacations",
+      "title": "Project Manager, Performance Marketing Operations",
+      "track": "Program operations",
+      "reason": "Matched role terms: Project. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Orlando, Florida Job Description Job Description At Holiday Inn Club Vacations, we’re all about creating family moments and memories. And we’re looking for people who can help us create something new and rare - the most loved brand in family travel. Our goal is to grow our people, memberships, resorts, and guest love. That’s why we need individuals like you who will bring their passion to work every day",
       "fit": 4,
-      "location": "$95k – $110k Remote Philadelphia, PA + more Senior",
+      "location": "USA Only",
       "checked": "2027-01-01",
-      "posted": "2026-12-31"
+      "posted": ""
+    },
+    {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/training-development-consultant/",
+      "company": "Manulife",
+      "title": "Training & Development Consultant",
+      "track": "Learning technology",
+      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Training & Development Consultant Manulife Employee, Full-Time $71k – $118k Remote ON + more Senior Learning Analytics & Measurement Jan 1, 2027",
+      "fit": 4,
+      "location": "$71k – $118k Remote ON + more Senior",
+      "checked": "2027-01-01",
+      "posted": "2027-01-01"
     },
     {
       "name": "EdSurge",
@@ -31242,19 +31242,6 @@
     },
     {
       "name": "We Work Remotely",
-      "url": "https://weworkremotely.com/remote-jobs/system-one-senior-mainframe-assembler-programmer",
-      "company": "System One",
-      "title": "Senior Mainframe Assembler/Programmer",
-      "track": "Partner enablement",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Headquarters: Vienna, Virginia Job Description Job Description Job Title: Senior Mainframe Assembler/Programmer Location: REMOTE Pay Rate: Open to established 1099 and W2 Position Type: Multiyear Contract Candidates Must be eligible to work in the US without sponsorship Candidates must have a minimum of 10 years of RECENT Assembler experience along with DB2 and SQL. In addition, candidates must have at least 5 years ",
-      "fit": 2,
-      "location": "USA Only",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning",
       "company": "Instacart",
       "title": "Manager, Workforce Planning",
@@ -31263,6 +31250,19 @@
       "dutyEvidence": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essenti",
       "fit": 2,
       "location": "Anywhere in the World",
+      "checked": "2027-01-01",
+      "posted": ""
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs/system-one-senior-mainframe-assembler-programmer",
+      "company": "System One",
+      "title": "Senior Mainframe Assembler/Programmer",
+      "track": "Partner enablement",
+      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Headquarters: Vienna, Virginia Job Description Job Description Job Title: Senior Mainframe Assembler/Programmer Location: REMOTE Pay Rate: Open to established 1099 and W2 Position Type: Multiyear Contract Candidates Must be eligible to work in the US without sponsorship Candidates must have a minimum of 10 years of RECENT Assembler experience along with DB2 and SQL. In addition, candidates must have at least 5 years ",
+      "fit": 2,
+      "location": "USA Only",
       "checked": "2027-01-01",
       "posted": ""
     },
@@ -31371,32 +31371,6 @@
       "posted": ""
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/principal-technical-enablement-manager/",
-      "company": "Redis",
-      "title": "Principal Technical Enablement Manager",
-      "track": "Other",
-      "reason": "Matched role terms: Enablement. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Principal Technical Enablement Manager Redis Employee, Full-Time $180k – $209k Remote United States Senior Content Development Dec 31, 2026",
-      "fit": 1,
-      "location": "$180k – $209k Remote United States Senior",
-      "checked": "2027-01-01",
-      "posted": "2026-12-31"
-    },
-    {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/training-specialist-28/",
-      "company": "Sunbelt Rentals",
-      "title": "Training Specialist",
-      "track": "Other",
-      "reason": "Matched role terms: Training. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Training Specialist Sunbelt Rentals Employee, Full-Time $65k – $90k Remote SC Mid-level Training & Facilitation Dec 30, 2026",
-      "fit": 1,
-      "location": "$65k – $90k Remote SC Mid-level",
-      "checked": "2027-01-01",
-      "posted": "2026-12-30"
-    },
-    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/4343/school-success-partner-mid-atlantic/",
       "company": "Coursemojo",
@@ -31408,6 +31382,19 @@
       "location": "Remote",
       "checked": "2027-01-01",
       "posted": "2026-12-21"
+    },
+    {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592175/student-engagement-coordinator-temporary-part-time-/",
+      "company": "University of Massachusetts Lowell",
+      "title": "Student Engagement Coordinator (temporary, part-time)",
+      "track": "Other",
+      "reason": "Matched role terms: Engagement. Confirm remote eligibility from Kentucky.",
+      "dutyEvidence": "Job no: 530661 Position type: Staff Part Time Benefit Status: Non-Benefited – Non-Union Campus: UMass Lowell Department: Multicultural Affairs Salary:",
+      "fit": 1,
+      "location": "UMass Lowell",
+      "checked": "2027-01-01",
+      "posted": ""
     },
     {
       "name": "Tech Jobs for Good",
@@ -31575,32 +31562,6 @@
       "dutyEvidence": "Job Title: Part-Time Faculty, Information Systems Location: UNG - Multi Campus Regular/Temporary: Regular Full/Part Time: Part-Time Job ID: 299793",
       "fit": 0,
       "location": "UNG - Multi Campus",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3523875/part-time-faculty-economics/",
-      "company": "The University of North Georgia",
-      "title": "Part-Time Faculty - Economics",
-      "track": "Other",
-      "reason": "Matched role terms: Faculty. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Part-Time Faculty - Economics Location: UNG - Online Regular/Temporary: Regular Full/Part Time: Part-Time Job ID: 300427 About Us Loca",
-      "fit": 0,
-      "location": "UNG - Online",
-      "checked": "2027-01-01",
-      "posted": ""
-    },
-    {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3496337/coordinator-of-programming/",
-      "company": "College of Coastal Georgia",
-      "title": "Coordinator of Programming",
-      "track": "Other",
-      "reason": "Matched role terms: Program. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Job Title: Coordinator of Programming Location: CCGA- Main Campus (Brunswick) Regular/Temporary: Temporary Full/Part Time: Full-Time Job ID: 29769",
-      "fit": 0,
-      "location": "CCGA- Main Campus (Brunswick)",
       "checked": "2027-01-01",
       "posted": ""
     },
@@ -31837,7 +31798,8 @@
     },
     {
       "company": "Cengage Group",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 36
     },
     {
       "company": "CivicActions",
@@ -31887,7 +31849,7 @@
     {
       "company": "College Board",
       "status": "partial",
-      "count": 1
+      "count": 25
     },
     {
       "company": "CommonLit",
@@ -32103,8 +32065,8 @@
     },
     {
       "company": "Idealist",
-      "count": 5,
-      "unique": 5,
+      "count": 4,
+      "unique": 4,
       "matched": 0,
       "candidates": 0,
       "actionable": 0,
@@ -32123,9 +32085,9 @@
     {
       "company": "Inside Higher Ed",
       "count": 20,
-      "unique": 20,
+      "unique": 19,
       "matched": 0,
-      "candidates": 3,
+      "candidates": 2,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32375,11 +32337,12 @@
     {
       "company": "Samsara",
       "status": "ok",
-      "count": 304
+      "count": 306
     },
     {
       "company": "Scholastic",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 40
     },
     {
       "company": "SchooLinks",
@@ -32451,7 +32414,7 @@
       "count": 15,
       "unique": 15,
       "matched": 0,
-      "candidates": 5,
+      "candidates": 4,
       "actionable": 0,
       "status": "ok",
       "http": [
@@ -32536,10 +32499,10 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1201,
-      "unique": 1168,
+      "count": 1186,
+      "unique": 1153,
       "matched": 11,
-      "candidates": 143,
+      "candidates": 142,
       "actionable": 1,
       "status": "ok"
     },
@@ -32571,7 +32534,8 @@
     },
     {
       "company": "Western Governors University",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 40
     },
     {
       "company": "Wikimedia Foundation",
