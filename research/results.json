@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T06:27:06.413Z",
+  "checkedAt": "2027-01-02T14:33:17.653Z",
   "jobs": [
     {
       "id": "ashby:brightwheel:611f1e11-d266-49cc-a4a5-b3f36799786c",
@@ -26898,7 +26898,7 @@
       "requirements": [
         "Bachelor’s degree in a field related to behavioral and social sciences, including psychology, economics and sociology."
       ],
-      "checked": "2026-12-30",
+      "checked": "2027-01-02",
       "status": "open",
       "review": "ready",
       "track": "Learning & curriculum",
@@ -29906,19 +29906,6 @@
       "posted": "2026-11-23"
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/curriculum-instruction-specialist/",
-      "company": "Joyce University of Nursing and Health Sciences",
-      "title": "Curriculum & Instruction Specialist",
-      "track": "Learning & curriculum",
-      "reason": "Matched role terms: Curricul. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Curriculum & Instruction Specialist Joyce University of Nursing and Health Sciences Employee, Full-Time $82k – $92k Remote United States Mid-level Instructional Design Dec 31, 2026",
-      "fit": 7,
-      "location": "$82k – $92k Remote United States Mid-level",
-      "checked": "2027-01-02",
-      "posted": "2026-12-31"
-    },
-    {
       "name": "Built In",
       "url": "https://builtin.com/job/instructor-record-school-director-contract/13665431",
       "company": "Aceable",
@@ -30387,19 +30374,6 @@
       "posted": ""
     },
     {
-      "name": "Teamed for Learning",
-      "url": "https://www.teamedforlearning.com/job-v2/senior-learning-technology-architect-cornerstone/",
-      "company": "CVS Health",
-      "title": "Senior Learning Technology Architect – Cornerstone",
-      "track": "Learning technology",
-      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "Senior Learning Technology Architect – Cornerstone CVS Health Employee, Full-Time $107k – $285k Remote, Hybrid Scottsdale, AZ + more Senior Learning Technology Administration Jan 1, 2027",
-      "fit": 5,
-      "location": "$107k – $285k Remote, Hybrid Scottsdale, AZ + more Senior",
-      "checked": "2027-01-02",
-      "posted": "2027-01-01"
-    },
-    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/4326/quill.org-college-district-account-manager-implementation-renewals/",
       "company": "Quill.org",
@@ -30739,6 +30713,19 @@
     },
     {
       "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/learning-operations-manager-3/",
+      "company": "Zillow",
+      "title": "Learning Operations Manager",
+      "track": "Program operations",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Learning Operations Manager Zillow Employee, Full-Time $108k – $181k Remote United States Senior Content Development Jan 2, 2027",
+      "fit": 4,
+      "location": "$108k – $181k Remote United States Senior",
+      "checked": "2027-01-02",
+      "posted": "2027-01-02"
+    },
+    {
+      "name": "Teamed for Learning",
       "url": "https://www.teamedforlearning.com/job-v2/training-development-consultant/",
       "company": "Manulife",
       "title": "Training & Development Consultant",
@@ -31006,7 +30993,20 @@
       "reason": "Matched role terms: Implementation. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 3,
-      "location": "Full-time $145k – $235k Remote • United States 2 days ago",
+      "location": "Full-time $145k – $235k Remote • United States 3 days ago",
+      "checked": "2027-01-02",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5127355-senior-manager-applied-ai-machine-learning",
+      "company": "Virta Health",
+      "title": "Senior Manager, Applied AI & Machine Learning",
+      "track": "Other",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 3,
+      "location": "Full-time $250k – $270k Remote • San Francisco 1 month ago",
       "checked": "2027-01-02",
       "posted": ""
     },
@@ -31232,19 +31232,6 @@
       "posted": ""
     },
     {
-      "name": "Inside Higher Ed",
-      "url": "https://careers.insidehighered.com/job/3094693/senior-research-investigator-center-for-research-on-reproduction-and-women-s-health-/",
-      "company": "University of Pennsylvania",
-      "title": "Senior Research Investigator (Center for Research on Reproduction and Women's Health)",
-      "track": "Other",
-      "reason": "Matched role terms: production. Confirm base pay. Confirm remote eligibility from Kentucky.",
-      "dutyEvidence": "Senior Research Investigator (Center for Research on Reproduction and Women's Health) University Overview The University of Pennsylvania, the",
-      "fit": 2,
-      "location": "Philadelphia",
-      "checked": "2027-01-02",
-      "posted": ""
-    },
-    {
       "name": "Work for Good",
       "url": "https://app.workforgood.org/candidate",
       "company": "The Flagstone Initiative, Inc.",
@@ -31336,6 +31323,19 @@
       "posted": ""
     },
     {
+      "name": "Teamed for Learning",
+      "url": "https://www.teamedforlearning.com/job-v2/executive-director-global-commercial-learning-development/",
+      "company": "BeOne Medicines",
+      "title": "Executive Director, Global Commercial Learning & Development",
+      "track": "Other",
+      "reason": "Matched role terms: Learning. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Executive Director, Global Commercial Learning & Development BeOne Medicines Employee, Full-Time $276k – $345k Remote United States Director+ Learning Strategy & Performance Jan 2, 2027",
+      "fit": 1,
+      "location": "$276k – $345k Remote United States Director+",
+      "checked": "2027-01-02",
+      "posted": "2027-01-02"
+    },
+    {
       "name": "EdSurge",
       "url": "https://jobsboard.edsurge.com/job/4343/school-success-partner-mid-atlantic/",
       "company": "Coursemojo",
@@ -31349,6 +31349,19 @@
       "posted": "2026-12-21"
     },
     {
+      "name": "Inside Higher Ed",
+      "url": "https://careers.insidehighered.com/job/3592184/director-of-military-partnerships-engagement-and-growth/",
+      "company": "The Community Solution Education System",
+      "title": "Director of Military Partnerships, Engagement & Growth",
+      "track": "Other",
+      "reason": "Matched role terms: Partnership. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "Job Description:Position Summary The Director of Military Partnerships, Engagement & Growth is a single, centralized leader responsible for partnershi",
+      "fit": 1,
+      "location": "Remote",
+      "checked": "2027-01-02",
+      "posted": ""
+    },
+    {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/jobs/38806/",
       "company": "Harmony Labs",
@@ -31358,32 +31371,6 @@
       "dutyEvidence": "Senior Product Manager Harmony Labs Remote (US) - $120K - $150K Product Partners & Advocates We're on a mission to understand how media influence works at scale and to experiment with using media to support an open, resilient democratic society. Posted 2 weeks ago",
       "fit": 1,
       "location": "Remote (US)",
-      "checked": "2027-01-02",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5464715-senior-product-manager-retention-5m-to-50m-users",
-      "company": "Jerry.ai",
-      "title": "Senior Product Manager, Retention (5M to 50M users)",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "",
-      "fit": 1,
-      "location": "Full-time $160k – $210k Remote • San Francisco today",
-      "checked": "2027-01-02",
-      "posted": ""
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs/5464714-senior-product-manager-core-product-5m-to-50m-users",
-      "company": "Jerry.ai",
-      "title": "Senior Product Manager, Core Product (5M to 50M users)",
-      "track": "Other",
-      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
-      "dutyEvidence": "",
-      "fit": 1,
-      "location": "Full-time $160k – $210k Remote • San Francisco today",
       "checked": "2027-01-02",
       "posted": ""
     },
@@ -31402,6 +31389,32 @@
     },
     {
       "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5464715-senior-product-manager-retention-5m-to-50m-users",
+      "company": "Jerry.ai",
+      "title": "Senior Product Manager, Retention (5M to 50M users)",
+      "track": "Other",
+      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 1,
+      "location": "Full-time $160k – $210k Remote • San Francisco yesterday",
+      "checked": "2027-01-02",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5464714-senior-product-manager-core-product-5m-to-50m-users",
+      "company": "Jerry.ai",
+      "title": "Senior Product Manager, Core Product (5M to 50M users)",
+      "track": "Other",
+      "reason": "Matched role terms: Product Manager. Kentucky eligibility is unverified. Confirm base pay.",
+      "dutyEvidence": "",
+      "fit": 1,
+      "location": "Full-time $160k – $210k Remote • San Francisco yesterday",
+      "checked": "2027-01-02",
+      "posted": ""
+    },
+    {
+      "name": "Wellfound",
       "url": "https://wellfound.com/jobs/5376667-solutions-engineer-startup-programs",
       "company": "Ashby",
       "title": "Solutions Engineer, Startup Programs",
@@ -31409,7 +31422,7 @@
       "reason": "Matched role terms: Program. Kentucky eligibility is unverified. Confirm base pay.",
       "dutyEvidence": "",
       "fit": 1,
-      "location": "Full-time $220k – $280k Remote • United States 1 week ago",
+      "location": "Full-time $220k – $280k Remote • United States 2 weeks ago",
       "checked": "2027-01-02",
       "posted": ""
     },
@@ -31805,12 +31818,12 @@
     {
       "company": "D2L",
       "status": "ok",
-      "count": 5
+      "count": 27
     },
     {
       "company": "D2L",
       "status": "ok",
-      "count": 27
+      "count": 5
     },
     {
       "company": "DEPT",
@@ -32382,7 +32395,8 @@
     },
     {
       "company": "Time4Learning",
-      "status": "unavailable"
+      "status": "partial",
+      "count": 1
     },
     {
       "company": "Turnitin",
@@ -32435,9 +32449,9 @@
     },
     {
       "company": "We Work Remotely",
-      "count": 1131,
-      "unique": 1100,
-      "matched": 11,
+      "count": 1120,
+      "unique": 1090,
+      "matched": 10,
       "candidates": 136,
       "actionable": 1,
       "status": "ok"
@@ -32460,7 +32474,7 @@
       "count": 52,
       "unique": 51,
       "matched": 0,
-      "candidates": 6,
+      "candidates": 7,
       "actionable": 0,
       "status": "ok",
       "http": [
